@@ -22,7 +22,7 @@
       "source_version": "content-pinned companion template",
       "source_sha256": "d42f22f8adec5639bcc8c56311c7f8be3ffd74a422479a851478eda9ad153192",
       "imported_copy_path": "AGENTS.md",
-      "imported_sha256": "745725d823f74d205b7243f7fd73e40c47676b695df986a5899d27e2a06cf3eb",
+      "imported_sha256": "d7b5178229d7635ca6fcfbf53005af9f856198bb05f3bdc5ed71aae3b054e6ed",
       "import_status": "imported-project-adapted",
       "applicable_standards": [
         "ownership",
@@ -31,7 +31,7 @@
         "handoff",
         "efficiency"
       ],
-      "last_verification": "2026-11-22; source/import byte hashes verified"
+      "last_verification": "2026-11-28; additive UI-01 discovery links; operating-model instructions preserved"
     }
   ],
   "format": "JSON-compatible YAML; JSON syntax is required"

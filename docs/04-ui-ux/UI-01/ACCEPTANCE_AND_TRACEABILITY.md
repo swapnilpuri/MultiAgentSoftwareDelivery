@@ -1,3 +1,11 @@
+# v0.4 reconciliation overlay — DRAFT
+
+The following target decisions supplement the historical baseline below. Conflicting legacy statements are unresolved until contract review; current supported behavior remains the baseline for implementation.
+
+Additional acceptance gates: provider sign-in and session recovery; global list independent of selector; AI proposal preserves user edits, validates fields, handles failure and stale feedback; explicit approval by authorized human of exact revision; collapsed/expanded route parity; drawer scope, state revalidation and no fabricated progress; project history authorization; dark/responsive parity and no project guidance. See DESIGN_ISSUE_REGISTER.md for issue-level closure criteria. Visual approval alone never closes a functional issue.
+
+---
+
 # UI-01 acceptance, requirements traceability and Playwright strategy
 
 **DRAFT — v0.2, 2026-11-28.** This is a validation design, not evidence that the proposed UI exists or has passed. Foundations F1–F7 were approved; full design/implementation acceptance is separate.

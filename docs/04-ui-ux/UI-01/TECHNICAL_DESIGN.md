@@ -1,3 +1,11 @@
+# v0.4 reconciliation overlay — DRAFT
+
+The following target decisions supplement the historical baseline below. Conflicting legacy statements are unresolved until contract review; current supported behavior remains the baseline for implementation.
+
+Proposed extensions, not current APIs: provider-based Google/Microsoft sign-in with server-side token validation, safe redirect and existing authorization; password mode policy to be defined. AI intake uses existing gateway and proposes structured ProjectInput fields; version each input snapshot, validate and apply explicitly, reject stale results; no silent persistence. Workspace uses existing Requirements/Architecture ownership and approval contracts, never a new implicit approval path. Operation events may later expose measured progress, stage, sanitized logs and ETA only when grounded; durable queue and checkpoints require idempotency, cancellation and recovery design. Evaluate SSE vs polling, no new service assumed. Preserve API versioning and independent deployability. Exact endpoints, schemas, ownership and milestone allocation remain open pending contract review.
+
+---
+
 # UI-01 technical design and API boundary
 
 **DRAFT — v0.2, 2026-11-28.** Foundations approved; detailed baseline pending. Uses the existing [implementation audit](../IMPLEMENTATION_AUDIT.md) and targeted source evidence in RECONCILIATION.md. No application/API/migration/configuration change is performed here.
