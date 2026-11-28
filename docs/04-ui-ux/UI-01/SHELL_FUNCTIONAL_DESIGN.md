@@ -1,3 +1,11 @@
+# v0.4 reconciliation overlay — DRAFT
+
+The following target decisions supplement the historical baseline below. Conflicting legacy statements are unresolved until contract review; current supported behavior remains the baseline for implementation.
+
+Global drawer is followed operations in this tab, not account-wide history. Header count is followed active only; revalidate on refresh; stale last known value marked explicitly. History link names selected project. Closing drawer does not cancel; allowed actions derived from server state and permission. When no project is selected, prompt selection for all project-dependent entries. Desktop rail preserves all controls. Auth target changes require separate contract review.
+
+---
+
 # UI-01 shared shell functional design
 
 **DRAFT — foundation v0.1.** Covers WF-004/006 and shared controls across WF-002/005/007–014; it is not the complete specification of all 14 pages.

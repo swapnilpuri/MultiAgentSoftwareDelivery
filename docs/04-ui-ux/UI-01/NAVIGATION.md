@@ -1,3 +1,11 @@
+# v0.4 reconciliation overlay — DRAFT
+
+The following target decisions supplement the historical baseline below. Conflicting legacy statements are unresolved until contract review; current supported behavior remains the baseline for implementation.
+
+Use existing canonical Workspace, Lifecycle and Project resources groups. Home / Projects global; Dashboard and studio routes require authorized selected project. Future labels UX Design, Planning, Development, QA, Release, Production Operations, Approvals and Agents are nonexecuting. Do not replace these with generic Delivery/Governance group routes. No bell or global search. Selected route and accessible names identical in expanded/collapsed variants.
+
+---
+
 # Proposed final application navigation
 
 **DRAFT — v0.2; foundation navigation decisions F1/F2 approved, detailed baseline pending.** Navigation labels do not establish implemented capability.

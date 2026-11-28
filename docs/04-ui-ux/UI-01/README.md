@@ -1,3 +1,18 @@
+# UI-01 v0.4 approved visual reconciliation package
+
+The human approved publication of the v0.4 reconciliation package on 2026-11-28. Functional/technical overlays remain proposals requiring contract review. All design issues remain open; M3.2 has not started.
+
+- [Design decisions and approval provenance](DESIGN_DECISION_LOG.md)
+- [Open design issues](DESIGN_ISSUE_REGISTER.md) and [enhancement backlog](FUNCTIONAL_ENHANCEMENT_BACKLOG.md)
+- [Review matrix](WIREFRAME_REVIEW_MATRIX.md) and [15-image revision manifest](WIREFRAME_REVISION_MANIFEST.md)
+- [Implementation handoff and authorization boundary](IMPLEMENTATION_HANDOFF.md)
+- [Publication evidence](PUBLICATION_VALIDATION.md), [source inventory](SOURCE_PACKAGE_MANIFEST.md) and [current manifest](ARTIFACT_MANIFEST.md)
+- [Package review checklist](PACKAGE_REVIEW.md)
+
+The v0.2 narrative below is retained as historical context; its pending package-publication statements predate the approval above. Technical and implementation approval gates remain in force.
+
+---
+
 # UI-01 detailed functional and technical design — v0.2
 
 **DRAFT — foundations F1–F7 approved; complete design baseline not approved.** M3.1B.2, draft package revision v0.2, 2026-11-28 (America/Chicago).

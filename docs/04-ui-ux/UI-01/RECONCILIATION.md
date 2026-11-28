@@ -1,3 +1,11 @@
+# v0.4 reconciliation overlay — DRAFT
+
+The following target decisions supplement the historical baseline below. Conflicting legacy statements are unresolved until contract review; current supported behavior remains the baseline for implementation.
+
+The supplied v0.2 package is retained as historical evidence; latest visual decisions are recorded in DESIGN_DECISION_LOG.md. In-image labels and unsupported controls are not normative. The approved-visual directory holds unmodified preferred references, not implementation-ready screens. Issue register governs outstanding conflicts. WF-007A/B are variants of one primary ID. M3.2 remains blocked until functional package acceptance.
+
+---
+
 # UI-01 reference and wireframe reconciliation
 
 **DRAFT — v0.2; F1–F7 approved, full baseline pending.** Reviewed 2026-11-27.

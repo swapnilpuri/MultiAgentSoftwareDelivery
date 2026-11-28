@@ -54,3 +54,7 @@ Ask before destructive actions, discarding local changes, force pushes, schema/d
 ## Required handoff format
 
 Include milestone/status, base/current commit, branch, completed work, design decisions/links, tests (passed/failed/skipped/untested), risks, blockers, next task, and commands to resume. Use the latest code and test evidence rather than assuming the handoff is perfectly up to date.
+
+## UI-01 approved design context
+
+For UI-01 planning, read the [design decision log](docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md), [design issue register](docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md), [functional enhancement backlog](docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md), [implementation handoff](docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md), [page specifications](docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md), [technical design](docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md), [acceptance and traceability](docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md), and [wireframe revision manifest](docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md). The v0.4 visual reconciliation package is approved for publication; open issues and unverified contracts remain open. This approval does not authorize M3.2 implementation.

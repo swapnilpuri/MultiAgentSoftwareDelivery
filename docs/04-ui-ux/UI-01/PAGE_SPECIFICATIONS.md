@@ -1,3 +1,11 @@
+# v0.4 reconciliation overlay — DRAFT
+
+The following target decisions supplement the historical baseline below. Conflicting legacy statements are unresolved until contract review; current supported behavior remains the baseline for implementation.
+
+WF-001 target: Google, Microsoft and password, configured availability; organization SSO deferred. WF-002 remains global. WF-003 adds prompt-to-draft and feedback; proposal is not persisted project until explicit Create. WF-005 target workspace provides editable structured proposals, revision comparison, feedback and human approval; retain dashboard route and existing studio ownership. WF-006 only changes presentation. WF-007A follows authorized operations across known projects; WF-007B shows selected project history (current maximum 100 records). Running/completed/failed/cancelled only in current scope. WF-008–014 retained with updated context and parity requirements. Validate field limits against live contracts; mockup numbers are illustrative.
+
+---
+
 # UI-01 page inventory and functional specifications
 
 **DRAFT — detailed design v0.2, 2026-11-28.** Foundations F1–F7 approved; these detailed specifications await baseline approval. [Shell control contracts SH01–SH18](SHELL_FUNCTIONAL_DESIGN.md) and [navigation/compatibility map](NAVIGATION.md) are normative dependencies. Written specifications govern conflicts with historical mockups.

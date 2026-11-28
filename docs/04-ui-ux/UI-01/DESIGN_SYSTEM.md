@@ -1,3 +1,11 @@
+# v0.4 reconciliation overlay — DRAFT
+
+The following target decisions supplement the historical baseline below. Conflicting legacy statements are unresolved until contract review; current supported behavior remains the baseline for implementation.
+
+Violet visual baseline retained; use shared tokens and consistent network logo, generic identity, accessible icon labels, keyboard focus and contrast. All illustrative data marked DRAFT in final rendering. Do not copy inconsistent in-image labels, bell, or false status. Dark and responsive views need parity with the revised workspace.
+
+---
+
 # MASD application design system — foundation
 
 **DRAFT — v0.2; F3 foundation values approved, full visual baseline pending.** UI-01 only. No UI framework, font dependency or application code is introduced.

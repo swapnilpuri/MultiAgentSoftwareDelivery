@@ -19,3 +19,7 @@ These are conceptual images, not approved specifications. Text, metrics, project
 ## UI-01 additive standalone redraws v0.3 — DRAFT
 
 After explicit F1–F7 foundation approval, [seven independent WF-008–014 redraws](wireframes/UI-01/v0.3/WIREFRAME_INDEX.md) were generated using the preferred references and reconciled written foundations. The old crop files remain unchanged as historical artifacts. [UI-01 detailed design](UI-01/README.md) governs corrected control/data/navigation semantics for all 14 screens. Full human visual/baseline approval remains pending; no application implementation is authorized.
+
+## UI-01 v0.4 publication
+
+[Approved visual reconciliation package](UI-01/README.md) publishes 15 unmodified primary images for 14 identifiers, including WF-007A/B. See the [revision manifest](UI-01/WIREFRAME_REVISION_MANIFEST.md), [open issues](UI-01/DESIGN_ISSUE_REGISTER.md) and [publication evidence](UI-01/PUBLICATION_VALIDATION.md). Visual publication approval does not verify contracts or authorize M3.2. Historical entries above retain their checkpoint meanings.
