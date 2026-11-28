@@ -37,10 +37,10 @@ Date: 2026-11-28 (America/Chicago). Human-approved visual reconciliation publica
 | `docs/04-ui-ux/UI-01/NAVIGATION.md` | 6247 | `e1540c5aa3a0cfae3c01feacd2868e70bafa5e0b4cccc79924a7509abcb9c5a3` |
 | `docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md` | 1067 | `19ea97683a1210a3b19c35e84599cefa89ea78f623dceae37c8d0cbc66f62550` |
 | `docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md` | 20883 | `b9e228d613bb8688c65ddf065b5dc67e9e4e71d5bc1396e1c23a9e03a2b21ef7` |
-| `docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md` | 2937 | `70251b0c9eee9446e4f626c512db866a0832ce930dc4de4f6bb151450ec169c4` |
+| `docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md` | 3786 | `95bea473c551f5439c8453cdf74c20b666525c9806410ded15f6dcdcc05a3790` |
 | `docs/04-ui-ux/UI-01/README.md` | 6412 | `bf95f7335502856cedc93103993cc050167456423eb04804188487cc9f6ad9f4` |
 | `docs/04-ui-ux/UI-01/RECONCILIATION.md` | 10815 | `562b4e9d6ff71d1ff9ff63d542cd1df6777256eee43c6976aafe6f86f0d36601` |
-| `docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md` | 14163 | `8bec3dc244ff6bea887dad2704251bce22581725cec40f60d7319d2a085644fb` |
+| `docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md` | 14180 | `14ea178e65db7cc5f8df63a3e1ac1bc6671dbc6896088417cb58be3d765f0189` |
 | `docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md` | 14563 | `96f454eb9ba32a4eef46efb8b2007d3ad05be13ecdc60f9d1351c3e2712a9fbb` |
 | `docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md` | 19034 | `63898da05af34b71b13c3930f3ed0a71dc1db1d9cb4ddedbecc53fdda490623a` |
 | `docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md` | 2351 | `f25b2ab0cfc7b70353bff98310fb0de509f1a375a2de509e0ec502850313352c` |
@@ -120,4 +120,4 @@ Date: 2026-11-28 (America/Chicago). Human-approved visual reconciliation publica
 | `docs/04-ui-ux/wireframes/UI-01/WIREFRAME_INDEX.md` | 2577 | `d895cfa3ca75e89db6a237f3446b782174609c3f334b945d7e8cdfcf0b590059` |
 | `AGENTS.md` | 4979 | `d7b5178229d7635ca6fcfbf53005af9f856198bb05f3bdc5ed71aae3b054e6ed` |
 | `docs/governance/STANDARDS_MANIFEST.yaml` | 1426 | `2ab8f30e0afca58693d3e95856a274e4c076cd95029eb48bbe81d78ee9e5bfdf` |
-| `docs/milestones/M3_1B_4B_HANDOFF.md` | 1745 | `e4f41688b2c9b504bbd07ffd35e6a314fc7fd6576efb5e4614b54ddbd119727d` |
+| `docs/milestones/M3_1B_4B_HANDOFF.md` | 2642 | `d40656155485a2494daf880354f358a64b5310f452493c231edc28fe8c46351a` |

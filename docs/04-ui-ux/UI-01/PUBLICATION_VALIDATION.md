@@ -24,3 +24,9 @@ The human explicitly stated M3.1B.4A visual review and v0.4 reconciliation packa
 - Full PNG decoding: 68/68 PASS. Existing wireframe files: 47/47 byte-identical to fetched main. Source inventory: 97/97 PASS. Relative link targets: 132/132 PASS. Repository gate `uv run --frozen python -m scripts.check`: PASS (governance, Ruff lint/format, mypy, 46 tests, secret scan with 0 findings, dependency audit with no known vulnerabilities). Source standards pins match the located AIEngineeringStandardProject files. Current publication manifest is generated after this record and checked before commit.
 - Duplicate images are intentional retained v0.3 variants; historical/session assets are nonprimary.
 - No current API/runtime/browser behavior or independent visual acceptance test is claimed.
+
+## Publication and external review checkpoint
+
+PR: https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/pull/30. Initial publication commit: `2f3af67c836e76d9a796a74c7057d4436eb5de7c`. All 117 committed manifest entries verified. Three Markdown fragments checked with no errors. Reconciled the shell overlay's ambiguous no-project sentence with UI01-011-01: project-dependent entries prompt for selection when no project is selected.
+
+At this checkpoint, GitHub `validate` is in progress; final current-head result must be observed on the PR. Sourcery review is SKIPPED because the account exhausted its weekly review budget (reported by the bot on PR #30); this is not a passed review. Submitted reviews: none. Review threads: none. No actionable findings were present at inspection. Independent human review remains required. No auto-merge.
