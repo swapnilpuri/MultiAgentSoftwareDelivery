@@ -55,3 +55,7 @@ Resume from repository root: `git status --short --branch`; `git rev-parse HEAD`
 PR: https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/pull/31 (OPEN; not merged). Initial publication commit: `f0f852c14bffef410f4042008671d1664aaa0519`. GitHub confirms exactly the six allowlisted files. GitHub connector PR creation returned integration permission error 403; configured GitHub CLI successfully created the authorized PR.
 
 Initial-head GitHub validate was IN PROGRESS when inspected. Sourcery review: SKIPPED because the account's weekly review budget is exhausted; no successful automated review claimed. No submitted reviews or inline review threads; sole observed comment reports reviewer budget unavailability, with no actionable code/documentation finding. Independent human review remains required. This checkpoint creates a new final head; inspect its exact-head checks before relying on CI. No merge or implementation authorization is inferred.
+
+## Later approved v1.1 plan
+
+The preceding decisions and PR statuses are historical. PR #31 is now merged at central main `cc43d855593bee6d0936a84f9b50c46bde36b46e`. The later [v1.1 approval/publication handoff](M3_2_ROADMAP_V1_1_HANDOFF.md) and [current roadmap](M3_2_IMPLEMENTATION_ROADMAP.md) govern revised delivery and baseline sequencing. Preserve all earlier approval evidence; this update does not infer foundation acceptance, merge or implementation authorization.

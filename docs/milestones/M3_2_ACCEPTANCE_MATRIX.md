@@ -1,20 +1,32 @@
 # M3.2 — Acceptance and evidence matrix
 
-Status: approved roadmap; detailed test elaboration for human package review. All checks below are PLANNED / NOT EXECUTED. No issue is closed.
+Status: APPROVED PLAN — IMPLEMENTATION NOT AUTHORIZED (v1.1). The criteria below are requirements, not execution results. Historical B/B.1 results and still-open gates are distinguished in the [publication handoff](M3_2_ROADMAP_V1_1_HANDOFF.md). No issue is closed.
 
 Source: [UI-01 acceptance and traceability](../04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md) (FC01–14, PW01–12, VC01–06, UI01 requirements); [issue register](../04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md). The original tests and controls remain authoritative; this matrix adds delivery ownership and new scenarios, not replacements.
 
 | Milestone | Mandatory observable acceptance | Planned verification |
 |---|---|---|
-| B | Shared primitives retain functional behavior; theme System default and light/dark; storage denied/invalid fallback; visible keyboard focus and accessible names; contrast in actual rendered states | Component/unit, PW10–12 subsets, V01–07 |
+| B / B.1 | Bounded foundation gate below; shared primitives retain functional behavior; theme System default and light/dark; storage denied/invalid fallback; visible keyboard focus and accessible names; contrast in actual rendered states | Component/unit, PW10–12 subsets, V01–07 |
 | C | Actual configured sign-in only; same session across studios; safe return rejects external/API/protocol-relative targets; expiry masks private data; identity change clears private state; no auto-replay; route and alias parity, future entries nonexecuting, no bell/search | FC01/04/06/12/14; PW01/02/07/09/10; provider integration if authorized |
 | D | Authorized loaded list with pagination; explicit local filter scope; empty vs error; global list independent of selection; guard rejection keeps old route; A→B→A race fenced; URL wins, no old child IDs; 403/404/503 handled; every project route prompts selection | FC02/08/11; PW03/04/09 |
 | E | Valid create/edit/archive and model allowlist preserved; one confirmed create, unknown outcome not blindly retried; archived restrictions server-owned; read-only profile; truthful settings, no credentials or invented metrics | FC03/05/09; PW03/08/12 subset |
 | F | F1–F8 below, no implicit provisioning or overwrite | Deterministic end-to-end, contract/security tests for additions, controlled live smoke if authorized |
 | G | G1–G9 below; existing studio feature and approval regression | Existing integration + new deterministic UI/contract tests; controlled live smoke if authorized |
 | H | H1–H6 below; no ungrounded durability/ETA/progress | FC07; PW05/06/07 with slow real service fixture |
-| I | All applicable FC/VC, 320/768/1280/1600 CSS px; 200% text and 400% page zoom where applicable; keyboard-only, focus return, contrast, reduced motion, forced colors, actual light/dark and mobile | PW10/11/12; manual accessibility and visual review; browser policy confirmed before acceptance |
+| I | Consolidate parity; basic accessibility/dark/responsive checks remain mandatory in every earlier increment. All applicable FC/VC, 320/768/1280/1600 CSS px; 200% text and 400% page zoom where applicable; keyboard-only, focus return, contrast, reduced motion, forced colors, actual light/dark and mobile | PW10/11/12; manual accessibility and visual review; browser policy confirmed before acceptance |
 | J | All authorized outcomes and regression; independent builds, compatible API versions, actual cross-service smoke and exact-head CI; all comments resolved; human acceptance | PW01–12 and applicable F/G/H scenarios, affected repo full checks, integration and review evidence |
+
+## Bounded foundation acceptance and DS-01–12
+
+The [current roadmap foundation gate](M3_2_IMPLEMENTATION_ROADMAP.md#minimum-remaining-foundation-gate) preserves every DS criterion and is required before C.1. Historical technical results are reusable only for matching source/environment; they do not imply human acceptance.
+
+- DS-01/02/03/08/11: retain reported technical evidence; validate applicability and exact source identity.
+- DS-04/05/06/09: shared-primitive tests and approved representative primitive comparisons, actual native 200%/400% zoom and screen-reader checks, focus/announcements/reflow; retain forced-colors/reduced-motion checks.
+- DS-07: owner-approved ENV-AUTH-01 disposition and all original 15 scenarios passing on the final corrective frontend image; diagnose post-login failures separately.
+- DS-10: exact-final-head mandatory CI/source relationship, independent review of inherited B plus corrections; configured reviewer unavailable means BLOCKED until available or an explicitly approved alternative covers the same scope.
+- DS-12: reconcile all evidence, independent Web UI review and explicit human acceptance; separate human merge. No blanket waiver.
+
+Permanent old-page visual regression baselines move to each redesigned-page increment. Preserve old captures as historical diagnostics, primitive tests, existing semantic/security/geometry smoke and already approved unrelated baselines until reviewed successors exist. No repeated unchanged identity failures or unnecessary full-suite reruns; mandatory checks remain mandatory.
 
 ## Added AI and operation scenarios
 
@@ -47,6 +59,21 @@ Source: [UI-01 acceptance and traceability](../04-ui-ux/UI-01/ACCEPTANCE_AND_TRA
 ## Deferred issue verification
 
 M3.3A: disconnect, navigation, restart, partial output, authorization, reattachment, idempotency and cancellation tests. M3.3B: actual event measurements, ordered/versioned stages and unknown indeterminate. M3.3C: authorized sanitized logs, retention, redaction and valid ETA uncertainty; omit when unknown. M3.3D: restart/lease/duplicate/bounded concurrency tests. M3.3E: safe checkpoint recovery, cancellation races and no duplicated side effects. M4+: only implemented authorized agent jobs, no fabricated operations. Exact contracts and acceptance elaboration require later human approval.
+
+## Page and variant evidence contract
+
+1. Before work, identify exact wireframe asset/hash, written reconciliation, controls/routes, issue IDs, API capabilities, required states and exclusions. Resolve unsupported promises and contract conflicts explicitly.
+2. Capture actual Angular product browser screenshots beside the approved wireframe. Include intended-vs-actual layout/content comparison and justified deviations. Generated images and primitive-only harness captures cannot stand in for product screenshots.
+3. Include reference-size composition, applicable 320/768/1280/1600 CSS widths, light/dark with identical deterministic fixtures, and loading/error/empty/pending/expired variants as relevant. Record source SHA/image, route, fixture, browser/version, OS/fonts, viewport/scale, theme, locale/timezone. Label fixture screenshots versus actual-service evidence; UI fixtures do not establish backend authorization/durability.
+4. Human accepts actual page against reference and written specification; only accepted browser captures become regression baselines. Wireframe comparison checks design fidelity; browser-to-browser diffs check subsequent regression. No automatic promotion/update-snapshots.
+5. Proposed maxDiffPixelRatio 0.005 requires human approval with environment/baseline identities. Preserve expected/actual/diff; diagnose font/antialiasing differences, never enlarge tolerances or mask controls to hide regressions. Windows/Linux baselines are distinct unless approved otherwise.
+6. Per-page functional, keyboard/focus, announcements, contrast, native zoom/reflow and applicable screen-reader testing; preserve forced colors/reduced motion. Preserve session/CSRF, safe return, owner/tenant checks, model consent, stale responses, unknown mutation outcome reconciliation and exact revision/hash human approval wherever applicable. No fake provider fallback or unsupported durability claims.
+7. Focused tests during development, mandatory full affected-repository checks at completion, exact-head CI and independent builds; actual service integration distinct from syntax/fixture checks. Existing semantic regressions remain even when selectors need adaptation. Final J consolidates; it does not defer basic per-page correctness.
+8. Record issue → control → test → evidence → SHA/image → PR → human decision, with PASS/FAIL/BLOCKED/SKIPPED/NOT EXECUTED. Independent review, actionable comments addressed, applicable threads resolved, human acceptance and separate human merge remain required.
+
+The visible increments and dependency graph are defined once in the [roadmap](M3_2_IMPLEMENTATION_ROADMAP.md#delivery-slices-and-complete-wireframe-ownership). Apply this contract separately at C.1–C.6, D.1–D.3, E, F, G, H.1, H.2 and I; J consolidates integrated acceptance. Manual project CRUD alone does not satisfy F; legacy dashboard restyling alone does not satisfy G.
+
+Browser policy remains an explicit decision gate: recommend blocking Chromium and supported Firefox/WebKit smoke; roadmap approval endorses strategy without approving candidate baseline identities/environments, reviewer substitution or unexecuted checks. Proposed 0.005 tolerance requires explicit baseline/environment approval. Firefox/WebKit NOT EXECUTED in the inspected B.1 evidence.
 
 ## Test and delivery evidence
 
