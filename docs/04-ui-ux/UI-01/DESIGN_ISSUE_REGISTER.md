@@ -64,3 +64,9 @@ See [human approval](../../milestones/M3_2A_HANDOFF.md), [roadmap](../../milesto
 | UI01-010-01 | M3.2I | Web | PW11/12 |
 | UI01-011-01 | M3.2D | Web | PW04/09 |
 | UI01-013-01 | M3.2I | Web | PW10/11 |
+
+## v1.1 delivery support — primary ownership unchanged
+
+See [current roadmap](../../milestones/M3_2_IMPLEMENTATION_ROADMAP.md) and [approval record](../../milestones/M3_2_ROADMAP_V1_1_HANDOFF.md). The 21 primary rows above remain unchanged and open: 14 core, 6 M3.3, 1 M4+. Supporting increments do not reassign or close issues.
+
+C.1 supports UI01-001-01 with functioning configured login; conditional Google/Microsoft/password expansion stays open. C.2 supports UI01-004-01 and UI01-007-09; C.3 supports UI01-006-01 and UI01-007-09. C.4 supports recovery/security across the C group. C.5 supplies early UI01-013-01 evidence while I retains primary closure. C.6 delivers truthful Future navigation. D.1 supports UI01-002-01; D.2/D.3 support UI01-011-01. F retains both UI01-003 issues; manual creation in E is support only. G retains both UI01-005 issues and complete conversational acceptance. H.1/H.2 support UI01-007-01/02 with correct labels and drawer/history scopes. Every page supplies dark/responsive/accessibility evidence; I retains UI01-010-01 and UI01-013-01 final parity closure. Deferred rows retain their exact primary allocations. ENV-AUTH-01 is a separate environment prerequisite, outside this register's 21 issues.
