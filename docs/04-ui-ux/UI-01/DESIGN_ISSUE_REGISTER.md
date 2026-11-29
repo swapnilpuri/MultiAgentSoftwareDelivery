@@ -1,6 +1,6 @@
 # Design issue register
 
-All entries open; owner and target milestone unassigned pending planning. New/deferred items are not authorization to implement. Closure requires test evidence and human review.
+All entries open. Primary milestone allocations approved in M3.2A on 2026-11-28; see allocation table below. New/deferred items are not authorization to implement. Closure requires test evidence and human review.
 
 | ID | Issue | Status | Resolution | Closure evidence |
 |---|---|---|---|---|
@@ -28,7 +28,7 @@ All entries open; owner and target milestone unassigned pending planning. New/de
 
 ## Issue scope clarification for publication
 
-Existing IDs are preserved. No owner or implementation milestone is assigned, and publication closes none of these issues.
+Existing IDs are preserved. At v0.4 publication no owner or implementation milestone was assigned; publication closed none of these issues. M3.2A subsequently approved primary milestone allocations below.
 
 - **UI01-001-01:** Google, Microsoft and email/password authentication each require contract/configuration review, provider availability, session isolation and recovery tests; organization SSO remains deferred.
 - **UI01-003-01 / UI01-003-02:** Natural-language descriptions generate editable requirements, goals, project details and technology recommendations/preferences. Review/acceptance must preserve edits, reject stale AI feedback and define explicit apply/Create behavior. Proposed draft persistence and recovery require approved storage and cancellation semantics.
@@ -36,3 +36,31 @@ Existing IDs are preserved. No owner or implementation milestone is assigned, an
 - **UI01-007-02 / UI01-007-05 / UI01-007-06 / UI01-007-10:** Distinguish global followed-operation drawer from project-specific history; durable execution state, queue management, safe pause/resume, workflow checkpoints and step-level events are target enhancements. Cancellation/recovery must revalidate authorization and server state, prevent duplicate execution and handle restart/unknown outcomes.
 - **UI01-007-03 / UI01-007-04 / UI01-007-07 / UI01-007-08:** Only measured progress, evidence-based ETA and authorized sanitized logs; future agents require separately implemented capabilities.
 - **UI01-004-01 / UI01-005-02 / UI01-006-01 / UI01-007-01 / UI01-007-09:** Preserve identifier/approval-label discrepancies, hierarchy inconsistencies, unsupported bells, route parity and nonexecuting future indicators as open issues. Approved image bytes remain unchanged.
+
+## M3.2A approved primary milestone allocations
+
+See [human approval](../../milestones/M3_2A_HANDOFF.md), [roadmap](../../milestones/M3_2_IMPLEMENTATION_ROADMAP.md) and [acceptance](../../milestones/M3_2_ACCEPTANCE_MATRIX.md). Engineering owner labels are proposed repository/domain responsibilities, not named assignments. All closure evidence remains pending. Conditional remainder stays open with linked follow-on scope; no issue closes by milestone assignment alone.
+
+| ID | Primary milestone | Proposed engineering responsibility | Closure gate / follow-on |
+|---|---|---|---|
+| UI01-001-01 | M3.2C | Web / Project Service | Provider policy and config review; unsupported modes remain open |
+| UI01-002-01 | M3.2D | Web | PW03/04 |
+| UI01-003-01 | M3.2F | Project Service / Web | F1–F5; additive contract if required |
+| UI01-003-02 | M3.2F | Project Service / Web | F6–F8; durable draft policy gated |
+| UI01-004-01 | M3.2C | Web | PW01/09/10 |
+| UI01-005-01 | M3.2G | Project Service / Web | G1–G8; unsupported behaviors gated |
+| UI01-005-02 | M3.2G | Web / Central | G9; no overwrite of approved images |
+| UI01-006-01 | M3.2C | Web | PW09/10/11 |
+| UI01-007-01 | M3.2H | Web / Central | H6; no overwrite of approved images |
+| UI01-007-02 | M3.2H | Web / Project Service | PW05/06/07; H1–H5 |
+| UI01-007-03 | M3.3B | Project Service / Web | Measured events only |
+| UI01-007-04 | M3.3C | Project Service / Web | Measured evidence and uncertainty |
+| UI01-007-05 | M3.3D | Owner TBD / Contracts | ADR and durability tests |
+| UI01-007-06 | M3.3E | Owner TBD / Contracts | Checkpoint and side-effect tests |
+| UI01-007-07 | M3.3C | Project Service / Web | Authorization, retention, redaction |
+| UI01-007-08 | M4+ | Future domain owner TBD | Separate agent authorization |
+| UI01-007-09 | M3.2C | Web | PW09 |
+| UI01-007-10 | M3.3B | Project Service / Web | Versioned stage event tests |
+| UI01-010-01 | M3.2I | Web | PW11/12 |
+| UI01-011-01 | M3.2D | Web | PW04/09 |
+| UI01-013-01 | M3.2I | Web | PW10/11 |
