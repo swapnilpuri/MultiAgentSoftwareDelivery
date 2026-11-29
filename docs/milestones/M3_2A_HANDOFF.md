@@ -49,3 +49,9 @@ Delivery: six-file documentation commit on the branch above; PR targets main. Cu
 Next: inspect exact-current-head CI and all PR comments/reviews, address actionable findings within the allowlist, await human review/merge. Expand the documentation allowlist only with explicit authorization if a validator requires it. After merged planning baseline, explicit M3.2B authorization is still required before requesting its implementation prompt.
 
 Resume from repository root: `git status --short --branch`; `git rev-parse HEAD`; `gh pr view docs/m3.2a2-approved-implementation-roadmap`; `gh pr checks docs/m3.2a2-approved-implementation-roadmap`. Re-run the full gate only for new changes, failures or unresolved concerns that justify it.
+
+### Published PR checkpoint
+
+PR: https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/pull/31 (OPEN; not merged). Initial publication commit: `f0f852c14bffef410f4042008671d1664aaa0519`. GitHub confirms exactly the six allowlisted files. GitHub connector PR creation returned integration permission error 403; configured GitHub CLI successfully created the authorized PR.
+
+Initial-head GitHub validate was IN PROGRESS when inspected. Sourcery review: SKIPPED because the account's weekly review budget is exhausted; no successful automated review claimed. No submitted reviews or inline review threads; sole observed comment reports reviewer budget unavailability, with no actionable code/documentation finding. Independent human review remains required. This checkpoint creates a new final head; inspect its exact-head checks before relying on CI. No merge or implementation authorization is inferred.
