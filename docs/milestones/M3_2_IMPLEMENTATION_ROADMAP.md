@@ -45,7 +45,7 @@ UI-01 v0.4 is the package authority, with mixed manifest asset revisions: 001/00
 | Milestone | Owning visible deliverable | Acceptance boundary / dependency |
 |---|---|---|
 | B.1 | Bounded foundation closure | Gates above; no redesigned page claimed |
-| C.1 | WF-001 Login v0.5 | Parallel implementation explicitly authorized; acceptance/merge depend on foundation disposition; configured login, pending/loading/error/unavailable/signed-in states and safe return |
+| C.1 | WF-001 Login v0.5 | Parallel implementation explicitly authorized; acceptance/merge depend on foundation disposition; hosted Google/Microsoft and email/password choices, registration/verification and recovery per the expanded C.1 checkpoint; PARTIAL until live acceptance |
 | C.2 | WF-004 expanded shell v0.4 | C.1; protected routes/aliases, hierarchy/header, project context; no unsupported bell/search; preserve existing studio functionality |
 | C.3 | WF-006 collapsed shell v0.4 | C.2; parity of destinations, accessible names, permissions and Future qualification; collapse changes presentation only |
 | C.4 | WF-012 session recovery v0.3 | C.1/C.2; private-content masking, safe return, identity-change clearing, no automatic replay; preserve existing security in earlier increments too |
@@ -62,7 +62,7 @@ UI-01 v0.4 is the package authority, with mixed manifest asset revisions: 001/00
 | I | WF-010 dark mode v0.3; final cross-page responsive/accessibility parity | B–H; every earlier page already supplies applicable dark/responsive/accessibility evidence |
 | J | Integrated product acceptance | I and approved core outcomes; independent builds/API compatibility, actual service smoke, CI/review and human approval |
 
-All prefixes above mean M3.2. C.1 must visibly implement approved login layout/content hierarchy while showing only functioning configured authentication choices. Google/Microsoft/password expansion remains conditional C work requiring policy, contracts, configuration and authorization; do not block all visible login work on unsupported providers or close UI01-001-01 with partial delivery.
+All prefixes above mean M3.2. C.1 must visibly implement approved login layout/content hierarchy while showing only functioning configured authentication choices. The human explicitly expanded C.1 to Google/Microsoft, hosted email/password, registration/email verification and expiring one-time password recovery. See the [single checkpoint](M3_2C_1_SEQUENCING_HANDOFF.md#expanded-authentication-checkpoint). Activation depends on reviewed provider/email/enrollment configuration; UI01-001-01 remains open and C.1 PARTIAL until all flows and mandatory acceptance pass.
 
 Each increment has a separate acceptance checkpoint. Shell screenshots clearly label unchanged child-page content until D–H replace it. E manual CRUD alone cannot claim complete WF-003; F owns AI-assisted acceptance. G must deliver the conversational workspace, not only repaint the old dashboard. H can follow D independently if shared-shell edits are coordinated. F/G may be further split later without waiving contracts/acceptance.
 

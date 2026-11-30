@@ -7,7 +7,7 @@ Status: APPROVED PLAN — C.1 PARALLEL IMPLEMENTATION AUTHORIZED ONLY (v1.1). [A
 | A.1 | Human roadmap approval | Review package, authorize docs publication, merge docs PR |
 | B | Published planning baseline, explicit B authorization | Verify current Web head and approved token specs |
 | B.1 | Preserve B; current-head source/CI identity and bounded foundation gate | ENV-AUTH-01, approved representative primitive comparisons, actual manual zoom/AT, final-image integration, independent review and human acceptance; merge separate |
-| C.1 | Parallel implementation explicitly authorized by the [narrow amendment](M3_2C_1_SEQUENCING_HANDOFF.md) | Acceptance/merge retain foundation disposition and all required gates; configured WF-001 only; unsupported provider expansion remains open |
+| C.1 | Parallel implementation explicitly authorized by the [narrow amendment](M3_2C_1_SEQUENCING_HANDOFF.md) | Acceptance/merge retain foundation disposition and all required gates; expanded hosted auth journeys explicitly authorized; contracts 0.12.0 → BFF → Web; infrastructure proposal review only; live/provider/enrollment/acceptance gates remain open |
 | C.2 | C.1 accepted | WF-004 expanded protected shell, preserve existing studios |
 | C.3 | C.2 accepted | WF-006 collapsed parity |
 | C.4 | C.1/C.2 accepted | WF-012 recovery; earlier increments already preserve session security |
