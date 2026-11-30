@@ -1,6 +1,6 @@
 # M3.2 — Acceptance and evidence matrix
 
-Status: APPROVED PLAN — IMPLEMENTATION NOT AUTHORIZED (v1.1). The criteria below are requirements, not execution results. Historical B/B.1 results and still-open gates are distinguished in the [publication handoff](M3_2_ROADMAP_V1_1_HANDOFF.md). No issue is closed.
+Status: APPROVED PLAN — C.1 PARALLEL IMPLEMENTATION AUTHORIZED ONLY (v1.1). The [narrow C.1 sequencing amendment](M3_2C_1_SEQUENCING_HANDOFF.md) permits parallel Login implementation only. The criteria below are requirements, not execution results. Historical B/B.1 results and still-open gates are distinguished in the [publication handoff](M3_2_ROADMAP_V1_1_HANDOFF.md). No issue is closed.
 
 Source: [UI-01 acceptance and traceability](../04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md) (FC01–14, PW01–12, VC01–06, UI01 requirements); [issue register](../04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md). The original tests and controls remain authoritative; this matrix adds delivery ownership and new scenarios, not replacements.
 
