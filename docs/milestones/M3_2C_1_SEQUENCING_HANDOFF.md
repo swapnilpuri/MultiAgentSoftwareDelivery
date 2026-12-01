@@ -134,7 +134,7 @@ checks and its successor head/run are recorded in the existing PR checkpoint aft
 | Project Service #14 `aae32af9e1f3cc4bb4c29760e26eea2fc2987516` | Supplied ACCEPT includes P1 | PASS [46561634106](https://github.com/swapnilpuri/masd-project-service/actions/runs/46561634106) | Corrected running BFF provenance and live session/enrollment acceptance; contracts then infrastructure | BLOCKED |
 | Foundation #16 `24214b887ea5a39349b7be6678303923eb53e180` | Existing H4 through `5adb01b`; subsequent documentation only | PASS [46354763812](https://github.com/swapnilpuri/masd-web/actions/runs/46354763812) | H3, ENV-AUTH-01, original 15 corrected-image retained scenarios, provenance/integration and H5 | BLOCKED |
 | Login #17 `d586d99b8bac1cba74db1edb116460a724ebb89c` | Supplied ACCEPT; runtime unchanged from `48c093b` | PASS [46569752188](https://github.com/swapnilpuri/masd-web/actions/runs/46569752188) | Live/manual/visual/browser-support gates and foundation #16 prerequisite | BLOCKED |
-| Central #33 incoming `01e9c77834ac225b43a75b04622fe19d99f2804f`; successor in stable PR checkpoint | Supplied ACCEPT covers implementation checkpoint; this delta records results/proposal only | Incoming PASS [46570052205](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/actions/runs/46570052205); successor required | Final disposition of preceding PRs and exact successor publication CI | BLOCKED |
+| Central #33 incoming `4dbf2f06a383d500019b349afa0bc53e3412a0ec`; successor in stable PR checkpoint | Supplied ACCEPT covers implementation checkpoint; this delta records results/proposal only | Incoming PASS [46572852738](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/actions/runs/46572852738); successor required | Final disposition of preceding PRs and exact successor publication CI | BLOCKED |
 
 Order remains Contracts → Infrastructure → Project Service → foundation → Login →
 Central, conditional on individual gates. READY is technical readiness, not permission
@@ -187,75 +187,542 @@ rehearsed, and exact loaded BFF source is unknown. Proposed rollback BFF source 
 P1 delta. This is a named rollback candidate, not proven current-process provenance.
 No reset/reimport/rebind or guessed credential reconstruction is an acceptable fallback.
 
-**One owner input bundle:** identify the protected backup/rehearsal destination and
-custody, and supply known live BFF startup provenance or decide whether the named
-pre-P1 source is an acceptable rollback candidate. These are missing inputs, not a
-request for general implementation/reviewer confirmation. **No execution approval is
-requested on the incomplete preservation/rollback plan.** Once those inputs permit
-a complete reviewed restore rehearsal, request its specific maintenance approval;
-actual update approval must wait for demonstrated compatibility. Controlled external
-provider/email tests require explicit authorization to the destinations in ignored
-`controlled-accounts.json`, plus human credentials/consent/MFA. No operational backup,
-stop, restart or test email has been performed in this task. Reserve 30 minutes for
-rehearsal, an estimate rather than a measured outage; actual duration is UNKNOWN.
+#### Exact maintenance procedure R1 — proposal, NOT EXECUTED
 
-Concrete gated sequence (commands below are **PROPOSAL ONLY**, from infrastructure):
-set `$providerId = 'sha256:' + ((Get-Content docs/milestones/evidence/m3.2c.1/image-provenance.json -Raw | ConvertFrom-Json).p2Correction.imageIdChunks -join '')`;
-set `$postgresId = 'sha256:' + (@('ab20e934','b27ba3ff','927c1b4c','9ff8cf6c','32f315f7','43efe68d','d3441182','a87fb085') -join '')`;
-set `$oldProviderId = (Get-Content artifacts/auth-live-proposal/plan.json -Raw | ConvertFrom-Json).image`.
-Assert each image exists and its ID/revision matches this checkpoint before any stop.
-The only unresolved path is the owner's protected backup/rehearsal destination; it
-must not be guessed. Rehearsal resource names/ports and a verified restore command
-set must be enumerated there before authorizing execution of step 4, not invented
-during live downtime. Until those are reviewed, this is a preparation blocker.
+This replaces the earlier incomplete maintenance steps. Scope is preservation and
+isolated rehearsal ONLY; no corrected image/source is applied to live resources.
+The literal owner entries "<protected backup folder>" and "<supply startup provenance
+OR explicitly accept the documented pre-P1 candidate for emergency rollback only>"
+have not supplied a usable path or selected a rollback option. Neither is approval.
+The final maintenance approval must supply both, a start window and custody confirmation.
 
-1. Recheck exact PIDs/command lines, mounts/images, ports and plan generation; coordinate
-   no controlled sign-ins, registrations, password changes or admin writes. Preserve
-   private profile/realm/compose/controlled-account inputs and source archives in an
-   owner-approved encrypted, access-controlled destination outside tracked files.
-   Use `git -C ../masd-project-service archive --format=tar --output=<protected-new-source.tar> 18091a367317bd1264f108d42d47af7cd76cffb2`
-   and the same command for full resolved `1e80a24` into `<protected-rollback-source.tar>`.
-   Resolve/verify the full commit before execution. Keep both dependency locks.
-2. Only after maintenance approval, stop the *verified* BFF listener/wrapper via
-   `Stop-Process -Id 52456,29828`, then
-   `docker stop --time 60 masd-c1-live-validation-keycloak-1`.
-   Keep Web/edge/PostgreSQL and all unrelated/retained resources unchanged. Abort if
-   graceful provider shutdown fails. The persistent volume remains attached/preserved.
-3. With Keycloak stopped, archive its entire data volume using the already-present
-   immutable PostgreSQL image as an offline helper: `docker run --rm --network none --user 0 --entrypoint tar --mount type=volume,src=masd_c1_live_df62305b-97a2-498e-9324-2b41d969ed3c,dst=/source,readonly --mount type=bind,src=<approved-backup-directory>,dst=/backup $postgresId -C /source -cpf /backup/provider.tar .`.
-   Take `docker exec masd-c1-live-validation-postgres-1 pg_dump -U masd_c1_live -d masd_c1_live -Fc`
-   to a new binary file using Python `subprocess.run(..., stdout=file, check=True)`;
-   never PowerShell text redirection. Hash/validate both archives privately, record
-   custody, and verify `pg_restore --list` using the same PostgreSQL image. Preserve
-   old provider image and both source archives; no pruning or volume removal.
-4. Restore archives into *new rehearsal volumes*, with network disabled except an
-   isolated rehearsal network; no attachment of live/retained volumes and no outbound
-   SMTP/provider access. Rehearse old/new provider startup on separate restored copies
-   at the pinned IDs, plus BFF old/new source using matching PostgreSQL restore and
-   existing profile secrets in memory. Compare scoped subjects, broker links, keys,
-   credentials/configuration, role/tenant assignments, BFF bindings/data and schema
-   privately; publish booleans/counts only. Demonstrate return to old image/source on
-   a fresh restored copy. Session survival/invalidation must be explicitly observed;
-   do not promise preservation of transient authentication sessions across restart.
-   Failure leaves update BLOCKED; resume old services only under the maintenance
-   decision's explicit rollback/resumption scope, preserving originals.
-5. Only after successful rehearsal **and separate concrete update approval**, generate
-   an ignored Compose override with just `services.keycloak.image` set to the corrected
-   full immutable ID, preserving all volumes/private inputs. Run
-   `docker compose --project-name masd-c1-live-validation --file artifacts/auth-live-proposal/compose.json --file artifacts/auth-live-proposal/update-image.json up -d --no-deps --pull never keycloak`.
-   No `down`, import, refresh, initialization or volume/database deletion. Restart the
-   existing BFF launcher from verified corrected source with a hidden process and raw
-   output suppressed: `Start-Process -WindowStyle Hidden -FilePath <existing-venv-python> -WorkingDirectory <verified-source-root> -ArgumentList '-m','scripts.auth_live_server','C:/Projects/msad/masd-infrastructure/artifacts/auth-live-proposal/bff.json'`.
-   No schema delta is expected; check the database revision before this launcher, which
-   invokes Alembic. Rollback must use the rehearsed old image/source and coordinated
-   snapshot pair in *new* restore volumes, preserving failed-state originals, under
-   its separately enumerated approval. No restore commands are authorized now.
-6. Verify provider exact image/revision, BFF exact startup source/lock, unchanged Web
-   runtime, readiness, issuer, public choices and existing scoped identity/data equality.
-   Expect authentication unavailable during provider/BFF maintenance; duration is not
-   measured. No correction is live until these checks pass. No successful authentication
-   is inferred from health checks. Do not repeatedly retry the recorded Google
-   `invalid_client` failure unchanged; preserve it and diagnose if it recurs.
+Normal resumption preserves the ORIGINAL running native BFF (52456 / wrapper 29828)
+and Web (39208). Do not stop either, change their inputs, or run a second BFF against
+the live database. Only the live edge and provider are stopped, then the SAME containers
+are started with their unchanged image/mounts. No Compose up/down, import or launch
+initializer. If the original BFF exits, normal resumption is BLOCKED. Only supplied
+startup provenance or explicit emergency-only acceptance permits its restart, using
+the exact archived source and existing profile/dependencies. That exceptional restart
+does not prove the previously loaded source or approve correction deployment.
+
+Allow a 60-minute supervised window: target less than 10 minutes of authentication
+outage for quiescence/snapshot/resumption; rehearsal runs after original services resume.
+These are reservations, not measured durations. At minute 10 prioritize original-service
+resumption; at minute 60 stop rehearsal containers without deleting them. A failed health
+check does not justify reset, repeated retries or expansion into retained resources.
+
+Fixed resource inventory (all new rehearsal resources must be absent at preflight):
+
+| Lane | Internal network | Provider volume/container | PostgreSQL volume/container | BFF container |
+|---|---|---|---|---|
+| old | masd-c1-maint-r1-old-net | masd-c1-maint-r1-old-provider | masd-c1-maint-r1-old-db | masd-c1-maint-r1-old-bff |
+| new | masd-c1-maint-r1-new-net | masd-c1-maint-r1-new-provider | masd-c1-maint-r1-new-db | masd-c1-maint-r1-new-bff |
+| rollback | masd-c1-maint-r1-rollback-net | masd-c1-maint-r1-rollback-provider | masd-c1-maint-r1-rollback-db | masd-c1-maint-r1-rollback-bff |
+
+A volume and its container intentionally share a name in different Docker namespaces.
+All new objects carry label masd.task=auth-maint-r1. No published ports, host networking,
+Docker socket mount, live volume attachment, realm import or outbound SMTP/provider
+access is allowed. Internal networks contain only their three named containers.
+Offline archive helpers use --network none, explicit immutable image and --rm; they
+never run a database against the live provider volume. Do not remove rehearsal volumes,
+networks, backups, images or failed-state containers in this authorization.
+
+Preparation commands below are to be run only AFTER approval, from infrastructure,
+in PowerShell 7 with native-command failures terminating the operation. Substitute the
+actual protected path once; reject angle brackets, relative paths, a Git worktree,
+reparse points or a pre-existing r1 directory. Confirm owner-only ACLs and encryption
+under the human's custody before writing; do not silently change ACLs or encryption.
+
+    $ErrorActionPreference = 'Stop'
+    $PSNativeCommandUseErrorActionPreference = $true
+    $backupRoot = '<protected backup folder>'
+    if ($backupRoot -match '[<>]' -or -not [IO.Path]::IsPathFullyQualified($backupRoot)) { throw 'Actual absolute protected path required' }
+    $backupRoot = (Resolve-Path -LiteralPath $backupRoot).Path
+    $ancestor = Get-Item -LiteralPath $backupRoot
+    while ($null -ne $ancestor) {
+        if ($ancestor.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Reparse point rejected' }
+        if (Test-Path -LiteralPath (Join-Path $ancestor.FullName '.git')) { throw 'Backup inside Git worktree rejected' }
+        $ancestor = $ancestor.Parent
+    }
+    Get-Acl -LiteralPath $backupRoot | Format-List Owner,AccessToString
+    # Human custody/encryption/ACL confirmation is a prerequisite, not inferred here.
+    $run = Join-Path $backupRoot 'masd-c1-maint-r1'
+    if (Test-Path -LiteralPath $run) { throw 'Existing run preserved; choose a separately reviewed run identity' }
+    New-Item -ItemType Directory -Path $run | Out-Null
+    $private = (Resolve-Path artifacts/auth-live-proposal).Path
+    $service = (Resolve-Path ../masd-project-service).Path
+    $oldSource = @('1e80a248','40779b9f','cca25e8f','d1bef958','bd1d542b') -join ''
+    $newSource = @('18091a36','7317bd12','64f108d4','2d47af7c','d76cffb2') -join ''
+    $providerId = 'sha256:' + ((Get-Content docs/milestones/evidence/m3.2c.1/image-provenance.json -Raw | ConvertFrom-Json).p2Correction.imageIdChunks -join '')
+    $bffId = 'sha256:' + ((Get-Content ../masd-project-service/docs/milestones/evidence/m3.2c.1/image-provenance.json -Raw | ConvertFrom-Json).p1Correction.imageIdChunks -join '')
+    $postgresId = 'sha256:' + (@('ab20e934','b27ba3ff','927c1b4c','9ff8cf6c','32f315f7','43efe68d','d3441182','a87fb085') -join '')
+    $oldProviderId = (Get-Content "$private/plan.json" -Raw | ConvertFrom-Json).image
+    $liveProvider = 'masd-c1-live-validation-keycloak-1'
+    $liveEdge = 'masd-c1-live-validation-edge-1'
+    $liveDb = 'masd-c1-live-validation-postgres-1'
+    $providerVolume = 'masd_c1_live_df62305b-97a2-498e-9324-2b41d969ed3c'
+    $dbVolume = 'masd_c1_live_bff_df62305b-97a2-498e-9324-2b41d969ed3c'
+    docker version --format '{{.Server.Version}}'
+    docker image inspect $oldProviderId $providerId $bffId $postgresId --format '{{.Id}} {{index .Config.Labels "org.opencontainers.image.revision"}}'
+    git -C $service diff --exit-code $oldSource $newSource -- migrations pyproject.toml uv.lock scripts/auth_live_server.py
+    git -C $service archive --format=tar --output="$run/source-old.tar" $oldSource
+    git -C $service archive --format=tar --output="$run/source-new.tar" $newSource
+    New-Item -ItemType Directory -Path "$run/source-old","$run/source-new","$run/reports" | Out-Null
+    & "$service/.venv/Scripts/python.exe" -c "import sys,tarfile; from pathlib import PurePosixPath; archives=[tarfile.open(p) for p in sys.argv[1:]]; assert all(not PurePosixPath(m.name).is_absolute() and '..' not in PurePosixPath(m.name).parts and not m.issym() and not m.islnk() and not m.isdev() for a in archives for m in a.getmembers())" "$run/source-old.tar" "$run/source-new.tar"
+    tar -xf "$run/source-old.tar" -C "$run/source-old"
+    tar -xf "$run/source-new.tar" -C "$run/source-new"
+    Copy-Item -LiteralPath "$private/bff.json","$private/realm.json","$private/compose.json","$private/plan.json","$private/controlled-accounts.json","$private/bff.pid","$private/web.pid" -Destination $run
+
+Expected old provider revision is 90e8ad4def0b66da441e9fe335dab4d07279e3af;
+corrected provider revision b534487a151ee14ea725035250be416b634c85dc; BFF build
+revision equals newSource. Compare the old provider ID to its previously observed
+528c230e…a9efabb7, not merely the current private plan. Inspect only selected metadata
+from docker inspect (never raw environment): exact project label
+masd-c1-live-validation, provider/data and database mounts listed above, no provider
+tmpfs, and unchanged edge/Web topology. Verify source extraction stays under the
+resolved run directory, with no archive links outside it. The two source archives
+are small Git source snapshots, not new branches, worktrees or replacement PRs.
+
+Inventory native process executable, full command line, parent and creation time:
+BFF listener 52456 / wrapper 29828 must still match scripts.auth_live_server with
+the exact private bff.json; Web 39208 must match Angular 4214/proxy. Re-resolve from
+ports if PIDs changed; do not kill a recycled PID. Verify 4214→39208, 18453→52456,
+18456→task Docker mapping and no other actor using the controlled accounts.
+Privately retain metadata/inputs; do not publish raw command/environment dumps.
+
+For each of old/new/rollback, inspect all four Docker names (network, two volumes,
+three containers as listed). Any existing name aborts before mutation; an inspection
+failure due to daemon/access error is not evidence of absence. Check Docker availability
+first and enumerate exact names with docker network/volume/container ls --format.
+Also reject any run directory under a Git root or containing reparse-point components.
+All these checks occur before stopping services.
+
+Save the following block as verify.py inside the protected run directory. It performs
+read-only Admin GET inventory (token grant in memory only), stores HMACs rather than
+identities/secrets, and measures PostgreSQL rows on CLONES only. Do not print exceptions
+with HTTP bodies/URLs. Generate hmac.key once using secrets.token_bytes(32), create-only,
+in that protected directory. The master admin token is never written.
+
+    import hashlib
+    import hmac
+    import json
+    import sys
+    import urllib.parse
+    import urllib.request
+    from pathlib import Path
+
+    def main():
+        folder = Path(sys.argv[1])
+        mode, target, output = sys.argv[2:5]
+        profile = json.loads((folder / "bff.json").read_text())
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+        key = (folder / "hmac.key").read_bytes()
+
+        def digest(value):
+            wire = json.dumps(value, sort_keys=True, default=str, separators=(",", ":")).encode()
+            return hmac.new(key, wire, hashlib.sha256).hexdigest()
+
+        if mode == "provider":
+            base = target + "/auth"
+            data = urllib.parse.urlencode({
+                "grant_type": "password", "client_id": "admin-cli",
+                "username": "c1-live-operator", "password": profile["admin_secret"],
+            }).encode()
+            with opener.open(urllib.request.Request(
+                base + "/realms/master/protocol/openid-connect/token", data=data
+            ), timeout=10) as response:
+                token = json.load(response)["access_token"]
+
+            def get(path):
+                url = base + "/admin/realms/masd-c1-live" + path
+                with opener.open(urllib.request.Request(
+                    url, headers={"Authorization": "Bearer " + token}
+                ), timeout=10) as response:
+                    return json.load(response)
+
+            users = sorted(get("/users?max=100"), key=lambda user: user["id"])
+            assert get("/users/count") == len(users), "Inventory pagination required"
+            stable = {
+                "realm": get(""), "brokers": get("/identity-provider/instances"),
+                "keys": get("/keys"), "clients": get("/clients"),
+                "roles": get("/roles"), "profile": get("/users/profile"),
+                "users": users,
+                "mappings": {user["id"]: get("/users/" + user["id"] + "/role-mappings") for user in users},
+                "groups": {user["id"]: get("/users/" + user["id"] + "/groups") for user in users},
+                "credentials": {user["id"]: get("/users/" + user["id"] + "/credentials") for user in users},
+            }
+            # Canonicalize list ordering recursively; compare settings and membership.
+            def canonical(value):
+                if isinstance(value, dict):
+                    return {key: canonical(item) for key, item in value.items()}
+                if isinstance(value, list):
+                    return sorted((canonical(item) for item in value), key=lambda item: json.dumps(item, sort_keys=True))
+                return value
+
+            result = {"users": len(users), "stable": digest(canonical(stable))}
+        elif mode == "db":
+            import psycopg
+            from psycopg import sql
+            with psycopg.connect(
+                host=target, dbname="masd_c1_live", user="masd_c1_live",
+                password=profile["database_password"],
+                options="-c default_transaction_read_only=on",
+            ) as connection:
+                tables = connection.execute(
+                    "SELECT tablename FROM pg_tables WHERE schemaname='public' ORDER BY tablename"
+                ).fetchall()
+                result = {}
+                for (table,) in tables:
+                    rows = connection.execute(
+                        sql.SQL("SELECT row_to_json(t)::text FROM {} t").format(sql.Identifier("public", table))
+                    ).fetchall()
+                    result[table] = {"rows": len(rows), "digest": digest(sorted(row[0] for row in rows))}
+        else:
+            raise ValueError("Unknown read-only inventory mode")
+        with (folder / output).open("x") as stream:
+            json.dump(result, stream, sort_keys=True)
+
+    if __name__ == "__main__":
+        try:
+            main()
+        except Exception:
+            print("Inventory FAILED; preserve state; raw details suppressed", file=sys.stderr)
+            sys.exit(1)
+
+Before outage, save the exact baseline and key privately using the existing BFF venv:
+
+    & "$service/.venv/Scripts/python.exe" -c "import secrets,sys; from pathlib import Path; p=Path(sys.argv[1]); p.joinpath('hmac.key').open('xb').write(secrets.token_bytes(32))" $run
+    & "$service/.venv/Scripts/python.exe" "$run/verify.py" $run provider http://127.0.0.1:18450 provider-before.json
+
+Save wait.py in the protected directory; use this exact bounded, body-suppressing
+probe for host and clone readiness. No sign-in or mail request is made.
+
+    import json
+    import sys
+    import time
+    import urllib.request
+
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    mode, url = sys.argv[1:3]
+    for attempt in range(24):
+        try:
+            with opener.open(url, timeout=3) as response:
+                assert response.status == 200
+                if mode == "issuer":
+                    assert json.load(response)["issuer"] == "http://127.0.0.1:18450/auth/realms/masd-c1-live"
+                elif mode == "config":
+                    config = json.load(response)
+                    assert config["mode"] == "oidc"
+                    assert {item["id"] for item in config["actions"]} == {"google", "microsoft", "email", "register", "reset"}
+                    assert all(item.get("blocker") is None for item in config["actions"])
+                elif mode != "http":
+                    raise ValueError("Unsupported probe")
+            sys.exit(0)
+        except Exception:
+            if attempt < 23:
+                time.sleep(5)
+    print("Readiness FAILED; response suppressed", file=sys.stderr)
+    sys.exit(1)
+
+Preflight native images must already exist: no pull/build/update is authorized. The
+following PowerShell functions make readiness, namespace and isolation checks concrete:
+
+    function Read-PrivateJson([string]$file) {
+        Get-Content -LiteralPath $file -Raw | ConvertFrom-Json
+    }
+    function Assert-PrivateEqual([string]$left,[string]$right) {
+        $a = Read-PrivateJson $left | ConvertTo-Json -Depth 20 -Compress
+        $b = Read-PrivateJson $right | ConvertTo-Json -Depth 20 -Compress
+        if ($a -cne $b) { throw 'Private state comparison differs; preserve and diagnose' }
+    }
+    function Wait-Pg([string]$container) {
+        $PSNativeCommandUseErrorActionPreference = $false
+        for ($attempt = 0; $attempt -lt 30; $attempt++) {
+            & docker exec $container pg_isready -U masd_c1_live -d masd_c1_live *> $null
+            if ($LASTEXITCODE -eq 0) { return }
+            Start-Sleep -Seconds 2
+        }
+        throw 'Rehearsal PostgreSQL readiness failed'
+    }
+    function Assert-Isolation([string]$prefix) {
+        $network = @(docker network inspect "$prefix-net" | ConvertFrom-Json)[0]
+        if (-not $network.Internal) { throw 'Noninternal rehearsal network' }
+        $expected = @("$prefix-db","$prefix-provider","$prefix-bff") | Sort-Object
+        $members = @($network.Containers.PSObject.Properties.Value.Name) | Sort-Object
+        if (@(Compare-Object $expected $members).Count) { throw 'Unexpected network member' }
+        foreach ($name in $expected) {
+            $container = @(docker inspect $name | ConvertFrom-Json)[0]
+            if ($container.HostConfig.Privileged -or $container.HostConfig.PidMode -eq 'host') { throw 'Unsafe namespace' }
+            if ($null -ne $container.HostConfig.PortBindings -and @($container.HostConfig.PortBindings.PSObject.Properties).Count) { throw 'Published rehearsal port' }
+            if ($container.HostConfig.NetworkMode -ne "$prefix-net") { throw 'Wrong network mode' }
+            if (@($container.NetworkSettings.Networks.PSObject.Properties.Name).Count -ne 1) { throw 'Additional network' }
+            if ($container.Config.Labels.'masd.task' -ne 'auth-maint-r1') { throw 'Wrong owner label' }
+            $actual = @($container.Mounts | ForEach-Object {
+                if ($_.Type -eq 'volume') { "volume:$($_.Name):$($_.Destination):$($_.RW)" }
+                else { "bind:$($_.Destination):$($_.RW)" }
+            }) | Sort-Object
+            $wanted = if ($name -eq "$prefix-provider") {
+                @("volume:$($prefix)-provider:/opt/keycloak/data:True")
+            } elseif ($name -eq "$prefix-db") {
+                @("volume:$($prefix)-db:/var/lib/postgresql/data:True",'bind:/private:False')
+            } else {
+                @('bind:/source:False','bind:/private:False','bind:/reports:True')
+            }
+            if (@(Compare-Object ($wanted | Sort-Object) $actual).Count) { throw 'Unexpected rehearsal mounts' }
+            $expectedImage = if ($name -eq "$prefix-provider") { $laneProvider } elseif ($name -eq "$prefix-db") { $postgresId } else { $bffId }
+            if ($container.Image -ne $expectedImage) { throw 'Image mismatch' }
+            foreach ($mount in @($container.Mounts | Where-Object Type -eq 'bind')) {
+                $wantedPath = switch ($mount.Destination) {
+                    '/private' { $run }
+                    '/source' { $sourceFolder }
+                    '/reports' { "$run/reports" }
+                    default { throw 'Unexpected bind destination' }
+                }
+                if ($mount.Source.Replace('\','/').TrimEnd('/') -ne $wantedPath.Replace('\','/').TrimEnd('/')) { throw 'Wrong bind source' }
+            }
+        }
+    }
+    $expectedOldProviderId = 'sha256:' + (@('528c230e','9058525a','7b3647f6','89093415','6dbcc89e','308cd031','897501ce','a9efabb7') -join '')
+    if ($oldProviderId -ne $expectedOldProviderId) { throw 'Unexpected applied provider image' }
+    $providerMeta = @(docker inspect $liveProvider | ConvertFrom-Json)[0]
+    $databaseMeta = @(docker inspect $liveDb | ConvertFrom-Json)[0]
+    foreach ($item in @($providerMeta,$databaseMeta)) {
+        if ($item.Config.Labels.'com.docker.compose.project' -ne 'masd-c1-live-validation') { throw 'Wrong live project' }
+    }
+    if ($providerMeta.Image -ne $oldProviderId -or $databaseMeta.Image -ne $postgresId) { throw 'Live image mismatch' }
+    if (@($providerMeta.Mounts | Where-Object { $_.Type -eq 'volume' -and $_.Name -eq $providerVolume -and $_.Destination -eq '/opt/keycloak/data' }).Count -ne 1) { throw 'Provider mount mismatch' }
+    if (@($databaseMeta.Mounts | Where-Object { $_.Type -eq 'volume' -and $_.Name -eq $dbVolume -and $_.Destination -eq '/var/lib/postgresql/data' }).Count -ne 1) { throw 'Database mount mismatch' }
+    if ($null -ne $providerMeta.HostConfig.Tmpfs -and @($providerMeta.HostConfig.Tmpfs.PSObject.Properties).Count) { throw 'Provider tmpfs rejected' }
+    $nativeBefore = @(Get-CimInstance Win32_Process | Where-Object { $_.ProcessId -in @(52456,29828,39208) } | Sort-Object ProcessId | Select-Object ProcessId,ParentProcessId,CreationDate,ExecutablePath,CommandLine)
+    if ($nativeBefore.Count -ne 3) { throw 'Original native process missing' }
+    foreach ($process in $nativeBefore) {
+        if ($process.ProcessId -in @(52456,29828) -and ($process.CommandLine -notlike '*scripts.auth_live_server*' -or $process.CommandLine -notlike '*auth-live-proposal*bff.json*')) { throw 'BFF process mismatch' }
+        if ($process.ProcessId -eq 39208 -and ($process.CommandLine -notlike '*ng.js*serve*' -or $process.CommandLine -notlike '*4214*')) { throw 'Web process mismatch' }
+    }
+    if ((Get-NetTCPConnection -State Listen -LocalPort 18453).OwningProcess -ne 52456) { throw 'BFF listener mismatch' }
+    if ((Get-NetTCPConnection -State Listen -LocalPort 4214).OwningProcess -ne 39208) { throw 'Web listener mismatch' }
+    $allNames = @(docker ps -a --format '{{.Names}}')
+    $allVolumes = @(docker volume ls --format '{{.Name}}')
+    $allNetworks = @(docker network ls --format '{{.Name}}')
+    foreach ($lane in @('old','new','rollback')) {
+        $prefix = "masd-c1-maint-r1-$lane"
+        if ($allNetworks -contains "$prefix-net" -or $allVolumes -contains "$prefix-provider" -or $allVolumes -contains "$prefix-db") { throw 'Existing rehearsal resources preserved' }
+        foreach ($name in @("$prefix-provider","$prefix-db","$prefix-bff")) {
+            if ($allNames -contains $name) { throw 'Existing rehearsal container preserved' }
+        }
+    }
+
+Native-image revision checks use filtered docker image inspect above; compare each
+expected ID/revision before entering the outage. Reparse-point and Git-root path
+checks and owner ACL confirmation apply to every component of backupRoot, not just
+the final directory. Neither command text nor a placeholder counts as a passed check.
+
+Quiesce ALL controlled sign-in/registration/recovery/admin and application writes;
+confirm no in-flight requests/background operations and no pending email delivery.
+Do not discard queued mail. If quiescence cannot be established, postpone maintenance.
+BFF expiry/retention can continue; no identity rebinding, enrollment or workspace writes
+are allowed. The pg_dump is its own consistent transaction snapshot; natural expiry
+does not establish cross-service session continuity. Do not promise browser-flow survival.
+
+Approved cold preservation/resumption is ONE try/finally block. The original
+provider volume is never restored, replaced or reimported by this maintenance.
+Require no active controlled operations and zero active application DB transactions
+(excluding the inspection query) before the first stop. If quiescence is uncertain,
+abort before outage; do not kill transactions.
+
+    $activeTransactions = docker exec $liveDb psql -X -U masd_c1_live -d masd_c1_live -Atqc "SELECT count(*) FROM pg_stat_activity WHERE datname=current_database() AND state='active' AND pid<>pg_backend_pid()"
+    if ([int]$activeTransactions -ne 0) { throw 'Application writes not quiescent' }
+    $snapshotValid = $false
+    try {
+        docker stop --time 30 $liveEdge
+        docker stop --time 60 $liveProvider
+        $stopped = @(docker inspect $liveProvider | ConvertFrom-Json)[0]
+        if ($stopped.State.Running -or $stopped.State.OOMKilled -or $stopped.State.ExitCode -notin @(0,143)) { throw 'No clean provider shutdown' }
+        docker run --rm --network none --user 0 --entrypoint tar --mount "type=volume,src=$providerVolume,dst=/source,readonly" --mount "type=bind,src=$run,dst=/backup" $postgresId -C /source -cpf /backup/provider.tar .
+        & "$service/.venv/Scripts/python.exe" -c "import subprocess,sys; from pathlib import Path; p=Path(sys.argv[1]); f=p.joinpath('bff.dump').open('xb'); subprocess.run(['docker','exec','masd-c1-live-validation-postgres-1','pg_dump','-U','masd_c1_live','-d','masd_c1_live','-Fc'],stdout=f,stderr=subprocess.DEVNULL,check=True); f.close()" $run
+        & "$service/.venv/Scripts/python.exe" -c "import sys,tarfile; from pathlib import PurePosixPath; a=tarfile.open(sys.argv[1]); m=a.getmembers(); assert all(not PurePosixPath(x.name).is_absolute() and '..' not in PurePosixPath(x.name).parts and not x.issym() and not x.islnk() and not x.isdev() for x in m); assert any(x.name.endswith('.mv.db') for x in m)" "$run/provider.tar"
+        docker run --rm --network none --entrypoint pg_restore --mount "type=bind,src=$run,dst=/backup,readonly" $postgresId --list /backup/bff.dump | Out-Null
+        Get-FileHash -Algorithm SHA256 -LiteralPath "$run/provider.tar","$run/bff.dump","$run/source-old.tar","$run/source-new.tar" | Export-Csv -LiteralPath "$run/checksums.csv" -NoTypeInformation
+        $snapshotValid = $true
+    } finally {
+        try {
+            docker start $liveProvider
+            docker start $liveEdge
+            & "$service/.venv/Scripts/python.exe" "$run/wait.py" issuer http://127.0.0.1:18450/auth/realms/masd-c1-live/.well-known/openid-configuration
+            & "$service/.venv/Scripts/python.exe" "$run/wait.py" http http://127.0.0.1:18453/api/v1/ready
+            & "$service/.venv/Scripts/python.exe" "$run/wait.py" http http://127.0.0.1:4214/signin
+            & "$service/.venv/Scripts/python.exe" "$run/wait.py" config http://127.0.0.1:4214/api/v1/auth/config
+            & "$service/.venv/Scripts/python.exe" "$run/verify.py" $run provider http://127.0.0.1:18450 provider-resumed.json
+            Assert-PrivateEqual "$run/provider-before.json" "$run/provider-resumed.json"
+            $nativeAfter = @(Get-CimInstance Win32_Process | Where-Object { $_.ProcessId -in @(52456,29828,39208) } | Sort-Object ProcessId | Select-Object ProcessId,ParentProcessId,CreationDate,ExecutablePath,CommandLine)
+            if (($nativeBefore | ConvertTo-Json -Compress) -cne ($nativeAfter | ConvertTo-Json -Compress)) { throw 'Original native process changed; emergency decision required' }
+            $providerAfter = @(docker inspect $liveProvider | ConvertFrom-Json)[0]
+            if ($providerAfter.Image -ne $oldProviderId) { throw 'Original provider image changed' }
+            if (($providerMeta.Mounts | ConvertTo-Json -Depth 8 -Compress) -cne ($providerAfter.Mounts | ConvertTo-Json -Depth 8 -Compress)) { throw 'Original provider mounts changed' }
+        } catch {
+            docker stop --time 30 $liveEdge
+            throw 'Original service resumption BLOCKED; preserve provider/BFF/data; no retry/reset'
+        }
+    }
+    if (-not $snapshotValid) { throw 'Partial backup INVALID; no rehearsal' }
+
+This finally path runs on snapshot validation failure too. Do not close the shell
+while an original service awaits resumption. Reject forced kill/unclean backup; start
+the same provider for diagnosis without claiming that a valid snapshot exists. On
+failed readiness/identity comparison close only the edge; preserve the original
+provider and database, with no reset/import/recreate/automatic retries. If BFF vanished,
+leave edge closed and use only the explicitly authorized emergency route below, or
+report BLOCKED. Do not stop the original BFF to force that fallback. All partial
+files remain INVALID and are never overwritten or used for rehearsal.
+
+Save the next block as rehearsal-start.py in the protected directory. This is a
+clone-only startup adapter, not a live implementation/config change or live launcher.
+It retains development ownership guards, uses already-restored schema and applies
+no migration. The two source snapshots have identical launcher/dependency/migration
+bytes; only the accepted P1 application delta differs. No guard is disabled.
+
+    import json
+    from pathlib import Path
+    import uvicorn
+    from pydantic import SecretStr
+    from sqlalchemy import URL
+    from scripts.auth_live_server import live_settings
+    from project_service.main import create_app
+
+    profile = json.loads(Path("/private/bff.json").read_text())
+    config = live_settings(profile).model_copy(update={
+        "database_url": SecretStr(URL.create(
+            "postgresql+psycopg", username="masd_c1_live",
+            password=profile["database_password"], host="db", port=5432,
+            database="masd_c1_live",
+        ).render_as_string(hide_password=False)),
+        "oidc_backchannel_url": "http://provider:8080/auth/realms/masd-c1-live",
+    })
+    uvicorn.run(create_app(config), host="0.0.0.0", port=8000, access_log=False, log_level="critical")
+
+Prepare clone-only PostgreSQL environment file without exposing the password:
+
+    & "$service/.venv/Scripts/python.exe" -c "import json,sys; from pathlib import Path; p=Path(sys.argv[1]); v=json.loads(p.joinpath('bff.json').read_text())['database_password']; assert '\n' not in v and '\r' not in v; p.joinpath('postgres.env').open('x').write('POSTGRES_USER=masd_c1_live\nPOSTGRES_DB=masd_c1_live\nPOSTGRES_PASSWORD='+v+'\n')" $run
+
+Exact per-lane restore/start commands; run old, then new, then rollback, separately.
+The rollback lane restores the ORIGINAL archives afresh, not new-lane modified volumes.
+Set lane to old/new/rollback; provider image/source selection below is fixed:
+
+    try {
+    foreach ($lane in @('old','new','rollback')) {
+        $prefix = "masd-c1-maint-r1-$lane"
+        $laneProvider = if ($lane -eq 'new') { $providerId } else { $oldProviderId }
+        $sourceFolder = if ($lane -eq 'new') { "$run/source-new" } else { "$run/source-old" }
+        docker network create --internal --label masd.task=auth-maint-r1 "$prefix-net"
+        docker volume create --label masd.task=auth-maint-r1 "$prefix-provider"
+        docker volume create --label masd.task=auth-maint-r1 "$prefix-db"
+        docker run --rm --network none --user 0 --entrypoint sh --mount "type=volume,src=$prefix-provider,dst=/target" --mount "type=bind,src=$run,dst=/backup,readonly" $postgresId -c 'test -z "$(ls -A /target)" && tar -xpf /backup/provider.tar -C /target'
+        docker run --rm --network none --user 0 --entrypoint tar --mount "type=volume,src=$prefix-provider,dst=/target,readonly" --mount "type=bind,src=$run,dst=/backup,readonly" $postgresId -C /target -df /backup/provider.tar
+        docker run -d --name "$prefix-db" --network "$prefix-net" --network-alias db --label masd.task=auth-maint-r1 --env-file "$run/postgres.env" --mount "type=volume,src=$prefix-db,dst=/var/lib/postgresql/data" --mount "type=bind,src=$run,dst=/private,readonly" $postgresId
+        # Wait at most 60 seconds for pg_isready, then restore once, error on any failure.
+        Wait-Pg "$prefix-db"
+        docker exec "$prefix-db" pg_restore --exit-on-error --no-owner -U masd_c1_live -d masd_c1_live /private/bff.dump
+        docker run -d --name "$prefix-provider" --network "$prefix-net" --network-alias provider --label masd.task=auth-maint-r1 --mount "type=volume,src=$prefix-provider,dst=/opt/keycloak/data" $laneProvider start-dev --http-relative-path=/auth --hostname=http://127.0.0.1:18450/auth --log-level=error
+        docker run -d --name "$prefix-bff" --network "$prefix-net" --label masd.task=auth-maint-r1 --mount "type=bind,src=$sourceFolder,dst=/source,readonly" --mount "type=bind,src=$run,dst=/private,readonly" --mount "type=bind,src=$run/reports,dst=/reports" --workdir /source --env PYTHONPATH=/source --entrypoint python $bffId -c 'import time; time.sleep(14400)'
+        Assert-Isolation $prefix
+        docker exec "$prefix-bff" python /private/verify.py /private db db "/reports/$lane-db-before.json"
+        docker exec "$prefix-bff" python /private/wait.py issuer http://provider:8080/auth/realms/masd-c1-live/.well-known/openid-configuration
+        docker exec "$prefix-bff" python /private/verify.py /private provider http://provider:8080 "/reports/$lane-provider.json"
+        docker exec -d "$prefix-bff" sh -c 'exec python /private/rehearsal-start.py >/dev/null 2>&1'
+        # Bounded GET readiness and public config from localhost:8000 INSIDE this BFF.
+        docker exec "$prefix-bff" python /private/wait.py http http://127.0.0.1:8000/api/v1/ready
+        docker exec "$prefix-bff" python /private/wait.py config http://127.0.0.1:8000/api/v1/auth/config
+        docker exec "$prefix-bff" python /private/verify.py /private db db "/reports/$lane-db-after.json"
+        Assert-PrivateEqual "$run/provider-before.json" "$run/reports/$lane-provider.json"
+        if ($lane -ne 'old') {
+            Assert-PrivateEqual "$run/reports/old-db-before.json" "$run/reports/$lane-db-before.json"
+        }
+        Assert-PrivateEqual "$run/reports/$lane-db-before.json" "$run/reports/$lane-db-after.json"
+        docker stop --time 30 "$prefix-bff" "$prefix-provider" "$prefix-db"
+    }
+    } finally {
+        $PSNativeCommandUseErrorActionPreference = $false
+        foreach ($lane in @('old','new','rollback')) {
+            $prefix = "masd-c1-maint-r1-$lane"
+            foreach ($name in @("$prefix-bff","$prefix-provider","$prefix-db")) {
+                if (@(docker ps -a --format '{{.Names}}') -notcontains $name) { continue }
+                $object = @(docker inspect $name | ConvertFrom-Json)[0]
+                if ($object.Config.Labels.'masd.task' -ne 'auth-maint-r1') { throw 'Foreign container preserved' }
+                & docker stop --time 30 $name *> $null
+                if ($LASTEXITCODE -ne 0) { throw 'Rehearsal stop failed; report exact named resource' }
+            }
+        }
+        $PSNativeCommandUseErrorActionPreference = $true
+    }
+
+Any native failure/comparison mismatch terminates the loop; finally stops only
+already-created, correctly labelled rehearsal containers and retains volumes,
+networks, backups and reports. No later lane runs after failure. Do not print private
+JSON, loosen equality, or rerun unchanged failures. Startup expiry/recovery differences
+remain BLOCKED until their specific cause is established.
+
+A provider boot may take time; bounded polling replaces the one-shot readiness lines
+above, never the restore or snapshot commands. Do not retry a failed pg_restore.
+Native failures must break the loop and stop only the started containers in that lane,
+preserving files/volumes for diagnosis. No logs/inspect environment/HTTP bodies are
+published. If a lane fails, do not proceed to later lanes unchanged.
+
+Isolation assertions, required per lane before any inventory/startup:
+docker network inspect must show Internal=true and exactly the three named containers;
+each container has only that network, HostConfig.NetworkMode is that network, no
+PortBindings, no privileged mode, and no host PID namespace. Inspect filtered mounts:
+provider has only that lane's provider volume; database has only its lane DB volume
+plus read-only protected directory; BFF has only source/private input mounts read-only and the reports directory writable. No live/retained volume or Docker socket. Verify exact
+image IDs and archive source SHA selection. An internal network is the egress control;
+do not probe external provider/SMTP endpoints, publish ports or attach another network.
+
+Pass requires: tar compare exit=0 before every provider start; all three restored
+database BEFORE inventories identical including alembic_version and every table;
+all provider stable digests equal the pre-maintenance baseline; old/new/rollback
+readiness/public-action shape passes; every DB AFTER inventory preserves all ownership/
+binding/workspace/credential data. BFF startup legitimately purges expired human_sessions
+and can recover stale operations: list table-level differences privately, classify only
+proven expiry with timestamps as expected, and leave any other mutation BLOCKED instead
+of waiving it. Session continuity is NOT proven by metadata or readiness; record the
+observed expiry/loss/unknown distinction. No password login, token reuse, email or external
+provider test occurs in this authorization. Existing accepted functional evidence remains
+reused. This rehearsal proves only snapshot/startup/rollback mechanics for these copies.
+
+Emergency BFF resumption ONLY if the original process unexpectedly exits and the
+approval explicitly supplies startup provenance or accepts the documented pre-P1
+candidate for emergency rollback. Resolve the approved source archive/path, verify
+the live database revision equals its migration head and its dependency lock matches
+the existing venv; no database restore, migration or identity mutation is authorized.
+The selected existing launcher invokes Alembic, so any revision mismatch blocks restart
+rather than allowing an upgrade. Ensure no surviving listener/duplicate process first.
+
+    $resumeSource = "$run/source-old"  # only for explicit pre-P1 emergency acceptance
+    if (Get-NetTCPConnection -State Listen -LocalPort 18453 -ErrorAction SilentlyContinue) { throw 'Existing listener preserved' }
+    if ((Get-FileHash -LiteralPath "$service/uv.lock").Hash -ne (Get-FileHash -LiteralPath "$resumeSource/uv.lock").Hash) { throw 'Emergency dependencies differ' }
+    $databaseRevision = docker exec $liveDb psql -X -U masd_c1_live -d masd_c1_live -Atqc 'SELECT version_num FROM alembic_version'
+    Push-Location -LiteralPath $resumeSource
+    try { $sourceRevision = & "$service/.venv/Scripts/python.exe" -m alembic heads } finally { Pop-Location }
+    if (@($sourceRevision).Count -ne 1 -or ($sourceRevision -split ' ')[0] -ne $databaseRevision) { throw 'No migration authorized' }
+    $resumedPid = & "$service/.venv/Scripts/python.exe" -c "import subprocess,sys; child=subprocess.Popen([sys.executable,'-m','scripts.auth_live_server',sys.argv[2]],cwd=sys.argv[1],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=subprocess.CREATE_NO_WINDOW); print(child.pid)" $resumeSource "$private/bff.json"
+    Set-Content -LiteralPath "$private/bff.pid" -Value $resumedPid
+    # Verify listener child/parent, command line/source SHA and readiness before reopening edge.
+
+No raw emergency stdout/stderr is retained. Startup receipt contains only PID/source
+and creation time, not credentials or action URLs.
+Do not change source or
+dependencies in the live worktree to manufacture provenance. If supplied startup
+provenance points elsewhere, archive that exact source and substitute it explicitly
+in the approval; the pre-P1 choice is not implied by the placeholder. If neither
+route is approved, report the outage and preserve state; no BFF restart.
+
+Maintenance completion: confirm original live provider image/mount, edge, Web and
+BFF process continuity (or explicitly recorded emergency source), public health/config
+and private stable-identity equality; hash backups and leave them under owner custody.
+Stop all nine rehearsal containers, retain their six volumes/three networks and all
+private reports; no pruning/deletion. Publish only pass/fail/blocked, versions/counts,
+outage timing and session limits to this existing checkpoint. A failed rehearsal never
+authorizes a live update. Corrected live deployment, retained ENV-AUTH-01 recovery,
+external tests/emails and merges remain separate approvals.
 
 This uses full cold database state, not realm export as a backup. Official
 [Keycloak export limits](https://www.keycloak.org/server/importExport) omit sessions and
@@ -287,5 +754,9 @@ Publication validation: mandatory central `uv run --frozen python -m scripts.che
 PASS (46 tests; governance/lint/format/types, scan zero, dependency audit clean).
 Initial restricted attempts failed on cache/test-temp access; the same full command
 passed with the required filesystem/network access. `git diff --check` PASS.
+Maintenance R1 command blocks passed static Python/PowerShell AST parsing only;
+none were executed. Final central publication checks PASS: 46 tests, zero scan
+findings, clean audit. The digest-only documentation scan findings were corrected
+using the existing chunked representation, without changing scanner rules.
 No unchanged repository suites or browser suites were rerun. Final successor SHA/CI
 belongs only in the stable PR checkpoint, avoiding a self-referential commit loop.
