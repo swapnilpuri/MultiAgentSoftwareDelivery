@@ -1,16 +1,16 @@
 # M3.2 — Approved visible product delivery roadmap
 
-Version 1.1 | APPROVED PLAN — IMPLEMENTATION NOT AUTHORIZED
+Version 1.1 | APPROVED PLAN — C.1 PARALLEL IMPLEMENTATION AUTHORIZED ONLY
 
 Approved in the supplied conversation, exact timestamp not recorded. The later human approval covers revised sequencing, bounded foundation gate, baseline strategy and preserved allocations; it supersedes the proposal labels in the [unchanged source](reference/MASD_M3_2_Visible_Product_Roadmap_Revision.md). See the [approval and publication handoff](M3_2_ROADMAP_V1_1_HANDOFF.md), [acceptance matrix](M3_2_ACCEPTANCE_MATRIX.md), [dependencies](M3_2_DEPENDENCIES.md) and [primary issue register](../04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md).
 
 ## Authority and boundaries
 
-This is current sequencing authority over v1.0 and historical proposed plans. It authorizes documentation publication only. Merged B is not functionally accepted; preserve its useful B.1 corrections and evidence. C.1 requires completed foundation acceptance and separate implementation authorization. Every increment has independent review and human acceptance; merge is a separate human action. No issue closes through this publication. Original technical, functional, approval, lineage, model-consent and security requirements remain in force, including conditional contracts and deferred M3.3/M4+ scope. Written reconciliation governs illustrative unsupported controls; preserve approved PNG bytes.
+This is current sequencing authority over v1.0 and historical proposed plans. It authorizes documentation publication only. Merged B is not functionally accepted; preserve its useful B.1 corrections and evidence. C.1 may start in parallel with remaining B.1 work under the narrow [sequencing amendment](M3_2C_1_SEQUENCING_HANDOFF.md); all foundation acceptance and merge gates remain. Every increment has independent review and human acceptance; merge is a separate human action. No issue closes through this publication. Original technical, functional, approval, lineage, model-consent and security requirements remain in force, including conditional contracts and deferred M3.3/M4+ scope. Written reconciliation governs illustrative unsupported controls; preserve approved PNG bytes.
 
 ## Minimum remaining foundation gate
 
-| Requirement | Minimum completion before B/B.1 acceptance and C.1 authorization |
+| Requirement | Minimum completion before B/B.1 acceptance |
 |---|---|
 | Source/CI | Confirm current head and implementation-source relationship; exact-head required checks/build/security/governance green; investigate real failures |
 | Shared primitives | Preserve button states/names, dialog native keyboard/focus/inertness/cleanup, statuses/live regions and theme/storage tests; approve representative primitive screenshot identities and execute matching comparisons |
@@ -24,7 +24,7 @@ DS-01/02/03/08/11 have reported technical evidence. DS-04/05/06/09 still need sc
 
 Do not require permanent old-form/login/shell image approval. Retain those candidates as historical diagnostic evidence and keep existing application smoke, geometry, security and semantic regression tests. Preserve any already approved unrelated baselines until reviewed successor coverage exists. Compact primitive baseline set covers button variants/states, statuses, modal/focus and light/dark/critical reflow. This baseline strategy is approved; candidate identities, environments and unexecuted checks still require explicit evidence and decisions.
 
-Reuse valid unchanged-source/environment evidence. Focused checks during development; full affected-repository gates at completion. Repeat broad checks for code/config/environment changes, failures or new concerns, not repeated status polling. Do not repeatedly retry unchanged identity failures. B acceptance still blocks C implementation; roadmap approval alone does not authorize C.1.
+Reuse valid unchanged-source/environment evidence. Focused checks during development; full affected-repository gates at completion. Repeat broad checks for code/config/environment changes, failures or new concerns, not repeated status polling. Do not repeatedly retry unchanged identity failures. The C.1 sequencing amendment permits only that increment to start before B/B.1 acceptance; later increments retain their prerequisites.
 
 ## ENV-AUTH-01 — environment prerequisite
 
@@ -45,7 +45,7 @@ UI-01 v0.4 is the package authority, with mixed manifest asset revisions: 001/00
 | Milestone | Owning visible deliverable | Acceptance boundary / dependency |
 |---|---|---|
 | B.1 | Bounded foundation closure | Gates above; no redesigned page claimed |
-| C.1 | WF-001 Login v0.5 | Accepted B/B.1; separately authorized; configured login, pending/loading/error/unavailable/signed-in states and safe return |
+| C.1 | WF-001 Login v0.5 | Parallel implementation explicitly authorized; acceptance/merge depend on foundation disposition; hosted Google/Microsoft and email/password choices, registration/verification and recovery per the expanded C.1 checkpoint; PARTIAL until live acceptance |
 | C.2 | WF-004 expanded shell v0.4 | C.1; protected routes/aliases, hierarchy/header, project context; no unsupported bell/search; preserve existing studio functionality |
 | C.3 | WF-006 collapsed shell v0.4 | C.2; parity of destinations, accessible names, permissions and Future qualification; collapse changes presentation only |
 | C.4 | WF-012 session recovery v0.3 | C.1/C.2; private-content masking, safe return, identity-change clearing, no automatic replay; preserve existing security in earlier increments too |
@@ -62,7 +62,7 @@ UI-01 v0.4 is the package authority, with mixed manifest asset revisions: 001/00
 | I | WF-010 dark mode v0.3; final cross-page responsive/accessibility parity | B–H; every earlier page already supplies applicable dark/responsive/accessibility evidence |
 | J | Integrated product acceptance | I and approved core outcomes; independent builds/API compatibility, actual service smoke, CI/review and human approval |
 
-All prefixes above mean M3.2. C.1 must visibly implement approved login layout/content hierarchy while showing only functioning configured authentication choices. Google/Microsoft/password expansion remains conditional C work requiring policy, contracts, configuration and authorization; do not block all visible login work on unsupported providers or close UI01-001-01 with partial delivery.
+All prefixes above mean M3.2. C.1 must visibly implement approved login layout/content hierarchy while showing only functioning configured authentication choices. The human explicitly expanded C.1 to Google/Microsoft, hosted email/password, registration/email verification and expiring one-time password recovery. See the [single checkpoint](M3_2C_1_SEQUENCING_HANDOFF.md#expanded-authentication-checkpoint). Activation depends on reviewed provider/email/enrollment configuration; UI01-001-01 remains open and C.1 PARTIAL until all flows and mandatory acceptance pass.
 
 Each increment has a separate acceptance checkpoint. Shell screenshots clearly label unchanged child-page content until D–H replace it. E manual CRUD alone cannot claim complete WF-003; F owns AI-assisted acceptance. G must deliver the conversational workspace, not only repaint the old dashboard. H can follow D independently if shared-shell edits are coordinated. F/G may be further split later without waiving contracts/acceptance.
 

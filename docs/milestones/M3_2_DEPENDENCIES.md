@@ -1,13 +1,13 @@
 # M3.2 — Dependencies and authorization gates
 
-Status: APPROVED PLAN — IMPLEMENTATION NOT AUTHORIZED (v1.1). [Approval record](M3_2_ROADMAP_V1_1_HANDOFF.md); technical details remain subject to contract review.
+Status: APPROVED PLAN — C.1 PARALLEL IMPLEMENTATION AUTHORIZED ONLY (v1.1). [Approval record](M3_2_ROADMAP_V1_1_HANDOFF.md); technical details remain subject to contract review.
 
 | Slice | Hard prerequisites | Conditional dependency / stop gate |
 |---|---|---|
 | A.1 | Human roadmap approval | Review package, authorize docs publication, merge docs PR |
 | B | Published planning baseline, explicit B authorization | Verify current Web head and approved token specs |
 | B.1 | Preserve B; current-head source/CI identity and bounded foundation gate | ENV-AUTH-01, approved representative primitive comparisons, actual manual zoom/AT, final-image integration, independent review and human acceptance; merge separate |
-| C.1 | Accepted B/B.1 and separate authorization | Configured WF-001 login; unsupported provider expansion remains open |
+| C.1 | Parallel implementation explicitly authorized by the [narrow amendment](M3_2C_1_SEQUENCING_HANDOFF.md) | Acceptance/merge retain foundation disposition and all required gates; expanded hosted auth journeys explicitly authorized; contracts 0.12.0 → BFF → Web; infrastructure proposal review only; live/provider/enrollment/acceptance gates remain open |
 | C.2 | C.1 accepted | WF-004 expanded protected shell, preserve existing studios |
 | C.3 | C.2 accepted | WF-006 collapsed parity |
 | C.4 | C.1/C.2 accepted | WF-012 recovery; earlier increments already preserve session security |
