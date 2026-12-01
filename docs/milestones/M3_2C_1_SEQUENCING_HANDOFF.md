@@ -187,6 +187,94 @@ rehearsed, and exact loaded BFF source is unknown. Proposed rollback BFF source 
 P1 delta. This is a named rollback candidate, not proven current-process provenance.
 No reset/reimport/rebind or guessed credential reconstruction is an acceptable fallback.
 
+#### R1 encrypted-artifact amendment — preparation BLOCKED
+
+The human amended storage policy: whole-drive BitLocker is NOT required and no drive
+encryption may be enabled/changed. Encrypted artifacts plus restrictive filesystem
+permissions replace that requirement. The previous 60-minute window is no longer
+active. No maintenance, operational backup, folder provisioning or live update was
+performed under this amendment. The emergency-only BFF rollback decision below and
+all other R1 preservation/isolation/resumption restrictions remain unchanged.
+
+**This section supersedes the BitLocker preflight AND plaintext-on-C: commands in
+the historical R1 procedure below. Do not execute those legacy commands as written.**
+No execution approval is requested while the plaintext-workspace prerequisite is
+unresolved; a new single consolidated request must follow demonstrated secure staging.
+
+Local tooling inspected: Git-bundled GnuPG 2.4.8 / libgcrypt 1.11.2, OpenSSL 3.5.4,
+and Python cryptography 50.0.2 are present. Select supported GnuPG OpenPGP symmetric
+AES-256 encryption, not a custom cryptographic file format. Git's gpg requires MSYS
+paths such as /c/MASD-PrivateBackups/C1; native Windows C:\ or C:/ argument paths were
+rejected by this build. [GnuPG's operational documentation](https://www.gnupg.org/documentation/manuals/gnupg/Operational-GPG-Commands.html)
+documents symmetric encryption, decryption exit checking and --no-symkey-cache.
+
+Verification actually executed with PUBLIC SYNTHETIC data only: AES-256 encryption
+PASS, byte-identical decryption PASS, wrong-key rejection PASS, modified-ciphertext
+rejection PASS, tar restore/content hash in a new network-disabled/read-only/log-disabled
+container PASS. Docker stdin must be explicitly enabled (-i). Test passphrase existed
+only in process memory/stdin; no real backup key was generated/stored/disclosed.
+Dedicated test GnuPG agent was stopped afterward; the user's normal keyring was not used.
+The synthetic tar contains only a public marker; it is not provider/PostgreSQL restore
+or retained-data evidence. Earlier path/agent/stdin failures were diagnosed; only the
+successful final result is evidence. No operational plaintext was used for these tests.
+
+**Single missing prerequisite: a verified secure plaintext staging/rehearsal filesystem.**
+Ordinary Docker tmpfs cannot currently satisfy it: VM kernel 6.6.87.2 has an active
+8-GiB swap partition, and an isolated --tmpfs ... noswap probe was rejected with
+invalid tmpfs option "noswap". [Linux tmpfs documentation](https://docs.kernel.org/filesystems/tmpfs.html)
+confirms swap is enabled by default unless disabled. Host edition is Windows Core/Home,
+with no EFS service observed; [Microsoft documents that file encryption is unavailable
+on Home](https://support.microsoft.com/en-gb/windows/security/encryption/how-to-encrypt-a-file-or-folder).
+No RAM-disk/encrypted-container utility or additional secure filesystem was found in
+the bounded tool/drive inventory. This is not a claim that no other solution exists.
+
+Provide a verified encrypted staging/rehearsal filesystem, or a memory workspace with
+swapping demonstrably disabled, under owner control. Do not change VM swap, privileges,
+host drive encryption, install tools or repurpose another stack's storage implicitly.
+The existing Docker overlay/volumes and Windows Temp/C: are NOT approved plaintext
+staging. Do not perform actual provider/database decryption/restore into them.
+
+Revised workflow once that prerequisite is available: retain restrictive Owner/SYSTEM/
+Administrators ACL policy on C:\MASD-PrivateBackups\C1, which stores ciphertext only.
+Put EVERY sensitive temporary artifact inside the verified secure workspace: cold
+provider archive, database dump, private realm/profile/Compose/accounts/env inputs,
+source copies with secrets, HMAC key, inventories, receipts, GnuPG home/agent files,
+decrypted archives, clone databases/provider state and rehearsal inputs/reports.
+Clone writable roots, /tmp and /dev/shm must also have verified secure backing; no
+plaintext copies in Docker Config.Env, command lines, logs, host bind scratch or overlay.
+Use files inside the secure workspace instead of secret-bearing Docker env definitions.
+No sensitive raw file is copied to the backup folder, even briefly.
+
+Key handling: the owner generates/retains a high-entropy passphrase separately in their
+own custody, outside Git, logs, command-line arguments and backup directory. Enter it
+only through local GnuPG Pinentry; never in chat, environment variables, shell history
+or passphrase files. Production commands omit --batch, loopback and --passphrase-*;
+--no-symkey-cache disables symmetric caching. Secure GnuPG home is separate from the
+ciphertext backup directory. Confirm owner can re-enter the key before maintenance.
+Synthetic-only loopback testing does not certify human Pinentry interaction; that
+interaction remains to be checked after secure storage is available.
+
+Prepared command forms (NOT executable approval; SECURE values remain deliberately
+unbound until storage backing/capacity and container mappings are verified):
+
+    $gpg = 'C:\myprograms\Git\usr\bin\gpg.exe'
+    # All three path arguments below use verified MSYS paths.
+    # SECURE-BUNDLE-TAR contains all sensitive inputs/backups; never create it on C:.
+    & $gpg --no-options --homedir $secureGpgHome --no-random-seed-file --no-symkey-cache --cipher-algo AES256 --output /c/MASD-PrivateBackups/C1/r1-bundle.tar.gpg --symmetric $secureBundleTar
+    if ($LASTEXITCODE -ne 0) { throw 'Encryption failed; partial ciphertext INVALID' }
+    & $gpg --no-options --homedir $secureGpgHome --no-random-seed-file --no-symkey-cache --output $secureRestoreTar --decrypt /c/MASD-PrivateBackups/C1/r1-bundle.tar.gpg
+    if ($LASTEXITCODE -ne 0) { throw 'Authentication/decryption failed; no extraction' }
+
+Check ciphertext hash, decrypt successfully into secure storage BEFORE parsing/extracting,
+validate archive paths, and rehearse only on fresh secure-backed copies. Reject tampered/
+wrong-key/partial output; do not promote it or restore live volumes. Encrypt sensitive
+final reports as a separate artifact; publish only sanitized outcomes/ciphertext hashes.
+Original edge/provider resumption still occurs even after snapshot/encryption failure;
+BFF/Web and original data remain preserved. Rehearsal session limits, failure retention,
+no external calls/emails, no corrected live deployment/retained recovery/merges/C.2 remain.
+Exact secure paths/mounts and a NEW 60-minute window cannot be finalized before the
+missing workspace is supplied and verified. No second approval packet/PR is created.
+
 #### Exact maintenance procedure R1 — proposal, NOT EXECUTED
 
 This replaces the earlier incomplete maintenance steps. Scope is preservation and
