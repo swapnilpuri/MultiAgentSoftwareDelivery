@@ -187,6 +187,56 @@ rehearsed, and exact loaded BFF source is unknown. Proposed rollback BFF source 
 P1 delta. This is a named rollback candidate, not proven current-process provenance.
 No reset/reimport/rebind or guessed credential reconstruction is an acceptable fallback.
 
+#### R1 execution result — 2026-12-01, America/Chicago — COMPLETE
+
+This result supersedes the preceding staging blocker for R1 only. The human accepted
+temporary plaintext staging/rehearsal data on this development machine, without any
+claim of secure erasure or protection from disk recovery, and confirmed local
+presence/readiness for Pinentry. No drive encryption was enabled/changed. The
+emergency-only BFF source decision remains as recorded below; it was NOT used live.
+
+Window began 00:24:25 CST and execution/final verification completed by 00:42:30 CST,
+within the single 60-minute window. Measured authentication outage was **13.015 seconds**,
+00:28:32.739–00:28:45.753 CST. Only the SAME task-owned edge/provider containers stopped
+and resumed; their IDs/images/mounts were verified unchanged. Original native BFF
+listener 52456 / wrapper 29828 and Web 39208 retained their creation times/process
+identities; PostgreSQL remained running. No corrected live image/source was deployed.
+
+| Executed check | Actual result |
+|---|---|
+| Resource/ownership/storage preflight | PASS: fixed live project/images/volumes/processes revalidated, no active application DB transaction; backup/staging directories outside Git and reparse paths, protected Owner/SYSTEM/local Administrators ACLs |
+| Owner Pinentry | PASS: public marker encryption/decryption, then real preservation-bundle encryption and authenticated decryption; no passphrase in arguments/logs/files/chat, caching disabled and dedicated agent stopped |
+| Preservation | PASS: clean stopped-provider archive plus transactional PostgreSQL custom dump; original-service resumption/health/public config and scoped provider identity/config inventory matched before/resumed/final |
+| Encrypted artifact | PASS: C:\MASD-PrivateBackups\C1\masd-c1-maint-r1\r1-preserved.tar.gpg (1,523,328 bytes); ciphertext hash rechecked; no extra plaintext outer bundle created during encryption |
+| Real backup restore | PASS: actual encrypted bundle authenticated/decrypted into restricted R1 staging; original provider/database/source archive hashes matched |
+| Old / corrected / fresh rollback lanes | All 3 PASS: archive byte/metadata equality, internal-network/mount/image checks, scoped provider inventories equal original, restored PostgreSQL inventories equal across lanes, BFF readiness/public actions and no database-inventory changes after startup |
+| Completion | All 9 rehearsal containers STOPPED; six task volumes and three internal networks retained; original live services RUNNING and original provider image unchanged |
+
+Operational-tool failures were diagnosed without identity reset or repeated data
+restore: BusyBox tar lacks comparison mode and omitted directory mtimes. All file
+bytes/ownership/modes were verified first; recorded directory mtimes were restored
+on clone copies, then strict read-only byte/metadata comparison passed. The initial
+failed result and prior directory metadata were preserved privately. A continuation
+preflight was corrected to reuse its existing empty report directory. Docker Desktop's
+equivalent /run/desktop/mnt/host/c bind-source spelling was normalized; the same
+stopped old-lane containers resumed without database/provider reinitialization.
+No isolation/data/security gate was waived.
+
+Plaintext staging/diagnostics and restored copies remain at
+C:\MASD-R1-Staging\masd-c1-maint-r1 under the explicit R1 exception and restrictive
+ACLs. Rehearsal copies remain in the stopped task-owned volumes. No deletion/pruning,
+secure-erasure guarantee or disk-recovery protection is claimed. Passphrase remains
+solely under human custody; backup directory contains ciphertext and a nonsecret
+ciphertext manifest/readiness artifact, not plaintext private inputs.
+
+This is preservation/startup/data/rollback-mechanics evidence only. No external
+Google/Microsoft/email tests, password/session/verification/recovery acceptance,
+retained ENV-AUTH-01 recovery, corrected live deployment, merge or C.2 occurred.
+Provider/BFF session survival is not inferred from metadata/readiness. Existing C.1,
+foundation/H3/original-15/H5 and merge gates remain distinct and open. Existing
+accepted code review and unchanged application/browser evidence are reused.
+Exact result-publication head/CI belongs in the existing stable PR checkpoint.
+
 #### R1 encrypted-artifact amendment — preparation BLOCKED
 
 The human amended storage policy: whole-drive BitLocker is NOT required and no drive
