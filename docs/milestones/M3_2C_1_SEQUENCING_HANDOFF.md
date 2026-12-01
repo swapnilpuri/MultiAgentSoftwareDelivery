@@ -59,3 +59,49 @@ Implementation is concrete and independently gated: optional Keycloak 26.4 recov
 Affected local final gates PASS: Web 41 Python/342 Angular plus three live-harness guard tests; BFF 404 PASS/7 SQLite skips plus nine launcher tests, reusing prior passing PostgreSQL evidence for unchanged core sources; infrastructure 98 PASS/1 opt-in skip plus nine Java tests, image build, Compose, lint/types, zero secret findings and clean audits. Existing 48 Login/51 foundation browser checks, immutable contracts head, screenshots and Web/BFF runtime images are reused. Definitive new logs live in each owning repository's existing C.1 evidence area under `live-preparation/`; failed prototype logs remain ignored and are not acceptance evidence.
 
 The isolated preview remains `http://127.0.0.1:4213/signin`; the single review index remains `http://127.0.0.1:4206/evidence/m3.2c.1/review.html`. Hosted forms use only separately named policy-fixture containers; retained containers remain stopped. Current private fixture credentials are located through infrastructure `artifacts/auth-policy-current.txt`, never copied into chat/evidence. Human native zoom, assistive technology and visual approval remain NOT EXECUTED/open. Configured independent review remains a separate open gate; no repeated budget-exhausted request or substitute approval is inferred. Exact final heads, CI and optional policy image ID are maintained in the existing PR checkpoint. C.1 remains PARTIAL.
+
+### P1/P2 corrections — author verification
+
+P1 corrected: the BFF omits the already-optional `actions` member only for empty
+`oidc_login_choices`; explicit expanded configuration retains all five entries and
+unavailable blockers. Web alone could not distinguish the formerly identical
+responses. No immutable contract changed. Actual default new BFF response consumed
+by actual Angular Login activates generic SSO with state/nonce/PKCE/HttpOnly and
+safe return; old-server, enabled expanded and unavailable-choice behavior PASS.
+
+P2 corrected: Keycloak-managed SMTP tasks dispatch only after successful commit,
+carry immutable values/factory and load a fresh session/transaction. Official installed
+26.4.7 sources checked; stock reset tokens and verified action resumption retained.
+Cooldown, forced sign-in, revocation and edge limits preserved. Deterministic blocked,
+failed/retry and rollback checks, plus actual received-link reset/reuse/expiry,
+unknown/broker-only/cooldown/session/edge cases PASS. These are author results;
+targeted ChatGPT re-review under the already granted alternative authorization is
+pending. C.1 remains PARTIAL pending independent and required live/manual/human
+acceptance. Existing live-validation containers and 4214 preview were observed
+running and preserved; corrected integration uses new resources/ports/storage only.
+
+| Changed draft | Final delivery head | Exact-head CI |
+|---|---|---|
+| Web #17 | `d586d99b8bac1cba74db1edb116460a724ebb89c` | [run](https://github.com/swapnilpuri/masd-web/actions/runs/46569752188) |
+| BFF #14 | `aae32af9e1f3cc4bb4c29760e26eea2fc2987516` | [run](https://github.com/swapnilpuri/masd-project-service/actions/runs/46561634106) |
+| Infrastructure #13 | `8ed1155a077b5e49b9158f4616b8b99f6d2b5511` | [run](https://github.com/swapnilpuri/masd-infrastructure/actions/runs/46569701389) |
+| Central #33 | This branch; final head/check in existing PR checkpoint | Existing checkpoint |
+
+New local checks: BFF 411 PASS/7 SQLite skips, affected PostgreSQL 59 PASS and
+final launcher 12 PASS; infrastructure 111 PASS/1 opt-in skip and Java 20 PASS;
+Web 41 Python/342 Angular, 49 Login Chromium, six isolated recovery and nine
+harness guards PASS. Mandatory affected builds/security gates PASS. Harness guards
+use an ephemeral proxy without binding/requesting the occupied live port.
+Unchanged contracts `d6bc2ab39cb0c32d1a2b5a68683803251efc2359` and CI reused.
+
+Exact source/image IDs and new/reused evidence:
+[BFF provenance](https://github.com/swapnilpuri/masd-project-service/blob/aae32af9e1f3cc4bb4c29760e26eea2fc2987516/docs/milestones/evidence/m3.2c.1/image-provenance.json),
+[provider provenance](https://github.com/swapnilpuri/masd-infrastructure/blob/8ed1155a077b5e49b9158f4616b8b99f6d2b5511/docs/milestones/evidence/m3.2c.1/image-provenance.json),
+[source-bound recovery record](https://github.com/swapnilpuri/masd-infrastructure/blob/8ed1155a077b5e49b9158f4616b8b99f6d2b5511/docs/milestones/evidence/m3.2c.1/live-preparation/recovery-controls.json),
+[Login manifest/capture](https://github.com/swapnilpuri/masd-web/blob/d586d99b8bac1cba74db1edb116460a724ebb89c/docs/milestones/evidence/m3.2c.1/manifest.json).
+Historical observation times retained. Web runtime/image bytes and local foundation
+evidence reused; BFF/provider images built separately with no correction applied to
+an existing environment. Updated actual Login screenshot is a candidate, with no
+baseline promotion. Foundation #16 base, H1/approvals/guards/discovery, H3,
+ENV-AUTH-01, original 15 scenarios, new-image integration and H5 remain separate;
+all 21 allocations and 15 asset owners unchanged. No merge/recovery/deployment/C.2.
