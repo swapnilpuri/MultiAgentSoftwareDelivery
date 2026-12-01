@@ -134,7 +134,7 @@ checks and its successor head/run are recorded in the existing PR checkpoint aft
 | Project Service #14 `aae32af9e1f3cc4bb4c29760e26eea2fc2987516` | Supplied ACCEPT includes P1 | PASS [46561634106](https://github.com/swapnilpuri/masd-project-service/actions/runs/46561634106) | Corrected running BFF provenance and live session/enrollment acceptance; contracts then infrastructure | BLOCKED |
 | Foundation #16 `24214b887ea5a39349b7be6678303923eb53e180` | Existing H4 through `5adb01b`; subsequent documentation only | PASS [46354763812](https://github.com/swapnilpuri/masd-web/actions/runs/46354763812) | H3, ENV-AUTH-01, original 15 corrected-image retained scenarios, provenance/integration and H5 | BLOCKED |
 | Login #17 `d586d99b8bac1cba74db1edb116460a724ebb89c` | Supplied ACCEPT; runtime unchanged from `48c093b` | PASS [46569752188](https://github.com/swapnilpuri/masd-web/actions/runs/46569752188) | Live/manual/visual/browser-support gates and foundation #16 prerequisite | BLOCKED |
-| Central #33 incoming `4dbf2f06a383d500019b349afa0bc53e3412a0ec`; successor in stable PR checkpoint | Supplied ACCEPT covers implementation checkpoint; this delta records results/proposal only | Incoming PASS [46572852738](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/actions/runs/46572852738); successor required | Final disposition of preceding PRs and exact successor publication CI | BLOCKED |
+| Central #33 incoming `32b97246b233f4e5d51265defe4e5dafdbcdb4dc`; successor in stable PR checkpoint | Supplied ACCEPT covers implementation checkpoint; this delta records results/proposal only | Incoming PASS [46582002388](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/actions/runs/46582002388); successor required | Final disposition of preceding PRs and exact successor publication CI | BLOCKED |
 
 Order remains Contracts → Infrastructure → Project Service → foundation → Login →
 Central, conditional on individual gates. READY is technical readiness, not permission
@@ -191,10 +191,27 @@ No reset/reimport/rebind or guessed credential reconstruction is an acceptable f
 
 This replaces the earlier incomplete maintenance steps. Scope is preservation and
 isolated rehearsal ONLY; no corrected image/source is applied to live resources.
-The literal owner entries "<protected backup folder>" and "<supply startup provenance
-OR explicitly accept the documented pre-P1 candidate for emergency rollback only>"
-have not supplied a usable path or selected a rollback option. Neither is approval.
-The final maintenance approval must supply both, a start window and custody confirmation.
+Owner decisions supplied after the previous checkpoint: backup destination is
+C:\MASD-PrivateBackups\C1 under the human's custody. The human explicitly accepts
+commit 1e80a24840779b9fcca25e8fd1bef958bd1d542b as an EMERGENCY BFF rollback
+candidate only, acknowledging its known P1 generic-SSO limitation. This acceptance
+is recorded here once; it does not establish currently loaded BFF provenance,
+approve normal delivery or authorize maintenance. Do not request that decision again.
+
+Read-only destination inspection found both C:\MASD-PrivateBackups and its C1 child
+ABSENT. C:\ is a normal directory, not a reparse point, with no .git marker found;
+the prospective destination is outside the workspace/repositories. Final physical-path/
+Git checks still run after provisioning. Restrictive permissions are NOT VERIFIED
+because the folders do not exist. Encryption is UNKNOWN: both Get-BitLockerVolume
+and manage-bde -status C: returned access denied without Windows administrative
+rights. No folder, ACL, encryption setting or backup material was created/changed.
+
+One consolidated approval is now for the R1 maintenance below, including creation
+of these EMPTY folders with the restrictive ACL policy below, only after an
+administrator verifies full C: BitLocker encryption/protection. No encryption-setting
+change is included. If protection cannot be verified, stop before writing backup
+material or stopping services; report the storage gate BLOCKED. A start window
+remains to be supplied. Accepted code review/runtime evidence are reused unchanged.
 
 Normal resumption preserves the ORIGINAL running native BFF (52456 / wrapper 29828)
 and Web (39208). Do not stop either, change their inputs, or run a second BFF against
@@ -227,15 +244,65 @@ Offline archive helpers use --network none, explicit immutable image and --rm; t
 never run a database against the live provider volume. Do not remove rehearsal volumes,
 networks, backups, images or failed-state containers in this authorization.
 
-Preparation commands below are to be run only AFTER approval, from infrastructure,
-in PowerShell 7 with native-command failures terminating the operation. Substitute the
-actual protected path once; reject angle brackets, relative paths, a Git worktree,
-reparse points or a pre-existing r1 directory. Confirm owner-only ACLs and encryption
-under the human's custody before writing; do not silently change ACLs or encryption.
+Preparation commands are PROPOSAL ONLY and run AFTER the single maintenance approval.
+The named destination is fixed; no backup write or outage occurs before encryption,
+ACL and physical-path/Git checks pass. The following storage preflight requires a
+Windows administrative token for the read-only BitLocker check; sandbox permission
+alone did not provide that token. The human may supply the sanitized fields from
+this same command in an administrative PowerShell session. Do not send recovery keys.
+
+    $ErrorActionPreference = 'Stop'
+    $encryption = Get-BitLockerVolume -MountPoint 'C:' -ErrorAction Stop
+    $encryption | Select-Object MountPoint,VolumeStatus,ProtectionStatus,EncryptionPercentage,EncryptionMethod
+    if ([string]$encryption.VolumeStatus -ne 'FullyEncrypted' -or [string]$encryption.ProtectionStatus -ne 'On' -or $encryption.EncryptionPercentage -ne 100) { throw 'Storage encryption gate BLOCKED; no backup/outage' }
+
+After that check, the approved EMPTY-folder provisioning uses only Owner, SYSTEM and
+local Administrators FullControl, protected DACLs, no inherited/broad grants, and Owner
+ownership. Reuse existing folders only if they already meet the policy; never change
+permissions or ownership of an existing folder implicitly. No secret is present while
+new-folder permissions are applied. This exact folder provisioning is included in the
+requested maintenance scope; it has NOT been performed.
+
+    $ownerSid = [Security.Principal.SecurityIdentifier]::new('S-1-5-21-1295115365-4060518610-348779417-1001')
+    $allowedSids = @($ownerSid.Value,'S-1-5-18','S-1-5-32-544')
+    function Assert-BackupAcl([string]$path) {
+        $item = Get-Item -LiteralPath $path -Force
+        if (-not $item.PSIsContainer -or $item.Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Unsafe backup path' }
+        $acl = Get-Acl -LiteralPath $path
+        if (-not $acl.AreAccessRulesProtected -or $acl.GetOwner([Security.Principal.SecurityIdentifier]).Value -ne $ownerSid.Value) { throw 'Backup ownership/inheritance gate BLOCKED' }
+        $rules = @($acl.GetAccessRules($true,$true,[Security.Principal.SecurityIdentifier]))
+        if ($rules.Count -ne 3) { throw 'Unexpected backup ACL entries' }
+        foreach ($rule in $rules) {
+            if ($rule.IdentityReference.Value -notin $allowedSids -or $rule.IsInherited -or $rule.AccessControlType -ne 'Allow' -or $rule.FileSystemRights -ne [Security.AccessControl.FileSystemRights]::FullControl) { throw 'Backup ACL gate BLOCKED' }
+        }
+        $principals = @($rules | ForEach-Object { $_.IdentityReference.Value } | Sort-Object -Unique)
+        if (@(Compare-Object ($allowedSids | Sort-Object) $principals).Count) { throw 'Backup principals differ' }
+    }
+    # Confirm root C:\ has no .git marker/reparse substitution before creating children.
+    if ((Get-Item -LiteralPath 'C:\' -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Root reparse rejected' }
+    if (Test-Path -LiteralPath 'C:\.git') { throw 'Git ancestor rejected' }
+    foreach ($path in @('C:\MASD-PrivateBackups','C:\MASD-PrivateBackups\C1')) {
+        if (-not (Test-Path -LiteralPath $path)) {
+            New-Item -ItemType Directory -Path $path | Out-Null
+            $acl = [Security.AccessControl.DirectorySecurity]::new()
+            $acl.SetOwner($ownerSid)
+            $acl.SetAccessRuleProtection($true,$false)
+            foreach ($sid in $allowedSids) {
+                $rule = [Security.AccessControl.FileSystemAccessRule]::new([Security.Principal.SecurityIdentifier]::new($sid),[Security.AccessControl.FileSystemRights]::FullControl,([Security.AccessControl.InheritanceFlags]::ContainerInherit -bor [Security.AccessControl.InheritanceFlags]::ObjectInherit),[Security.AccessControl.PropagationFlags]::None,[Security.AccessControl.AccessControlType]::Allow)
+                $acl.AddAccessRule($rule)
+            }
+            Set-Acl -LiteralPath $path -AclObject $acl
+        }
+        Assert-BackupAcl $path
+    }
+
+Continue from infrastructure in PowerShell 7. Inheritance into the new run directory
+must retain only those same three principals; recheck effective ACLs before the first
+archive/config copy. No existing r1 directory is overwritten.
 
     $ErrorActionPreference = 'Stop'
     $PSNativeCommandUseErrorActionPreference = $true
-    $backupRoot = '<protected backup folder>'
+    $backupRoot = 'C:\MASD-PrivateBackups\C1'
     if ($backupRoot -match '[<>]' -or -not [IO.Path]::IsPathFullyQualified($backupRoot)) { throw 'Actual absolute protected path required' }
     $backupRoot = (Resolve-Path -LiteralPath $backupRoot).Path
     $ancestor = Get-Item -LiteralPath $backupRoot
@@ -245,10 +312,17 @@ under the human's custody before writing; do not silently change ACLs or encrypt
         $ancestor = $ancestor.Parent
     }
     Get-Acl -LiteralPath $backupRoot | Format-List Owner,AccessToString
-    # Human custody/encryption/ACL confirmation is a prerequisite, not inferred here.
+    Assert-BackupAcl $backupRoot
+    # Owner custody is supplied; actual encryption/ACL verification must pass above.
     $run = Join-Path $backupRoot 'masd-c1-maint-r1'
     if (Test-Path -LiteralPath $run) { throw 'Existing run preserved; choose a separately reviewed run identity' }
     New-Item -ItemType Directory -Path $run | Out-Null
+    $runAcl = Get-Acl -LiteralPath $run
+    $runRules = @($runAcl.GetAccessRules($true,$true,[Security.Principal.SecurityIdentifier]))
+    if ($runAcl.GetOwner([Security.Principal.SecurityIdentifier]).Value -ne $ownerSid.Value -or $runRules.Count -ne 3) { throw 'Run ACL gate BLOCKED' }
+    foreach ($rule in $runRules) {
+        if ($rule.IdentityReference.Value -notin $allowedSids -or $rule.AccessControlType -ne 'Allow' -or $rule.FileSystemRights -ne [Security.AccessControl.FileSystemRights]::FullControl) { throw 'Unexpected run access' }
+    }
     $private = (Resolve-Path artifacts/auth-live-proposal).Path
     $service = (Resolve-Path ../masd-project-service).Path
     $oldSource = @('1e80a248','40779b9f','cca25e8f','d1bef958','bd1d542b') -join ''
@@ -748,7 +822,7 @@ R0 unchanged. Do not restart a broad backup search or request recovery execution
 approval on the incomplete plan. This exact DS-07 gate prevents foundation closure;
 live C.1 in a different realm cannot satisfy it. All unperformed scenarios remain
 NOT EXECUTED and unknown human metadata UNKNOWN. Record new exact human observations
-in existing owning evidence files when supplied; no observation was supplied here.
+in existing owning evidence files when supplied; no new manual/browser observation was supplied here.
 
 Publication validation: mandatory central `uv run --frozen python -m scripts.check`
 PASS (46 tests; governance/lint/format/types, scan zero, dependency audit clean).
