@@ -1,13 +1,13 @@
-# M3.2 â€” Dependencies and authorization gates
+# M3.2 — Dependencies and authorization gates
 
-Status: APPROVED PLAN â€” C.1 PARALLEL IMPLEMENTATION AUTHORIZED ONLY (v1.1). [Approval record](M3_2_ROADMAP_V1_1_HANDOFF.md); technical details remain subject to contract review.
+Status: APPROVED PLAN — C.1 PARALLEL IMPLEMENTATION AUTHORIZED ONLY (v1.1). [Approval record](M3_2_ROADMAP_V1_1_HANDOFF.md); technical details remain subject to contract review.
 
 | Slice | Hard prerequisites | Conditional dependency / stop gate |
 |---|---|---|
 | A.1 | Human roadmap approval | Review package, authorize docs publication, merge docs PR |
 | B | Published planning baseline, explicit B authorization | Verify current Web head and approved token specs |
 | B.1 | Preserve B; current-head source/CI identity and bounded foundation gate | ENV-AUTH-01, approved representative primitive comparisons, actual manual zoom/AT, final-image integration, independent review and human acceptance; merge separate |
-| C.1 | Parallel implementation explicitly authorized by the [narrow amendment](M3_2C_1_SEQUENCING_HANDOFF.md) | Acceptance/merge retain foundation disposition and all required gates; expanded hosted auth journeys explicitly authorized; contracts 0.12.0 â†’ BFF â†’ Web; infrastructure proposal review only; live/provider/enrollment/acceptance gates remain open |
+| C.1 | Parallel implementation explicitly authorized by the [narrow amendment](M3_2C_1_SEQUENCING_HANDOFF.md) | Acceptance/merge retain foundation disposition and all required gates; expanded hosted auth journeys explicitly authorized; contracts 0.12.0 → BFF → Web; infrastructure proposal review only; live/provider/enrollment/acceptance gates remain open |
 | C.2 | C.1 accepted | WF-004 expanded protected shell, preserve existing studios |
 | C.3 | C.2 accepted | WF-006 collapsed parity |
 | C.4 | C.1/C.2 accepted | WF-012 recovery; earlier increments already preserve session security |
@@ -21,7 +21,7 @@ Status: APPROVED PLAN â€” C.1 PARALLEL IMPLEMENTATION AUTHORIZED ONLY (v1.1
 | G | D/E | Existing studio/lineage contracts; F integration for creation journey as applicable; missing revision/impact/edit contracts gated |
 | H.1 | C/D accepted | WF-007A drawer; existing operation API/tracker, no durable Discovery claim |
 | H.2 | H.1 accepted | WF-007B bounded project history; no fake queue/progress/ETA/logs |
-| I | Bâ€“H applicable approved scope | Confirm browser/visual policy; conditional gaps disclosed |
+| I | B–H applicable approved scope | Confirm browser/visual policy; conditional gaps disclosed |
 | J | I and approved required outcomes | Full integration, exact-head CI, review closure, human functional acceptance |
 | M3.3A | H baseline and separate authorization | Discovery lifecycle and ownership ADR if necessary |
 | M3.3B | A where Discovery included | Event schema and observable measurement |
@@ -44,13 +44,13 @@ C and D mean the accepted owning group, including applicable sub-increments. Eve
 | masd-llm-gateway | Model routing, provider credentials, availability and limits; no browser keys |
 | masd-infrastructure | Compose/integration and independently pinned artifacts; changes only when justified and approved |
 
-For additive features: approved domain/contract design â†’ publish immutable contract â†’ owning service implementation/compatibility tests â†’ Web consumer â†’ real integrated acceptance. Old clients remain compatible; independent builds/deployments retained. No new service assumed. API versions in historical audit are evidence snapshots, not current-head verification. Recheck actual contracts, heads, local changes and standards pins before each authorized slice.
+For additive features: approved domain/contract design → publish immutable contract → owning service implementation/compatibility tests → Web consumer → real integrated acceptance. Old clients remain compatible; independent builds/deployments retained. No new service assumed. API versions in historical audit are evidence snapshots, not current-head verification. Recheck actual contracts, heads, local changes and standards pins before each authorized slice.
 
 ## Approval gates
 
-Planning approval â‰  publication authorization â‰  implementation authorization â‰  merge â‰  functional acceptance â‰  deployment. Every slice requires explicit human authorization. Stop affected work for unresolved contract conflicts, consequential migrations, security/credential/permission changes, new service ownership or deployment. No implicit approval from AI output, run completion or a screenshot. Review comments and required CI must be resolved on exact PR head. Human merge only.
+Planning approval ≠ publication authorization ≠ implementation authorization ≠ merge ≠ functional acceptance ≠ deployment. Every slice requires explicit human authorization. Stop affected work for unresolved contract conflicts, consequential migrations, security/credential/permission changes, new service ownership or deployment. No implicit approval from AI output, run completion or a screenshot. Review comments and required CI must be resolved on exact PR head. Human merge only.
 
-## ENV-AUTH-01 â€” outside the 21 design issues
+## ENV-AUTH-01 — outside the 21 design issues
 
 Owner: environment/infrastructure; auth-owner review required. See [read-only diagnosis and recovery boundaries](M3_2_IMPLEMENTATION_ROADMAP.md#env-auth-01--environment-prerequisite). Existing bind_subject refuses a different subject for the same tenant/user. Keycloak tmpfs recreation with retained PostgreSQL bindings supports a likely cause; runtime subject comparison and running backend-image provenance remain unproven.
 
@@ -66,3 +66,5 @@ Authorized F needs additive stateless contracts: Project Service 0.13.0 `/api/v1
 Intake/revision returns ProjectInput-compatible context only. Browser explicitly reviews/applies suggestions, then explicitly invokes existing Create. No domain persistence, approval, execution or provisioning by intake. In-view drafts are isolated/ephemeral; separately designed durable drafts and Create idempotency remain conditional.
 
 Release order: immutable additive Contracts review/publication, independently pinned Agent/Project Service releases, then Web. Companion draft links are in Web M3_2F_HANDOFF. No new service/scope expansion/reassignment: all 21 allocations and 15 approved asset owners unchanged. Evidence is not acceptance, merge or deployment authorization. Actual-service acceptance stays on Web's consolidated checklist.
+
+Companion drafts: [Contracts #14](https://github.com/swapnilpuri/masd-contracts/pull/14), [Agent #4](https://github.com/swapnilpuri/masd-agent-service/pull/4), [Project Service #15](https://github.com/swapnilpuri/masd-project-service/pull/15). Web M3_2F_HANDOFF owns the consolidated acceptance checklist.
