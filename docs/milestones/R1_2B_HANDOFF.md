@@ -1,0 +1,105 @@
+# R1.2b - Durable AI Intake and Recovery
+
+## Status and authorization
+
+**IMPLEMENTED WITH LIMITATIONS.** WP1, WP2 and WP3 functionality is implemented. Product acceptance, independent review and merge authorization have not been granted. The human authorized implementation, actual-service verification and coordinated draft PR publication in the supplied R1.2b request. No merge, auto-merge, production deployment, paid inference or R1.3 work was performed.
+
+The remaining live second-account isolation journey is unverified: Google refused sign-in in the isolated test browser. The human explicitly directed recording this limitation and continuing. Automated owner/account/tenant negative tests passed; they do not substitute for that retained-identity live journey. Exact-head CI and configured automated-review status are in the PR table below; pending checks must finish before readiness can be reconsidered.
+
+## Baselines, worktrees and design
+
+All seven remotes were refreshed. Accepted R1.2a implementation heads have zero file differences from their merged main baselines. Original checkouts were preserved, including regenerated historical web captures and central untracked planning/reference/output files. Work used isolated `C:/Projects/msad/r12b-*` worktrees.
+
+| Repository | Verified main/base | Implementation branch/head |
+|---|---|---|
+| Contracts | `7b38baef16351dc47a25bc99532492c8b743b272` | `feature/r12b-durable-intake` / `2c903bb8b931e7b7b975e83bd4ba923c3852f4c4` |
+| Project Service | `d9d7e30577ced51d2276b662362e5eec89791475` | `feature/r12b-durable-intake` / `f846365854fa76cb0dd6f9cd13a4be27befdc769` |
+| Web | `2ad6e70bdac66d4cd9ceea352aacd36becaca96e` | `feature/r12b-durable-intake` / `b158d1edfbdd162cf0f4ea339fd8eb77462f7c13` |
+| Central | `44746d0e6461cf96f90a2bdd71b50529e3209115` | `docs/r12b-durable-intake`; exact publication head is the PR head containing this handoff |
+| Agent Service | `82754808dbc9106c78fef5475316bce8d48086cd` | unchanged; detached runtime worktree at this head |
+| Gateway | `4704e394eaf16a5b784df9d8a2f497c9f8960ba0` | unchanged |
+| Infrastructure | `e2436ef55edcda0c03dd2354ddff6250934b1671` | unchanged |
+
+Inspected the cumulative v4.2 package at `C:/Users/Owner/Downloads/MASD-wireframes-v4.2-WF024.zip` and extracted `r12a-reference/MASD-wireframes-v3.8-WF020.1`: cumulative README, WF-024 acceptance record, Create Project HTML/CSS/JS and Home/Background Operations sources. The older internal directory name does not determine the package version. Existing three-step creation, violet components, themes, listing controls, keyboard behavior and all twelve production icon identifiers are retained. No new proposal schema fields, document ingestion or conversation-link extraction were added.
+
+## Delivered functionality and architectural decisions
+
+- **WP1:** incomplete manual/AI drafts, idempotent creation, original-input snapshots, serialized debounced autosave and explicit Save Draft, truthful save/conflict states, direct authenticated draft URLs, secondary Unfinished drafts access, rename/discard, icon/model restoration and immutable meaningful revision history. Successful server saves are recoverable; unsent edits are not claimed recoverable after device loss.
+- **WP2:** durable generation/refinement reservations before dispatch, exact input snapshots, per-attempt consent, shared legacy/durable admission controls, same-key replay without resend, separate candidate revisions, field comparison and explicit reconciliation, cancellation, conservative uncertain-outcome reporting, startup reconciliation and server-discovered Background Operations.
+- **WP3:** exact persisted-version review, short row-locked finalization transaction, project validation reuse, model discovery outside the transaction, durable project association, same/different-key replay returning the existing project and automatic lost-response recovery by actual project ID.
+
+Project Service owns all domain records. Existing application-owned task registry and PostgreSQL advisory-lock single-executor guard are reused; a healthy executor cannot be displaced by another process starting recovery. Ownership is checked before commits and dispatch. No queue, placeholder project, separate Intake Service, new orchestration platform or distributed transaction was introduced. Agent/Gateway protocol and provider routing remain unchanged. External provider execution is not claimed exactly once; MASD does not automatically resend an accepted attempt.
+
+## Working application and data
+
+**Preview: http://127.0.0.1:4214/projects**. Runtime: actual Angular, Project Service/BFF, retained PostgreSQL and Keycloak (`masd-c1-live-validation`), actual Agent Service, Gateway and local Ollama. Use an existing development identity. Local inference was actual, not mocked; no paid provider was invoked. The existing private profile/configuration remains outside Git and is not included in this handoff.
+
+Migration: **`0013_project_intake`**, after unchanged `0012_project_icon`. Contract: **Project Service 0.15.0** in Contracts, Service and Web. All prior contract snapshots remain unchanged. New tables are drafts/revisions/operations, with owner indexes, creation/operation idempotency, active-draft operation uniqueness, lifecycle/version constraints, project association and PostgreSQL revision immutability (discard redaction only).
+
+Before the retained development upgrade, a private local database backup was created. Hashes/counts for all **24 existing tables**, including **3 projects**, icons, ownership, identities, sessions and workflow records, were unchanged immediately after migration. Do not publish the backup. Disposable PostgreSQL on loopback port 18466 was used for locking, concurrency and acknowledgement-loss tests; retained volumes/realms were not reset.
+
+Rollback: retain additive tables and data; drain/cancel intake before application rollback. The icon-compatible rollback bridge now accepts schema 0011/0012/0013 and preserves new tables and icon data. Downgrade refuses any retained intake rows. The original pre-icon image remains invalid after 0012. Full deployment/rollback rehearsal is still a separate deployment gate.
+
+## Human product acceptance guide
+
+1. Open Home / Projects and select **Unfinished drafts**, immediately above the listing. Header actions remain Import and Create.
+2. Create manually, enter only a name, select an icon, and Save Draft. Verify saving does not create a project.
+3. Open AI creation, enter an idea and choose a configured local Ollama model. Save as another draft.
+4. Edit a draft and wait approximately one second. Confirm Saving then All changes saved. Only server-confirmed saves count.
+5. Resume both drafts and verify their distinct text, icon and model choices.
+6. Refresh, leave/reopen the browser, or return through an authenticated draft URL. Successfully saved content remains. Ordinary unsent edits are not guaranteed after browser loss.
+7. Authorize the selected provider and generate using local Ollama. Every new generation/refinement/retry requires fresh consent.
+8. Navigate Home while generating. Open Background Operations, inspect actual stage/status, then Open Draft / Review Proposal.
+9. Apply selected suggestions, make a human edit, enter refinement feedback, grant fresh consent and refine. Human-edited fields are not selected for replacement by default.
+10. Open Revision history and inspect historical content without replacing current working content.
+11. Compare candidate/current fields. If edits occurred after dispatch, explicit conflict confirmation is required to replace them.
+12. Cancel a running operation, check its terminal status and read the external-termination uncertainty. Retry is a new explicitly consented attempt. Discard is blocked while a draft operation is active.
+13. Explicitly allow the project default model, review the persisted version, then Confirm Create Project. Changes invalidate the review.
+14. Use the opt-in actual-service runner for a safely dropped creation response. It forwards finalization to the real service, then aborts only the test browser's response. The UI retrieves authoritative draft state and opens the actual resulting project. No simulation control was added to product UI.
+15. Open existing projects and settings; check icons, listing controls, Light/Dark/System appearance, keyboard navigation and narrow layout. Keep the second-account live check marked unverified until an existing second identity can sign in normally.
+
+Do not run fault injection against retained data. PostgreSQL fault tests use a disposable database via `MASD_TEST_DATABASE_URL`. The opt-in live runner is `node e2e/r12b-live-acceptance.mjs` in the Web worktree; it asks for normal manual sign-in, selects only Ollama, creates clearly named validation data, and never writes authentication state or credentials to evidence files.
+
+## Verification evidence
+
+Counts describe distinct overlapping runs; do not add them together.
+
+| Area | Executed result |
+|---|---|
+| Contracts full gate | 127 passed; 21 OpenAPI documents independently validated; compatibility test preserves 0.14 paths/schemas; governance/lint/format/types/secret scan/audit passed |
+| Project Service full local gate | 451 passed, 11 environment-dependent skips; governance/lint/format/types/secret scan/audit passed. This full run precedes the final acknowledgement-loss test additions; final exact-head PostgreSQL CI is authoritative. |
+| PostgreSQL intake + existing studio operations | 38 passed, including concurrent same/different-key finalization, tenant authorization, revision immutability and restart reconciliation |
+| Final PostgreSQL intake + contract | 12 passed after original-input checkpoints |
+| PostgreSQL commit-acknowledgement fault tests + operations | 10 passed; actual commit followed by lost acknowledgement recovers one project; uncertain claim dispatches zero provider requests and reconciles to NOT_DISPATCHED |
+| Web full local gate | 41 Python governance tests and 415 Angular tests passed, production build/lint/types/format/secret scan/audits passed; final consent-preservation regression rerun: 416 Angular tests passed |
+| Chromium intake fixture regression | 11 passed, 1 existing opt-in standalone-preview skip; includes fresh consent, explicit cancellation, late-result fencing, field preservation, recovery and keyboard focus |
+| Project/icon fixture regression | 15 passed across Chromium/Firefox/WebKit, including narrow dark and keyboard selection |
+| Settings/manual-creation fixture regression | 10 passed |
+| Unchanged Agent Service | 20 intake regression tests passed at verified main |
+| Unchanged Gateway | 68 execution/correlation/cancellation/provider regressions passed |
+| Actual retained runtime | Manual draft persistence; full browser close/reopen; authenticated resume; local generation/refinement; navigation during work; Background Operations; revisions; human edit/icon preservation; lost creation response; exactly one project per draft; retained projects accessible |
+| Focused actual Firefox/WebKit | Both passed finalized-draft recovery, icon, narrow dark rendering and keyboard focus |
+| Accessibility | Angular template accessibility lint and exercised keyboard/focus journeys passed. Actual spoken screen-reader and remaining native coverage were not performed. |
+
+Live testing found and corrected JSON property ordering incorrectly invalidating review, saving-state navigation fencing, and candidate visibility when fresh consent changes. Deterministic tests are labelled fixtures and are not used as evidence of actual inference.
+
+## Draft PRs and governance
+
+| Repository / PR | Base / exact head | Contract / dependencies | Mandatory CI / independent review |
+|---|---|---|---|
+| [Contracts #16](https://github.com/swapnilpuri/masd-contracts/pull/16) | base `7b38baef16351dc47a25bc99532492c8b743b272`; head `2c903bb8b931e7b7b975e83bd4ba923c3852f4c4` | 0.15.0; first | Exact-head push and PR validation passed; independent review pending |
+| [Project Service #17](https://github.com/swapnilpuri/masd-project-service/pull/17) | base `d9d7e30577ced51d2276b662362e5eec89791475`; head `f846365854fa76cb0dd6f9cd13a4be27befdc769` | 0.15.0; Contracts #16 | Exact-head CI pending at publication; independent review pending |
+| [Web #28](https://github.com/swapnilpuri/masd-web/pull/28) | base `2ad6e70bdac66d4cd9ceea352aacd36becaca96e`; head `b158d1edfbdd162cf0f4ea339fd8eb77462f7c13` | 0.15.0; Contracts #16 and Service #17 | Exact-head CI pending at publication; independent review pending |
+| Central coordinated handoff | base `44746d0e6461cf96f90a2bdd71b50529e3209115`; exact head is the PR head containing this file | after implementation repositories | Exact-head CI and independent review pending at publication |
+
+Configured automated review has not been suppressed or bypassed. No independent reviewer approval was supplied by Codex. Recommended eventual merge order: Contracts, Project Service, Web, central record. Human authorization and the established acceptance/review sequence remain required. No R1.2a branch-protection exception extends to R1.2b.
+
+## Preserved limitations and next action
+
+New/remaining R1.2b acceptance evidence: second retained-account live isolation is explicitly deferred due to Google test-browser sign-in refusal. Live sign-out/re-sign-in recovery and every service-interruption permutation were not comprehensively exercised in the retained environment; deterministic/disposable recovery tests are recorded separately. Do not characterize this as complete integrated acceptance.
+
+All eight R1.1b obligations remain open: AUTH-06 Microsoft OAuth access_denied; AUTH-09 fresh registration/actual email verification; ENV-AUTH-01 historical retained identity compatibility with R0 protection and separately gated recovery; retained-user compatibility; actual spoken screen-reader; remaining native accessibility; broader Firefox/WebKit feature regression; and actual old-password rejection. No identity reset/rebind, realm recreation or ownership reassignment was performed.
+
+R1.2a limitations remain: paid OpenAI inference unverified/non-blocking; deployment/rollback rehearsal separately gated; original pre-icon image invalid after 0012; historical regenerated captures outside implementation PRs; automated branch protection still outstanding. Draft-based server creation reconciliation is implemented and verified by PostgreSQL finalization/replay/concurrency and actual lost-response recovery; that bounded prior limitation is addressed for the new durable-draft path.
+
+Next: finish all exact-head mandatory CI/automated review, resolve findings, review these limitations with the human, perform the remaining live acceptance checks when normal identity access is available, then conduct one consolidated product acceptance and independent ChatGPT Web review. Do not grant conditional acceptance, merge, deploy or proceed to R1.3 automatically.

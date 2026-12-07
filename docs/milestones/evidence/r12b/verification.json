@@ -1,0 +1,31 @@
+{
+  "actual_runtime": "actual retained Keycloak/PostgreSQL/Agent/Gateway/Ollama",
+  "actual_journeys": [
+    "Manual draft, icon/model persistence and no project creation",
+    "Full browser close/reopen and authenticated draft resume",
+    "Actual local model generation, navigation recovery, background drawer and explicit application",
+    "Actual local refinement, human name/icon preservation and revision history",
+    "Lost successful creation response reconciled, actual resulting project opened, one project per draft, retained projects accessible"
+  ],
+  "focused_actual_browsers": [
+    {
+      "browser": "firefox",
+      "status": "passed",
+      "coverage": "focused finalized draft recovery, icon, narrow dark rendering and keyboard focus"
+    },
+    {
+      "browser": "webkit",
+      "status": "passed",
+      "coverage": "focused finalized draft recovery, icon, narrow dark rendering and keyboard focus"
+    }
+  ],
+  "live_second_account": "unverified; Google refused isolated-browser sign-in; human instructed recording the limitation",
+  "migration": {
+    "id": "0013_project_intake",
+    "existing_tables_preserved": 24,
+    "projects_preserved": 3
+  },
+  "contract": "0.15.0",
+  "automatic_merge": false,
+  "production_deployment": false
+}
