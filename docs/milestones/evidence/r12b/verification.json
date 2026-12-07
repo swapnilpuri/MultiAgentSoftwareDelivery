@@ -27,5 +27,19 @@
   },
   "contract": "0.15.0",
   "automatic_merge": false,
-  "production_deployment": false
+  "production_deployment": false,
+  "final_heads": {
+    "contracts": "ebaf12eac8a9732f91e2a8ec0f0737cc2b057972",
+    "project_service": "6f906218cfbd8eced3b539cb386f272867da06c7",
+    "web": "ff962da540db5afdf8bcf70a099761b4d9121fc5"
+  },
+  "final_focused_checks": {
+    "postgresql_affected_suite_passed": 48,
+    "angular_unit_passed": 421,
+    "legacy_marker_browser_passed": 1,
+    "navigation_lost_response_repetitions_passed": 10,
+    "contracts_passed": 127,
+    "central_passed": 46
+  },
+  "final_live_rerun": "fresh sign-in authorized; browser is waiting for authentication"
 }

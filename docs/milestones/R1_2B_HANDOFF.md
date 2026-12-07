@@ -12,9 +12,9 @@ All seven remotes were refreshed. Accepted R1.2a implementation heads have zero 
 
 | Repository | Verified main/base | Implementation branch/head |
 |---|---|---|
-| Contracts | `7b38baef16351dc47a25bc99532492c8b743b272` | `feature/r12b-durable-intake` / `2c903bb8b931e7b7b975e83bd4ba923c3852f4c4` |
-| Project Service | `d9d7e30577ced51d2276b662362e5eec89791475` | `feature/r12b-durable-intake` / `f846365854fa76cb0dd6f9cd13a4be27befdc769` |
-| Web | `2ad6e70bdac66d4cd9ceea352aacd36becaca96e` | `feature/r12b-durable-intake` / `b158d1edfbdd162cf0f4ea339fd8eb77462f7c13` |
+| Contracts | `7b38baef16351dc47a25bc99532492c8b743b272` | `feature/r12b-durable-intake` / `ebaf12eac8a9732f91e2a8ec0f0737cc2b057972` |
+| Project Service | `d9d7e30577ced51d2276b662362e5eec89791475` | `feature/r12b-durable-intake` / `6f906218cfbd8eced3b539cb386f272867da06c7` |
+| Web | `2ad6e70bdac66d4cd9ceea352aacd36becaca96e` | `feature/r12b-durable-intake` / `ff962da540db5afdf8bcf70a099761b4d9121fc5` |
 | Central | `44746d0e6461cf96f90a2bdd71b50529e3209115` | `docs/r12b-durable-intake`; exact publication head is the PR head containing this handoff |
 | Agent Service | `82754808dbc9106c78fef5475316bce8d48086cd` | unchanged; detached runtime worktree at this head |
 | Gateway | `4704e394eaf16a5b784df9d8a2f497c9f8960ba0` | unchanged |
@@ -71,8 +71,10 @@ Counts describe distinct overlapping runs; do not add them together.
 | PostgreSQL intake + existing studio operations | 38 passed, including concurrent same/different-key finalization, tenant authorization, revision immutability and restart reconciliation |
 | Final PostgreSQL intake + contract | 12 passed after original-input checkpoints |
 | PostgreSQL commit-acknowledgement fault tests + operations | 10 passed; actual commit followed by lost acknowledgement recovers one project; uncertain claim dispatches zero provider requests and reconciles to NOT_DISPATCHED |
-| Web full local gate | 41 Python governance tests and 415 Angular tests passed, production build/lint/types/format/secret scan/audits passed; final consent-preservation regression rerun: 416 Angular tests passed |
-| Chromium intake fixture regression | 11 passed, 1 existing opt-in standalone-preview skip; includes fresh consent, explicit cancellation, late-result fencing, field preservation, recovery and keyboard focus |
+| Final service exact-head CI | 471 PostgreSQL tests passed, zero secret findings, no known dependency vulnerabilities, Docker build passed. Push and PR workflows passed at `6f906218cfbd8eced3b539cb386f272867da06c7`. |
+| Final affected PostgreSQL regression | 48 passed across intake, history-kind isolation, acknowledgement loss, authentication/consent/logout and existing studio operations. |
+| Web full local gate | 41 Python governance tests and 421 Angular tests passed, production build/lint/types/format/secret scan/audits passed; final consent-preservation regression rerun: 421 Angular tests passed |
+| Chromium intake fixture regression | 16 passed across focused runs, 1 opt-in standalone-preview skip in the normal suite; the standalone smoke passed separately; includes fresh consent, explicit cancellation, late-result fencing, field preservation, recovery and keyboard focus |
 | Project/icon fixture regression | 15 passed across Chromium/Firefox/WebKit, including narrow dark and keyboard selection |
 | Settings/manual-creation fixture regression | 10 passed |
 | Unchanged Agent Service | 20 intake regression tests passed at verified main |
@@ -81,25 +83,28 @@ Counts describe distinct overlapping runs; do not add them together.
 | Focused actual Firefox/WebKit | Both passed finalized-draft recovery, icon, narrow dark rendering and keyboard focus |
 | Accessibility | Angular template accessibility lint and exercised keyboard/focus journeys passed. Actual spoken screen-reader and remaining native coverage were not performed. |
 
-Live testing found and corrected JSON property ordering incorrectly invalidating review, saving-state navigation fencing, and candidate visibility when fresh consent changes. Deterministic tests are labelled fixtures and are not used as evidence of actual inference.
+Live testing and CI found and corrected JSON property ordering incorrectly invalidating review, saving-state navigation fencing, a draft-URL timer cancelling confirmed project navigation, candidate visibility when fresh consent changes, and late private responses after identity changes. Long-history inspection is paginated; accepted proposal restoration uses owner-scoped revision-kind lookup and operation/result identities rather than assuming it is in the latest page. Finalization revalidates authentication after model discovery. Unresolved R1.2a creation markers remain intact and block durable review/finalization, including markers written by another tab after review. Their legacy direct-creation guarantee is not extended by the new path. Deterministic tests are labelled fixtures and are not used as evidence of actual inference.
 
 ## Draft PRs and governance
 
 | Repository / PR | Base / exact head | Contract / dependencies | Mandatory CI / independent review |
 |---|---|---|---|
-| [Contracts #16](https://github.com/swapnilpuri/masd-contracts/pull/16) | base `7b38baef16351dc47a25bc99532492c8b743b272`; head `2c903bb8b931e7b7b975e83bd4ba923c3852f4c4` | 0.15.0; first | Exact-head push and PR validation passed; independent review pending |
-| [Project Service #17](https://github.com/swapnilpuri/masd-project-service/pull/17) | base `d9d7e30577ced51d2276b662362e5eec89791475`; head `f846365854fa76cb0dd6f9cd13a4be27befdc769` | 0.15.0; Contracts #16 | Exact-head CI pending at publication; independent review pending |
-| [Web #28](https://github.com/swapnilpuri/masd-web/pull/28) | base `2ad6e70bdac66d4cd9ceea352aacd36becaca96e`; head `b158d1edfbdd162cf0f4ea339fd8eb77462f7c13` | 0.15.0; Contracts #16 and Service #17 | Exact-head CI pending at publication; independent review pending |
-| Central coordinated handoff | base `44746d0e6461cf96f90a2bdd71b50529e3209115`; exact head is the PR head containing this file | after implementation repositories | Exact-head CI and independent review pending at publication |
+| [Contracts #16](https://github.com/swapnilpuri/masd-contracts/pull/16) | base `7b38baef16351dc47a25bc99532492c8b743b272`; head `ebaf12eac8a9732f91e2a8ec0f0737cc2b057972` | 0.15.0; first | Exact-head push and PR validation passed; independent review pending |
+| [Project Service #17](https://github.com/swapnilpuri/masd-project-service/pull/17) | base `d9d7e30577ced51d2276b662362e5eec89791475`; head `6f906218cfbd8eced3b539cb386f272867da06c7` | 0.15.0; Contracts #16 | Exact-head PostgreSQL CI passed (471 tests) and Docker build passed; independent review pending |
+| [Web #28](https://github.com/swapnilpuri/masd-web/pull/28) | base `2ad6e70bdac66d4cd9ceea352aacd36becaca96e`; head `ff962da540db5afdf8bcf70a099761b4d9121fc5` | 0.15.0; Contracts #16 and Service #17 | Exact-head CI pending at publication; independent review pending |
+| [Central #35](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/pull/35) | base `44746d0e6461cf96f90a2bdd71b50529e3209115`; exact head is the PR head containing this file | after implementation repositories | Exact-head CI and independent review pending at publication |
 
 Configured automated review has not been suppressed or bypassed. No independent reviewer approval was supplied by Codex. Recommended eventual merge order: Contracts, Project Service, Web, central record. Human authorization and the established acceptance/review sequence remain required. No R1.2a branch-protection exception extends to R1.2b.
 
 ## Preserved limitations and next action
 
-New/remaining R1.2b acceptance evidence: second retained-account live isolation is explicitly deferred due to Google test-browser sign-in refusal. Live sign-out/re-sign-in recovery and every service-interruption permutation were not comprehensively exercised in the retained environment; deterministic/disposable recovery tests are recorded separately. Do not characterize this as complete integrated acceptance.
+New/remaining R1.2b acceptance evidence: a complete final-head actual-service rerun is waiting for the fresh sign-in the human authorized; the earlier actual-service journeys and subsequent focused regressions are recorded separately. Second retained-account live isolation is explicitly deferred due to Google test-browser sign-in refusal. Live sign-out/re-sign-in recovery and every service-interruption permutation were not comprehensively exercised in the retained environment; deterministic/disposable recovery tests are recorded separately. Do not characterize this as complete integrated acceptance.
 
 All eight R1.1b obligations remain open: AUTH-06 Microsoft OAuth access_denied; AUTH-09 fresh registration/actual email verification; ENV-AUTH-01 historical retained identity compatibility with R0 protection and separately gated recovery; retained-user compatibility; actual spoken screen-reader; remaining native accessibility; broader Firefox/WebKit feature regression; and actual old-password rejection. No identity reset/rebind, realm recreation or ownership reassignment was performed.
 
 R1.2a limitations remain: paid OpenAI inference unverified/non-blocking; deployment/rollback rehearsal separately gated; original pre-icon image invalid after 0012; historical regenerated captures outside implementation PRs; automated branch protection still outstanding. Draft-based server creation reconciliation is implemented and verified by PostgreSQL finalization/replay/concurrency and actual lost-response recovery; that bounded prior limitation is addressed for the new durable-draft path.
 
 Next: finish all exact-head mandatory CI/automated review, resolve findings, review these limitations with the human, perform the remaining live acceptance checks when normal identity access is available, then conduct one consolidated product acceptance and independent ChatGPT Web review. Do not grant conditional acceptance, merge, deploy or proceed to R1.3 automatically.
+
+
+Final-head CI evidence: [Contracts PR run](https://github.com/swapnilpuri/masd-contracts/actions/runs/47771725403), [Service PostgreSQL PR run](https://github.com/swapnilpuri/masd-project-service/actions/runs/47771731456). Web head `ff962da540db5afdf8bcf70a099761b4d9121fc5` is undergoing its mandatory full workflow; earlier web heads are not substituted for this final head. The actual preview listener was refreshed and its served revision-kind recovery API and readiness were verified. Task-owned disposable PostgreSQL data and retained volumes remain preserved.
