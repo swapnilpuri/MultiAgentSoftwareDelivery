@@ -138,11 +138,11 @@ Scope remains the single R1.2b corrective handoff: DEF-001, DEF-002, UX-001, UX-
 
 **UX-002:** “Allowed project models” explains use during the software delivery lifecycle, the default in the absence of an explicit authorized override, and that multiple selections do not invoke every model or create extra provider requests. Existing persisted default/allowlist authorization and eligibility checks remain intact. The selected next-operation model/provider is disclosed; current/latest operation identity comes from persisted evidence rather than a later selection. Missing older provenance is explicitly identified. The allowed-choice list scrolls independently of the explanation. No intelligent routing, collaboration or agent-level assignment.
 
-**UX-003:** removed the redundant provider checkbox. The context identifies configured local Ollama processing or the actual selected cloud provider, transmission of relevant project details and possible charges. Generate Proposal, Revise Proposal, Refresh Feedback and Retry authorize only their individual disclosed operation. Before any async save the handler captures identity, action, selected model/provider and exact buffer and reserves the UI. Dispatch requires the same authenticated identity, selection/provider and exact saved input; changes during saving consume the click and require another explicit action. Model/mode changes, manual editing, autosave, manual Save Draft, restoration and polling do not invoke AI or restore a grant. Uncertain outcomes warn about potentially duplicated charges; rejected confirmation sends zero starts, accepted Retry sends one new start. Existing same-key replay, active-operation uniqueness and backend admission remain intact.
+**UX-003:** removed the redundant provider checkbox. The context identifies configured local Ollama processing or the actual selected cloud provider, transmission of relevant project details and possible charges. Generate Proposal, Revise Proposal, Refresh Feedback and Retry authorize only their individual disclosed operation. Before any async save the handler captures identity, action, selected model/provider and exact buffer and reserves the UI. Dispatch requires the same authenticated identity, selection/provider and exact saved input; changes during saving consume the click and require another explicit action. Model/mode changes, manual editing, autosave, manual Save Draft, restoration and polling do not invoke AI or restore a grant. Definite backend refusals are distinguished from uncertain outcomes. Uncertain outcomes warn about potentially duplicated charges; rejected confirmation sends zero starts, accepted Retry sends one new start. Existing same-key replay, active-operation uniqueness and backend admission remain intact.
 
 **Versioned contract/evidence:** publish Project Service 0.16.0 in Contracts/Service/Web, retaining all historical snapshots. Optional disclosed_provider preserves old request compatibility and old replay fingerprints; the new consumer always sends it and the server refuses mismatches at reservation and before dispatch. Added operation response model_id/provider identifies the authorized selection independently of current settings; strict response consumers migrate with this coordinated PR set. No schema migration or Agent/Gateway protocol change. The existing immutable input revision is populated before insertion/dispatch with provider, model and operation identity. Together with its operation it binds exact input/version, authenticated user/tenant, consent_at, operation ID and idempotency key durably. Backend affirmative-consent validation, authentication/CSRF, eligibility, cancellation and uncertainty safeguards remain. The provider is the authorized catalog identity, not independent downstream billing attestation. The historical stateless endpoint remains compatible; new application operations use the existing durable path. No inspected governing policy requires a separate checkbox; existing affirmative provider authorization is preserved through the disclosed explicit action.
 
-**Executed verification:** Web 433/433 Angular tests (JSON success asserted), 41 governance tests and the full engineering/security gate. Intake browser suite: 23 passed/1 existing opt-in preview skip, including DEF-001/DEF-002/UX-001, model/disclosure checks, no inference on save/edit/model selection, explicit refinement and uncertain Retry refusal/approval. Actual Agent/Gateway/Ollama generation and refinement passed in an isolated authenticated test database; two operations, distinct immutable input snapshots, provider/identity/time evidence, and replay without a new operation were checked. Cloud-provider tests are deterministic doubles, with no paid calls. This actual local-provider test is separate from historical retained-OIDC browser acceptance and does not substitute for its remaining limitations. Full Contracts gate: 128 tests and 22 independently validated OpenAPI documents, lint/types/format/secrets/audit passed. Full Project Service gate passed: 475 PostgreSQL tests, one opt-in local-provider skip; lint/types/format/governance/secrets/audit passed. The skipped local-provider test passed separately when explicitly enabled. Exact-head CI outcomes follow below.
+**Executed verification:** Web 434/434 Angular tests (JSON success asserted), 41 governance tests and the full engineering/security gate. Intake browser suite: 23 passed/1 existing opt-in preview skip, including DEF-001/DEF-002/UX-001, model/disclosure checks, no inference on save/edit/model selection, explicit refinement and uncertain Retry refusal/approval. Actual Agent/Gateway/Ollama generation and refinement passed in an isolated authenticated test database; two operations, distinct immutable input snapshots, provider/identity/time evidence, and replay without a new operation were checked. Cloud-provider tests are deterministic doubles, with no paid calls. This actual local-provider test is separate from historical retained-OIDC browser acceptance and does not substitute for its remaining limitations. Full Contracts gate: 128 tests and 22 independently validated OpenAPI documents, lint/types/format/secrets/audit passed. Full Project Service gate passed: 475 PostgreSQL tests, one opt-in local-provider skip; lint/types/format/governance/secrets/audit passed. The skipped local-provider test passed separately when explicitly enabled. Exact-head CI outcomes follow below.
 
 Retest the same manual and AI draft journeys using the model/provider disclosure and explicit buttons. Do not look for the removed checkbox. Apply/dismiss the saved candidate before revising, enter feedback and review the provider; finalized links still open their actual project. All eight R1.1b obligations and other historical limitations above remain open. No merge, deployment, paid provider calls or subsequent milestone work is authorized.
 
@@ -153,6 +153,61 @@ Retest the same manual and AI draft journeys using the model/provider disclosure
 |---|---|---|
 | Contracts #16 | `f9308318d36b43221172ed721216818ec347ab52` | [push](https://github.com/swapnilpuri/masd-contracts/actions/runs/47961768414), [PR](https://github.com/swapnilpuri/masd-contracts/actions/runs/47961773559) |
 | Service #17 | `7c60744b3af1821a14ec416ffc6e8f7452c10022` | [push PostgreSQL](https://github.com/swapnilpuri/masd-project-service/actions/runs/47961814967), [PR PostgreSQL](https://github.com/swapnilpuri/masd-project-service/actions/runs/47961824193) |
-| Web #28 | `cb254a15ae5d71b0bede3708eab1d2a571e207e9` | [push](https://github.com/swapnilpuri/masd-web/actions/runs/47961834493), [PR](https://github.com/swapnilpuri/masd-web/actions/runs/47961843358) |
+| Web #28 | `7eafeab75635a744b44b211b2bef869859d8f6ab` | [push](https://github.com/swapnilpuri/masd-web/actions/runs/48000198766), [PR](https://github.com/swapnilpuri/masd-web/actions/runs/48000204737) |
 
 The PRs remain drafts and their metadata now covers all five consolidated corrections. Central #35 is the documentation-only publication of this record; its own exact PR head must pass its mandatory validation. No earlier head substitutes for the heads above. No independent approval is implied by automated summaries or author verification.
+
+
+### Requested regression coverage
+
+| Check | Executed evidence |
+|---|---|
+| 1. Redundant checkbox removed | Angular disclosure test and UX-002/003 browser assertion find no authorization checkbox. |
+| 2. Explicit Generate Proposal | UI click captures consent/model/provider; actual local generation completed with its own durable input revision. |
+| 3. Explicit Revise Proposal | Restored-proposal/double-click browser regression and actual local refinement completed; missing backend consent still returns 422. |
+| 4. Explicit Retry | Uncertain cancellation warns about duplicated charges; rejecting confirmation sends zero starts and accepting Retry sends one. |
+| 5. Accurate local/cloud disclosure | UI checks Ollama local processing and selected OpenAI transmission/charges; deterministic backend rejects mismatched or changed providers without inference. |
+| 6. No inference on model changes | Browser request counter stays zero through local/cloud selection and the provider-change notice. |
+| 7. No inference on saving/manual editing | Same browser counter stays zero through Save Draft, edits and autosave; isolated local draft creation/inspection has no operations. |
+| 8. Unauthorized models blocked | Existing backend missing/false consent, unavailable/unauthorized model and stale-version regressions pass; unavailable UI option stays disabled. |
+| 9. Durable authorization evidence | PostgreSQL tests inspect owner/tenant, consent timestamp, operation/key, model/provider and immutable exact input after reopening a session; actual Ollama records two distinct snapshots. |
+| 10. Duplicate prevention | Same-key cloud-double replay executes once; existing PostgreSQL uniqueness/concurrency/recovery suite passes; real local replay returns the original operation. |
+| 11. Background/restored drafts | Full intake browser suite retains Background Operations, restore/apply/history, navigation, manual draft recovery and finalization/lost-response checks. |
+
+New repeatable service evidence lives in tests/test_intake_click_authorization.py and tests/test_intake_local_acceptance.py; UI evidence extends project-intake.spec.ts and e2e/m32f-intake.spec.ts. Opt-in actual inference is skipped in ordinary CI and was explicitly enabled locally; CI uses deterministic doubles and performs no paid inference.
+
+
+Cross-browser CI follow-up (2026-12-08): the full Web matrix found two obsolete checkbox steps in the existing R1.2a project/icon AI journey, producing the same failure in Chromium, Firefox and WebKit. The steps now assert the disclosure/checkbox absence and use explicit Generate/Revise actions. A local WebKit manual-mode timing race was corrected by waiting for the manual editor before entering data. All 15 project/icon tests then passed across the three browsers. No test or mandatory check was removed or weakened. The final Web head above contains only this regression update after the refusal/uncertainty correction; prior-head workflow failures are historical and do not substitute for final-head CI. Human acceptance and all earlier limitations remain pending.
+
+
+### Final implementation CI disposition (2026-12-08)
+
+All six mandatory implementation workflows linked in the exact-head table above completed successfully: Contracts push/PR at f9308318d36b43221172ed721216818ec347ab52; PostgreSQL Service push/PR at 7c60744b3af1821a14ec416ffc6e8f7452c10022; Web push/PR at 7eafeab75635a744b44b211b2bef869859d8f6ab. Both Service and Web Docker builds passed. Web includes the complete engineering/security gate, 434 Angular tests, the 23-pass/one opt-in-skip intake suite, all 15 project/icon tests across three browsers, and the existing mandatory regression matrix. No failed or older head is substituted, no check was removed or weakened, and no paid provider inference was executed. The central publication's own final-head validation is recorded on Central #35 after this documentation commit. Human acceptance and independent review remain pending; all preserved limitations above remain open.
+
+### Local preview startup
+
+The existing development profile uses http://127.0.0.1:4214/projects. Application processes may need restarting after the machine or terminal session stops. Start Docker Desktop, then run from C:/Projects/msad:
+
+```powershell
+docker compose -f .\masd-infrastructure\artifacts\auth-live-proposal\compose.json up -d
+```
+
+Run each application command in its own PowerShell terminal from C:/Projects/msad:
+
+```powershell
+# Gateway
+& .\masd-llm-gateway\.venv\Scripts\python.exe .\r12b-runtime.py gateway
+# Agent service
+& .\masd-agent-service\.venv\Scripts\python.exe .\r12b-runtime.py agent
+# Project Service / BFF
+& .\masd-project-service\.venv\Scripts\python.exe .\r12b-runtime.py bff
+```
+
+In another PowerShell terminal:
+
+```powershell
+Set-Location C:\Projects\msad\r12b-masd-web
+npm.cmd run architect -- control-center:serve --host=127.0.0.1 --port=4214 --proxy-config=artifacts-r12b-proxy.json
+```
+
+Use the existing private development profiles and normal sign-in. The commands start the local preview, not a deployment. Ollama must be running separately for actual local inference. No paid inference, merge, deployment or subsequent milestone work was performed by this correction.
