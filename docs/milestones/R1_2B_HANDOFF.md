@@ -211,3 +211,51 @@ npm.cmd run architect -- control-center:serve --host=127.0.0.1 --port=4214 --pro
 ```
 
 Use the existing private development profiles and normal sign-in. The commands start the local preview, not a deployment. Ollama must be running separately for actual local inference. No paid inference, merge, deployment or subsequent milestone work was performed by this correction.
+
+
+## Human follow-up: collection counts, resumed generation and finalized drafts (2026-12-08)
+
+The reported listing count always came from the saved-project total, even when the unfinished-draft view was selected. The current collection now has its own heading: project totals appear only with projects, and unfinished drafts report their loaded page count explicitly. The draft list is outside the heading/toolbar markup and does not display project-only empty states.
+
+The reported completed draft was already finalized and linked to the existing project. The unfinished view now requests open drafts, with a defensive client filter excluding finalized/linked records. Project Service 0.17.0 adds an optional status=open|finalized query filter before pagination; omission preserves the old non-discarded listing. Direct owner-scoped draft lookup, completed-operation recovery, project links and idempotent finalization remain available. All historical contracts are preserved; no database migration or retained-data correction is needed.
+
+Read-only development inspection found the remaining unfinished draft's saved idea and default model empty. The human confirmed these fields had been cleared intentionally. Those values remain cleared. Generate Proposal now gives an accessible, live explanation beside the button for missing idea/model, invalid applied-proposal fields, missing refinement feedback, pending suggestions, running operations and finalized state. Refresh Feedback also requires a valid idea; failed saves report that no operation started. Entering valid input or restoring a draft never invokes AI; the explicit disclosed click remains required and all provider/consent/idempotency safeguards stay intact.
+
+Focused verification passed: 436 Angular tests; 129 contract tests and 23 independently validated OpenAPI documents; seven focused service/draft-contract tests; full intake browser suite 25 passed/one existing opt-in preview skip, including both new human-report journeys. Actual Agent/Gateway/Ollama generation/refinement passed separately in an isolated authenticated database. The browser tests prove valid saved input resumes and generates, intentionally cleared fields remain cleared with actionable help, the draft count is separate, and a finalized project remains in projects but is absent from unfinished drafts. Final PostgreSQL, mandatory exact-head CI and publication outcomes are maintained in the consolidated central handoff and the existing draft PRs.
+
+All earlier R1.2b corrections and historical limitations remain in this same consolidated corrective scope. Human acceptance/independent review remain pending. No paid provider requests, merge, deployment, schema migration or subsequent milestone work.
+
+
+### Latest human follow-up exact heads and mandatory CI
+
+All earlier implementation heads and CI dispositions above are historical for the latest three human reports.
+
+| Draft PR | Exact head | Mandatory workflows |
+|---|---|---|
+| Contracts #16 | `86f6eb701a1d954e60c14a350e1937329ef991af` | [push](https://github.com/swapnilpuri/masd-contracts/actions/runs/48114841972), [PR](https://github.com/swapnilpuri/masd-contracts/actions/runs/48114854507) |
+| Service #17 | `4d771dd1b72a382c6fadc0832d161a9dbeeaae9c` | [push PostgreSQL](https://github.com/swapnilpuri/masd-project-service/actions/runs/48114950026), [PR PostgreSQL](https://github.com/swapnilpuri/masd-project-service/actions/runs/48114968546) |
+| Web #28 | `73825046794c1bf5c3004ee185c1b13556a8d56e` | [push](https://github.com/swapnilpuri/masd-web/actions/runs/48119839799), [PR](https://github.com/swapnilpuri/masd-web/actions/runs/48119857846) |
+
+Local Web full gate and Home browser (14 tests) passed. The full PostgreSQL run was initially blocked by the stopped disposable test container; that attempt is not a pass. The container was started and the full gate rerun. Actual local Ollama passed separately. Final workflow and PostgreSQL outcomes are recorded below once complete. The local development backend was refreshed only after confirming zero running retained intake operations; its new status-filter schema, generation-help bundle and readiness HTTP 200 were checked. Existing user project/draft data was not repaired, deleted or reset. Browser access to the human's live tab was unavailable; live diagnosis used read-only scoped database metadata and application readiness, with authenticated browser regression fixtures recorded separately.
+
+
+## Additional human follow-up: fresh Generate and grouped inspection toggles (2026-12-08)
+
+The human reported a clickable Generate Proposal that did not start work and requested the three inspection controls together on one line with independent display toggles. Read-only metadata showed no new inference and an idea but no saved model. Code inspection also found that Generate selected refinement whenever an older applied baseline existed, incorrectly requiring cleared proposal fields/refinement feedback for a fresh generation.
+
+Generate Proposal now explicitly requests action=generate from the idea and selected available model, independent of an old baseline, with no refinement feedback/current-fields payload. Revise proposal and Refresh Feedback explicitly request action=refine and retain their context validation. Retry retains its previous action while requiring fresh authorization and uncertain-charge confirmation as appropriate. Choose model focuses the existing selector without selecting a model or invoking AI. Missing state, failed saving and input/provider changes produce visible status. Cleared working fields remain cleared until explicit candidate review/application; prior authorization is never restored.
+
+Revision history, Check creation status and Status Check share one horizontal toolbar; narrow layouts scroll this group without widening the page. Each button exposes aria-expanded/aria-controls and toggles only its history, creation-state or operation-state panel. Checks are read-only and never invoke inference/finalization. Closing loading history fences its late response; inspection state resets on identity/draft/editor-mode changes. Finalized recovery and safe navigation remain intact. The embedded duplicate Check status control is suppressed.
+
+Verification: full local Web quality/security gate passed; 440 Angular tests passed with JSON success asserted; full intake browser suite 26 passed/one existing opt-in preview skip; all 15 project/icon tests passed across Chromium, Firefox and WebKit. New tests reproduce a historical baseline with cleared proposal fields, select a model and start one fresh generation, and verify independent one-row toggles, no page overflow and no inference from inspection. A separate durable Revise test proves action=refine. The 476-test PostgreSQL gate, 129-test Contracts gate, 14-test Home run and actual isolated Ollama generation/refinement acceptance apply to the unchanged producer/API. Contract remains 0.17.0; no further wire change or migration.
+
+The local preview's fresh-generation help, grouped toolbar and readiness HTTP 200 were verified. Final exact-head CI and publication results belong to the central consolidated handoff; older Web heads do not substitute. Human acceptance/independent review and historical limitations remain open. No paid provider inference, merge, deployment or subsequent milestone work.
+
+
+Latest consumer head includes the additional fresh-Generate/inspection-toggle follow-up: Web 73825046794c1bf5c3004ee185c1b13556a8d56e (product-source correction bb66bd7 plus its handoff). Contracts and Service heads in the latest table remain unchanged and both mandatory workflows passed for each. The rerun local service gate passed 476 PostgreSQL tests/one opt-in skip, secret scan and dependency audit; the enabled actual Ollama acceptance passed separately. Latest local Web evidence is 440 JSON-asserted Angular tests, full engineering/security gate, 26 intake browser passes/one existing preview skip, and 15 project/icon passes across three browsers. Final Web and central exact-head outcomes follow after completion; no prior-head success substitutes.
+
+### Final latest-head disposition
+
+All six mandatory implementation workflows in the latest exact-head table passed on their listed heads. This includes the complete Web browser regression matrix, engineering/security checks and Docker build on 73825046794c1bf5c3004ee185c1b13556a8d56e, and PostgreSQL Service/Docker validation on 4d771dd1b72a382c6fadc0832d161a9dbeeaae9c. Earlier-head results do not substitute. The final central documentation publication is validated separately on its exact commit; its resulting SHA and workflow are recorded in Central #35 metadata without creating a self-referential documentation commit.
+
+The local preview is available at http://127.0.0.1:4214/projects. Hard-refresh with Ctrl+F5, resume the draft, enter an idea, use Choose model to select the available local Ollama model, then explicitly click Generate Proposal. An older applied proposal no longer imposes refinement requirements on fresh generation. The three inspection buttons toggle their own displays independently. Existing user data remains intact. Human acceptance and independent review remain pending; all historical limitations remain open. No paid provider requests, merge, deployment or subsequent milestone work.
