@@ -1,0 +1,61 @@
+{
+  "actual_runtime": "actual retained Keycloak/PostgreSQL/Agent/Gateway/Ollama",
+  "actual_journeys": [
+    "Manual draft, icon/model persistence and no project creation",
+    "Full browser close/reopen and authenticated draft resume",
+    "Actual local model generation, navigation recovery, background drawer and explicit application",
+    "Actual local refinement, human name/icon preservation and revision history",
+    "Lost successful creation response reconciled, actual resulting project opened, one project per draft, retained projects accessible"
+  ],
+  "focused_actual_browsers": [
+    {
+      "browser": "firefox",
+      "status": "passed",
+      "coverage": "focused finalized draft recovery, icon, narrow dark rendering and keyboard focus"
+    },
+    {
+      "browser": "webkit",
+      "status": "passed",
+      "coverage": "focused finalized draft recovery, icon, narrow dark rendering and keyboard focus"
+    }
+  ],
+  "live_second_account": "unverified; Google refused isolated-browser sign-in; human instructed recording the limitation",
+  "migration": {
+    "id": "0013_project_intake",
+    "existing_tables_preserved": 24,
+    "projects_preserved": 3
+  },
+  "contract": "0.15.0",
+  "automatic_merge": false,
+  "production_deployment": false,
+  "final_focused_checks": {
+    "postgresql_affected_suite_passed": 48,
+    "angular_unit_passed": 421,
+    "legacy_marker_browser_passed": 1,
+    "navigation_lost_response_repetitions_passed": 10,
+    "contracts_passed": 127,
+    "central_passed": 46
+  },
+  "final_live_rerun": "passed after fresh OIDC sign-in; refinement UI exceeded initial five-second assertion, then same-session continuation completed without AI resend",
+  "final_commits": {
+    "contracts": "https://github.com/swapnilpuri/masd-contracts/commit/ebaf12eac8a9732f91e2a8ec0f0737cc2b057972",
+    "project_service": "https://github.com/swapnilpuri/masd-project-service/commit/6f906218cfbd8eced3b539cb386f272867da06c7",
+    "web": "https://github.com/swapnilpuri/masd-web/commit/8b98b8be624ceac5b5f6d8471165990293eba718"
+  },
+  "web_ci_budget": "15-minute final workflow timed out; CI-only commit raises budget to 30 minutes; all checks preserved; live-verified product sources unchanged",
+  "final_ci": {
+    "contracts": "https://github.com/swapnilpuri/masd-contracts/actions/runs/47771725403",
+    "project_service": "https://github.com/swapnilpuri/masd-project-service/actions/runs/47771731456",
+    "web": "https://github.com/swapnilpuri/masd-web/actions/runs/47861116481",
+    "status": "all final implementation push and PR workflows passed"
+  },
+  "final_web_ci": {
+    "governance_passed": 41,
+    "angular_passed": 421,
+    "intake_passed": 16,
+    "intake_opt_in_skipped": 1,
+    "project_icon_passed": 15,
+    "docker_build": "passed",
+    "secret_findings": 0
+  }
+}
