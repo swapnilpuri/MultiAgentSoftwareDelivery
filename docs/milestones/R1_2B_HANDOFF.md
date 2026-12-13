@@ -2,7 +2,7 @@
 
 ## Status and authorization
 
-**IMPLEMENTED WITH LIMITATIONS.** WP1, WP2 and WP3 functionality is implemented. Product acceptance, independent review and merge authorization have not been granted. The human authorized implementation, actual-service verification and coordinated draft PR publication in the supplied R1.2b request. No merge, auto-merge, production deployment, paid inference or R1.3 work was performed.
+**HUMAN PRODUCT ACCEPTANCE RECORDED.** The human verified and accepted the latest R1.2b corrective functionality, including DEF-003, DEF-004 and UX-004. The [transition verification record](#final-publication-and-transition-verification) tracks exact-head publication, mandatory CI and remaining review requirements. Earlier statuses below document the candidate at the time of each check.
 
 The remaining live second-account isolation journey is unverified: Google refused sign-in in the isolated test browser. The human explicitly directed recording this limitation and continuing. Automated owner/account/tenant negative tests passed; they do not substitute for that retained-identity live journey. Exact-head CI and configured automated-review status are in the PR table below; implementation CI passed at every final implementation head; the documented live limitations still prevent a complete integrated-acceptance claim.
 
@@ -357,15 +357,40 @@ The violet AI Model Configuration panel groups the default, expandable allowed m
 
 | Draft PR | Source head | Verification |
 |---|---|---|
-| [Web #28](https://github.com/swapnilpuri/masd-web/pull/28) | `ec73dddaedd1ab7341c827c17c13598bef5c7102` | Local verification complete. Automatic approval review requires direct authorization before publishing the Web source and fixture captures. Exact-head GitHub CI is pending publication. |
+| [Web #28](https://github.com/swapnilpuri/masd-web/pull/28) | `ec73dddaedd1ab7341c827c17c13598bef5c7102` | Both [push](https://github.com/swapnilpuri/masd-web/actions/runs/49172885663) and [pull request](https://github.com/swapnilpuri/masd-web/actions/runs/49172889254) passed on the exact head. All 24 run steps, including the 20 workflow commands, passed in both runs. |
 | [Project Service #17](https://github.com/swapnilpuri/masd-project-service/pull/17) | `3b076c16822c9fd3544ff1b1f6b60c5f62397a40` | Both [push](https://github.com/swapnilpuri/masd-project-service/actions/runs/49152229848) and [pull request](https://github.com/swapnilpuri/masd-project-service/actions/runs/49152234597) passed on the exact head. All six mandatory run steps succeeded in both workflows. |
-| [Contracts #16](https://github.com/swapnilpuri/masd-contracts/pull/16) | `86f6eb701a1d954e60c14a350e1937329ef991af` | 129 local checks and 23 independently validated OpenAPI documents. Prior exact-head CI remains applicable. |
-| [Central #35](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/pull/35) | The commit containing this section | 46 local governance tests passed, along with secret scanning and the dependency audit. |
+| [Contracts #16](https://github.com/swapnilpuri/masd-contracts/pull/16) | `86f6eb701a1d954e60c14a350e1937329ef991af` | 129 local checks and 23 independently validated OpenAPI documents. Exact-head [push](https://github.com/swapnilpuri/masd-contracts/actions/runs/48114841972) and [pull request](https://github.com/swapnilpuri/masd-contracts/actions/runs/48114854507) passed. |
+| [Central #35](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/pull/35) | The PR head containing this transition record | Central's local governance gate covers 46 tests, secret scanning and dependency auditing. The exact documentation head and its pull-request check are reported on the PR after publication. |
 
 Web passed the full local engineering and security gate with **449 Angular tests**, 41 governance tests, a clean dependency audit and a production build. The nine authentication tests and three Angular critical-CSS/CSP tests passed. The exact Web head passed 34 intake browser tests, with one pre-existing opt-in preview skip. Local browser verification also passed Home, settings/manual creation, the Chromium/Firefox/WebKit project and icon matrix, keyboard and accessibility regressions, shell, rail, workspace and the production-bundle shell. The disposable browser matrix wrote captures outside the tracked historical evidence directories. The final local Web Docker build passed.
 
 Project Service passed the full local engineering and security gate with PostgreSQL, **477 passed and two opt-in skips**. Both opt-in live tests passed separately with PostgreSQL, along with the Project Service 0.17.0 compatibility test. The finalized project and model eligibility checks passed without modifying retained project data. The Service Docker build and dependency audit passed.
 
-The four desktop and phone captures use deterministic browser fixtures. They include the draft header, eligible and ineligible model rows, a temporary cloud override, and its operation disclosure. In the Web checkout, the captures are under `docs/milestones/evidence/r1.2b-model-configuration/` as `model-configuration-light-1440.png`, `model-configuration-dark-1440.png`, `model-configuration-light-390.png` and `model-configuration-dark-390.png`.
+The four captures use deterministic browser fixtures and show the draft header, eligible and ineligible models, a temporary cloud override and the operation disclosure. [Desktop Light](https://github.com/swapnilpuri/masd-web/blob/ec73dddaedd1ab7341c827c17c13598bef5c7102/docs/milestones/evidence/r1.2b-model-configuration/model-configuration-light-1440.png), [Desktop Dark](https://github.com/swapnilpuri/masd-web/blob/ec73dddaedd1ab7341c827c17c13598bef5c7102/docs/milestones/evidence/r1.2b-model-configuration/model-configuration-dark-1440.png), [Phone Light](https://github.com/swapnilpuri/masd-web/blob/ec73dddaedd1ab7341c827c17c13598bef5c7102/docs/milestones/evidence/r1.2b-model-configuration/model-configuration-light-390.png), [Phone Dark](https://github.com/swapnilpuri/masd-web/blob/ec73dddaedd1ab7341c827c17c13598bef5c7102/docs/milestones/evidence/r1.2b-model-configuration/model-configuration-dark-390.png).
 
-The private preview is available at [MASD Projects](http://127.0.0.1:4214/projects) with the existing development identity. Human acceptance and independent verification are pending. Prior limitations, including live second-account hosted identity acceptance and native assistive-technology testing, carry forward. No paid inference, retained user-data repair, deployment, merge or later milestone work occurred.
+The private preview is available with the existing development identity. The prior retained-account and assistive-technology limitations carry forward. [MASD Projects](http://127.0.0.1:4214/projects).
+
+## Final publication and transition verification
+
+The human confirmed product acceptance of the latest R1.2b functionality on December 13, 2026. This closes routine product retesting of the accepted corrections. Independent verification, branch-protection disposition and eventual manual merge authorization remain separate.
+
+The implementation heads above passed all mandatory workflows. The documentation PR's successful check on the head containing this record completes publication preparation for `READY_FOR_FINAL_TRANSITION_VERIFICATION`. Central's `docs/**` branch receives its mandatory workflow through the pull-request trigger. GitHub annotated the Web CI run with a Node 20 action-runtime deprecation warning. The runner used Node 24 for those actions, and every mandatory step passed.
+
+The published contract, the Project Service vendored copy and the Web vendored copy of Project Service OpenAPI 0.17.0 have the same SHA-256, `deafeba5299ee262a6e16625f707e52949aa33d46f5e8d8cd00c2a124300a9c9`. The Service compatibility test compares the published intake paths with runtime OpenAPI and validates a saved draft against the schema. Web uses the 0.17.0 `status=open` draft collection filter and the existing operation, error and finalization wire shapes. The eligibility changes tighten validation within those shapes.
+
+The corrective commits add four fixture captures. The Web evidence diff contains only those additions, and all 46 pre-existing unrelated working-tree files matched their SHA-256 snapshot after publication. The local preview readiness endpoint returned HTTP 200.
+
+GitHub reports `main` as unprotected in all four repositories. The private implementation repositories' protection endpoints returned a plan or visibility restriction. Central reports no applicable rules and an unprotected branch. Automated enforcement of required checks and approvals remains outstanding. The R1.2a branch-protection exception does not extend to this milestone. Obtain the authorized protection disposition before manual merge.
+
+Independent exact-head approval remains outstanding on all four draft PRs. At preparation, none had a formal review or inline review thread. The independent reviewer should use the accepted product evidence, exact-head workflow results, cross-repository contract checks and the preserved limitations above. Resolve actionable findings and rerun mandatory CI on any successor head.
+
+The eight R1.1b obligations, remaining R1.2a limitations and retained-environment R1.2b gaps remain recorded under [Preserved limitations and next action](#preserved-limitations-and-next-action). Retain the separately gated identity recovery and deployment/rollback work, native accessibility and cross-browser coverage gaps, second retained-account verification, and retained-environment sign-out/re-sign-in and service-interruption gaps for the transition package.
+
+Recommended manual merge order after independent review, branch-protection disposition and human authorization:
+
+1. **Contracts #16** publishes Project Service 0.17.0.
+2. **Project Service #17** adds the compatible producer and durable intake behavior.
+3. **Web #28** integrates the consumer against the published contract and producer.
+4. **Central #35** records the coordinated implementation and closure evidence.
+
+Check the current base, approved head and required checks immediately before each manual merge. The separate Full-Project Autonomous Engineering package governs the next implementation phase.
