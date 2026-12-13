@@ -326,3 +326,46 @@ Both workflows completed all 20 mandatory Run steps successfully on this exact s
 The candidate retains local operation timestamps, fixed dismissible error pop-ups, durable draft recovery, explicit operation-specific provider authorization, idempotent finalization, project ownership/account isolation, Background Operations, and accepted UI/accessibility behavior, including the pending-suggestion correction merged by the human. No provider/API contract or database migration changed. Tests use transport fixtures; they do not establish new retained-service/provider acceptance. Actual second-account identity acceptance, native assistive-technology checks and every previous acceptance limitation remain open. No paid provider requests, live user-data changes, deployment, PR merge by this remediation, or subsequent milestone work occurred.
 
 Next action after green exact-head CI: independent verification and consolidated R1.2b acceptance; retain both PRs as drafts. Resume from Web with `npm ci`, `node --test scripts/critical-css.test.cjs`, `uv run --frozen python -m scripts.check`, and `F_EVIDENCE_DIR=artifacts/security-intake npx playwright test --config playwright.intake.config.ts`. No merge/deployment authorization is implied.
+
+## Consolidated DEF-003, DEF-004 and UX-004 correction — 2026-12-13
+
+The starting open draft heads matched the local checkouts. Web #28 was `4b34134f6b63ed2a0890dc272f1eadee1713eaca`, Project Service #17 was `4d771dd1b72a382c6fadc0832d161a9dbeeaae9c`, Contracts #16 was `86f6eb701a1d954e60c14a350e1937329ef991af`, and Central #35 was `ba301d9200135832f0f9ada838ebc5abf9733fa6`. The corrections continue on the existing branches. Pre-existing Web evidence and proxy edits were excluded from both commits and capture output.
+
+### Model eligibility and authorization
+
+The baseline Project Service returned HTTP 422 with “Select configured available streaming models” when a disposable authenticated draft used Qwen as its default and allowed the three reported models. Its allowlist validator required enabled, available, streaming models. Web's allowlist checkboxes omitted the streaming check. The live Gateway catalog returned the following metadata during reproduction, and Ollama identified Nomic's capability as embedding.
+
+| Catalog ID | Enabled | Availability | Streaming | Result |
+|---|---|---|---|---|
+| `ollama/qwen2.5:7b` | Yes | Available | Yes | Eligible |
+| `openai/gpt-4.1-mini` | Yes | Available | Yes | Eligible metadata |
+| `ollama/nomic-embed-text:latest` | Yes | Available | No | Rejected |
+
+The corrected service returned HTTP 422 with an actionable message naming `ollama/nomic-embed-text:latest` and its lack of streaming text generation. Both runs verified an unchanged draft response after refusal and zero operations. Eligibility uses the catalog's capability, availability and enabled metadata. Current Gateway metadata was accurate, so the Gateway and its OpenAPI snapshot required no changes.
+
+Web keeps historical selections visible, supplies a reason per unavailable model, and blocks AI and project creation while the relevant selections are invalid. An eligible allowed model must be the default. The default's checkbox is locked while that model is assigned. An operation override draws from eligible allowed models and leaves the default field alone. Refreshing the catalog clears stale eligibility during the request. Authoritative validation checks the saved draft version, membership, every allowed model and the disclosed provider before reserving the operation. Dispatch rechecks the selected model and provider. Draft saving still accepts incomplete selections and preserves edit content. Existing idempotent replays still return their recorded outcome, and each new attempt requires an explicit operation click. Error notifications track a distinct failure occurrence so the same text can reappear after dismissal.
+
+The PostgreSQL live acceptance used the actual loopback Gateway, Agent and Ollama for explicit Qwen generation and refinement, checked persisted operation and provider evidence, and verified replay without a new call. GPT-4.1 mini was inspected for catalog metadata only. Cloud authorization, stale eligibility, an override outside the allowlist, invalid defaults, previously saved invalid models and provider changes were exercised using deterministic fixtures. The existing Project Service 0.17.0 wire shapes, error envelope and storage schema are compatible. Contracts #16 retains its verified head.
+
+### Draft context and creation UI
+
+The shell previously carried the last finalized project across the global Projects route, including create and resume queries. Home now clears the active project. A draft route clears the project ID, stored selection, staged result and pending lookup epoch before exposing its own name. Draft names are updated from the active edit buffer and draft IDs never populate the selected project ID. Project workspaces still select their authorized project from the route, and confirmed creation or idempotent recovery navigates to the returned finalized project. Existing leave guards and saved-draft recovery remain in use. Background Operations is reachable from the draft with global context.
+
+The violet AI Model Configuration panel groups the default, expandable allowed models, operation override, provider disclosure, and Generate, Revise, Refresh and Retry controls. Idea entry, icon selection, details, suggestion review and explicit project creation remain in the existing responsive workspace. Browser coverage verifies default locking, keyboard expansion and selection, local/cloud disclosure, invalid selection recovery, live draft labels, refresh, zero unrelated project-scoped requests in draft context, and zero starts from configuring or saving models. The broader regression suite exercises pending suggestions, unsaved navigation, failure, canceled generation, recovered finalization and successful creation.
+
+### Exact heads and verification
+
+| Draft PR | Source head | Verification |
+|---|---|---|
+| [Web #28](https://github.com/swapnilpuri/masd-web/pull/28) | `ec73dddaedd1ab7341c827c17c13598bef5c7102` | Local verification complete. Automatic approval review requires direct authorization before publishing the Web source and fixture captures. Exact-head GitHub CI is pending publication. |
+| [Project Service #17](https://github.com/swapnilpuri/masd-project-service/pull/17) | `3b076c16822c9fd3544ff1b1f6b60c5f62397a40` | Both [push](https://github.com/swapnilpuri/masd-project-service/actions/runs/49152229848) and [pull request](https://github.com/swapnilpuri/masd-project-service/actions/runs/49152234597) passed on the exact head. All six mandatory run steps succeeded in both workflows. |
+| [Contracts #16](https://github.com/swapnilpuri/masd-contracts/pull/16) | `86f6eb701a1d954e60c14a350e1937329ef991af` | 129 local checks and 23 independently validated OpenAPI documents. Prior exact-head CI remains applicable. |
+| [Central #35](https://github.com/swapnilpuri/MultiAgentSoftwareDelivery/pull/35) | The commit containing this section | 46 local governance tests passed, along with secret scanning and the dependency audit. |
+
+Web passed the full local engineering and security gate with **449 Angular tests**, 41 governance tests, a clean dependency audit and a production build. The nine authentication tests and three Angular critical-CSS/CSP tests passed. The exact Web head passed 34 intake browser tests, with one pre-existing opt-in preview skip. Local browser verification also passed Home, settings/manual creation, the Chromium/Firefox/WebKit project and icon matrix, keyboard and accessibility regressions, shell, rail, workspace and the production-bundle shell. The disposable browser matrix wrote captures outside the tracked historical evidence directories. The final local Web Docker build passed.
+
+Project Service passed the full local engineering and security gate with PostgreSQL, **477 passed and two opt-in skips**. Both opt-in live tests passed separately with PostgreSQL, along with the Project Service 0.17.0 compatibility test. The finalized project and model eligibility checks passed without modifying retained project data. The Service Docker build and dependency audit passed.
+
+The four desktop and phone captures use deterministic browser fixtures. They include the draft header, eligible and ineligible model rows, a temporary cloud override, and its operation disclosure. In the Web checkout, the captures are under `docs/milestones/evidence/r1.2b-model-configuration/` as `model-configuration-light-1440.png`, `model-configuration-dark-1440.png`, `model-configuration-light-390.png` and `model-configuration-dark-390.png`.
+
+The private preview is available at [MASD Projects](http://127.0.0.1:4214/projects) with the existing development identity. Human acceptance and independent verification are pending. Prior limitations, including live second-account hosted identity acceptance and native assistive-technology testing, carry forward. No paid inference, retained user-data repair, deployment, merge or later milestone work occurred.
