@@ -267,3 +267,62 @@ Web now displays an animated spinner and prominent "AI is working on your propos
 The latest Web head is `4ae2c2df63f1b1f55eec819017caa3abfd3e6ea4`, superseding 7382504 for this additional presentation correction. Contracts and Service heads and their successful CI remain unchanged. The full Web engineering/security gate passed, including 41 governance tests and 440 Angular tests. Browser verification passed 26 enabled intake cases across an initial 22-pass run and corrected four-case rerun; the existing opt-in preview check is skipped. Four initial theme-test failures came from expecting an unprefixed animation name despite Angular keyframe scoping; the assertion now checks the suffix. Checks cover activity visibility, reduced motion, light/dark desktop/narrow layouts, no document overflow and clearing after completion, failure and cancellation. Four generating-state captures are committed under Web docs/milestones/evidence/r1.2b-ai-progress; desktop light and narrow dark were visually inspected.
 
 The preview's main bundle returned HTTP 200 and contains the activity indicator. No user draft or provider operation was invoked for this presentation verification. Existing actual Ollama and deterministic cloud-provider acceptance evidence remains applicable to the unchanged inference path; no new provider request or paid call was made. Exact-head Web push/PR and central documentation CI are mandatory for this final correction; final run links and results are recorded in existing Web #28 and Central #35 metadata, without self-referential documentation commits. Human acceptance/independent review and historical limitations remain open. No merge, deployment or subsequent milestone work.
+
+## Bounded dependency security remediation — latest R1.2b candidate (2026-12-12)
+
+Status: remediated; local engineering/security, affected browser verification and both mandatory exact-head Web workflows passed. Ready for independent verification and consolidated R1.2b acceptance; human acceptance remains pending. Existing draft [Web #28](https://github.com/swapnilpuri/masd-web/pull/28) now points to **`4b34134f6b63ed2a0890dc272f1eadee1713eaca`** on `feature/r12b-durable-intake`. The requested starting head was `4f61680df2a6fa1d9f16b635dce49066102e4375`; while validation ran, the human merged main at `a9ac191058bd8076e9ead91ffb8fd1e372de1a47`. The correction preserves that merge as its parent. Earlier Web heads and CI results above are historical and do not substitute for this candidate. Contracts #16 and Project Service #17 remain unchanged by this remediation.
+
+### Cause, correction and compatibility
+
+Fresh npm audit JSON reproduced four moderate package findings through `@angular/build@21.2.30 -> beasties@0.4.1 -> css-select@6.0.0 -> css-what@7.0.0`; Beasties also directly consumes css-what. The root parser advisories are [GHSA-4x64-245j-54h4](https://github.com/advisories/GHSA-4x64-245j-54h4) (selector delimiter injection), [GHSA-2xp8-p559-r942](https://github.com/advisories/GHSA-2xp8-p559-r942) (parser stack exhaustion), and [GHSA-9j36-46c5-8qff](https://github.com/advisories/GHSA-9j36-46c5-8qff) (serializer stack exhaustion). The other findings represent exposure propagated through the dependency graph.
+
+Available Angular 21 build patches through 21.2.33 still pin Beasties 0.4.1. A narrowly scoped `@angular/build` override replaces Beasties **0.4.1 -> 0.5.7**, whose declared ranges support css-select **6.0.0 -> 7.0.0** and fixed css-what **7.0.0 -> 8.1.0**. Required DOM/parser dependencies update together through native npm resolution. Angular build/compiler/runtime versions remain unchanged at major 21; unrelated dependency versions and existing overrides are preserved. This is a tested application override of Angular's upstream pin, not a claim that upstream Angular 21 has adopted Beasties 0.5.7. No individual parser is forced outside its consumer's range, no forced audit fix is used, and auditing/CI remain mandatory and unsuppressed.
+
+Compatibility was checked before changing the manifest in an ignored isolated install. Beasties retains the CommonJS constructor and process/embedLinkedStylesheet hooks Angular's subclass uses. Its [0.5 release notes](https://github.com/made-in-common/beasties/releases/tag/v0.5.0) identify Node >=20.19 and ESM DOM/CSS dependencies; local Node 24.13.1, Node 24 CI and node:24-alpine satisfy that requirement. Three committed tests exercise Angular's actual critical-CSS subclass with ordinary, ngCspNonce and autoCsp processing: retained critical rules, removed unused rules, noscript fallback, nonce placement and CSP-safe loading behavior all pass. The mandatory workflow runs these tests explicitly. `npm ls --all --json` validates the complete installed tree without dependency errors.
+
+The lockfile was generated with npm 11.8.0 using `npm install --package-lock-only --ignore-scripts`, then installed cleanly with `npm ci`. Regenerating it again is byte-identical. Fresh full npm audit reports **zero vulnerabilities**, replacing the four moderate findings. No Angular major upgrade, architectural change or security exception was required.
+
+### Necessary gate and concurrent-merge repairs
+
+The full mandatory browser matrix exposed two stale fixture assumptions: the accepted page heading is Background Operations, and the project activity endpoint returns an array rather than a paginated object. The old object caused summary rendering to throw in the production shell test. The heading assertion and fixture shape now match accepted UI/API behavior; application rendering and the selector assertion were not weakened.
+
+The concurrent human merge introduced a nested duplicate generate method, duplicate template click/disabled bindings and an unimported standalone UiStatus component. Routine integration repairs preserve its pending-suggestion review explanation, guard and quick-suggestion behavior while retaining explicit generate/refine actions, durable-draft routing, provider authorization and uncertain-retry confirmation. All four incoming unit cases pass. The updated DEF-002 browser test verifies that the pending-review alert starts no operation, preserves feedback/candidate state, and permits exactly one explicit authorized refinement after applying suggestions.
+
+### Local verification
+
+The combined candidate passes the complete `uv run --frozen python -m scripts.check` gate: **41 governance tests, 448 Angular tests, lint, strict TypeScript, formatting, secret scan, Python dependency audit, production build and full npm audit**. Three Angular critical-CSS/CSP Node tests and nine authentication Node tests pass separately. Existing compiler and style/initial-bundle warning budgets remain; error budgets pass. Docker builds the combined source successfully. A private loopback Docker static smoke returns HTTP 200 for /healthz and /projects with Angular root markup; nginx's expected project-service hostname is supplied without making backend requests. Earlier smoke attempts without the expected hostname could not start nginx and are not counted as successful runtime verification.
+
+| Browser suite | Verified result |
+|---|---|
+| Foundation/design system/hardening/accessibility | 51 passed on combined source |
+| Login | 49 passed / 1 existing skip |
+| Hosted-provider keyboard order | 3 passed across Chromium, Firefox, WebKit |
+| Shell | 11 passed / 1 existing capture skip |
+| Rail | 11 passed / 1 existing capture skip |
+| Workspace/Dashboard | 11 passed |
+| Home | 14 passed on combined source |
+| Settings/manual creation | 10 passed on combined source |
+| Intake and all R1.2b corrections | 30 passed / 1 existing opt-in preview skip across combined run and focused updated DEF-002 rerun |
+| Project/icon regressions | 15 enabled cases passed across Chromium, Firefox, WebKit; all five Firefox cases rerun successfully in isolated output |
+| Production-bundle R1.1a shell | 13 passed / 1 existing reference-capture skip on combined source |
+| Extended production-bundle regression | 138 passed / 3 existing capture/preview skips on combined source |
+| Additional intake regression configuration | 105 passed before the concurrent source merge |
+
+These are separate runs, not a count of distinct tests. The first combined intake run retained an obsolete disabled-button expectation after the human's review-alert change; its updated focused rerun passed. The first combined Firefox run had an artifact-directory cleanup collision caused by an overlapping local focused run; no application assertion failed, and all five Firefox cases passed with independent output. Earlier source-mismatched, compile-failing, fixture-failing or interrupted attempts are not counted as passes. Full affected verification was repeated after integrating the human merge; the earlier 444-test gate alone does not establish this candidate's readiness.
+
+Local Web logs are retained in ignored `artifacts/security-*.log`, `artifacts/security-combined-*.log`, audit JSON, installed-tree JSON, dependency-tree text and lock/evidence verification artifacts. Historical screenshot/manifest bytes and all pre-existing unstaged evidence/proxy changes remain outside the remediation commit; the evidence runner restores regenerated captures and verifies the original bytes. A separate final hash check verifies **622 historical evidence files with zero mismatches** against the pre-remediation snapshot. No unrelated historical evidence is committed. The central handoff's own complete local engineering/security gate passes, including 46 governance tests, secret scanning and the dependency audit.
+
+### Mandatory exact-head GitHub verification
+
+| Event | Exact source head | Mandatory workflow | Result |
+|---|---|---|---|
+| Push | `4b34134f6b63ed2a0890dc272f1eadee1713eaca` | [M1 independent quality gates](https://github.com/swapnilpuri/masd-web/actions/runs/49075609346) | Passed |
+| Pull request | `4b34134f6b63ed2a0890dc272f1eadee1713eaca` | [M1 independent quality gates](https://github.com/swapnilpuri/masd-web/actions/runs/49075612752) | Passed |
+
+Both workflows completed all 20 mandatory Run steps successfully on this exact source head, including engineering/security, the new Angular critical-CSS/CSP compatibility tests, authentication, the complete browser/accessibility/regression matrix and Docker. Event, source SHA, every mandatory step conclusion and the open draft PR's matching head were machine-checked; no mandatory step was skipped. CI snapshots are retained in Web's ignored `artifacts/security-ci-49075609346.json` and `artifacts/security-ci-49075612752.json`. The existing central draft #35 publishes this consolidated record; its own exact documentation head and mandatory CI are verified separately and recorded in PR metadata to avoid a self-referential documentation commit. No remediation blocker remains; prior acceptance limitations and independent review remain open.
+
+### Preserved behavior, limitations and next action
+
+The candidate retains local operation timestamps, fixed dismissible error pop-ups, durable draft recovery, explicit operation-specific provider authorization, idempotent finalization, project ownership/account isolation, Background Operations, and accepted UI/accessibility behavior, including the pending-suggestion correction merged by the human. No provider/API contract or database migration changed. Tests use transport fixtures; they do not establish new retained-service/provider acceptance. Actual second-account identity acceptance, native assistive-technology checks and every previous acceptance limitation remain open. No paid provider requests, live user-data changes, deployment, PR merge by this remediation, or subsequent milestone work occurred.
+
+Next action after green exact-head CI: independent verification and consolidated R1.2b acceptance; retain both PRs as drafts. Resume from Web with `npm ci`, `node --test scripts/critical-css.test.cjs`, `uv run --frozen python -m scripts.check`, and `F_EVIDENCE_DIR=artifacts/security-intake npx playwright test --config playwright.intake.config.ts`. No merge/deployment authorization is implied.
