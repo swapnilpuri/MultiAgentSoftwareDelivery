@@ -406,3 +406,25 @@ actual Temporal HTTP activities and first application-originated delivery/progre
 Preserve all source, qualified CI, historical obligations and quarantine; continue
 eligible work without routine review. No G2-G4 completion or acceptance is claimed.
 
+Local qualified metadata checkpoints: Service
+`87856f67bd79ddc5ef0dddadf87c25211c2b6a67` (22 focused PostgreSQL checks,
+87 typed sources, zero secrets/clean audit) and Agent
+`dc79eff364a7de3f6bc76d746516bec12b734ce0` (191 full tests/five skips,
+29 typed sources, zero secrets/clean audit). These are local only; successful
+published CI heads remain d571c8e, 55dd856 and ec82f1f. No additional CI started.
+
+Current uncommitted runtime-profile work adds immutable claim profile bindings,
+additive migration 0020, a fresh assigned-worker profile proof, and deterministic
+Agent operator-profile hashes covering worker/project identity, source/private
+roots, sealed recipe and image. Credentials may rotate without changing that
+scope identity. Agent checks the proof before any tools and during authority
+callbacks; changed profiles cannot silently revive stale attempts. Eleven
+PostgreSQL profile/worker checks and three focused Agent profile/controller checks
+passed, including real Git/container execution with explicit HTTP/reasoning doubles.
+Profile contract/version and full regression qualification remain to finish.
+
+Continue independent QA/verification receipts and real Temporal/app integration;
+also retain strict tool duration/output/resource bounds and bounded untrusted Git
+metadata traversal. No routine checkpoint approval is required. No product/G2-G4
+completion, independent acceptance, protected merge or deployment is claimed.
+

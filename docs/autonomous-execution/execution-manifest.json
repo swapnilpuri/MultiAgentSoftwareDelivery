@@ -1755,14 +1755,13 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "owning_service_outcome_independent_verification_and_temporal_activity_integration_in_progress",
+    "status": "runtime_profile_fencing_then_independent_verification_and_temporal_app_integration",
     "source_files": [
-      "project_service/outcome_api.py",
-      "scripts/export_outcome_contract.py",
-      "tests/test_coding_outcomes.py",
-      "agent_service/coding_status.py",
-      "agent_service/coding_api.py",
-      "orchestrator/workflows.py"
+      "project_service/worker_profiles.py",
+      "project_service/profile_api.py",
+      "migrations/versions/0020_worker_profiles.py",
+      "agent_service/coding_authority.py",
+      "agent_service/coding_worker.py"
     ],
     "local_evidence": [
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
@@ -1778,12 +1777,13 @@
       "Service bb75329 full disposable PostgreSQL gate 564 passed/two skips, zero secrets/clean audit. Local 17698ae cross-grant uncertain-slot protection: 13 focused plus four resource tests passed, including concurrent reservations and migration retention.",
       "Worker boundary 26 PostgreSQL checks passed plus three cross-grant repeat guards and producer contract tests. Agent ten journal/container tests and two real-Git/Docker controller tests passed; HTTP/reasoning are explicit doubles. Current full Service and Agent gates running; no controller HTTP dispatch registered.",
       "Service d571c8e 583 tests/two skips and Contracts 55dd856 131 tests/29 documents fully qualified and published for successor CI. Agent ec82f1f 179 tests/five skips, 27 typed sources, clean security gates; actual endpoint Git/container receipt/replay proof uses explicit HTTP/reasoning doubles.",
-      "All latest published worker heads succeeded exact-head CI: Service 49632160494, Contracts 49632977279, Agent 49633278295. New private Service outcome ledger has ten PostgreSQL tests plus real response/additive-contract validation passed; synthetic control-plane receipts are not worker/QA acceptance evidence."
+      "All latest published worker heads succeeded exact-head CI: Service 49632160494, Contracts 49632977279, Agent 49633278295. New private Service outcome ledger has ten PostgreSQL tests plus real response/additive-contract validation passed; synthetic control-plane receipts are not worker/QA acceptance evidence.",
+      "Local-only Service 87856f6 qualifies outcome evidence with 22 focused PostgreSQL tests/87 typed sources/clean security. Agent dc79eff metadata transport full gate 191 passed/five skips/29 typed sources/clean security. New profile fencing has 11 PostgreSQL and three focused Agent/controller checks passed; current changes remain uncommitted."
     ],
     "remaining": [
-      "Connect bounded journal-to-outcome transport with read-only reconciliation of uncertain persistence",
-      "Implement independently authorized verification receipts and actual Temporal activities",
-      "Integrate application execution controls and first application-originated delivery/recovery/intervention with AEP progress",
+      "Finish runtime operator-profile contracts and full qualification; preserve bounded Git and tool execution",
+      "Implement independent QA receipts and actual Temporal HTTP activities",
+      "Integrate application execution controls and application-originated delivery/recovery/intervention with AEP progress",
       "Complete all broader approved requirements and historical obligations; preserve protected gates"
     ],
     "limitations": [
