@@ -1,5 +1,35 @@
 # Recovery checkpoint — owner v1.0.6
 
+Current continuation: mandatory billing recovery is resolved. Current published
+application heads all passed exact-head CI: Service `bcf4029662550968094dc5eaab6bd96cac3a8f94`
+(49669981384), Contracts `27f098ac6beb1bfa6738071f11db69587714fa46` (49669706411),
+Web `6f183a4a6fadd2be943e07e67f73a8d9a497822a` (49669774572), Agent
+`47319fe555ac12c7f488ba72429277cf27975fe9` (49669681676), Infrastructure
+`5fc98b70b259a520f06bc63cf8d11d544a65d766` (49669731918). All PRs remain draft
+and unmerged; review, protected merge/post-merge and historical obligations persist.
+Service's final full gate passed 636 tests/two skips and 102 typed sources.
+Fresh local-only Orchestrator `805d04ea34971e6e1e44b763c5c6748392d8dc38` passed
+38 tests/14 typed sources. Non-root, read-only, offline image imports passed for
+Service/Agent/Orchestrator; this does not qualify a production worker host.
+
+Revalidated `9ec9527a12d3057d87f92576937a95456024ca08` as an ancestor of this
+reconciled Central branch, not independent authority. Seven approved mains and
+owner authority remain pinned; fresh publication guards passed. Historical
+quarantine `c68f207198830b4faf32a0f4089cd68df35bf251` remains untouched.
+
+Continue AEP Phase 1 in the existing delivery panel after the actual delivery proof
+below: uncommitted Source 0.42 adds owner-scoped bounded read-only immutable receipt
+history, usable without runtime registration or an available Orchestrator. Eighteen
+focused PostgreSQL checks passed, including replacement app/session factory,
+revocation retention, second-owner denial, bounded output and old-contract parity.
+Web 487 Angular checks passed before the final 0.42 contract pin. Final full Service,
+Web and Contracts successor gates are running; keep these worktrees frozen until
+results are collected. Timeline timestamps are receipt times, never inferred tool
+start/stop or acceptance; ETA/cost remain unknown. Do not claim Phase 1 completion.
+
+The older entries below are chronological evidence and can describe superseded
+in-flight states. Current manifest publication records and this entry take precedence.
+
 Latest result: the actual application-originated local delivery and service-restart
 recovery demonstration passed. Durable report:
 `fpae-v106-infrastructure/artifacts/v106-delivery-runtime-31c507fc7a6a.json`.

@@ -1423,10 +1423,11 @@
     "engineering-foundation"
   ],
   "next_actions": [
-    "Finish trusted repository validation and application execution grants",
-    "Connect actual Temporal dispatch and bounded coding adapters through owning services",
-    "Demonstrate application-originated recovery/intervention, independent verification and durable progress",
-    "Complete all broader approved requirements and historical obligations; preserve protected gates"
+    "Qualify and publish coherent existing-repository receipt timeline successors with necessary exact-head CI",
+    "Complete AEP Phase 1 verified events, human intervention controls and bounded correction/recovery paths without fabricating missing supplemental design",
+    "Qualify production worker host packaging and broader approved discovery/design/change/delivery requirements",
+    "Consolidate required fresh local Orchestrator external CI/publication disposition at the protected boundary; quarantine remains unchanged",
+    "Complete independent review, protected merge/post-merge, historical obligations and G3/G4/G5 conditions"
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -1674,22 +1675,85 @@
       "independent_ci": "completed_success",
       "ci_run": 49633278295,
       "independent_review": "pending"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "bcf4029662550968094dc5eaab6bd96cac3a8f94",
+      "classification": "fresh_locally_verified_application_delivery_candidate",
+      "completion_credit": false,
+      "tests_passed": 636,
+      "independent_ci": "completed_success",
+      "ci_run": 49669981384,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "27f098ac6beb1bfa6738071f11db69587714fa46",
+      "classification": "fresh_locally_verified_application_delivery_candidate",
+      "completion_credit": false,
+      "tests_passed": 138,
+      "independent_ci": "completed_success",
+      "ci_run": 49669706411,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "web",
+      "commit": "6f183a4a6fadd2be943e07e67f73a8d9a497822a",
+      "classification": "fresh_locally_verified_application_delivery_candidate",
+      "completion_credit": false,
+      "tests_passed": 484,
+      "independent_ci": "completed_success",
+      "ci_run": 49669774572,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "47319fe555ac12c7f488ba72429277cf27975fe9",
+      "classification": "fresh_locally_verified_application_delivery_candidate",
+      "completion_credit": false,
+      "tests_passed": 218,
+      "independent_ci": "completed_success",
+      "ci_run": 49669681676,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "5fc98b70b259a520f06bc63cf8d11d544a65d766",
+      "classification": "fresh_locally_verified_application_delivery_candidate",
+      "completion_credit": false,
+      "tests_passed": 112,
+      "independent_ci": "completed_success",
+      "ci_run": 49669731918,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "local-orchestrator",
+      "local_directory": "fpae-v106-orchestrator",
+      "commit": "805d04ea34971e6e1e44b763c5c6748392d8dc38",
+      "classification": "fresh_local_application_delivery_candidate",
+      "completion_credit": false,
+      "tests_passed": 38,
+      "independent_ci": "requires_protected_external_publication_disposition",
+      "independent_review": "pending",
+      "remote_publication_allowed": false,
+      "application_history_replay": "passed_actual_workflow_no_tool_reexecution",
+      "production_dispatch_enabled": false
     }
   ],
   "verified_progress": {
     "baseline_recovery": "local_gate_and_independent_ci_passed_85_tests_at_eea551c",
     "policy_drafts": "owner_scoped_persistence_and_three_browser_roundtrips_verified",
-    "execution_authority": "immutable_human_scoped_grants_revocation_and_fresh_local_repository_attestation_verified_locally_workers_unavailable",
-    "worker_dispatch": "not_implemented",
-    "application_delivery_lifecycle": "not_demonstrated",
-    "aep_phase_1": "pending_first_eligible_execution_boundary",
+    "execution_authority": "immutable_human_scoped_grants_current_profiles_revocation_and_local_native_git_attestation_verified",
+    "worker_dispatch": "actual_local_registered_HTTP_coding_and_separate_QA_proven_not_production_qualified",
+    "application_delivery_lifecycle": "actual_Web_origin_Temporal_Agent_Ollama_private_Git_and_three_independent_HTTP_cases_plus_owned_service_restart_passed_planning_and_identity_fixtures",
+    "aep_phase_1": "partial_current_state_and_verified_counts_proven_receipt_timeline_successor_in_qualification",
     "aep_eta": "unavailable_no_verified_execution_history",
     "ux_readiness": "source_bound_immutable_revisions_and_decisions_three_browser_engines_and_successor_exact_head_ci_passed",
-    "temporal_recovery": "real_postgresql_temporal_worker_replacement_and_history_replay_verified_with_fixture_activities_only",
+    "temporal_recovery": "actual_PostgreSQL_Temporal_application_history_replay_and_owned_Source_Agent_Orchestrator_replacement_passed",
     "roadmap": "source_bound_hierarchy_dependency_waves_and_three_browser_roundtrips_verified_locally",
     "agent_dependency_security": "orjson_removed_via_upstream_langgraph_family_updates_audit_and_independent_ci_passed",
     "local_model_proposals": "actual_ollama_gateway_langgraph_in_scope_proposal_passed_no_tools_or_product_execution_credit",
-    "private_coding_tools": "152_full_gate_tests_and_nine_optin_workspace_tests_passed_actual_container_isolation_withdrawal_timeout_and_output_limits_no_production_dispatch"
+    "private_coding_tools": "actual_local_scoped_coding_and_independent_QA_passed_journals_unchanged_after_restart"
   },
   "publication": {
     "central": {
@@ -1702,66 +1766,65 @@
       "draft": true
     },
     "contracts": {
-      "commit": "55dd856d6508d697962e0c855ac83c6cf5d15e23",
+      "commit": "27f098ac6beb1bfa6738071f11db69587714fa46",
       "pr": 17,
       "ci": "completed_success",
-      "ci_run": 49632977279,
+      "ci_run": 49669706411,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "d571c8e60d0aecec659dbc94268262d278eb8506",
+      "commit": "bcf4029662550968094dc5eaab6bd96cac3a8f94",
       "pr": 18,
       "ci": "completed_success",
-      "ci_run": 49632160494,
+      "ci_run": 49669981384,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "1caadc797d0065de1dbe14cf3c0ddcb3c40c378c",
+      "commit": "6f183a4a6fadd2be943e07e67f73a8d9a497822a",
       "pr": 30,
       "ci": "completed_success",
-      "ci_run": 49616460606,
+      "ci_run": 49669774572,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "agent-service": {
-      "commit": "ec82f1f3b8a11c6b7d6632491eb2bbcb758bd80f",
+      "commit": "47319fe555ac12c7f488ba72429277cf27975fe9",
       "pr": 5,
       "ci": "completed_success",
-      "ci_run": 49633278295,
+      "ci_run": 49669681676,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "infrastructure": {
-      "commit": "c308e59f53d2eaec491265561258888b9ccf3e53",
+      "commit": "5fc98b70b259a520f06bc63cf8d11d544a65d766",
       "pr": 15,
       "ci": "completed_success",
-      "ci_run": 49607741518,
+      "ci_run": 49669731918,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     }
   },
   "active_work": {
-    "package": "local-coding-adapter",
+    "package": "autonomous-progress",
     "repository_roles": [
       "project-service",
-      "local-orchestrator",
-      "agent-service",
-      "llm-gateway"
+      "web",
+      "contracts",
+      "infrastructure"
     ],
-    "status": "verification_locally_qualified_actual_temporal_application_run_controls_in_progress",
+    "status": "actual_local_delivery_and_restart_passed_durable_receipt_monitor_in_qualification",
     "source_files": [
-      "project_service/delivery_run_api.py",
-      "project_service/delivery_runtime.py",
-      "agent_service/verification_worker.py",
-      "orchestrator/activities.py",
-      "web/src/app/delivery-run-panel.ts"
+      "project_service/delivery_events.py",
+      "scripts/export_delivery_events_contract.py",
+      "web/src/app/delivery-run-panel.ts",
+      "scripts/verify_delivery.py"
     ],
     "local_evidence": [
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
@@ -1779,15 +1842,28 @@
       "Service d571c8e 583 tests/two skips and Contracts 55dd856 131 tests/29 documents fully qualified and published for successor CI. Agent ec82f1f 179 tests/five skips, 27 typed sources, clean security gates; actual endpoint Git/container receipt/replay proof uses explicit HTTP/reasoning doubles.",
       "All latest published worker heads succeeded exact-head CI: Service 49632160494, Contracts 49632977279, Agent 49633278295. New private Service outcome ledger has ten PostgreSQL tests plus real response/additive-contract validation passed; synthetic control-plane receipts are not worker/QA acceptance evidence.",
       "Local-only Service 87856f6 qualifies outcome evidence with 22 focused PostgreSQL tests/87 typed sources/clean security. Agent dc79eff metadata transport full gate 191 passed/five skips/29 typed sources/clean security. New profile fencing has 11 PostgreSQL and three focused Agent/controller checks passed; current changes remain uncommitted.",
-      "Local Service 9a96be1 full PostgreSQL gate 597 passed/two skips/90 typed sources/clean security. Agent 083111a has 198 full-gate tests/nine skips before final helper plus targeted literal-mount and 23 real coding/QA sandbox checks. Independent HTTP probes run UID10002 against untrusted UID10001; no business verification receipt exists yet."
+      "Local Service 9a96be1 full PostgreSQL gate 597 passed/two skips/90 typed sources/clean security. Agent 083111a has 198 full-gate tests/nine skips before final helper plus targeted literal-mount and 23 real coding/QA sandbox checks. Independent HTTP probes run UID10002 against untrusted UID10001; no business verification receipt exists yet.",
+      "Actual delivery report artifacts/v106-delivery-runtime-31c507fc7a6a.json; baseline 3f811befca993b2e33fccf08b31fd11af113c59a unchanged; new private model candidate a6c3ff5ae88ccbf80338bfd510845b93ff99f40f; three independent HTTP observations passed",
+      "Actual Temporal history replay and Source/Agent/Orchestrator replacement retained the same grant, Source QA receipt and tool journal hashes; explicit planning/login fixtures; no exhaustive product acceptance",
+      "Current application candidates passed exact-head CI: Service 49669981384, Contracts 49669706411, Web 49669774572, Agent 49669681676, Infrastructure 49669731918",
+      "Source 0.42 receipt timeline has 18 focused PostgreSQL checks including replacement app/runtime unavailability and isolation; Web 487 Angular checks before final contract pin; full successor gates in progress"
     ],
     "remaining": [
-    "Finish qualification/publication of local independent verification leases/results, artifact checks and shared resource fencing",
-      "Connect actual Temporal activities and application execution controls",
-      "Demonstrate application-originated delivery/recovery/intervention and AEP progress",
-      "Complete all broader approved requirements and historical obligations; preserve protected gates"
+      "Qualify and publish coherent existing-repository receipt timeline successors with necessary exact-head CI",
+      "Complete AEP Phase 1 verified events, human intervention controls and bounded correction/recovery paths without fabricating missing supplemental design",
+      "Qualify production worker host packaging and broader approved discovery/design/change/delivery requirements",
+      "Consolidate required fresh local Orchestrator external CI/publication disposition at the protected boundary; quarantine remains unchanged",
+      "Complete independent review, protected merge/post-merge, historical obligations and G3/G4/G5 conditions"
     ],
     "limitations": [
+      "Actual local demonstration uses deterministic planning and identity fixtures; not complete product acceptance",
+      "Native source proof remains local registered Git, without remote GitHub/protection attestation",
+      "Production worker host packaging and broad in-flight intervention/recovery paths remain unqualified",
+      "Fresh local Orchestrator has no remotes or external CI; do not publish or repurpose quarantined repository",
+      "AEP Phase 1 remains partial; supplemental original design unavailable; ETA and cost unknown",
+      "All canonical package completion credit remains false"
+    ],
+    "historical_limitations_superseded_by_current_evidence": [
       "No public/production coding or worker API is registered",
       "Local model proposal is engineering fixture evidence, not application coding or QA evidence",
       "Native source proof is local_registered_git; no remote GitHub/protection attestation",
@@ -1927,6 +2003,56 @@
       "merged": false,
       "draft": true,
       "repository_role": "agent-service"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "d571c8e60d0aecec659dbc94268262d278eb8506",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 49632160494,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "55dd856d6508d697962e0c855ac83c6cf5d15e23",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 49632977279,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "1caadc797d0065de1dbe14cf3c0ddcb3c40c378c",
+      "pr": 30,
+      "ci": "completed_success",
+      "ci_run": 49616460606,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "ec82f1f3b8a11c6b7d6632491eb2bbcb758bd80f",
+      "pr": 5,
+      "ci": "completed_success",
+      "ci_run": 49633278295,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "c308e59f53d2eaec491265561258888b9ccf3e53",
+      "pr": 15,
+      "ci": "completed_success",
+      "ci_run": 49607741518,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     }
   ],
   "material_blockers": [
@@ -1942,7 +2068,7 @@
       "owner_action": "Resolve GitHub Billing & plans; no billing or spending change delegated",
       "required_gate": "mandatory independent exact-head CI",
       "unaffected_work": "Complete in-flight disposable local Temporal recovery proof and durable checkpoint; no gate bypass",
-      "resolution": "Owner addressed billing; rerun attempt 2 started and source checks executed. Contracts/Service passed; Web exposed two obsolete Future-card count assertions, routine correction in progress."
+      "resolution": "Owner addressed billing; only blocked mandatory runs were retried. Routine obsolete Web assertions were corrected. All latest published existing-repository application candidate heads now pass exact-head CI; no financial limit changed."
     }
   ],
   "session_boundary": {
