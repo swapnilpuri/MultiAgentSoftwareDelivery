@@ -21,7 +21,9 @@ def reviewed_hash_metadata(name: str, line: str, finding_type: str) -> bool:
         "docs/autonomous-execution/approved-baseline-v1.0.6.json": (
             r"sha256_utf8_lf|original_attachment_sha256|tree_sha256|approved_commit|commit|approved_local_root"
         ),
-        "docs/autonomous-execution/requirements-inventory.json": r"sha256_utf8_lf|commit",
+        "docs/autonomous-execution/requirements-inventory.json": (
+            r"sha256_utf8_lf|original_attachment_sha256|commit"
+        ),
         "docs/autonomous-execution/execution-manifest.json": (
             r"requirements_inventory_sha256_utf8_lf|commit"
         ),

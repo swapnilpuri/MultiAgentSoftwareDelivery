@@ -9,6 +9,7 @@ from scripts.scan_secrets import reviewed_hash_metadata
         ("docs/autonomous-execution/approved-baseline-v1.0.6.json", "sha256_utf8_lf"),
         ("docs/04-ui-ux/approved-v5.0/BASELINE-INTEGRITY.json", "current_sha256"),
         ("docs/autonomous-execution/execution-manifest.json", "commit"),
+        ("docs/autonomous-execution/requirements-inventory.json", "original_attachment_sha256"),
     ],
 )
 def test_only_reviewed_provenance_fields_are_metadata(path, field):
