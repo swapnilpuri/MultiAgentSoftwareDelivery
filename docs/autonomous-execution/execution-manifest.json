@@ -1644,6 +1644,36 @@
       "local_quality_security_audit": "passed",
       "actual_local_model_proposal": "passed_as_gateway_for_agent_fixture",
       "local_directory": "fpae-v106-gateway"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "d571c8e60d0aecec659dbc94268262d278eb8506",
+      "classification": "fresh_qualified_worker_boundary_candidate",
+      "completion_credit": false,
+      "tests_passed": 583,
+      "independent_ci": "completed_success",
+      "ci_run": 49632160494,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "55dd856d6508d697962e0c855ac83c6cf5d15e23",
+      "classification": "fresh_qualified_worker_boundary_candidate",
+      "completion_credit": false,
+      "tests_passed": 131,
+      "independent_ci": "completed_success",
+      "ci_run": 49632977279,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "ec82f1f3b8a11c6b7d6632491eb2bbcb758bd80f",
+      "classification": "fresh_qualified_worker_boundary_candidate",
+      "completion_credit": false,
+      "tests_passed": 179,
+      "independent_ci": "completed_success",
+      "ci_run": 49633278295,
+      "independent_review": "pending"
     }
   ],
   "verified_progress": {
@@ -1674,7 +1704,7 @@
     "contracts": {
       "commit": "55dd856d6508d697962e0c855ac83c6cf5d15e23",
       "pr": 17,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49632977279,
       "independent_review": "pending",
       "merged": false,
@@ -1683,7 +1713,7 @@
     "project-service": {
       "commit": "d571c8e60d0aecec659dbc94268262d278eb8506",
       "pr": 18,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49632160494,
       "independent_review": "pending",
       "merged": false,
@@ -1699,10 +1729,10 @@
       "draft": true
     },
     "agent-service": {
-      "commit": "fb8dc6f09e8f5a60b1077895330a5962dd81bc1f",
+      "commit": "ec82f1f3b8a11c6b7d6632491eb2bbcb758bd80f",
       "pr": 5,
       "ci": "completed_success",
-      "ci_run": 49624101992,
+      "ci_run": 49633278295,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1727,11 +1757,11 @@
     ],
     "status": "owning_service_outcome_independent_verification_and_temporal_activity_integration_in_progress",
     "source_files": [
-      "project_service/worker_api.py",
-      "project_service/attempts.py",
-      "agent_service/coding_api.py",
+      "project_service/outcome_api.py",
+      "scripts/export_outcome_contract.py",
+      "tests/test_coding_outcomes.py",
       "agent_service/coding_status.py",
-      "agent_service/coding_worker.py",
+      "agent_service/coding_api.py",
       "orchestrator/workflows.py"
     ],
     "local_evidence": [
@@ -1747,13 +1777,14 @@
       "Agent fb8dc6f exact-head CI 49624101992 succeeded. Local-only successor ed3bab4 adds fail-closed authority callback and pre-reasoning source screening: 165 tests passed/four opt-in skips, 23 strictly typed sources, zero secrets and clean audit; no matching production route yet.",
       "Service bb75329 full disposable PostgreSQL gate 564 passed/two skips, zero secrets/clean audit. Local 17698ae cross-grant uncertain-slot protection: 13 focused plus four resource tests passed, including concurrent reservations and migration retention.",
       "Worker boundary 26 PostgreSQL checks passed plus three cross-grant repeat guards and producer contract tests. Agent ten journal/container tests and two real-Git/Docker controller tests passed; HTTP/reasoning are explicit doubles. Current full Service and Agent gates running; no controller HTTP dispatch registered.",
-      "Service d571c8e 583 tests/two skips and Contracts 55dd856 131 tests/29 documents fully qualified and published for successor CI. Agent ec82f1f 179 tests/five skips, 27 typed sources, clean security gates; actual endpoint Git/container receipt/replay proof uses explicit HTTP/reasoning doubles."
+      "Service d571c8e 583 tests/two skips and Contracts 55dd856 131 tests/29 documents fully qualified and published for successor CI. Agent ec82f1f 179 tests/five skips, 27 typed sources, clean security gates; actual endpoint Git/container receipt/replay proof uses explicit HTTP/reasoning doubles.",
+      "All latest published worker heads succeeded exact-head CI: Service 49632160494, Contracts 49632977279, Agent 49633278295. New private Service outcome ledger has ten PostgreSQL tests plus real response/additive-contract validation passed; synthetic control-plane receipts are not worker/QA acceptance evidence."
     ],
     "remaining": [
-      "Collect successor exact-head CI without duplicate reruns",
-      "Implement immutable coding outcomes and independent verification receipts; preserve no-blind-retry/resource guards",
-      "Connect actual Temporal activities and application execution controls",
-      "Demonstrate application-originated delivery/recovery/intervention and AEP progress; complete all remaining approved requirements and historical obligations"
+      "Connect bounded journal-to-outcome transport with read-only reconciliation of uncertain persistence",
+      "Implement independently authorized verification receipts and actual Temporal activities",
+      "Integrate application execution controls and first application-originated delivery/recovery/intervention with AEP progress",
+      "Complete all broader approved requirements and historical obligations; preserve protected gates"
     ],
     "limitations": [
       "No public/production coding or worker API is registered",
@@ -1885,6 +1916,16 @@
       "merged": false,
       "draft": true,
       "repository_role": "contracts"
+    },
+    {
+      "commit": "fb8dc6f09e8f5a60b1077895330a5962dd81bc1f",
+      "pr": 5,
+      "ci": "completed_success",
+      "ci_run": 49624101992,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "agent-service"
     }
   ],
   "material_blockers": [

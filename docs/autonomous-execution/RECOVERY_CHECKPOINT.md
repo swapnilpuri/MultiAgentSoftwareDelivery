@@ -386,3 +386,23 @@ and must not retry uncertain effects. No canonical completion credit is granted.
 Continue without routine approval. Quarantine, legacy obligations, exact-head CI,
 independent review, protected merge/deployment and G5 boundaries are unchanged.
 
+Latest published mandatory CI is now confirmed successful: Service d571c8e / run
+49632160494, Contracts 55dd856 / run 49632977279 and Agent ec82f1f / run
+49633278295. Source heads are the full hashes in the preceding checkpoint and
+manifest. All remain draft/unmerged; no successful run was redundantly rerun.
+
+Current uncommitted Service work adds `outcome_api.py`, its router registration,
+additive contract 0.38 and exporter/tests. Ten PostgreSQL outcome checks passed,
+plus a focused real producer-response/additive-contract check. Only the assigned
+coding worker can record a bounded, fenced, confirmed-stopped receipt. Duplicate
+identical receipt is idempotent; changed receipt, over-budget/unknown-stop evidence,
+wrong roles and attempted self-verification are denied. Recovery evidence may be
+retained after grant revocation, without restoring authority or refunding resources.
+Outcome evidence is immutable and independent verification remains pending.
+These control-plane receipts are synthetic tests, not actual worker delivery proof.
+
+Continue worker journal-to-outcome transport, separate independent QA receipts,
+actual Temporal HTTP activities and first application-originated delivery/progress.
+Preserve all source, qualified CI, historical obligations and quarantine; continue
+eligible work without routine review. No G2-G4 completion or acceptance is claimed.
+
