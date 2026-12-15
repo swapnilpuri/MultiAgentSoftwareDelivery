@@ -1755,12 +1755,12 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "runtime_profile_fencing_then_independent_verification_and_temporal_app_integration",
+    "status": "independent_verification_claims_and_receipts_next_then_temporal_app_integration",
     "source_files": [
       "project_service/worker_profiles.py",
       "project_service/profile_api.py",
-      "migrations/versions/0020_worker_profiles.py",
-      "agent_service/coding_authority.py",
+      "agent_service/qa_runtime.py",
+      "agent_service/coding_status.py",
       "agent_service/coding_worker.py"
     ],
     "local_evidence": [
@@ -1778,12 +1778,13 @@
       "Worker boundary 26 PostgreSQL checks passed plus three cross-grant repeat guards and producer contract tests. Agent ten journal/container tests and two real-Git/Docker controller tests passed; HTTP/reasoning are explicit doubles. Current full Service and Agent gates running; no controller HTTP dispatch registered.",
       "Service d571c8e 583 tests/two skips and Contracts 55dd856 131 tests/29 documents fully qualified and published for successor CI. Agent ec82f1f 179 tests/five skips, 27 typed sources, clean security gates; actual endpoint Git/container receipt/replay proof uses explicit HTTP/reasoning doubles.",
       "All latest published worker heads succeeded exact-head CI: Service 49632160494, Contracts 49632977279, Agent 49633278295. New private Service outcome ledger has ten PostgreSQL tests plus real response/additive-contract validation passed; synthetic control-plane receipts are not worker/QA acceptance evidence.",
-      "Local-only Service 87856f6 qualifies outcome evidence with 22 focused PostgreSQL tests/87 typed sources/clean security. Agent dc79eff metadata transport full gate 191 passed/five skips/29 typed sources/clean security. New profile fencing has 11 PostgreSQL and three focused Agent/controller checks passed; current changes remain uncommitted."
+      "Local-only Service 87856f6 qualifies outcome evidence with 22 focused PostgreSQL tests/87 typed sources/clean security. Agent dc79eff metadata transport full gate 191 passed/five skips/29 typed sources/clean security. New profile fencing has 11 PostgreSQL and three focused Agent/controller checks passed; current changes remain uncommitted.",
+      "Local Service 9a96be1 full PostgreSQL gate 597 passed/two skips/90 typed sources/clean security. Agent 083111a has 198 full-gate tests/nine skips before final helper plus targeted literal-mount and 23 real coding/QA sandbox checks. Independent HTTP probes run UID10002 against untrusted UID10001; no business verification receipt exists yet."
     ],
     "remaining": [
-      "Finish runtime operator-profile contracts and full qualification; preserve bounded Git and tool execution",
-      "Implement independent QA receipts and actual Temporal HTTP activities",
-      "Integrate application execution controls and application-originated delivery/recovery/intervention with AEP progress",
+      "Implement independent verification leases/results with distinct worker roles, profile/artifact checks and shared resource fencing",
+      "Connect actual Temporal activities and application execution controls",
+      "Demonstrate application-originated delivery/recovery/intervention and AEP progress",
       "Complete all broader approved requirements and historical obligations; preserve protected gates"
     ],
     "limitations": [

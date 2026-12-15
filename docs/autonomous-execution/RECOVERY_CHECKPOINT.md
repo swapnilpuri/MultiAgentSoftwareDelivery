@@ -428,3 +428,31 @@ also retain strict tool duration/output/resource bounds and bounded untrusted Gi
 metadata traversal. No routine checkpoint approval is required. No product/G2-G4
 completion, independent acceptance, protected merge or deployment is claimed.
 
+Qualified local profile checkpoints are now Service
+`9a96be1bf447ff06f269f7bb127ba6a9685f7251` and Agent
+`083111ae974e14bb7831e60a6f5529e6eb9c03f8`. Service full PostgreSQL gate:
+597 tests/two skips, 90 typed sources, zero secrets and clean audit. Agent full
+gate before the final mount helper: 198 tests/nine skips, 30 typed sources and
+clean security gates; the added helper passed its focused regression and real
+Docker checks. All 23 targeted coding/QA container scenarios pass together.
+
+Operator profile hashes are now retained in the immutable tool journal and checked
+through Source-owned profile proof 0.39 before actual coding tools. Directory
+traversal queue/path limits are bounded, and an independent deadline stops the
+owned check container despite a slow authority callback. Interruption only records
+confirmed stop after owned-container removal. Mount CSV escapes preserve literal
+paths. No implicit image pulls occur in coding/QA checks.
+
+Private QA runtime now runs the SUT as UID 10001 and a fixed probe as UID 10002;
+expected results remain outside the SUT. Six actual QA checks prove behavior,
+probe protection, JSON type correctness, rejection of fake success stdout/exit
+zero, and owned cleanup. It is not yet connected to a verification lease/receipt.
+No Source-owned independent verification is issued by this primitive alone.
+
+Next: separate immutable verification claims/results with role separation, artifact
+integrity/current-profile checks and shared resource fencing; then real Temporal
+activities and application-originated delivery/recovery/AEP progress. Keep broad
+requirements and historical obligations binding. No package/gate completion or
+acceptance credit. Published CI remains d571c8e/55dd856/ec82f1f, all successful;
+the new local slices are intentionally not published separately to avoid CI churn.
+
