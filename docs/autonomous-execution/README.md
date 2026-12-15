@@ -63,9 +63,14 @@ design or let optional cost forecasting delay the integrated workflow.
 `swapnilpuri/masd-orchestrator` / `feat/temporal-workflow-foundation` /
 `c68f207198830b4faf32a0f4089cd68df35bf251` remains quarantined. Its only recorded
 workflow run, 49470073806, is completed/cancelled. Do not push, merge, delete,
-repurpose or use it as an implementation parent. New Orchestrator work is local
-only, with no remote. Repository creation, paid providers, protected merges,
-identity/data changes and production deployment remain unauthorized.
+repurpose or use it as an implementation parent. The separate
+`authority/orchestrator-repository-authorization-2026-12-15.md` explicitly authorized
+PRIVATE `swapnilpuri/masd-orchestrator-runtime`, exact initial candidate `805d04e`
+and a controlled feature branch. Its initial own-repository CI49677416766 passed.
+This scoped exception is pinned by the guard and does not authorize any other
+repository creation, paid providers, protected merges, identity/data changes or
+production deployment. The original seven approved mains are unchanged; a new
+feature publication is not architecture or product acceptance.
 
 Continue eligible G2–G4 work without routine owner approval. Keep mandatory CI,
 exact-head independent verification, manual merge, branch-protection and

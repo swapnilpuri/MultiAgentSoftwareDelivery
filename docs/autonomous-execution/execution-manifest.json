@@ -40,7 +40,7 @@
         "masd-agent-service",
         "masd-llm-gateway",
         "masd-infrastructure",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [],
       "verification": "Confirm independent builds, contract compatibility, migration rehearsal, OIDC/BFF and local stack provenance.",
@@ -505,7 +505,7 @@
         "masd-agent-service",
         "masd-llm-gateway",
         "masd-web",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [
         "roadmap"
@@ -590,7 +590,7 @@
         "masd-agent-service",
         "masd-llm-gateway",
         "masd-web",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [
         "engineering-foundation",
@@ -669,7 +669,7 @@
         "masd-contracts",
         "masd-agent-service",
         "masd-infrastructure",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [
         "durable-orchestration"
@@ -752,7 +752,7 @@
         "masd-project-service",
         "masd-agent-service",
         "masd-web",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [
         "durable-orchestration"
@@ -830,7 +830,7 @@
         "masd-project-service",
         "masd-agent-service",
         "masd-web",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [
         "durable-orchestration",
@@ -911,7 +911,7 @@
         "masd-project-service",
         "masd-agent-service",
         "masd-web",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [
         "local-coding-adapter",
@@ -1072,7 +1072,7 @@
         "masd-llm-gateway",
         "masd-web",
         "masd-infrastructure",
-        "masd-orchestrator"
+        "masd-orchestrator-runtime"
       ],
       "dependencies": [
         "acceptance-and-release"
@@ -1423,11 +1423,10 @@
     "engineering-foundation"
   ],
   "next_actions": [
-    "Qualify and publish coherent existing-repository receipt timeline successors with necessary exact-head CI",
-    "Complete AEP Phase 1 verified events, human intervention controls and bounded correction/recovery paths without fabricating missing supplemental design",
-    "Qualify production worker host packaging and broader approved discovery/design/change/delivery requirements",
-    "Consolidate required fresh local Orchestrator external CI/publication disposition at the protected boundary; quarantine remains unchanged",
-    "Complete independent review, protected merge/post-merge, historical obligations and G3/G4/G5 conditions"
+    "Publish and qualify the scoped Central guard successor",
+    "Implement ordered durable human pause/resume/cancel controls and honest in-flight status",
+    "Implement/requalify project portability/onboarding and every broader canonical package",
+    "Preserve historical obligations, independent review, protected merge/post-merge and G5 acceptance"
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -1733,11 +1732,13 @@
       "classification": "fresh_local_application_delivery_candidate",
       "completion_credit": false,
       "tests_passed": 38,
-      "independent_ci": "requires_protected_external_publication_disposition",
+      "independent_ci": "completed_success",
       "independent_review": "pending",
-      "remote_publication_allowed": false,
+      "remote_publication_allowed": true,
       "application_history_replay": "passed_actual_workflow_no_tool_reexecution",
-      "production_dispatch_enabled": false
+      "production_dispatch_enabled": false,
+      "ci_run": 49677416766,
+      "repository": "swapnilpuri/masd-orchestrator-runtime"
     },
     {
       "repository_role": "contracts",
@@ -1840,7 +1841,8 @@
       "ci_run": 49674718874,
       "independent_review": "pending",
       "merged": false,
-      "draft": true
+      "draft": true,
+      "additional_push_ci_run": 49674710580
     },
     "agent-service": {
       "commit": "47319fe555ac12c7f488ba72429277cf27975fe9",
@@ -1859,6 +1861,17 @@
       "independent_review": "pending",
       "merged": false,
       "draft": true
+    },
+    "local-orchestrator": {
+      "repository": "swapnilpuri/masd-orchestrator-runtime",
+      "commit": "805d04ea34971e6e1e44b763c5c6748392d8dc38",
+      "branch": "feat/fpae-v106-foundation",
+      "private": true,
+      "ci": "completed_success",
+      "ci_run": 49677416766,
+      "independent_review": "pending",
+      "merged": false,
+      "pr": null
     }
   },
   "active_work": {
@@ -1869,7 +1882,7 @@
       "contracts",
       "infrastructure"
     ],
-    "status": "actual_receipt_timeline_restart_and_all_local_gates_passed_final_exact_head_CI_in_progress",
+    "status": "initial_Orchestrator_external_CI_established_owner_control_slice_next",
     "source_files": [
       "project_service/delivery_events.py",
       "scripts/export_delivery_events_contract.py",
@@ -1902,11 +1915,10 @@
       "Final Source 640 tests/two skips/104 typed sources and security audit all passed; final clean npm ci Web 488 Angular/41 Python tests, build/static/security and zero-vulnerability audit passed after a one-package semver 7.8.6 correction"
     ],
     "remaining": [
-      "Qualify and publish coherent existing-repository receipt timeline successors with necessary exact-head CI",
-      "Complete AEP Phase 1 verified events, human intervention controls and bounded correction/recovery paths without fabricating missing supplemental design",
-      "Qualify production worker host packaging and broader approved discovery/design/change/delivery requirements",
-      "Consolidate required fresh local Orchestrator external CI/publication disposition at the protected boundary; quarantine remains unchanged",
-      "Complete independent review, protected merge/post-merge, historical obligations and G3/G4/G5 conditions"
+      "Publish and qualify the scoped Central guard successor",
+      "Implement ordered durable human pause/resume/cancel controls and honest in-flight status",
+      "Implement/requalify project portability/onboarding and every broader canonical package",
+      "Preserve historical obligations, independent review, protected merge/post-merge and G5 acceptance"
     ],
     "limitations": [
       "Actual local demonstration uses deterministic planning and identity fixtures; not complete product acceptance",
@@ -2175,7 +2187,7 @@
     },
     {
       "id": "FRESH-ORCHESTRATOR-EXTERNAL-CI",
-      "status": "owner_disposition_resolved_initial_private_repository_CI_next",
+      "status": "resolved_private_repository_created_exact_initial_CI_passed",
       "affected_roles": [
         "local-orchestrator"
       ],
@@ -2203,7 +2215,8 @@
     "private": true,
     "initial_commit": "805d04ea34971e6e1e44b763c5c6748392d8dc38",
     "branch": "feat/fpae-v106-foundation",
-    "status": "authorized_integrity_verified_creation_and_initial_CI_next"
+    "status": "created_private_exact_initial_head_CI_passed",
+    "ci_run": 49677416766
   },
   "external_orchestrator_publication_rule": "No blanket publication authority; the separately pinned explicit owner exception applies only to the named private runtime repository and controlled clean-root feature lineage."
 }

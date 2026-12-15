@@ -1,5 +1,30 @@
 # Recovery checkpoint — owner v1.0.6
 
+Authorized publication completed: PRIVATE
+`https://github.com/swapnilpuri/masd-orchestrator-runtime`, controlled branch
+`feat/fpae-v106-foundation`, exact unchanged SHA
+`805d04ea34971e6e1e44b763c5c6748392d8dc38`. Initial own-repository push CI
+49677416766 succeeded, including available unit/integration, security, contract
+and image-build checks. Origin and remote branch SHA were independently read back;
+the only remote branch is the controlled feature branch (also GitHub's default
+because this newly authorized repository has no main branch). No main, merge,
+release or deployment was created. Original seven approved mains remain unchanged.
+
+All current component mandatory CI is green: Source32fc464/49674700912,
+Contracts7dafe64/49673348707, Webe34e794/49674718874 plus inherited push49674710580,
+Agent47319fe/49669681676, Infra244a5ad/49673365050 and Orchestrator805d04e/49677416766.
+Central b6a81f4 CI49675227495 passed; new scoped guard/owner-record commit6acaa0f
+passes 92 local tests and clean security and now needs its own successor CI.
+
+The publication boundary is resolved, not a stopping point. Continue current
+Central qualification/publication and then remaining engineering through G2/G3/G4.
+Next coherent slice: durable owner-scoped pause/resume/cancel controls, including
+ordered command identity and explicit unconfirmed/in-flight semantics; cancellation
+must revoke future tool authority and never claim observed cessation without proof.
+Then continue project portability/onboarding and every remaining canonical package.
+Production worker hosting, comprehensive in-flight recovery/correction, broader
+requirements, independent review, historical obligations and G5 acceptance remain.
+
 Owner resolved the protected Orchestrator disposition: explicitly authorized new
 PRIVATE `swapnilpuri/masd-orchestrator-runtime`, initial candidate exactly
 `805d04ea34971e6e1e44b763c5c6748392d8dc38`, controlled feature branch, its own
