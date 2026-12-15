@@ -360,3 +360,29 @@ No controller HTTP route is registered yet; actual application-originated coding
 owning-service outcome recording, independent QA and Temporal integration remain.
 These fixtures do not satisfy the full integrated demonstration. Continue work.
 
+Qualified worker boundary heads: Service `d571c8e60d0aecec659dbc94268262d278eb8506`
+is published to existing draft PR #18, CI 49632160494 in progress. Full local
+PostgreSQL gate: 583 tests/two provider skips, 85 typed sources, zero secrets and
+clean audit. Contracts `55dd856d6508d697962e0c855ac83c6cf5d15e23` is published
+to draft PR #17, CI 49632977279 in progress: 131 tests/29 OpenAPI documents and
+all quality/security gates passed. Additive Service 0.37 and Agent 0.6 preserve
+their previous public interfaces. All other successful component CI is retained.
+
+Agent local head `ec82f1f3b8a11c6b7d6632491eb2bbcb758bd80f` adds optional
+authenticated reference-only coding invocation and read-only journal status.
+Full local gate: 179 tests/five opt-in skips, 27 typed sources, zero secrets and
+clean audit. Fifteen targeted contract/workspace tests passed with actual Git and
+isolated containers, including HTTP invocation/replay with explicit instruction
+and reasoning doubles. Controller execution is not independent acceptance.
+Source, raw output and host paths are omitted from status; verification stays
+pending. Source paths, image, recipes and credentials come only from optional
+operator configuration, disabled by default. Actual Ollama proposal evidence is
+retained separately. Image does not provision a Git/Docker worker host.
+
+Next: immutable owning-service outcomes and independently authorized verification
+receipts; actual Temporal HTTP activities; first application-originated delivery,
+recovery/intervention and AEP progress. Routine correction/retry must stay bounded
+and must not retry uncertain effects. No canonical completion credit is granted.
+Continue without routine approval. Quarantine, legacy obligations, exact-head CI,
+independent review, protected merge/deployment and G5 boundaries are unchanged.
+

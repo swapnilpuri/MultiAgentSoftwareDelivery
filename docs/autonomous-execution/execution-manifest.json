@@ -1672,19 +1672,19 @@
       "draft": true
     },
     "contracts": {
-      "commit": "d019daf276ad2317dc44d97671810888582dbcc1",
+      "commit": "55dd856d6508d697962e0c855ac83c6cf5d15e23",
       "pr": 17,
-      "ci": "completed_success",
-      "ci_run": 49616431462,
+      "ci": "in_progress",
+      "ci_run": 49632977279,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "887e50168b807b119d281b41c681dd1d8794b31b",
+      "commit": "d571c8e60d0aecec659dbc94268262d278eb8506",
       "pr": 18,
-      "ci": "completed_success",
-      "ci_run": 49616408161,
+      "ci": "in_progress",
+      "ci_run": 49632160494,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1725,18 +1725,14 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "authenticated_worker_claim_authority_and_assignment_integration_in_progress_no_dispatch",
+    "status": "owning_service_outcome_independent_verification_and_temporal_activity_integration_in_progress",
     "source_files": [
-      "agent_service/coding_workspace.py",
-      "agent_service/coding_secrets.py",
-      "project_service/attempts.py",
-      "project_service/attempt_database.py",
-      "migrations/versions/0018_execution_attempts.py",
       "project_service/worker_api.py",
-      "project_service/worker_auth.py",
-      "migrations/versions/0019_worker_assignments.py",
+      "project_service/attempts.py",
+      "agent_service/coding_api.py",
+      "agent_service/coding_status.py",
       "agent_service/coding_worker.py",
-      "scripts/export_worker_contract.py"
+      "orchestrator/workflows.py"
     ],
     "local_evidence": [
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
@@ -1750,12 +1746,14 @@
       "Agent 0f98fbf CI 49623078185 failed Linux-only process-flag type checking; corrected successor fb8dc6f passes strict mypy for Linux and Windows and is published for successor CI",
       "Agent fb8dc6f exact-head CI 49624101992 succeeded. Local-only successor ed3bab4 adds fail-closed authority callback and pre-reasoning source screening: 165 tests passed/four opt-in skips, 23 strictly typed sources, zero secrets and clean audit; no matching production route yet.",
       "Service bb75329 full disposable PostgreSQL gate 564 passed/two skips, zero secrets/clean audit. Local 17698ae cross-grant uncertain-slot protection: 13 focused plus four resource tests passed, including concurrent reservations and migration retention.",
-      "Worker boundary 26 PostgreSQL checks passed plus three cross-grant repeat guards and producer contract tests. Agent ten journal/container tests and two real-Git/Docker controller tests passed; HTTP/reasoning are explicit doubles. Current full Service and Agent gates running; no controller HTTP dispatch registered."
+      "Worker boundary 26 PostgreSQL checks passed plus three cross-grant repeat guards and producer contract tests. Agent ten journal/container tests and two real-Git/Docker controller tests passed; HTTP/reasoning are explicit doubles. Current full Service and Agent gates running; no controller HTTP dispatch registered.",
+      "Service d571c8e 583 tests/two skips and Contracts 55dd856 131 tests/29 documents fully qualified and published for successor CI. Agent ec82f1f 179 tests/five skips, 27 typed sources, clean security gates; actual endpoint Git/container receipt/replay proof uses explicit HTTP/reasoning doubles."
     ],
     "remaining": [
-      "Complete atomic attempt claims and resource fencing tests; register authenticated authority callbacks",
-      "Implement immutable independent verification receipts and actual Temporal production activities",
-      "Demonstrate application-originated delivery/recovery/intervention and evidence-based progress; no unsupported ETA"
+      "Collect successor exact-head CI without duplicate reruns",
+      "Implement immutable coding outcomes and independent verification receipts; preserve no-blind-retry/resource guards",
+      "Connect actual Temporal activities and application execution controls",
+      "Demonstrate application-originated delivery/recovery/intervention and AEP progress; complete all remaining approved requirements and historical obligations"
     ],
     "limitations": [
       "No public/production coding or worker API is registered",
@@ -1867,6 +1865,26 @@
       "merged": false,
       "draft": true,
       "repository_role": "agent-service"
+    },
+    {
+      "commit": "887e50168b807b119d281b41c681dd1d8794b31b",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 49616408161,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "project-service"
+    },
+    {
+      "commit": "d019daf276ad2317dc44d97671810888582dbcc1",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 49616431462,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "contracts"
     }
   ],
   "material_blockers": [
