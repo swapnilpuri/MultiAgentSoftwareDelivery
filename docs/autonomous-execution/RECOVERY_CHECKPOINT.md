@@ -324,3 +324,20 @@ runtime; actual tool tests used the operator fixture host. Service's nine focuse
 PostgreSQL attempt checks passed and full regression is still running. Continue
 without requesting routine review; no completion or independent acceptance credit.
 
+Service `bb75329dc1144974992e53fdc1819bffed9c97d7` passed its full disposable
+PostgreSQL gate: 564 tests/two provider skips, 82 strictly typed sources, zero
+secrets and clean dependency audit. Local successor
+`17698aeabb65c4d121dd4b8d89babfb7f9afaffb` preserves unresolved slots across
+replacement grants. Thirteen focused claim/migration tests plus four resource
+tests passed, including concurrent distinct-task reservations and expired slots.
+
+Current uncommitted Service integration adds project-scoped worker credentials
+(empty/denied by default), immutable assignment migration 0019, authenticated
+orchestrator claim/current-grant inspection and assigned-coding-worker authority
+inspection. Human cookies, wrong roles/projects, browser origins and unregistered
+worker targets are denied. No coding dispatch or acceptance endpoint exists.
+The API will have a separate versioned internal contract; public 0.36 must remain
+unchanged. Focused disposable PostgreSQL worker/attempt tests are running. Resume
+by collecting that result, completing producer/consumer contract evidence and
+coherent worker integration before publication. Preserve source and evidence.
+
