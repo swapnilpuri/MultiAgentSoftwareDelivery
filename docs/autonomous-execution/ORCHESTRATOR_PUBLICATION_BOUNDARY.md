@@ -1,5 +1,15 @@
 # Fresh Orchestrator — protected external CI disposition
 
+Current disposition: resolved by the owner's explicit
+[repository authorization](authority/orchestrator-repository-authorization-2026-12-15.md).
+Only new PRIVATE `swapnilpuri/masd-orchestrator-runtime` is authorized for initial
+publication of exact candidate `805d04ea34971e6e1e44b763c5c6748392d8dc38` on the
+controlled feature branch. Its own mandatory exact-head CI must be collected before
+autonomous continuation. Historical quarantine and every other restriction persist.
+The candidate passed full local qualification and a six-commit/46-file-version native
+provenance, intended-file and secret audit with zero findings. The original boundary
+analysis below is historical context; do not request this resolved decision again.
+
 This is a concrete publication decision for the clean candidate, not architecture
 approval, permission to reuse historical implementation, or product acceptance.
 

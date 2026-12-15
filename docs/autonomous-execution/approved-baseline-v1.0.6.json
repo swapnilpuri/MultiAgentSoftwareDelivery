@@ -37,6 +37,12 @@
       "sha256_utf8_lf": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
       "original_attachment_sha256": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
       "precedence": "current"
+    },
+    {
+      "id": "orchestrator-repository-authorization-2026-12-15",
+      "path": "docs/autonomous-execution/authority/orchestrator-repository-authorization-2026-12-15.md",
+      "sha256_utf8_lf": "f7308733d480d5db8ce069ac7ac9712e937152dfce286afda4c8d8d0fb4d62ca",
+      "precedence": "scoped_private_orchestrator_publication_exception_only"
     }
   ],
   "repositories": [
@@ -176,5 +182,12 @@
       "sha256_utf8_lf": "67e3a09b37dc7f9ef17257d4b56050577c0e9af68fb1694dd1f203541ab49b9f",
       "classification": "non_executable_reconciliation_input"
     }
-  ]
+  ],
+  "orchestrator_repository_authorization": {
+    "repository": "swapnilpuri/masd-orchestrator-runtime",
+    "private": true,
+    "initial_commit": "805d04ea34971e6e1e44b763c5c6748392d8dc38",
+    "branch": "feat/fpae-v106-foundation",
+    "authority_id": "orchestrator-repository-authorization-2026-12-15"
+  }
 }

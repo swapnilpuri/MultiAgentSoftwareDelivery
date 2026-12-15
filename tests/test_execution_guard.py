@@ -171,3 +171,70 @@ def test_independent_root_and_remote_are_enforced(action_workspace, documents, m
     guard.git(checkout, "remote", "add", "origin", "https://example.invalid/remote")
     with pytest.raises(guard.BaselineRejected, match="provenance or isolation"):
         guard.verify_local_orchestrator(baseline, "edit", head, action_workspace)
+
+
+@pytest.fixture
+def authorized_orchestrator(action_workspace, documents, monkeypatch):
+    checkout = action_workspace.parent / "fpae-v106-orchestrator"
+    action_workspace.rename(checkout)
+    guard.git(checkout, "remote", "remove", "origin")
+    guard.git(checkout, "checkout", "-b", "feat/fpae-v106-foundation")
+    head = guard.git(checkout, "rev-parse", "HEAD")
+    monkeypatch.setattr(guard, "LOCAL_ORCHESTRATOR_ROOT", head)
+    monkeypatch.setattr(guard, "ORCHESTRATOR_PUBLICATION_HEAD", head)
+    baseline = documents[0]
+    baseline["clean_orchestrator"]["approved_local_root"] = head
+    baseline["orchestrator_repository_authorization"]["initial_commit"] = head
+    return checkout, baseline, head, action_workspace
+
+
+def test_scoped_owner_authority_allows_only_exact_initial_clean_creation(authorized_orchestrator):
+    checkout, baseline, head, root = authorized_orchestrator
+    result = guard.verify_local_orchestrator(baseline, "repository_create", head, root)
+    assert result["repository"] == "swapnilpuri/masd-orchestrator-runtime"
+    (checkout / "unreviewed.txt").write_text("Uncommitted source", encoding="utf-8")
+    with pytest.raises(guard.BaselineRejected, match="clean committed"):
+        guard.verify_local_orchestrator(baseline, "repository_create", head, root)
+
+
+def test_private_origin_is_required_before_controlled_publication(
+    authorized_orchestrator, monkeypatch
+):
+    checkout, baseline, head, root = authorized_orchestrator
+    with pytest.raises(guard.BaselineRejected, match="private origin"):
+        guard.verify_local_orchestrator(baseline, "feature_publish", head, root)
+    guard.git(
+        checkout, "remote", "add", "origin", "https://github.com/" + guard.ORCHESTRATOR_REPOSITORY
+    )
+    observed = []
+    monkeypatch.setattr(guard, "ensure_private_orchestrator", lambda: observed.append(True))
+    result = guard.verify_local_orchestrator(baseline, "feature_publish", head, root)
+    assert result["head"] == head and observed == [True]
+    guard.git(
+        checkout, "remote", "set-url", "origin", "https://github.com/swapnilpuri/masd-orchestrator"
+    )
+    with pytest.raises(guard.BaselineRejected, match="unauthorized remote"):
+        guard.verify_local_orchestrator(baseline, "feature_publish", head, root)
+
+
+@pytest.mark.parametrize("action", ["merge", "deploy", "release"])
+def test_scoped_publication_never_authorizes_protected_actions(authorized_orchestrator, action):
+    _, baseline, head, root = authorized_orchestrator
+    with pytest.raises(guard.BaselineRejected):
+        guard.verify_local_orchestrator(baseline, action, head, root)
+
+
+def test_public_orchestrator_target_is_denied(monkeypatch):
+    from types import SimpleNamespace
+
+    monkeypatch.setattr(guard.subprocess, "run", lambda *a, **k: SimpleNamespace(stdout="false"))
+    with pytest.raises(guard.BaselineRejected, match="remain private"):
+        guard.ensure_private_orchestrator()
+
+
+def test_new_owner_record_cannot_substitute_repository_or_candidate(documents):
+    documents[0]["orchestrator_repository_authorization"]["repository"] = (
+        "swapnilpuri/masd-orchestrator"
+    )
+    with pytest.raises(guard.BaselineRejected, match="publication authority"):
+        guard.validate_documents(*documents)

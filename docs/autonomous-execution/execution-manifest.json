@@ -1775,7 +1775,7 @@
       "classification": "fresh_locally_verified_durable_receipt_monitor_candidate",
       "completion_credit": false,
       "tests_passed": 640,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49674700912,
       "independent_review": "pending"
     },
@@ -1785,7 +1785,7 @@
       "classification": "fresh_locally_verified_durable_receipt_monitor_candidate",
       "completion_credit": false,
       "tests_passed": 488,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49674718874,
       "independent_review": "pending"
     }
@@ -1827,7 +1827,7 @@
     "project-service": {
       "commit": "32fc464944f08ae50536e9200cc10133a7e1554b",
       "pr": 18,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49674700912,
       "independent_review": "pending",
       "merged": false,
@@ -1836,7 +1836,7 @@
     "web": {
       "commit": "e34e7941adccfb3d04ca71c78f2da0c97cacc2e6",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49674718874,
       "independent_review": "pending",
       "merged": false,
@@ -2175,7 +2175,7 @@
     },
     {
       "id": "FRESH-ORCHESTRATOR-EXTERNAL-CI",
-      "status": "owner_publication_disposition_requested_unaffected_checks_continue",
+      "status": "owner_disposition_resolved_initial_private_repository_CI_next",
       "affected_roles": [
         "local-orchestrator"
       ],
@@ -2183,7 +2183,8 @@
       "required_gate": "mandatory exact-head external CI for orchestration foundation",
       "evidence": "Fresh standalone local repository has no remote; owner v1.0.6 section 3 reserves external repository/publication disposition and preserves historical quarantine",
       "owner_action": "Identify and authorize a separate external repository for the clean candidate or explicitly authorize a new private repository and name; no automatic creation/publication",
-      "unaffected_work": "Collect current full Service gate, existing-repository successor CI, reconcile durable evidence and checkpoint; do not bypass G2 or misstate complete product acceptance"
+      "unaffected_work": "Collect current full Service gate, existing-repository successor CI, reconcile durable evidence and checkpoint; do not bypass G2 or misstate complete product acceptance",
+      "resolution": "Owner explicitly authorized private swapnilpuri/masd-orchestrator-runtime and exact initial candidate 805d04ea34971e6e1e44b763c5c6748392d8dc38; verified clean intended source, fresh-root history and secrets; do not reinterpret as product acceptance or protected-action authority."
     }
   ],
   "session_boundary": {
@@ -2195,5 +2196,14 @@
     "implementation_resume_point": "Roadmap and dependency DAG, trusted repository verification, application execution authority and actual dispatch after mandatory CI recovery",
     "central_checkpoint_publication": "Local commit only while Actions account billing is blocked; do not claim remote CI for this checkpoint",
     "status": "resolved_autonomous_execution_continues"
-  }
+  },
+  "scoped_orchestrator_publication": {
+    "authority_id": "orchestrator-repository-authorization-2026-12-15",
+    "repository": "swapnilpuri/masd-orchestrator-runtime",
+    "private": true,
+    "initial_commit": "805d04ea34971e6e1e44b763c5c6748392d8dc38",
+    "branch": "feat/fpae-v106-foundation",
+    "status": "authorized_integrity_verified_creation_and_initial_CI_next"
+  },
+  "external_orchestrator_publication_rule": "No blanket publication authority; the separately pinned explicit owner exception applies only to the named private runtime repository and controlled clean-root feature lineage."
 }

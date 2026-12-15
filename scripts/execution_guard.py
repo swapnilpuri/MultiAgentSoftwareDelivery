@@ -13,6 +13,9 @@ DIRECTORY = Path("docs/autonomous-execution")
 AUTHORITY_HASH = "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786"
 QUARANTINE = "c68f207198830b4faf32a0f4089cd68df35bf251"
 LOCAL_ORCHESTRATOR_ROOT = "d4585e9a93d0fe063fb9e36e12fffd37013aa093"
+ORCHESTRATOR_PUBLICATION_HEAD = "805d04ea34971e6e1e44b763c5c6748392d8dc38"
+ORCHESTRATOR_AUTHORITY_HASH = "f7308733d480d5db8ce069ac7ac9712e937152dfce286afda4c8d8d0fb4d62ca"
+ORCHESTRATOR_REPOSITORY = "swapnilpuri/masd-orchestrator-runtime"
 BASES = {
     "central": ("MultiAgentSoftwareDelivery", "04a36099d394434c3cf86dfd5f5c8f86186cec65"),
     "contracts": ("masd-contracts", "216b837307bedd61803a6037e925525052b8702f"),
@@ -78,6 +81,28 @@ def validate_documents(
         directory = "fpae-v106-" + ("gateway" if row["id"] == "llm-gateway" else row["id"])
         if row.get("local_directory") != directory or row.get("approved_branch") != "main":
             raise BaselineRejected("An approved checkout identity was substituted")
+    scoped = baseline.get("orchestrator_repository_authorization")
+    if scoped is not None and (
+        scoped
+        != {
+            "repository": ORCHESTRATOR_REPOSITORY,
+            "private": True,
+            "initial_commit": ORCHESTRATOR_PUBLICATION_HEAD,
+            "branch": "feat/fpae-v106-foundation",
+            "authority_id": "orchestrator-repository-authorization-2026-12-15",
+        }
+        or not any(
+            source.get("id") == scoped["authority_id"]
+            and source.get("path")
+            == (
+                "docs/autonomous-execution/authority/"
+                "orchestrator-repository-authorization-2026-12-15.md"
+            )
+            and source.get("sha256_utf8_lf") == ORCHESTRATOR_AUTHORITY_HASH
+            for source in baseline.get("authority_sources", [])
+        )
+    ):
+        raise BaselineRejected("The explicit Orchestrator publication authority changed")
     if any(value is not False for value in baseline.get("restrictions", {}).values()) or set(
         baseline.get("restrictions", {})
     ) != {
@@ -228,10 +253,13 @@ def verify_action(
 def verify_local_orchestrator(
     baseline: dict[str, Any], action: str, expected_head: str | None, root: Path
 ) -> dict[str, str]:
-    """The owner authorized a new independent local baseline, never old-repo publication."""
+    """Retain the clean root and enforce the owner's separate private-target exception."""
     row = baseline["clean_orchestrator"]
+    scoped = baseline.get("orchestrator_repository_authorization")
+    publication_actions = EXTERNAL_ACTIONS | {"repository_create", "configure_remote"}
     if (
-        action not in LOCAL_ACTIONS
+        action not in LOCAL_ACTIONS | publication_actions
+        or (action in publication_actions and (not scoped or expected_head is None))
         or row.get("approved_local_root") != LOCAL_ORCHESTRATOR_ROOT
         or row.get("local_directory") != "fpae-v106-orchestrator"
         or row.get("implementation_branch") != "feat/fpae-v106-foundation"
@@ -243,7 +271,6 @@ def verify_local_orchestrator(
     if (
         checkout.parent != root.parent.resolve()
         or Path(git(checkout, "rev-parse", "--show-toplevel")).resolve() != checkout
-        or git(checkout, "remote")
         or git(checkout, "branch", "--show-current") != row["implementation_branch"]
         or git(checkout, "rev-list", "--max-parents=0", "HEAD") != LOCAL_ORCHESTRATOR_ROOT
     ):
@@ -251,6 +278,39 @@ def verify_local_orchestrator(
     head = git(checkout, "rev-parse", "HEAD")
     if expected_head is not None and expected_head != head:
         raise BaselineRejected("Source changed after the action was prepared")
+    remotes = git(checkout, "remote").splitlines()
+    if remotes or action in publication_actions:
+        if not scoped or scoped.get("repository") != ORCHESTRATOR_REPOSITORY:
+            raise BaselineRejected("Local-only Orchestrator provenance or isolation changed")
+        if remotes and (
+            remotes != ["origin"]
+            or git(checkout, "config", "--get", "remote.origin.url").removesuffix(".git")
+            != "https://github.com/" + ORCHESTRATOR_REPOSITORY
+        ):
+            raise BaselineRejected(
+                "Orchestrator provenance or isolation changed: unauthorized remote"
+            )
+        git(checkout, "merge-base", "--is-ancestor", ORCHESTRATOR_PUBLICATION_HEAD, head)
+        if action in publication_actions:
+            if expected_head is None or git(checkout, "status", "--porcelain"):
+                raise BaselineRejected(
+                    "Publication requires the exact prepared clean committed head"
+                )
+            if not remotes and head != ORCHESTRATOR_PUBLICATION_HEAD:
+                raise BaselineRejected(
+                    "Initial publication must use the exact owner-authorized head"
+                )
+            if action in EXTERNAL_ACTIONS and remotes != ["origin"]:
+                raise BaselineRejected("An explicitly authorized private origin is required")
+            if action != "repository_create":
+                ensure_private_orchestrator()
+        return {
+            "baseline_id": baseline["baseline_id"],
+            "repository": ORCHESTRATOR_REPOSITORY,
+            "head": head,
+            "action": action,
+            "authority": scoped["authority_id"],
+        }
     return {
         "baseline_id": baseline["baseline_id"],
         "repository": "local-only/masd-orchestrator",
@@ -258,6 +318,18 @@ def verify_local_orchestrator(
         "action": action,
         "authority": "recovery-v1.0.6-clean-local-baseline",
     }
+
+
+def ensure_private_orchestrator() -> None:
+    private = subprocess.run(
+        ["gh", "api", "repos/" + ORCHESTRATOR_REPOSITORY, "--jq", ".private"],
+        check=True,
+        capture_output=True,
+        text=True,
+        timeout=15,
+    ).stdout.strip()
+    if private != "true":
+        raise BaselineRejected("The authorized Orchestrator repository must remain private")
 
 
 def main() -> None:

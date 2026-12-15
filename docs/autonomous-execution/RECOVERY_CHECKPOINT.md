@@ -1,5 +1,26 @@
 # Recovery checkpoint — owner v1.0.6
 
+Owner resolved the protected Orchestrator disposition: explicitly authorized new
+PRIVATE `swapnilpuri/masd-orchestrator-runtime`, initial candidate exactly
+`805d04ea34971e6e1e44b763c5c6748392d8dc38`, controlled feature branch, its own
+mandatory exact-head CI, then autonomous v1.0.6 continuation. The complete decision
+is retained in `authority/orchestrator-repository-authorization-2026-12-15.md`,
+pinned SHA256 `f7308733d480d5db8ce069ac7ac9712e937152dfce286afda4c8d8d0fb4d62ca`.
+No quarantine, architecture, paid-provider, merge, release or deployment permission
+changed. The guard has a narrow named-private-repository exception; seven approved
+mains and blanket restrictions remain intact. Central qualification: 92 tests,
+strict types/static checks, zero secrets and clean audit.
+
+Before creation/publication, the unchanged Orchestrator passed its full 38-test,
+14-typed-source gate and clean security/audit. Native Git integrity/provenance and
+every reachable historical file version were inspected: six commits, 46 unique
+file versions, 380676 bytes, only intended ordinary files and zero secret findings.
+No historical candidate was a parent. Repository creation/push/CI is the next action;
+do not yet claim it occurred. Continue autonomously after collecting its exact-head
+CI. Existing Service CI49674700912 and Web PR CI49674718874 succeeded; the inherited
+Web push workflow49674710580 is still running. No prior-repository CI qualifies the
+new Orchestrator candidate.
+
 Central consolidation passed its complete gate: 85 tests, strict typing, governance,
 authority/baseline guard, lint/format, zero secrets and clean audit. The consolidated
 evidence and protected Orchestrator disposition package are ready for the existing

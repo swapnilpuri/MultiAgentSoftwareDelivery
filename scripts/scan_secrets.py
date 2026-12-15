@@ -7,7 +7,14 @@ from pathlib import Path
 from detect_secrets.core.secrets_collection import SecretsCollection
 from detect_secrets.settings import default_settings
 
-from scripts.execution_guard import AUTHORITY_HASH, BASES, LOCAL_ORCHESTRATOR_ROOT, QUARANTINE
+from scripts.execution_guard import (
+    AUTHORITY_HASH,
+    BASES,
+    LOCAL_ORCHESTRATOR_ROOT,
+    ORCHESTRATOR_AUTHORITY_HASH,
+    ORCHESTRATOR_PUBLICATION_HEAD,
+    QUARANTINE,
+)
 
 
 def reviewed_hash_metadata(name: str, line: str, finding_type: str) -> bool:
@@ -19,7 +26,7 @@ def reviewed_hash_metadata(name: str, line: str, finding_type: str) -> bool:
         "docs/governance/STANDARDS_MANIFEST.yaml": r"(?:source|imported)_sha256",
         "docs/04-ui-ux/approved-v5.0/BASELINE-INTEGRITY.json": r"(?:baseline_|current_)?sha256",
         "docs/autonomous-execution/approved-baseline-v1.0.6.json": (
-            r"sha256_utf8_lf|original_attachment_sha256|tree_sha256|approved_commit|commit|approved_local_root"
+            r"sha256_utf8_lf|original_attachment_sha256|tree_sha256|approved_commit|commit|approved_local_root|initial_commit"
         ),
         "docs/autonomous-execution/requirements-inventory.json": (
             r"sha256_utf8_lf|original_attachment_sha256|commit"
@@ -37,11 +44,14 @@ def reviewed_hash_metadata(name: str, line: str, finding_type: str) -> bool:
             AUTHORITY_HASH,
             QUARANTINE,
             LOCAL_ORCHESTRATOR_ROOT,
+            ORCHESTRATOR_AUTHORITY_HASH,
+            ORCHESTRATOR_PUBLICATION_HEAD,
             *(sha for _, sha in BASES.values()),
         }
         return any('"' + digest + '"' in line for digest in constants) and bool(
             re.fullmatch(
-                r'(?:AUTHORITY_HASH|QUARANTINE|LOCAL_ORCHESTRATOR_ROOT) = "[a-f0-9]+"|'
+                r"(?:AUTHORITY_HASH|QUARANTINE|LOCAL_ORCHESTRATOR_ROOT|ORCHESTRATOR_AUTHORITY_HASH|"
+                r'ORCHESTRATOR_PUBLICATION_HEAD) = "[a-f0-9]+"|'
                 r'    "[a-z-]+": \("[A-Za-z-]+", "[a-f0-9]+"\),',
                 line,
             )
