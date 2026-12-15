@@ -1734,7 +1734,9 @@
       "migrations/versions/0018_execution_attempts.py",
       "project_service/worker_api.py",
       "project_service/worker_auth.py",
-      "migrations/versions/0019_worker_assignments.py"
+      "migrations/versions/0019_worker_assignments.py",
+      "agent_service/coding_worker.py",
+      "scripts/export_worker_contract.py"
     ],
     "local_evidence": [
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
@@ -1747,7 +1749,8 @@
       "Service immutable attempt claims: nine focused disposable PostgreSQL checks passed, including concurrent uniqueness and current-grant revocation; full regression in progress",
       "Agent 0f98fbf CI 49623078185 failed Linux-only process-flag type checking; corrected successor fb8dc6f passes strict mypy for Linux and Windows and is published for successor CI",
       "Agent fb8dc6f exact-head CI 49624101992 succeeded. Local-only successor ed3bab4 adds fail-closed authority callback and pre-reasoning source screening: 165 tests passed/four opt-in skips, 23 strictly typed sources, zero secrets and clean audit; no matching production route yet.",
-      "Service bb75329 full disposable PostgreSQL gate 564 passed/two skips, zero secrets/clean audit. Local 17698ae cross-grant uncertain-slot protection: 13 focused plus four resource tests passed, including concurrent reservations and migration retention."
+      "Service bb75329 full disposable PostgreSQL gate 564 passed/two skips, zero secrets/clean audit. Local 17698ae cross-grant uncertain-slot protection: 13 focused plus four resource tests passed, including concurrent reservations and migration retention.",
+      "Worker boundary 26 PostgreSQL checks passed plus three cross-grant repeat guards and producer contract tests. Agent ten journal/container tests and two real-Git/Docker controller tests passed; HTTP/reasoning are explicit doubles. Current full Service and Agent gates running; no controller HTTP dispatch registered."
     ],
     "remaining": [
       "Complete atomic attempt claims and resource fencing tests; register authenticated authority callbacks",

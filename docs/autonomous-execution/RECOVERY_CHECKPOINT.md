@@ -341,3 +341,22 @@ unchanged. Focused disposable PostgreSQL worker/attempt tests are running. Resum
 by collecting that result, completing producer/consumer contract evidence and
 coherent worker integration before publication. Preserve source and evidence.
 
+Scoped worker boundary continuation: 26 PostgreSQL worker/attempt tests passed;
+three additional replacement-grant checks prove that larger parallel capacity
+cannot repeat an unresolved task. Actual producer responses pass additive 0.37
+contract validation while public 0.36 stays unchanged. Contracts passed 130 full
+tests/28 documents; the later server-context addition passed focused validation.
+Current Service full regression is running on frozen source with four scoped
+internal routes and additive assignment migration 0019. No coding dispatch exists.
+
+Agent current uncommitted work adds server-owned local-only instruction retrieval,
+exact model-route pinning, authority checks before/during inference and a private
+operator-configured coding controller. All ten durable workspace/container tests
+passed after hash-chained journal/budget integration; two new controller tests
+passed with real Git/Docker and explicit HTTP/reasoning doubles. A withdrawn
+authority test cancels in-flight reasoning and records cancellation as requested,
+without claiming confirmed model termination. The full Agent gate is running.
+No controller HTTP route is registered yet; actual application-originated coding,
+owning-service outcome recording, independent QA and Temporal integration remain.
+These fixtures do not satisfy the full integrated demonstration. Continue work.
+
