@@ -221,3 +221,63 @@ local Orchestrator remains at `941cc7885c35093db0aa0a5de083bbe51a42ae9f`, with
 no remote. Quarantine, historical obligations, independent review and protected
 merge/deployment gates remain unchanged. No canonical package or G2-G4 completion
 credit is assigned. Do not stop for routine checkpoint review.
+
+## Application authority and real local reasoning — continuation
+
+All six previously published heads reached successful exact-head CI: Central
+4c4fb48 (49608901861), Service 1d2b5fa (49607523096), Contracts 19a49d6
+(49607556779), Web 620533a (49607574129), Agent 3fe2315 (49607722200), and
+Infrastructure c308e59 (49607741518). No protected merge or deployment occurred.
+
+New current application authority candidates are now published to the same
+existing draft PR branches:
+
+| Role / PR | Exact source head | Mandatory successor CI |
+| --- | --- | --- |
+| Service #18 | `887e50168b807b119d281b41c681dd1d8794b31b` | 49616408161, in progress |
+| Contracts #17 | `d019daf276ad2317dc44d97671810888582dbcc1` | 49616431462, success |
+| Web #30 | `1caadc797d0065de1dbe14cf3c0ddcb3c40c378c` | 49616460606, in progress |
+
+Contract 0.36.0 adds immutable scoped grants/revocations and readiness/history.
+Human consent binds exact approved policy/plan/decision, local model, closed task
+scope and resource limits. Native project-scoped operator registrations verify
+actual commit/tree/blob bytes and current branch/index/content; application
+requests cannot supply paths. Proof is **local_registered_git**, not remote
+GitHub/protection attestation. Every grant inspection/replay rechecks current
+scope, repository and model routing. Archive, expiry, drift and revocation deny
+authority. Workers remain unavailable and these APIs do not start tools/Temporal.
+
+Local verification: full PostgreSQL gate **552 passed/two provider skips** before
+final directory/config hardening; current authority/verifier/contract suite **32
+passed**, with explicit archived/nonapprover readiness checks also passing. Strict
+types pass 80 sources. A rebuilt source-head-labeled Service image includes Git
+and passes `scripts.check_repository_image` as non-root with a read-only source,
+read-only rootfs, dropped capabilities and no network. Web full gate **475 Angular
+and 41 governance tests**; Contracts **129 tests/27 OpenAPI documents**. Real
+Angular/API/PostgreSQL/native-Git consent, reload, drift and revocation passed all
+three browser engines. Final captures are separate ignored artifacts. No retained
+repository, service, identity or data was changed. No paid provider was used.
+
+Agent now has local-only proposal commit
+`b26b79b1096599e4e4a6f9a2c32a31857d1c6dec`, not yet published. Its private
+LangGraph proposal primitive passed 132 full-gate tests and actual installed
+Ollama qwen2.5:7b through a fresh Gateway produced a valid scoped patch proposal.
+The opt-in runner is `scripts.verify_local_proposal` with
+`MASD_RUN_LOCAL_CODING=1`; no coding tool executes there. Source/blob/path/byte
+constraints and local-provider-only routing are enforced, and new graph tracing
+is disabled. See the Agent handoff and ignored fixture proposal artifact.
+
+Fresh Gateway worktree `fpae-v106-gateway` is created from exact approved
+`4704e394eaf16a5b784df9d8a2f497c9f8960ba0`, branch `feat/fpae-v106-runtime`.
+Its own frozen environment passes all 127 tests, quality/security/dependency gates;
+no Gateway source changed or extra CI was initiated for that unchanged baseline.
+
+Current uncommitted Agent work adds `coding_repository.py`, a worker-side source
+guard adapted solely from current v106 Service source, plus domain and native Git
+tests. Twenty-four source/reasoning tests pass independently in Agent. Continue
+isolated workspace/tool provisioning, atomic attempt claims/fencing, immutable
+verification receipts and actual Temporal activities. Do not call proposal-only
+reasoning an operational coding adapter. Full application-originated delivery,
+recovery/intervention, durable progress and broader accepted requirements remain.
+Historical obligations and quarantine remain intact. No G2-G4 completion credit
+or G5 acceptance is claimed; continue without a routine checkpoint approval.

@@ -1594,12 +1594,62 @@
       "independent_ci": "completed_success",
       "ci_run": 49607741518,
       "independent_review": "pending"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "887e50168b807b119d281b41c681dd1d8794b31b",
+      "classification": "fresh_locally_verified_execution_authority_candidate",
+      "completion_credit": false,
+      "tests_passed": 552,
+      "independent_ci": "in_progress",
+      "ci_run": 49616408161,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "d019daf276ad2317dc44d97671810888582dbcc1",
+      "classification": "fresh_locally_verified_execution_authority_candidate",
+      "completion_credit": false,
+      "tests_passed": 129,
+      "independent_ci": "completed_success",
+      "ci_run": 49616431462,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "web",
+      "commit": "1caadc797d0065de1dbe14cf3c0ddcb3c40c378c",
+      "classification": "fresh_locally_verified_execution_authority_candidate",
+      "completion_credit": false,
+      "tests_passed": 475,
+      "independent_ci": "in_progress",
+      "ci_run": 49616460606,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "b26b79b1096599e4e4a6f9a2c32a31857d1c6dec",
+      "classification": "local_only_coding_proposal_primitive_not_operational_adapter",
+      "completion_credit": false,
+      "tests_passed": 132,
+      "independent_ci": "pending_coherent_tool_integration_publication",
+      "actual_local_model_proposal": "passed_ollama_qwen2.5_7b_fresh_gateway_fixture",
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "llm-gateway",
+      "commit": "4704e394eaf16a5b784df9d8a2f497c9f8960ba0",
+      "classification": "fresh_approved_baseline_local_requalification",
+      "completion_credit": false,
+      "tests_passed": 127,
+      "local_quality_security_audit": "passed",
+      "actual_local_model_proposal": "passed_as_gateway_for_agent_fixture",
+      "local_directory": "fpae-v106-gateway"
     }
   ],
   "verified_progress": {
     "baseline_recovery": "local_gate_and_independent_ci_passed_85_tests_at_eea551c",
     "policy_drafts": "owner_scoped_persistence_and_three_browser_roundtrips_verified",
-    "execution_authority": "not_implemented",
+    "execution_authority": "immutable_human_scoped_grants_revocation_and_fresh_local_repository_attestation_verified_locally_workers_unavailable",
     "worker_dispatch": "not_implemented",
     "application_delivery_lifecycle": "not_demonstrated",
     "aep_phase_1": "pending_first_eligible_execution_boundary",
@@ -1607,41 +1657,42 @@
     "ux_readiness": "source_bound_immutable_revisions_and_decisions_verified_locally_three_browser_engines_ci_blocked",
     "temporal_recovery": "real_postgresql_temporal_worker_replacement_and_history_replay_verified_with_fixture_activities_only",
     "roadmap": "source_bound_hierarchy_dependency_waves_and_three_browser_roundtrips_verified_locally",
-    "agent_dependency_security": "orjson_removed_via_upstream_langgraph_family_updates_audit_and_independent_ci_passed"
+    "agent_dependency_security": "orjson_removed_via_upstream_langgraph_family_updates_audit_and_independent_ci_passed",
+    "local_model_proposals": "actual_ollama_gateway_langgraph_in_scope_proposal_passed_no_tools_or_product_execution_credit"
   },
   "publication": {
     "central": {
-      "commit": "eea551c0897680b0a6311f0003298652a7b36e1d",
+      "commit": "4c4fb48738ba6f0ac842b30efcde68dff9090511",
       "pr": 36,
       "ci": "completed_success",
-      "ci_run": 49482136044,
+      "ci_run": 49608901861,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "contracts": {
-      "commit": "19a49d68a3161b2c945b886781200bcabeddc5f3",
+      "commit": "d019daf276ad2317dc44d97671810888582dbcc1",
       "pr": 17,
       "ci": "completed_success",
-      "ci_run": 49607556779,
+      "ci_run": 49616431462,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "1d2b5fa0b55c252dc224bc5b2fa776326ffd9814",
+      "commit": "887e50168b807b119d281b41c681dd1d8794b31b",
       "pr": 18,
       "ci": "in_progress",
-      "ci_run": 49607523096,
+      "ci_run": 49616408161,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "620533a1ecb34f5ee9bb83a7a804dc56f9bd9d4e",
+      "commit": "1caadc797d0065de1dbe14cf3c0ddcb3c40c378c",
       "pr": 30,
       "ci": "in_progress",
-      "ci_run": 49607574129,
+      "ci_run": 49616460606,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1666,34 +1717,38 @@
     }
   },
   "active_work": {
-    "package": "execution-authority",
+    "package": "local-coding-adapter",
     "repository_roles": [
       "project-service",
       "local-orchestrator",
-      "agent-service"
+      "agent-service",
+      "llm-gateway"
     ],
-    "status": "trusted_repository_verifier_implementation_in_progress_uncommitted_not_acceptance",
+    "status": "isolated_tool_backend_and_atomic_attempt_claims_in_progress_not_operational",
     "source_files": [
-      "project_service/repository_verifier.py",
-      "tests/test_repository_verifier.py"
+      "agent_service/coding_schema.py",
+      "agent_service/coding_repository.py",
+      "tests/test_coding_repository.py"
     ],
     "local_evidence": [
-      "Ten native Git repository verification boundary tests passed; strict mypy passed for 75 sources",
-      "Fresh source-bound roadmap candidate full PostgreSQL gate: 522 tests plus one subsequent contract test",
-      "Web current full gate: 469 Angular tests plus 41 governance tests",
-      "Actual roadmap browser flow: three engines passed and twelve final theme/responsive captures",
-      "Dashboard/workspace eleven tests passed; shell/rail regressions passed",
-      "Agent upstream security dependency replacement: 123 tests, audit and Docker build passed"
+      "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
+      "Non-root rebuilt exact-head Service image verifies read-only source with network disabled, rootfs read-only and capabilities dropped",
+      "Current Web 475 Angular plus 41 governance tests; actual three-engine API/PostgreSQL/native Git consent/drift/revocation proof passed",
+      "Contracts 129 tests and 27 OpenAPI documents passed",
+      "Actual installed Ollama qwen2.5:7b via fresh Gateway and Agent LangGraph produced a valid bounded proposal; no tools executed",
+      "Independent Agent-side source guard adapted only from current v106 source passed 24 native/reasoning tests; these latest source-guard files remain uncommitted"
     ],
     "remaining": [
-      "Collect current Service and Web CI without unnecessary reruns",
-      "Integrate trusted server registrations, fresh repository attestations and scoped immutable application grants",
-      "Implement actual local coding adapter and Temporal dispatch; demonstrate application-originated recovery and verified progress"
+      "Collect current Service/Web exact-head CI, preserve completed gates without duplicate reruns",
+      "Implement isolated workspace provisioning and real bounded tools/checkpoints",
+      "Add atomic current-authority attempt claims, fencing, independent verification receipts and Temporal production activities",
+      "Demonstrate application-originated delivery/recovery/intervention and evidence-based progress; no unsupported ETA"
     ],
     "limitations": [
-      "Native verifier is not yet registered as an API or production capability",
-      "Model catalog availability is not actual coding execution",
-      "No package/G2-G4 or acceptance credit"
+      "No public/production coding or worker API is registered",
+      "Local model proposal is engineering fixture evidence, not application coding or QA evidence",
+      "Native source proof is local_registered_git; no remote GitHub/protection attestation",
+      "All canonical package completion credit remains false"
     ]
   },
   "publication_history": [
@@ -1759,6 +1814,36 @@
       "merged": false,
       "draft": true,
       "ci_attempt": 2
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "1d2b5fa0b55c252dc224bc5b2fa776326ffd9814",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 49607523096,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "19a49d68a3161b2c945b886781200bcabeddc5f3",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 49607556779,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "620533a1ecb34f5ee9bb83a7a804dc56f9bd9d4e",
+      "pr": 30,
+      "ci": "completed_success",
+      "ci_run": 49607574129,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     }
   ],
   "material_blockers": [
