@@ -281,3 +281,34 @@ reasoning an operational coding adapter. Full application-originated delivery,
 recovery/intervention, durable progress and broader accepted requirements remain.
 Historical obligations and quarantine remain intact. No G2-G4 completion credit
 or G5 acceptance is claimed; continue without a routine checkpoint approval.
+# Private coding tools and attempt claims — continuation
+
+Service `887e50168b807b119d281b41c681dd1d8794b31b` / run 49616408161 and
+Web `1caadc797d0065de1dbe14cf3c0ddcb3c40c378c` / run 49616460606 are now
+confirmed successful exact-head CI. Billing is no longer the execution blocker.
+No obsolete successful check was rerun and no protected branch was merged.
+
+Agent `0f98fbfe9cfbebcf34ab83ec1d370e744b0cd2c3` is published to the existing
+draft PR #5 for successor exact-head CI. Full local gate: **152 passed, four
+opt-in skips**, strict mypy 22 sources, governance, lint/format, zero secret
+findings and no known dependency vulnerabilities. All **nine** opt-in private
+workspace tests separately passed, including real non-root/no-network/read-only
+container checks, output ceiling, timeout and authority-withdrawal shutdown.
+Private Git checkpoints preserve the exact approved parent and leave registered
+source unchanged. Source comments cannot self-approve secrets. Tool outcomes
+remain separate from independent acceptance. No production coding route exists.
+
+Current Service work is uncommitted: immutable attempt claims/outcome tables,
+additive migration 0018, atomic project-row serialization, exact current-grant
+binding, anti-duplicate task/fence checks and cumulative resource reservations.
+Claim replay is inspection, never repeat-execution authority. Expired uncertain
+claims retain their parallel slot. Verified predecessor receipts are required;
+no receipt issuer is registered yet. Focused disposable PostgreSQL checks are
+running; no retained database was migrated. No runtime dispatch was enabled.
+
+Continue authenticated authority/worker integration, immutable independent
+verification and actual Temporal activities toward application-originated delivery,
+recovery/intervention and truthful progress. Keep all canonical completion credit
+false until actual acceptance evidence exists. Quarantine, historical obligations,
+protected-action decisions, independent verification and G5 remain unchanged.
+

@@ -1601,7 +1601,7 @@
       "classification": "fresh_locally_verified_execution_authority_candidate",
       "completion_credit": false,
       "tests_passed": 552,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49616408161,
       "independent_review": "pending"
     },
@@ -1621,7 +1621,7 @@
       "classification": "fresh_locally_verified_execution_authority_candidate",
       "completion_credit": false,
       "tests_passed": 475,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49616460606,
       "independent_review": "pending"
     },
@@ -1654,11 +1654,12 @@
     "application_delivery_lifecycle": "not_demonstrated",
     "aep_phase_1": "pending_first_eligible_execution_boundary",
     "aep_eta": "unavailable_no_verified_execution_history",
-    "ux_readiness": "source_bound_immutable_revisions_and_decisions_verified_locally_three_browser_engines_ci_blocked",
+    "ux_readiness": "source_bound_immutable_revisions_and_decisions_three_browser_engines_and_successor_exact_head_ci_passed",
     "temporal_recovery": "real_postgresql_temporal_worker_replacement_and_history_replay_verified_with_fixture_activities_only",
     "roadmap": "source_bound_hierarchy_dependency_waves_and_three_browser_roundtrips_verified_locally",
     "agent_dependency_security": "orjson_removed_via_upstream_langgraph_family_updates_audit_and_independent_ci_passed",
-    "local_model_proposals": "actual_ollama_gateway_langgraph_in_scope_proposal_passed_no_tools_or_product_execution_credit"
+    "local_model_proposals": "actual_ollama_gateway_langgraph_in_scope_proposal_passed_no_tools_or_product_execution_credit",
+    "private_coding_tools": "152_full_gate_tests_and_nine_optin_workspace_tests_passed_actual_container_isolation_withdrawal_timeout_and_output_limits_no_production_dispatch"
   },
   "publication": {
     "central": {
@@ -1682,7 +1683,7 @@
     "project-service": {
       "commit": "887e50168b807b119d281b41c681dd1d8794b31b",
       "pr": 18,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49616408161,
       "independent_review": "pending",
       "merged": false,
@@ -1691,17 +1692,17 @@
     "web": {
       "commit": "1caadc797d0065de1dbe14cf3c0ddcb3c40c378c",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49616460606,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "agent-service": {
-      "commit": "3fe23150f3dae0900e3715fb28e44dd78e962951",
+      "commit": "fb8dc6f09e8f5a60b1077895330a5962dd81bc1f",
       "pr": 5,
-      "ci": "completed_success",
-      "ci_run": 49607722200,
+      "ci": "pending_successor_run_discovery",
+      "ci_run": null,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1726,9 +1727,11 @@
     ],
     "status": "isolated_tool_backend_and_atomic_attempt_claims_in_progress_not_operational",
     "source_files": [
-      "agent_service/coding_schema.py",
-      "agent_service/coding_repository.py",
-      "tests/test_coding_repository.py"
+      "agent_service/coding_workspace.py",
+      "agent_service/coding_secrets.py",
+      "project_service/attempts.py",
+      "project_service/attempt_database.py",
+      "migrations/versions/0018_execution_attempts.py"
     ],
     "local_evidence": [
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
@@ -1736,12 +1739,14 @@
       "Current Web 475 Angular plus 41 governance tests; actual three-engine API/PostgreSQL/native Git consent/drift/revocation proof passed",
       "Contracts 129 tests and 27 OpenAPI documents passed",
       "Actual installed Ollama qwen2.5:7b via fresh Gateway and Agent LangGraph produced a valid bounded proposal; no tools executed",
-      "Independent Agent-side source guard adapted only from current v106 source passed 24 native/reasoning tests; these latest source-guard files remain uncommitted"
+      "Independent Agent-side source guard adapted only from current v106 source passed 24 native/reasoning tests; these latest source-guard files remain uncommitted",
+      "Agent 0f98fbf full local gate 152 passed/four opt-in skips; all nine actual workspace/container tests passed separately; published for successor CI",
+      "Service immutable attempt claims: nine focused disposable PostgreSQL checks passed, including concurrent uniqueness and current-grant revocation; full regression in progress",
+      "Agent 0f98fbf CI 49623078185 failed Linux-only process-flag type checking; corrected successor fb8dc6f passes strict mypy for Linux and Windows and is published for successor CI"
     ],
     "remaining": [
-      "Collect current Service/Web exact-head CI, preserve completed gates without duplicate reruns",
-      "Implement isolated workspace provisioning and real bounded tools/checkpoints",
-      "Add atomic current-authority attempt claims, fencing, independent verification receipts and Temporal production activities",
+      "Complete atomic attempt claims and resource fencing tests; register authenticated authority callbacks",
+      "Implement immutable independent verification receipts and actual Temporal production activities",
       "Demonstrate application-originated delivery/recovery/intervention and evidence-based progress; no unsupported ETA"
     ],
     "limitations": [
@@ -1844,6 +1849,16 @@
       "independent_review": "pending",
       "merged": false,
       "draft": true
+    },
+    {
+      "commit": "3fe23150f3dae0900e3715fb28e44dd78e962951",
+      "pr": 5,
+      "ci": "completed_success",
+      "ci_run": 49607722200,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "agent-service"
     }
   ],
   "material_blockers": [
