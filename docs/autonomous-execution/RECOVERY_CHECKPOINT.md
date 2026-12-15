@@ -312,3 +312,15 @@ recovery/intervention and truthful progress. Keep all canonical completion credi
 false until actual acceptance evidence exists. Quarantine, historical obligations,
 protected-action decisions, independent verification and G5 remain unchanged.
 
+Agent correction `fb8dc6f09e8f5a60b1077895330a5962dd81bc1f` passed exact-head
+CI 49624101992. Local-only successor `ed3bab4781f27d442181271208431ed44a342f16`
+adds a bounded fresh-authority HTTP callback and screens source before reasoning.
+165 regression tests passed/four opt-in skips, 23 strictly typed sources, zero
+secret findings and clean dependency audit. Twelve focused authority tests include
+redirect, wrong fence/scope, oversized/invalid response and network failure denial.
+No matching production worker route is registered yet. The built Agent image
+passes non-root offline imports/screening but does not provide a Git/Docker worker
+runtime; actual tool tests used the operator fixture host. Service's nine focused
+PostgreSQL attempt checks passed and full regression is still running. Continue
+without requesting routine review; no completion or independent acceptance credit.
+

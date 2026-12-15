@@ -1701,8 +1701,8 @@
     "agent-service": {
       "commit": "fb8dc6f09e8f5a60b1077895330a5962dd81bc1f",
       "pr": 5,
-      "ci": "pending_successor_run_discovery",
-      "ci_run": null,
+      "ci": "completed_success",
+      "ci_run": 49624101992,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1742,7 +1742,8 @@
       "Independent Agent-side source guard adapted only from current v106 source passed 24 native/reasoning tests; these latest source-guard files remain uncommitted",
       "Agent 0f98fbf full local gate 152 passed/four opt-in skips; all nine actual workspace/container tests passed separately; published for successor CI",
       "Service immutable attempt claims: nine focused disposable PostgreSQL checks passed, including concurrent uniqueness and current-grant revocation; full regression in progress",
-      "Agent 0f98fbf CI 49623078185 failed Linux-only process-flag type checking; corrected successor fb8dc6f passes strict mypy for Linux and Windows and is published for successor CI"
+      "Agent 0f98fbf CI 49623078185 failed Linux-only process-flag type checking; corrected successor fb8dc6f passes strict mypy for Linux and Windows and is published for successor CI",
+      "Agent fb8dc6f exact-head CI 49624101992 succeeded. Local-only successor ed3bab4 adds fail-closed authority callback and pre-reasoning source screening: 165 tests passed/four opt-in skips, 23 strictly typed sources, zero secrets and clean audit; no matching production route yet."
     ],
     "remaining": [
       "Complete atomic attempt claims and resource fencing tests; register authenticated authority callbacks",
