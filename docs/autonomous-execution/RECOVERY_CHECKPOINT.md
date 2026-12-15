@@ -100,3 +100,70 @@ Additional tests reject wrong branches/remotes and local Orchestrator publicatio
 The corrected local full gate passes **84 tests**, lint/format/types, governance,
 zero secret findings and clean dependency audit. Successor CI is still pending.
 No required test was skipped to resolve the CI failure.
+
+## Current recovery boundary — 2026-12-15, owner billing action required
+
+The corrected Central guard/scanner reached `eea551c0897680b0a6311f0003298652a7b36e1d`:
+85 tests and independent CI 49482136044 passed. Earlier policy heads also passed
+their independent CI. Those successes do not qualify successor code.
+
+Current source-bound UX readiness candidates are committed and published only to
+the existing authorized feature branches, all draft and unmerged:
+
+| Role / PR | Exact current source head | Mandatory CI run |
+| --- | --- | --- |
+| Project Service #18 | `4d7b6ae76a21013f3301ffc37aa4b3cc9b3840f4` | 49587118051 |
+| Contracts #17 | `ccd99ba292efaaa7a338fc520d735b0e014bbe73` | 49587141050 |
+| Web #30 | `2741d58da75ab1168fda9a47c1e97eb072913036` | 49587168547 |
+
+All three jobs were blocked before startup, with zero steps and identical GitHub
+annotations: account payments have failed or the spending limit needs increasing.
+This is not a source-test failure. Owner action in GitHub Billing & plans is
+required; no billing modification is authorized or attempted. Do not retry in a
+loop, substitute old successful CI, weaken required checks or claim acceptance.
+After the owner resolves the account restriction, rerun the failed exact-head
+jobs and collect their results before proceeding through the mandatory CI gate.
+
+Local current-source verification passed: Service **511 PostgreSQL tests, two
+opt-in provider skips**; Web **463 Angular plus 41 governance tests**; Contracts
+**129 tests, 25 independently validated OpenAPI documents**. Full quality/security
+gates passed. Actual Angular/API/PostgreSQL UX lifecycle passed all three browser
+engines, including immutable approval, reload, upstream staleness, isolated static
+preview and zero external preview requests. Final presentation fixes passed the
+complete Web gate. The Service Docker image `masd-project-service:v106-ux` built
+locally; no image was deployed or published.
+
+UX readiness binds exact current upstream approval/revision/hash evidence and
+retains historical decisions. Mandatory deferred PRD questions, ownership/coverage
+gaps and architecture findings block readiness even if an upstream document is
+approved. This correction preserves historical approvals rather than rewriting
+them. Neither UX approval nor saved policy grants execution authority.
+
+Remaining application work includes roadmap/DAG, trusted repository baseline
+verification, scoped application grants, actual coding adapters/worker dispatch,
+real independent verification, application-originated recovery/intervention and
+durable progress. No G2 package, G3/G4 gate or product acceptance is complete.
+The quarantined repository remains untouched; all historical obligations remain.
+
+The unaffected local recovery proof is now complete. New local Orchestrator
+`941cc7885c35093db0aa0a5de083bbe51a42ae9f` and Infrastructure
+`c308e59f53d2eaec491265561258888b9ccf3e53` are clean committed candidates. The
+Orchestrator has no remote and retains the independently approved root. Its
+full gate passes 28 tests. Infrastructure's full gate passes 112 tests and one
+existing opt-in skip. One additional actual Temporal 1.29.1 / PostgreSQL 17
+test passed replacement-worker reconstruction, uncertain-outcome reconciliation
+without duplicate fixture execution, and completed-history replay. All fixture
+containers and volumes were removed; original retained services/data are intact.
+The development topology's explicit bind/frontend addresses resolved initial
+health-check failures. Production image hardening/audit and application worker
+integration remain unqualified. See each candidate's FPAE_V106_HANDOFF.md.
+
+This Central successor checkpoint is committed locally; avoid initiating more
+CI while the account restriction is unresolved. Its older published head remains
+the last CI-qualified Central source. After account recovery: verify clean local
+heads and approved main references with `scripts.execution_guard`, rerun the three
+failed current-head CI jobs, collect exact results, and qualify/publish the local
+checkpoint and Infrastructure candidate under existing branch authority. Resolve
+new Orchestrator external disposition only at the appropriate consolidated owner
+boundary; never use the quarantined repository. Continue eligible application
+work after the mandatory CI recovery, without another routine manifest approval.

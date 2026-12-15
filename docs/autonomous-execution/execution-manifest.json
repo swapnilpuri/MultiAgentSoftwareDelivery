@@ -279,7 +279,7 @@
       "security": "Keep arbitrary assets and diagrams nonprivileged. Enforce authorized draft and approval scope.",
       "migration": "Version architecture and UX artifact metadata additively.",
       "deliverable": "Traceable approved architecture and UX artifacts.",
-      "state": "pending_requalification",
+      "state": "in_progress",
       "completion_credit": false,
       "baseline_id": "MASD-v1.0.6-2026-12-14",
       "acceptance_evidence": [],
@@ -1471,37 +1471,221 @@
       "tests_passed": 453,
       "independent_ci": "pending",
       "independent_review": "pending"
+    },
+    {
+      "repository_role": "local-orchestrator",
+      "local_directory": "fpae-v106-orchestrator",
+      "commit": "b55c2810ea9075417065b10f37aeb0ed75208210",
+      "classification": "fresh_locally_verified_scheduling_foundation",
+      "completion_credit": false,
+      "tests_passed": 28,
+      "actual_temporal_worker_replacement_and_replay": "passed_fixture_activities_only",
+      "postgresql_backed_temporal_topology": "pending",
+      "independent_ci": "requires_future_external_repository_disposition",
+      "independent_review": "pending",
+      "remote_publication_allowed": false,
+      "production_dispatch_enabled": false,
+      "image_build": "passed_local_only"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "4d7b6ae76a21013f3301ffc37aa4b3cc9b3840f4",
+      "classification": "fresh_locally_verified_ux_readiness_candidate",
+      "completion_credit": false,
+      "tests_passed": 511,
+      "independent_ci": "blocked_account_billing_job_not_started",
+      "ci_run": 49587118051,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "ccd99ba292efaaa7a338fc520d735b0e014bbe73",
+      "classification": "fresh_locally_verified_ux_readiness_candidate",
+      "completion_credit": false,
+      "tests_passed": 129,
+      "independent_ci": "blocked_account_billing_job_not_started",
+      "ci_run": 49587141050,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "web",
+      "commit": "2741d58da75ab1168fda9a47c1e97eb072913036",
+      "classification": "fresh_locally_verified_ux_readiness_candidate",
+      "completion_credit": false,
+      "tests_passed": 463,
+      "independent_ci": "blocked_account_billing_job_not_started",
+      "ci_run": 49587168547,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "local-orchestrator",
+      "local_directory": "fpae-v106-orchestrator",
+      "commit": "941cc7885c35093db0aa0a5de083bbe51a42ae9f",
+      "classification": "fresh_locally_verified_scheduling_and_recovery_candidate",
+      "completion_credit": false,
+      "tests_passed": 28,
+      "postgresql_temporal_recovery_tests_passed": 1,
+      "independent_ci": "requires_future_external_repository_disposition",
+      "independent_review": "pending",
+      "remote_publication_allowed": false,
+      "production_dispatch_enabled": false,
+      "image_build": "passed_local_only_predecessor_b55c281"
+    },
+    {
+      "repository_role": "infrastructure",
+      "local_directory": "fpae-v106-infrastructure",
+      "commit": "c308e59f53d2eaec491265561258888b9ccf3e53",
+      "classification": "fresh_locally_verified_isolated_temporal_fixture",
+      "completion_credit": false,
+      "tests_passed": 112,
+      "tests_skipped": 1,
+      "postgresql_temporal_recovery_tests_passed": 1,
+      "independent_ci": "not_published_account_billing_blocker",
+      "independent_review": "pending"
     }
   ],
   "verified_progress": {
-    "baseline_recovery": "local_gate_passed_79_tests",
+    "baseline_recovery": "local_gate_and_independent_ci_passed_85_tests_at_eea551c",
     "policy_drafts": "owner_scoped_persistence_and_three_browser_roundtrips_verified",
     "execution_authority": "not_implemented",
     "worker_dispatch": "not_implemented",
     "application_delivery_lifecycle": "not_demonstrated",
     "aep_phase_1": "pending_first_eligible_execution_boundary",
-    "aep_eta": "unavailable_no_verified_execution_history"
+    "aep_eta": "unavailable_no_verified_execution_history",
+    "ux_readiness": "source_bound_immutable_revisions_and_decisions_verified_locally_three_browser_engines_ci_blocked",
+    "temporal_recovery": "real_postgresql_temporal_worker_replacement_and_history_replay_verified_with_fixture_activities_only"
   },
   "publication": {
     "central": {
+      "commit": "eea551c0897680b0a6311f0003298652a7b36e1d",
       "pr": 36,
-      "ci": "failed_portability_tests_corrected_pending_successor_ci",
-      "commit": "06b9fedc1bcd530dd7416a3643ff46a4f5d74307"
+      "ci": "completed_success",
+      "ci_run": 49482136044,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     },
     "contracts": {
+      "commit": "ccd99ba292efaaa7a338fc520d735b0e014bbe73",
       "pr": 17,
-      "ci": "pending",
-      "commit": "f5c68429eaa6354cf3f67fa84fb7198a94d8285f"
+      "ci": "blocked_account_billing_job_not_started",
+      "ci_run": 49587141050,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     },
     "project-service": {
+      "commit": "4d7b6ae76a21013f3301ffc37aa4b3cc9b3840f4",
       "pr": 18,
-      "ci": "pending",
-      "commit": "a1d30dcea4c9c77ab510a7fe262d8c90e122191f"
+      "ci": "blocked_account_billing_job_not_started",
+      "ci_run": 49587118051,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     },
     "web": {
+      "commit": "2741d58da75ab1168fda9a47c1e97eb072913036",
       "pr": 30,
-      "ci": "pending",
-      "commit": "0050278ec1ca8a6f6071f3ad8bf9884def7a2575"
+      "ci": "blocked_account_billing_job_not_started",
+      "ci_run": 49587168547,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     }
+  },
+  "active_work": {
+    "package": "architecture-ux",
+    "repository_roles": [
+      "project-service",
+      "contracts",
+      "web"
+    ],
+    "status": "locally_verified_published_candidate_mandatory_ci_blocked_account_billing",
+    "source_files": [
+      "project_service/design_sources.py",
+      "project_service/ux_schema.py",
+      "project_service/ux_database.py",
+      "project_service/ux.py",
+      "migrations/versions/0015_ux_design.py",
+      "src/app/ux-studio.ts",
+      "src/app/ux-studio.html",
+      "src/app/ux-api.ts",
+      "src/app/wireframe-preview.ts"
+    ],
+    "contract": "project-service-0.34.0.json",
+    "local_evidence": [
+      "Project Service full disposable PostgreSQL gate: 511 passed, two opt-in provider skips",
+      "Web full gate: 463 Angular tests and 41 governance tests passed",
+      "Contracts full gate: 129 tests, 25 OpenAPI documents validated",
+      "Actual Angular/API/PostgreSQL UX browser flow: three engines passed; twelve responsive theme captures",
+      "Mandatory upstream readiness findings tested even when upstream documents are approved",
+      "Project Service local Docker build masd-project-service:v106-ux passed"
+    ],
+    "remaining": [
+      "Owner resolves GitHub Actions account billing/spending restriction; rerun mandatory exact-head CI without code changes",
+      "Collect independent CI at all current published heads; formal independent review remains mandatory",
+      "Continue roadmap, trusted repository baseline verification and application execution grants"
+    ],
+    "limitations": [
+      "Preview is sanitized static source; arbitrary untrusted scripts do not execute",
+      "No production worker dispatch or execution authority exists",
+      "No complete G2 package, G3/G4 gate or product acceptance is claimed"
+    ]
+  },
+  "publication_history": [
+    {
+      "repository_role": "project-service",
+      "commit": "a1d30dcea4c9c77ab510a7fe262d8c90e122191f",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 49480371051,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "f5c68429eaa6354cf3f67fa84fb7198a94d8285f",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 49480363755,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "0050278ec1ca8a6f6071f3ad8bf9884def7a2575",
+      "pr": 30,
+      "ci": "completed_success",
+      "ci_run": 49480380485,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    }
+  ],
+  "material_blockers": [
+    {
+      "id": "CI-ACCOUNT-BILLING-2026-12-15",
+      "status": "open",
+      "affected_roles": [
+        "project-service",
+        "contracts",
+        "web"
+      ],
+      "evidence": "GitHub check annotations: job was not started because recent account payments have failed or spending limit needs to be increased",
+      "owner_action": "Resolve GitHub Billing & plans; no billing or spending change delegated",
+      "required_gate": "mandatory independent exact-head CI",
+      "unaffected_work": "Complete in-flight disposable local Temporal recovery proof and durable checkpoint; no gate bypass"
+    }
+  ],
+  "session_boundary": {
+    "type": "material_blocker_mandatory_independent_ci",
+    "date": "2026-12-15",
+    "reason": "GitHub account billing prevents mandatory jobs from starting",
+    "resume_rule": "After account recovery rerun current failed exact-head jobs, collect results; revalidate all current heads and approved mains before editing/publishing",
+    "unaffected_local_work_completed": "UX readiness, local Orchestrator and isolated PostgreSQL Temporal recovery candidates preserved; no gate completion credit",
+    "implementation_resume_point": "Roadmap and dependency DAG, trusted repository verification, application execution authority and actual dispatch after mandatory CI recovery",
+    "central_checkpoint_publication": "Local commit only while Actions account billing is blocked; do not claim remote CI for this checkpoint"
   }
 }
