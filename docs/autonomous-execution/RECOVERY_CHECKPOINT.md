@@ -1,5 +1,49 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest result: the actual application-originated local delivery and service-restart
+recovery demonstration passed. Durable report:
+`fpae-v106-infrastructure/artifacts/v106-delivery-runtime-31c507fc7a6a.json`.
+Fixture evidence: `C:\Users\Owner\AppData\Local\Temp\masd-v106-delivery-9_x0atn_`.
+Target baseline `3f811befca993b2e33fccf08b31fd11af113c59a` stayed unchanged;
+actual model candidate `a6c3ff5ae88ccbf80338bfd510845b93ff99f40f` passed three
+separate-UID independent HTTP cases. Coding consumed six of seven reserved logical
+operations after one deterministic response repair; the remaining operation was QA.
+The Source-owned receipt qualified TASK-1, actual Temporal history replay passed,
+and Source/Agent/Orchestrator restart plus Web reopen retained the same grant,
+verification and unchanged tool journals. All credentials and owned runtime resources
+were cleaned; noncredential journals, history and evidence were preserved. Planning
+and identity remain explicit engineering fixtures. This proves the stated local
+workflow, not broad product acceptance, remote delivery, production qualification,
+or completion of every requirement/acceptance condition.
+
+Earlier stopped attempts are preserved at fixture roots `6wwjnqta`, `lxmf13gp`,
+`cmhwq_qp`, `xp8p78nw` under the same `masd-v106-delivery-` temporary prefix.
+No uncertain tool was replayed. The first uncovered an outer authority/catalog
+deadline shorter than its bounded dependency path; deadlines are aligned at 10s/8s
+without weakening fresh authority, source/model, role, lease or sandbox checks.
+Confirmed invalid model JSON now has one budget-charged repair, static failure codes
+and response hashes. Interrupted streams never retry; raw model output is not logged.
+A whole JSON fence is parsed as data; surrounding prose remains rejected.
+
+Final local Agent gate: 218 passed/ten opt-in skips, 38 typed sources, zero secrets,
+clean audit. Orchestrator: 37 passed/13 typed/clean security. Infra: 112 passed/one
+opt-in skip/25 typed/clean security, plus the actual delivery/recovery above. Contracts
+runtime 0.41: 138 tests/35 OpenAPI documents passed, zero secrets/clean audit. Web:
+484 Angular tests passed after the final 0.41 pin; prior full gate also passed all
+41 Python/static/build/audit checks with the retained known warnings.
+
+The Service full runtime gate previously had 627 passing/nine failing retained-exporter
+checks/two skips. Legacy view filters were corrected; all ten focused retained-contract
+comparisons pass. A final full PostgreSQL gate is running now; do not claim its result
+until collected. Keep its worktree frozen. No new CI/publication has happened yet.
+Prepare coherent existing-repository successor commits/CI; preserve exact-head,
+independent verification/review, post-merge and historical obligations. Orchestrator
+is still local-only with no remote and no independent external CI; external publication
+remains subject to the existing protected owner disposition. Continue all unaffected
+eligible work before that boundary; no G2-G5 completion or protected merge is claimed.
+
+The entries below retain earlier chronological qualification and in-flight states.
+
 Current in-flight slice: application run controls. Source migration 0022, contract
 0.41, durable human-originated intent, exact runtime-profile binding and Source-owned
 progress checks are uncommitted. Fourteen focused PostgreSQL checks pass (including
