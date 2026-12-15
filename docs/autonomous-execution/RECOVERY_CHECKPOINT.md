@@ -53,3 +53,28 @@ quarantined repo and all original dirty worktrees. Continue toward the first rea
 application-originated delivery/recovery workflow and evidence-based progress.
 Do not stop for a routine review of this checkpoint. See `README.md` for resume
 commands and protected boundaries.
+
+## Continuation — fresh policy draft slice
+
+Fresh local candidates: Contracts `f5c6842` (129 tests, 24 validated OpenAPI
+documents), Project Service `cc3331a` (499 PostgreSQL tests passed, two opt-in
+live-provider skips), Web `0050278` (453 Angular plus 41 governance tests).
+All required local quality/security gates passed. Service browser-fixture support
+was also checked with strict mypy (64 source files). The actual Angular/API/
+PostgreSQL policy save, reload and concurrent-edit conflict passed Chromium,
+Firefox and WebKit, including desktop/phone light/dark captures. No application
+API was intercepted; the unused model catalog used deterministic test metadata.
+The three 0.33.0 contract copies are byte-identical. Source Git blobs will have
+LF normalization on publication; compare Git blobs when verifying exact commits.
+
+This slice provides versioned bounded policy drafts only. It grants no authority,
+verifies no target repository baseline and dispatches no work. No full canonical
+package completion credit is assigned. Policy history is append-only in the API
+and database; empty-schema rollback remains possible and populated policy history
+is retained. Initial integration regressions were corrected and all executed
+reruns passed. All historical acceptance obligations remain in force.
+
+Next: clean independent local Orchestrator foundation, then actual application
+readiness/roadmap binding, trusted baseline verification and scoped execution
+grant/dispatch. Independent CI/review and Docker build evidence remain pending;
+continue eligible local work while preserving mandatory protected gates.

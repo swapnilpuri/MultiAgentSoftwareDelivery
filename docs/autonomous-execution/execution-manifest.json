@@ -1423,12 +1423,63 @@
     "engineering-foundation"
   ],
   "next_actions": [
-    "Complete tested operational stale-checkpoint guard",
-    "Create clean owning-service worktrees at the approved commits",
-    "Develop an independent local Orchestrator foundation and actual application authority/dispatch in dependency order",
-    "Prioritize actual end-to-end lifecycle and durable progress; defer unsupported ETA"
+    "Develop clean independent local Orchestrator foundation; no remote or historical parent",
+    "Bind application design/readiness, roadmap, trusted repository verification and execution grants",
+    "Dispatch bounded authorized tasks through actual Temporal and owning services",
+    "Demonstrate application-originated recovery, intervention, verification and durable progress; defer unsupported ETA"
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
-  "external_orchestrator_publication_allowed": false
+  "external_orchestrator_publication_allowed": false,
+  "qualified_candidate_evidence": [
+    {
+      "repository_role": "central",
+      "local_directory": "fpae-v106-central",
+      "commit": "6c914f395547bcdc065324ce21ff80f209fa1cc9",
+      "classification": "fresh_locally_verified_candidate",
+      "completion_credit": false,
+      "tests_passed": 79,
+      "independent_ci": "pending",
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "contracts",
+      "local_directory": "fpae-v106-contracts",
+      "commit": "f5c68429eaa6354cf3f67fa84fb7198a94d8285f",
+      "classification": "fresh_locally_verified_candidate",
+      "completion_credit": false,
+      "tests_passed": 129,
+      "independent_ci": "pending",
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "project-service",
+      "local_directory": "fpae-v106-project-service",
+      "commit": "cc3331a3624f310637e7b5abc0934edf0003bba5",
+      "classification": "fresh_locally_verified_candidate",
+      "completion_credit": false,
+      "tests_passed": 499,
+      "independent_ci": "pending",
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "web",
+      "local_directory": "fpae-v106-web",
+      "commit": "0050278ec1ca8a6f6071f3ad8bf9884def7a2575",
+      "classification": "fresh_locally_verified_candidate",
+      "completion_credit": false,
+      "tests_passed": 453,
+      "independent_ci": "pending",
+      "independent_review": "pending"
+    }
+  ],
+  "verified_progress": {
+    "baseline_recovery": "local_gate_passed_79_tests",
+    "policy_drafts": "owner_scoped_persistence_and_three_browser_roundtrips_verified",
+    "execution_authority": "not_implemented",
+    "worker_dispatch": "not_implemented",
+    "application_delivery_lifecycle": "not_demonstrated",
+    "aep_phase_1": "pending_first_eligible_execution_boundary",
+    "aep_eta": "unavailable_no_verified_execution_history"
+  }
 }
