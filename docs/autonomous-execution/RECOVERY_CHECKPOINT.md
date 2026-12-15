@@ -1,5 +1,61 @@
 # Recovery checkpoint — owner v1.0.6
 
+Central consolidation passed its complete gate: 85 tests, strict typing, governance,
+authority/baseline guard, lint/format, zero secrets and clean audit. The consolidated
+evidence and protected Orchestrator disposition package are ready for the existing
+Central draft feature branch. Mandatory exact-head CI for the final Service/Web
+successors remains in progress. Do not replay successful earlier checks or advance
+G2 through the unresolved clean Orchestrator external CI/publication boundary.
+
+Latest qualification: Source `32fc464944f08ae50536e9200cc10133a7e1554b` passes
+the complete fresh PostgreSQL gate: 640 tests/two provider skips, 104 typed sources,
+clean static/security/audit; published to existing PR18 for exact-head CI 49674700912.
+Web `e34e7941adccfb3d04ca71c78f2da0c97cacc2e6` passes clean `npm ci`, 488 Angular/
+41 Python tests, production build/static/security and zero-vulnerability audits;
+published to PR30 for corrective CI 49674718874. Those two runs are in progress.
+Contracts `7dafe64` CI49673348707 and Infra `244a5ad` CI49673365050 succeeded.
+Agent `47319fe` CI49669681676 remains qualified and unchanged; no redundant rerun.
+
+The Web predecessor CI49673397096 passed tests but failed npm audit after publication
+of GHSA-rfgr-cjwv-66j6. A scoped semver 7 override changes one installed package to
+patched 7.8.6 and preserves Babel's patched 6.3.2; no Angular major upgrade or audit
+exception. Existing bundle/CSS/DecimalPipe and override follow-up obligations persist.
+The actual five-receipt timeline/reload/owned-service-restart demonstration below
+passed. Full AEP/product acceptance is not claimed. The requested protected fresh
+Orchestrator publication disposition remains pending; continue collecting unaffected
+mandatory CI and preparing the final consolidated checkpoint before stopping there.
+
+Latest monitor qualification: actual application delivery, five-receipt timeline,
+Chromium reload, actual Temporal history replay and owned Source/Agent/Orchestrator
+replacement passed again. Report `artifacts/v106-delivery-runtime-2c32152a9cf6.json`
+in Infrastructure; fixture `C:\Users\Owner\AppData\Local\Temp\masd-v106-delivery-hz9qd_38`.
+Baseline `3f61dce85ef461d721d3688795c8cfd51bab3738` stayed unchanged; new private
+candidate `e9f8e126454d4947c8e68fbbb8c289f03ae8d0d8` passed three independent
+HTTP observations. Exactly five Source receipt facts and tool journal hashes were
+unchanged after restart. Planning/login remain explicit engineering fixtures.
+
+Full Contracts successor: 139 tests/36 documents, clean security; committed
+`7dafe64c10afe67dc4d379cc2e368fc3b030386f`, CI 49673348707 running. Full Web:
+488 Angular/41 Python plus build/audits, clean security and retained warnings;
+`8525e4c423dc984d198f6d841e7491558463932e`, CI 49673397096 running. Full Infra:
+112 passed/one opt-in skip, clean security; `244a5adb42c299a8229cdf15fa60af6f3d8e8ef8`,
+CI 49673365050 running. Service 0.42 has 18 focused PostgreSQL checks passed and
+104 typed sources; the final full gate is running. Do not modify that worktree
+before collecting its result. Publish only a qualified coherent successor.
+
+All seven approved main hashes were revalidated read-only and still match v1.0.6.
+Central local checkpoint `659bd6d44c8369a2118578be32e5087ab8dc5fb7` passed all
+85 tests and clean security; it has not been published yet to avoid intermediate CI.
+
+The concrete fresh local Orchestrator `805d04ea34971e6e1e44b763c5c6748392d8dc38`
+is clean, has no remote, and remains rooted at authorized `d4585e9` rather than the
+quarantined historical candidate. Its required external CI cannot run without
+an approved publication target. A consolidated owner disposition was requested
+under v1.0.6 section 3; do not create a repository, publish its source through
+another service or touch the historical repository while awaiting that decision.
+Continue unaffected qualification and checkpoint work. G2/G3/G4 and G5 acceptance
+remain incomplete, including production host qualification and broader requirements.
+
 Current continuation: mandatory billing recovery is resolved. Current published
 application heads all passed exact-head CI: Service `bcf4029662550968094dc5eaab6bd96cac3a8f94`
 (49669981384), Contracts `27f098ac6beb1bfa6738071f11db69587714fa46` (49669706411),

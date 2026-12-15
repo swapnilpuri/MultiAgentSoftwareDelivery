@@ -2,10 +2,10 @@
 
 # MASD — Product Enhancement Register
 
-**Document version:** 1.0-draft  
+**Document version:** 1.1-reconciled
 **Prepared:** 2026-12-14 (America/Chicago)  
 **Intended home:** Central repository, `docs/product/ENHANCEMENT_REGISTER.md`  
-**Status:** Initial registration proposal; reconcile with the actual authoritative product backlog before adoption.
+**Status:** Registered and mapped under owner v1.0.6; implementation and acceptance evidence remain separately qualified.
 
 ## 1. Purpose and operating rules
 
@@ -23,11 +23,41 @@ This register captures product improvements discovered during development, revie
 
 | ID | Enhancement | Priority recommendation | Registration status | Proposed delivery |
 |---|---|---|---|---|
-| FPA-BL-001 | Authoritative baseline validation and stale-checkpoint prevention | Critical governance safeguard | Proposed | Baseline recovery guard now; native product capability aligned with durable execution |
-| FPA-CONT | Policy-controlled autonomous continuation | High | Proposed | Integrate with execution policy, durable orchestration and exception management |
-| AEP-001 | Autonomous execution progress and ETA monitoring | High for Phase 1; later phases incremental | Existing proposal, registration unverified | Phase 1 at first eligible end-to-end boundary; later phases after reliable telemetry |
+| FPA-BL-001 | Authoritative baseline validation and stale-checkpoint prevention | Critical governance safeguard | Registered; partial candidate evidence | Baseline guard and native grant/profile/source fencing; remaining criteria retained |
+| FPA-CONT | Policy-controlled autonomous continuation | High | Registered aliases; partial candidate evidence | Existing policy, durable orchestration and exception work packages |
+| AEP-001 | Autonomous execution progress and ETA monitoring | High for Phase 1; later phases incremental | Phase 1 registered and in progress | Durable progress at the demonstrated local execution boundary; later phases depend on reliable telemetry |
 
 Priority and sequencing are recommendations, not changes to previously approved scope. Actual owners, canonical requirement/work-package IDs, estimates and gate mappings must be resolved against the current baseline.
+
+Current canonical mappings are in `docs/autonomous-execution/execution-manifest.json`.
+The preserved historical draft is not the current implementation checkpoint.
+
+### Current candidate qualification — December 15, 2026
+
+FPA-BL-001 has the operational seven-main/owner-hash guard, immutable native product
+grant/profile/source bindings and stale/revoked authority denials. It is not complete
+coverage of every baseline reconciliation, remote repository or tenant criterion.
+
+FPA-CONT has real local Temporal dispatch, scoped reasoning and tool budgets,
+independent QA receipts, actual history replay and owned-service restart without
+repeated effects. One complete invalid JSON response can be repaired within the
+original budget. This does not qualify the full functional defect correction loop,
+all in-flight uncertainty/recovery paths, human intervention UI or FPA-CONT-012.
+
+AEP Phase 1 has Source-checked current task counts/state plus a bounded read-only
+chronology of immutable intent, coding and QA receipts. Actual Chromium delivery,
+timeline inspection, reload and Source/Agent/Orchestrator replacement preserved all
+five receipts and tool journal hashes. Report:
+Infrastructure `artifacts/v106-delivery-runtime-2c32152a9cf6.json`; see the Central
+`docs/autonomous-execution/LOCAL_DELIVERY_EVIDENCE.md` for limitations. Receipt times
+and intent age do not infer actual tool duration, success or acceptance. Fine-grained
+worker telemetry, all intervention coverage and original supplemental-design
+reconciliation remain open. Phase 2 cost attribution and Phase 3 ETA remain deferred
+until adequate verified data exists; the UI leaves both unknown.
+
+All entries retain independent review, exact-head CI, protected merge/post-merge,
+historical obligations and consolidated acceptance conditions. No package receives
+completion credit merely from these local engineering demonstrations.
 
 ## 3. FPA-BL-001 — Authoritative baseline validation and stale-checkpoint prevention
 

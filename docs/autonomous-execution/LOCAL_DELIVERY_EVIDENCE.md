@@ -3,6 +3,19 @@
 Observed December 15, 2026 (America/Chicago). These are engineering demonstration
 results, not consolidated MASD acceptance or production qualification.
 
+The latest progress-monitor successor demonstration also passed. Report:
+Infrastructure `artifacts/v106-delivery-runtime-2c32152a9cf6.json`; fixture
+`C:\Users\Owner\AppData\Local\Temp\masd-v106-delivery-hz9qd_38`.
+Registered source `3f61dce85ef461d721d3688795c8cfd51bab3738` stayed unchanged.
+Actual private model candidate `e9f8e126454d4947c8e68fbbb8c289f03ae8d0d8` passed
+the same three independent HTTP observations. Source receipt chronology contained
+exactly five facts: intent, coding claim, coding outcome, QA claim and QA result.
+The actual Chromium UI displayed them and retained them on reload. Replacing owned
+Source/Agent/Orchestrator processes preserved the exact receipt list and tool journal
+hashes; actual Temporal history replay passed. Receipt times are recorded evidence
+times and do not imply actual tool start/stop or formal acceptance. No ETA or cost
+was invented. The evidence below remains the preceding qualifying demonstration.
+
 The actual Web start control issued a bounded grant and durable application intent.
 PostgreSQL-backed Temporal invoked the real owning-service and Agent HTTP boundaries.
 Installed Ollama `qwen2.5:7b` produced the code; one complete response with invalid

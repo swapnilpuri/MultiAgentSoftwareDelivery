@@ -678,7 +678,7 @@
       "security": "Use bounded local authority, shell/filesystem/network restrictions and an explicit operation allowlist. Break out actual vs simulated capabilities.",
       "migration": "Use existing attempt and evidence records for adapter sessions.",
       "deliverable": "Validated local adapter integration and capability evidence.",
-      "state": "pending_requalification",
+      "state": "in_progress",
       "completion_credit": false,
       "baseline_id": "MASD-v1.0.6-2026-12-14",
       "acceptance_evidence": [],
@@ -761,7 +761,7 @@
       "security": "Enforce owner-only decisions, auditable rationale and dependent-work gates.",
       "migration": "Persist immutable decision and exception history.",
       "deliverable": "Live execution workspace and intervention audit trail.",
-      "state": "pending_requalification",
+      "state": "in_progress",
       "completion_credit": false,
       "baseline_id": "MASD-v1.0.6-2026-12-14",
       "acceptance_evidence": [],
@@ -1738,6 +1738,56 @@
       "remote_publication_allowed": false,
       "application_history_replay": "passed_actual_workflow_no_tool_reexecution",
       "production_dispatch_enabled": false
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "7dafe64c10afe67dc4d379cc2e368fc3b030386f",
+      "classification": "fresh_locally_verified_durable_receipt_monitor_candidate",
+      "completion_credit": false,
+      "tests_passed": 139,
+      "independent_ci": "completed_success",
+      "ci_run": 49673348707,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "web",
+      "commit": "8525e4c423dc984d198f6d841e7491558463932e",
+      "classification": "fresh_locally_verified_durable_receipt_monitor_candidate",
+      "completion_credit": false,
+      "tests_passed": 488,
+      "independent_ci": "completed_failure_new_semver_advisory",
+      "ci_run": 49673397096,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "244a5adb42c299a8229cdf15fa60af6f3d8e8ef8",
+      "classification": "fresh_locally_verified_durable_receipt_monitor_candidate",
+      "completion_credit": false,
+      "tests_passed": 112,
+      "independent_ci": "completed_success",
+      "ci_run": 49673365050,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "32fc464944f08ae50536e9200cc10133a7e1554b",
+      "classification": "fresh_locally_verified_durable_receipt_monitor_candidate",
+      "completion_credit": false,
+      "tests_passed": 640,
+      "independent_ci": "in_progress",
+      "ci_run": 49674700912,
+      "independent_review": "pending"
+    },
+    {
+      "repository_role": "web",
+      "commit": "e34e7941adccfb3d04ca71c78f2da0c97cacc2e6",
+      "classification": "fresh_locally_verified_durable_receipt_monitor_candidate",
+      "completion_credit": false,
+      "tests_passed": 488,
+      "independent_ci": "in_progress",
+      "ci_run": 49674718874,
+      "independent_review": "pending"
     }
   ],
   "verified_progress": {
@@ -1746,7 +1796,7 @@
     "execution_authority": "immutable_human_scoped_grants_current_profiles_revocation_and_local_native_git_attestation_verified",
     "worker_dispatch": "actual_local_registered_HTTP_coding_and_separate_QA_proven_not_production_qualified",
     "application_delivery_lifecycle": "actual_Web_origin_Temporal_Agent_Ollama_private_Git_and_three_independent_HTTP_cases_plus_owned_service_restart_passed_planning_and_identity_fixtures",
-    "aep_phase_1": "partial_current_state_and_verified_counts_proven_receipt_timeline_successor_in_qualification",
+    "aep_phase_1": "partial_Source_receipt_timeline_and_Chromium_reload_plus_owned_service_replacement_passed_current_verified_counts_separate_ETA_cost_unknown",
     "aep_eta": "unavailable_no_verified_execution_history",
     "ux_readiness": "source_bound_immutable_revisions_and_decisions_three_browser_engines_and_successor_exact_head_ci_passed",
     "temporal_recovery": "actual_PostgreSQL_Temporal_application_history_replay_and_owned_Source_Agent_Orchestrator_replacement_passed",
@@ -1766,28 +1816,28 @@
       "draft": true
     },
     "contracts": {
-      "commit": "27f098ac6beb1bfa6738071f11db69587714fa46",
+      "commit": "7dafe64c10afe67dc4d379cc2e368fc3b030386f",
       "pr": 17,
       "ci": "completed_success",
-      "ci_run": 49669706411,
+      "ci_run": 49673348707,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "bcf4029662550968094dc5eaab6bd96cac3a8f94",
+      "commit": "32fc464944f08ae50536e9200cc10133a7e1554b",
       "pr": 18,
-      "ci": "completed_success",
-      "ci_run": 49669981384,
+      "ci": "in_progress",
+      "ci_run": 49674700912,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "6f183a4a6fadd2be943e07e67f73a8d9a497822a",
+      "commit": "e34e7941adccfb3d04ca71c78f2da0c97cacc2e6",
       "pr": 30,
-      "ci": "completed_success",
-      "ci_run": 49669774572,
+      "ci": "in_progress",
+      "ci_run": 49674718874,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1802,24 +1852,24 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "5fc98b70b259a520f06bc63cf8d11d544a65d766",
+      "commit": "244a5adb42c299a8229cdf15fa60af6f3d8e8ef8",
       "pr": 15,
       "ci": "completed_success",
-      "ci_run": 49669731918,
+      "ci_run": 49673365050,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     }
   },
   "active_work": {
-    "package": "autonomous-progress",
+    "package": "execution-and-intervention-ui",
     "repository_roles": [
       "project-service",
       "web",
       "contracts",
       "infrastructure"
     ],
-    "status": "actual_local_delivery_and_restart_passed_durable_receipt_monitor_in_qualification",
+    "status": "actual_receipt_timeline_restart_and_all_local_gates_passed_final_exact_head_CI_in_progress",
     "source_files": [
       "project_service/delivery_events.py",
       "scripts/export_delivery_events_contract.py",
@@ -1846,7 +1896,10 @@
       "Actual delivery report artifacts/v106-delivery-runtime-31c507fc7a6a.json; baseline 3f811befca993b2e33fccf08b31fd11af113c59a unchanged; new private model candidate a6c3ff5ae88ccbf80338bfd510845b93ff99f40f; three independent HTTP observations passed",
       "Actual Temporal history replay and Source/Agent/Orchestrator replacement retained the same grant, Source QA receipt and tool journal hashes; explicit planning/login fixtures; no exhaustive product acceptance",
       "Current application candidates passed exact-head CI: Service 49669981384, Contracts 49669706411, Web 49669774572, Agent 49669681676, Infrastructure 49669731918",
-      "Source 0.42 receipt timeline has 18 focused PostgreSQL checks including replacement app/runtime unavailability and isolation; Web 487 Angular checks before final contract pin; full successor gates in progress"
+      "Source 0.42 receipt timeline has 18 focused PostgreSQL checks including replacement app/runtime unavailability and isolation; Web 487 Angular checks before final contract pin; full successor gates in progress",
+      "Actual receipt monitor demonstration artifacts/v106-delivery-runtime-2c32152a9cf6.json passed with five immutable Source receipts, Chromium reload and owned Source/Agent/Orchestrator restart; actual private candidate e9f8e126454d4947c8e68fbbb8c289f03ae8d0d8; source baseline 3f61dce85ef461d721d3688795c8cfd51bab3738 unchanged; Source successor full gate still running",
+      "Source successor regression passed 640 tests/two provider skips; final security gates still in progress. Web timeline CI 49673397096 passed 488 Angular tests then failed newly published semver advisory GHSA-rfgr-cjwv-66j6. Compatible override updates only vulnerable semver 7 to 7.8.6, preserving patched semver 6.3.2; clean install/full gate in progress. No audit gate weakened.",
+      "Final Source 640 tests/two skips/104 typed sources and security audit all passed; final clean npm ci Web 488 Angular/41 Python tests, build/static/security and zero-vulnerability audit passed after a one-package semver 7.8.6 correction"
     ],
     "remaining": [
       "Qualify and publish coherent existing-repository receipt timeline successors with necessary exact-head CI",
@@ -2053,6 +2106,56 @@
       "independent_review": "pending",
       "merged": false,
       "draft": true
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "27f098ac6beb1bfa6738071f11db69587714fa46",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 49669706411,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "6f183a4a6fadd2be943e07e67f73a8d9a497822a",
+      "pr": 30,
+      "ci": "completed_success",
+      "ci_run": 49669774572,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "5fc98b70b259a520f06bc63cf8d11d544a65d766",
+      "pr": 15,
+      "ci": "completed_success",
+      "ci_run": 49669731918,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "bcf4029662550968094dc5eaab6bd96cac3a8f94",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 49669981384,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "8525e4c423dc984d198f6d841e7491558463932e",
+      "pr": 30,
+      "ci": "completed_failure_new_semver_advisory",
+      "ci_run": 49673397096,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     }
   ],
   "material_blockers": [
@@ -2069,6 +2172,18 @@
       "required_gate": "mandatory independent exact-head CI",
       "unaffected_work": "Complete in-flight disposable local Temporal recovery proof and durable checkpoint; no gate bypass",
       "resolution": "Owner addressed billing; only blocked mandatory runs were retried. Routine obsolete Web assertions were corrected. All latest published existing-repository application candidate heads now pass exact-head CI; no financial limit changed."
+    },
+    {
+      "id": "FRESH-ORCHESTRATOR-EXTERNAL-CI",
+      "status": "owner_publication_disposition_requested_unaffected_checks_continue",
+      "affected_roles": [
+        "local-orchestrator"
+      ],
+      "candidate_commit": "805d04ea34971e6e1e44b763c5c6748392d8dc38",
+      "required_gate": "mandatory exact-head external CI for orchestration foundation",
+      "evidence": "Fresh standalone local repository has no remote; owner v1.0.6 section 3 reserves external repository/publication disposition and preserves historical quarantine",
+      "owner_action": "Identify and authorize a separate external repository for the clean candidate or explicitly authorize a new private repository and name; no automatic creation/publication",
+      "unaffected_work": "Collect current full Service gate, existing-repository successor CI, reconcile durable evidence and checkpoint; do not bypass G2 or misstate complete product acceptance"
     }
   ],
   "session_boundary": {
