@@ -1755,7 +1755,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "independent_verification_claims_and_receipts_next_then_temporal_app_integration",
+    "status": "verification_locally_qualified_actual_temporal_application_run_controls_in_progress",
     "source_files": [
       "project_service/worker_profiles.py",
       "project_service/profile_api.py",
@@ -1782,7 +1782,7 @@
       "Local Service 9a96be1 full PostgreSQL gate 597 passed/two skips/90 typed sources/clean security. Agent 083111a has 198 full-gate tests/nine skips before final helper plus targeted literal-mount and 23 real coding/QA sandbox checks. Independent HTTP probes run UID10002 against untrusted UID10001; no business verification receipt exists yet."
     ],
     "remaining": [
-      "Implement independent verification leases/results with distinct worker roles, profile/artifact checks and shared resource fencing",
+    "Finish qualification/publication of local independent verification leases/results, artifact checks and shared resource fencing",
       "Connect actual Temporal activities and application execution controls",
       "Demonstrate application-originated delivery/recovery/intervention and AEP progress",
       "Complete all broader approved requirements and historical obligations; preserve protected gates"

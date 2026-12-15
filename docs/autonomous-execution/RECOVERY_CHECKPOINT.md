@@ -1,5 +1,41 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest qualified local commits: Source `54c4c5294976591ba93c55d15ae187a69e9dc653`,
+Agent `bee7d58f15b9c2b35202f690188ea7165bdd8cd9`, local-only Orchestrator
+`4179d390342c9e59d55cc662d589b03bde764544`. Source full disposable PostgreSQL
+regression: 622 passed/two skips, 97 typed sources. After two status-literal scanner
+findings were clarified without exclusions, scanner and audit passed; the final
+read-only claim lookup and all 25 focused PostgreSQL checks passed. Agent: 213 full
+tests/ten opt-in skips, 37 typed sources, zero secrets/clean audit after the analogous
+literal clarification. All 21 focused verifier/artifact/HTTP checks passed with real
+QA containers. Authority and developer receipts there remain explicit doubles.
+
+Source 0.40 enforces separate profile-bound QA identities, exact coding lineage,
+immutable/idempotent results, current-grant eligibility and verified predecessor
+dependencies. Unknown QA retains shared slots. Late stopped evidence is retained
+without completion credit. Agent 0.8 rehashes and screens the artifact, uses its
+own committed-byte snapshot, and runs the separate-UID trusted HTTP probe.
+No runtime or test can substitute developer exit zero for independent QA credit.
+
+Local Orchestrator full gate: 37 passed, 11 typed sources, zero secrets/clean audit.
+Real Temporal ingress/worker, HTTP activities, duplicate completed-start protection,
+progress and history replay passed with explicit HTTP service doubles. No actual
+integrated product delivery or acceptance is claimed. Contracts adds producer-identical
+Source 0.38/0.39/0.40 and Agent 0.7/0.8: 137 full tests and 34 OpenAPI documents pass,
+with clean static/security gates; these Contracts files remain uncommitted. Agent
+has an uncommitted Source 0.40 consumer copy. No new remote CI was started.
+
+Current uncommitted Source work: additive migration 0022 and application delivery
+run intents, runtime registration, Source-owned current-progress checks and tests.
+First focused run: six passed/three failed because the HTTP fixture supplied two
+tasks for an actual three-task grant. It now derives the inventory from the grant;
+the corrected focused PostgreSQL run is in progress. No application guard weakened.
+Next: finish this run boundary/contract, real cross-service delivery and Web controls,
+then application-originated recovery/intervention/AEP progress and broader scope.
+No protected merge, production deployment or quarantine mutation. Existing published
+heads/CI and all historical obligations remain preserved. Continue eligible work.
+Continue autonomously; no routine approval or package/gate acceptance is implied.
+
 Status: corrected baseline established; implementation continues at G2. This is
 an engineering recovery checkpoint, not a G2 acceptance or project completion.
 
