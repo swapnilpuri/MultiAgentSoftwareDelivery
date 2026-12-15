@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "baseline_id": "MASD-v1.0.6-2026-12-14",
-  "baseline_revision": 1,
+  "baseline_revision": 2,
   "approved_baseline": "approved-baseline-v1.0.6.json",
   "authority_id": "recovery-v1.0.6",
   "document_status": "active_reconciled_engineering_checkpoint",
@@ -24,7 +24,7 @@
       "tracking_milestone": "G2",
       "scope": "Pin interfaces, runtime topology and ownership decisions for the existing independently deployable stack.",
       "source_references": [
-        "FPA-ADR-01–08",
+        "FPA-ADR-01\u201308",
         "docs/architecture/AGENT_EXECUTION_MODEL.md",
         "docs/governance/QUALITY_GATES.md",
         "docs/adr/0008-durable-delivery-orchestration.md"
@@ -103,7 +103,7 @@
       "tracking_milestone": "M3.2 D/E/F and R1.2b",
       "scope": "Preserve Home, Dashboard, settings, model policy and durable intake. Reconcile the delta for import, export and existing-project onboarding.",
       "source_references": [
-        "WF-002–005",
+        "WF-002\u2013005",
         "WF-015",
         "WF-016",
         "docs/milestones/R1_2B_HANDOFF.md"
@@ -567,7 +567,7 @@
     },
     {
       "id": "durable-orchestration",
-      "tracking_milestone": "M3.3 B–E / autonomous engineering",
+      "tracking_milestone": "M3.3 B\u2013E / autonomous engineering",
       "scope": "Temporal project/package workflows own dispatch, queues, pause/resume, approvals, exceptions and recovery. MASD owns dependency checks, fencing, effects and evidence. Agent Service runs task-scoped LangGraph.",
       "source_references": [
         "WF-021",
@@ -1055,7 +1055,7 @@
       "tracking_milestone": "M3.2 I/J / G4 / G5",
       "scope": "Run an actual bounded disposable project from discovery to release readiness, including a blocking exception and recovery.",
       "source_references": [
-        "Master execution prompt sections 19–20",
+        "Master execution prompt sections 19\u201320",
         "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
         "USER-GUIDE.html",
         "docs/adr/0008-durable-delivery-orchestration.md"
@@ -1481,5 +1481,27 @@
     "application_delivery_lifecycle": "not_demonstrated",
     "aep_phase_1": "pending_first_eligible_execution_boundary",
     "aep_eta": "unavailable_no_verified_execution_history"
+  },
+  "publication": {
+    "central": {
+      "pr": 36,
+      "ci": "failed_portability_tests_corrected_pending_successor_ci",
+      "commit": "06b9fedc1bcd530dd7416a3643ff46a4f5d74307"
+    },
+    "contracts": {
+      "pr": 17,
+      "ci": "pending",
+      "commit": "f5c68429eaa6354cf3f67fa84fb7198a94d8285f"
+    },
+    "project-service": {
+      "pr": 18,
+      "ci": "pending",
+      "commit": "a1d30dcea4c9c77ab510a7fe262d8c90e122191f"
+    },
+    "web": {
+      "pr": 30,
+      "ci": "pending",
+      "commit": "0050278ec1ca8a6f6071f3ad8bf9884def7a2575"
+    }
   }
 }

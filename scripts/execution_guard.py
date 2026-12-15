@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = Path("docs/autonomous-execution")
 AUTHORITY_HASH = "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786"
 QUARANTINE = "c68f207198830b4faf32a0f4089cd68df35bf251"
+LOCAL_ORCHESTRATOR_ROOT = "d4585e9a93d0fe063fb9e36e12fffd37013aa093"
 BASES = {
     "central": ("MultiAgentSoftwareDelivery", "04a36099d394434c3cf86dfd5f5c8f86186cec65"),
     "contracts": ("masd-contracts", "216b837307bedd61803a6037e925525052b8702f"),
@@ -182,6 +183,8 @@ def verify_action(
     role: str, action: str, *, expected_head: str | None = None, root: Path = ROOT
 ) -> dict[str, str]:
     baseline = verify_checkpoint(root)
+    if role == "local-orchestrator":
+        return verify_local_orchestrator(baseline, action, expected_head, root)
     if role not in BASES or action not in LOCAL_ACTIONS | EXTERNAL_ACTIONS:
         raise BaselineRejected("This operation/repository needs separate valid authority")
     row = next(row for row in baseline["repositories"] if row["id"] == role)
@@ -222,9 +225,44 @@ def verify_action(
     }
 
 
+def verify_local_orchestrator(
+    baseline: dict[str, Any], action: str, expected_head: str | None, root: Path
+) -> dict[str, str]:
+    """The owner authorized a new independent local baseline, never old-repo publication."""
+    row = baseline["clean_orchestrator"]
+    if (
+        action not in LOCAL_ACTIONS
+        or row.get("approved_local_root") != LOCAL_ORCHESTRATOR_ROOT
+        or row.get("local_directory") != "fpae-v106-orchestrator"
+        or row.get("implementation_branch") != "feat/fpae-v106-foundation"
+        or row.get("remote_publication") is not False
+        or row.get("historical_parent_permitted") is not False
+    ):
+        raise BaselineRejected("Only the new independent local Orchestrator is authorized")
+    checkout = (root.parent / row["local_directory"]).resolve(strict=True)
+    if (
+        checkout.parent != root.parent.resolve()
+        or Path(git(checkout, "rev-parse", "--show-toplevel")).resolve() != checkout
+        or git(checkout, "remote")
+        or git(checkout, "branch", "--show-current") != row["implementation_branch"]
+        or git(checkout, "rev-list", "--max-parents=0", "HEAD") != LOCAL_ORCHESTRATOR_ROOT
+    ):
+        raise BaselineRejected("Local-only Orchestrator provenance or isolation changed")
+    head = git(checkout, "rev-parse", "HEAD")
+    if expected_head is not None and expected_head != head:
+        raise BaselineRejected("Source changed after the action was prepared")
+    return {
+        "baseline_id": baseline["baseline_id"],
+        "repository": "local-only/masd-orchestrator",
+        "head": head,
+        "action": action,
+        "authority": "recovery-v1.0.6-clean-local-baseline",
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--role", choices=tuple(BASES))
+    parser.add_argument("--role", choices=(*BASES, "local-orchestrator"))
     parser.add_argument("--action", default="inspect")
     parser.add_argument("--expected-head")
     args = parser.parse_args()

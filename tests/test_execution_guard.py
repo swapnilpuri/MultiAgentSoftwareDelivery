@@ -3,6 +3,7 @@
 import copy
 import json
 import shutil
+import subprocess
 
 import pytest
 
@@ -23,7 +24,56 @@ def documents():
 
 def test_current_checkpoint_and_clean_baseline():
     assert guard.verify_checkpoint()["baseline_id"] == "MASD-v1.0.6-2026-12-14"
-    result = guard.verify_action("central", "inspect")
+
+
+@pytest.fixture
+def action_workspace(tmp_path, monkeypatch, documents):
+    """Native Git checks run against a disposable workspace on both CI and Windows."""
+    root = tmp_path / "fpae-v106-central"
+    root.mkdir()
+    branch = "docs/fpae-v106-baseline"
+    subprocess.run(["git", "init", "-b", branch, str(root)], check=True, capture_output=True)
+    (root / "source.txt").write_text("prepared source\n", encoding="utf-8")
+    subprocess.run(["git", "-C", str(root), "add", "source.txt"], check=True)
+    subprocess.run(
+        [
+            "git",
+            "-C",
+            str(root),
+            "-c",
+            "user.name=Recovery gate fixture",
+            "-c",
+            "user.email=fixture@example.invalid",
+            "commit",
+            "-m",
+            "fixture",
+        ],
+        check=True,
+        capture_output=True,
+    )
+    subprocess.run(
+        [
+            "git",
+            "-C",
+            str(root),
+            "remote",
+            "add",
+            "origin",
+            "https://github.com/swapnilpuri/MultiAgentSoftwareDelivery.git",
+        ],
+        check=True,
+    )
+    baseline = documents[0]
+    row = next(row for row in baseline["repositories"] if row["id"] == "central")
+    row["approved_commit"] = guard.git(root, "rev-parse", "HEAD")
+    # Source validation is tested independently above and by the mandatory CI gate.
+    # Only the native workspace adapter uses this synthetic authority fixture.
+    monkeypatch.setattr(guard, "verify_checkpoint", lambda _: baseline)
+    return root
+
+
+def test_native_git_identity_matches_declared_scope(action_workspace):
+    result = guard.verify_action("central", "inspect", root=action_workspace)
     assert result["repository"] == "swapnilpuri/MultiAgentSoftwareDelivery"
 
 
@@ -66,9 +116,9 @@ def test_protected_actions_and_quarantine_cannot_be_reinterpreted(role, action):
         guard.verify_action(role, action)
 
 
-def test_exact_head_prevents_action_after_source_change():
+def test_exact_head_prevents_action_after_source_change(action_workspace):
     with pytest.raises(guard.BaselineRejected, match="Source changed"):
-        guard.verify_action("central", "edit", expected_head="0" * 40)
+        guard.verify_action("central", "edit", expected_head="0" * 40, root=action_workspace)
 
 
 @pytest.mark.parametrize(
@@ -87,6 +137,37 @@ def test_retained_source_tampering_is_denied(tmp_path, relative):
         guard.verify_checkpoint(tmp_path)
 
 
-def test_uncommitted_publication_is_denied_without_remote_action():
+def test_uncommitted_publication_is_denied_without_remote_action(action_workspace):
     with pytest.raises(guard.BaselineRejected, match="clean committed head"):
-        guard.verify_action("central", "feature_publish")
+        guard.verify_action("central", "feature_publish", root=action_workspace)
+
+
+@pytest.mark.parametrize("changed", ["branch", "remote"])
+def test_substituted_git_identity_is_denied(action_workspace, changed):
+    if changed == "branch":
+        guard.git(action_workspace, "checkout", "-b", "historical-candidate")
+    else:
+        guard.git(action_workspace, "remote", "set-url", "origin", "https://example.invalid/other")
+    with pytest.raises(guard.BaselineRejected):
+        guard.verify_action("central", "edit", root=action_workspace)
+
+
+def test_clean_local_orchestrator_cannot_gain_publication_authority(documents):
+    with pytest.raises(guard.BaselineRejected, match="Only the new independent local"):
+        guard.verify_local_orchestrator(documents[0], "feature_publish", None, guard.ROOT)
+
+
+def test_independent_root_and_remote_are_enforced(action_workspace, documents, monkeypatch):
+    checkout = action_workspace.parent / "fpae-v106-orchestrator"
+    action_workspace.rename(checkout)
+    guard.git(checkout, "remote", "remove", "origin")
+    guard.git(checkout, "checkout", "-b", "feat/fpae-v106-foundation")
+    head = guard.git(checkout, "rev-parse", "HEAD")
+    monkeypatch.setattr(guard, "LOCAL_ORCHESTRATOR_ROOT", head)
+    baseline = documents[0]
+    baseline["clean_orchestrator"]["approved_local_root"] = head
+    result = guard.verify_local_orchestrator(baseline, "edit", head, action_workspace)
+    assert result["repository"] == "local-only/masd-orchestrator"
+    guard.git(checkout, "remote", "add", "origin", "https://example.invalid/remote")
+    with pytest.raises(guard.BaselineRejected, match="provenance or isolation"):
+        guard.verify_local_orchestrator(baseline, "edit", head, action_workspace)

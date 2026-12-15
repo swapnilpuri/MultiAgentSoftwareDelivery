@@ -78,3 +78,25 @@ Next: clean independent local Orchestrator foundation, then actual application
 readiness/roadmap binding, trusted baseline verification and scoped execution
 grant/dispatch. Independent CI/review and Docker build evidence remain pending;
 continue eligible local work while preserving mandatory protected gates.
+
+## Continuation — independent local Orchestrator and CI portability
+
+The new local Orchestrator root is
+`d4585e9a93d0fe063fb9e36e12fffd37013aa093`, branch
+`feat/fpae-v106-foundation`, directory `fpae-v106-orchestrator`, with no remote
+and exactly one independent root. Its approved standards/dependency bootstrap
+passed 14 governance tests, lint/types, secret scan and dependency audit; no
+runtime implementation is accepted. Baseline revision 2 records this local-only
+root under the existing owner authorization. The seven approved main commits
+are unchanged. The guard's `--role local-orchestrator` rejects publication,
+remote configuration, historical roots and branch substitution.
+
+Draft PRs: Central #36, Contracts #17, Project Service #18, Web #30. All remain
+drafts and unmerged. Central CI run 49480279027 on `06b9fed` failed because three
+native workspace tests assumed the owner's worktree directory existed on the
+Linux runner. The tests now create disposable Git repositories on either OS;
+real authority/design/source integrity remains checked by the mandatory gate.
+Additional tests reject wrong branches/remotes and local Orchestrator publication.
+The corrected local full gate passes **84 tests**, lint/format/types, governance,
+zero secret findings and clean dependency audit. Successor CI is still pending.
+No required test was skipped to resolve the CI failure.

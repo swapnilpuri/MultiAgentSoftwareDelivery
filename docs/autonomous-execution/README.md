@@ -40,7 +40,7 @@ checks local identity/ancestry and current remote main. A changed main requires
 reconciliation; never silently substitute it. The guard is an operational aid,
 not a universal command interceptor or product execution authorization service.
 
-Revision 1 intentionally rejects all package completion credit and product
+The recovery checkpoint intentionally rejects all package completion credit and product
 dispatch. Advance the evidence schema and its tests explicitly when newly
 qualified evidence is available; never import old progress or switch dispatch
 on by changing a manifest flag. Real application authority must be enforced by
