@@ -167,3 +167,57 @@ checkpoint and Infrastructure candidate under existing branch authority. Resolve
 new Orchestrator external disposition only at the appropriate consolidated owner
 boundary; never use the quarantined repository. Continue eligible application
 work after the mandatory CI recovery, without another routine manifest approval.
+
+## Resumption — billing recovered and roadmap integration, 2026-12-15
+
+Owner reported the GitHub billing restriction resolved and explicitly instructed
+continuation beyond CI recovery. Checkpoint `9ec9527` was clean and revalidated;
+the guard verified pinned authority/design/inventory and all seven remote main
+hashes still exactly matched the approved baseline. Only failed jobs of the three
+blocked runs were rerun, once each, at their original exact source heads.
+Contracts 49587141050 and Service 49587118051 passed attempt 2. Web 49587168547
+ran but found two obsolete dashboard assertions expecting seven Future cards.
+Routine correction verifies backed UX/Planning routes and five inert Future cards;
+it is included with the coherent successor rather than rerunning unchanged code.
+
+Current published candidates, all draft and unmerged:
+
+| Role / PR | Exact source head | Current CI run / observed status |
+| --- | --- | --- |
+| Service #18 | `1d2b5fa0b55c252dc224bc5b2fa776326ffd9814` | 49607523096 / in progress |
+| Contracts #17 | `19a49d68a3161b2c945b886781200bcabeddc5f3` | 49607556779 / success |
+| Web #30 | `620533a1ecb34f5ee9bb83a7a804dc56f9bd9d4e` | 49607574129 / in progress |
+| Agent #5 | `3fe23150f3dae0900e3715fb28e44dd78e962951` | 49607722200 / success |
+| Infrastructure #15 | `c308e59f53d2eaec491265561258888b9ccf3e53` | 49607741518 / success |
+
+Roadmap 0.35.0 binds immutable plan/review history to exact current approved design.
+Nested tracking parents cannot execute; cycles and dangling references are rejected.
+Allowed repository/agent assignments, requirements coverage and acceptance criteria
+gate plan approval. Split/merge preserves task/predecessor IDs. Planned waves convey
+no execution authority. Local verification: Service full PostgreSQL gate **522
+passed/two provider skips**, plus one added contract/real-response test passed;
+Contracts **129 tests/26 OpenAPI documents**; Web full gate **469 Angular/41
+governance tests**, actual three-engine roadmap workflow and responsive theme
+captures. Dashboard/workspace eleven tests and shell/rail regressions passed.
+Generated captures are separate ignored artifacts; original tracked evidence is
+preserved. Minor encoding/navigation presentation issues found in browser review
+were corrected and the final actual browser flow passed all three engines.
+
+Fresh Agent worktree was created from the exact approved baseline. Its baseline
+audit exposed four orjson advisories. Upstream LangGraph 1.3.3 / SDK 0.4.17,
+LangChain Core 1.9.5 and LangSmith 0.16.12 replace that dependency with meteorjson;
+no audit exclusions or import shims are used. All 123 tests, audit and local image
+build passed; current CI also passed. See the Agent handoff and upstream links.
+No retained services/data or financial settings were modified. Ollama and installed
+local models were discovered read-only; no inference or coding run is claimed.
+
+Continue immediately with application authority: current uncommitted Service files
+`project_service/repository_verifier.py` and `tests/test_repository_verifier.py`
+provide native Git registration/scope/branch/commit/content checks, ten tests and
+strict types passing. They are not yet connected to an API or production dispatch.
+Complete operator-registered project isolation, fresh attestations, immutable scoped
+grants, actual workers/coding and application-originated recovery/progress. The new
+local Orchestrator remains at `941cc7885c35093db0aa0a5de083bbe51a42ae9f`, with
+no remote. Quarantine, historical obligations, independent review and protected
+merge/deployment gates remain unchanged. No canonical package or G2-G4 completion
+credit is assigned. Do not stop for routine checkpoint review.
