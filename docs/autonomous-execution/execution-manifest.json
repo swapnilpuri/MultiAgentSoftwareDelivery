@@ -1757,11 +1757,11 @@
     ],
     "status": "verification_locally_qualified_actual_temporal_application_run_controls_in_progress",
     "source_files": [
-      "project_service/worker_profiles.py",
-      "project_service/profile_api.py",
-      "agent_service/qa_runtime.py",
-      "agent_service/coding_status.py",
-      "agent_service/coding_worker.py"
+      "project_service/delivery_run_api.py",
+      "project_service/delivery_runtime.py",
+      "agent_service/verification_worker.py",
+      "orchestrator/activities.py",
+      "web/src/app/delivery-run-panel.ts"
     ],
     "local_evidence": [
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",

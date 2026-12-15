@@ -1,5 +1,34 @@
 # Recovery checkpoint — owner v1.0.6
 
+Current in-flight slice: application run controls. Source migration 0022, contract
+0.41, durable human-originated intent, exact runtime-profile binding and Source-owned
+progress checks are uncommitted. Fourteen focused PostgreSQL checks pass (including
+contract parity, role/archival/revocation, lost responses and migration retention).
+The full Service gate is running and has multiple failures; inspect its final
+output before changing Source. Likely legacy exporter filters need reconciliation
+for new public routes, but do not assume that without final failure evidence.
+
+Web start/status panel is uncommitted: full gate passes 480 Angular plus 41 Python
+tests, lint/types/format/build, zero secrets and clean Python/npm audits. Existing
+586.83 kB bundle, CSS and unused DecimalPipe warnings remain obligations. It never
+restarts unknown tools, rejects foreign scope/account results, and leaves ETA/cost
+unknown without evidence. New app-originated Playwright scenario is not yet proven.
+
+Infra has uncommitted `scripts/verify_delivery.py`; Agent and local Orchestrator
+have opt-in `scripts/delivery_runtime_server.py` fixture hosts. Static checks pass.
+The actual integration runner is in progress with fresh Source/PostgreSQL, separate
+Temporal/PostgreSQL, fresh Gateway/Agent/Orchestrator/Web processes, installed
+Ollama and independent QA. Planning and identity are explicitly deterministic
+engineering fixtures. No actual end-to-end success is claimed yet. Preserve local
+credential-free fixture evidence, stop only owned resources, and never expose the
+ephemeral operator credentials. No GitHub changes or new CI during this slice.
+
+Contracts `c3a095c` now commits the 137-test/34-document verification interfaces;
+Agent `387ad10` adds Source 0.40 consumer validation. The remaining .41 runtime
+consumer/Contracts copies must wait for coherent qualification. Continue all
+eligible work; broad requirements, enhancements, historical obligations and G2-G5
+conditions remain binding. No routine owner decision is needed here.
+
 Latest qualified local commits: Source `54c4c5294976591ba93c55d15ae187a69e9dc653`,
 Agent `bee7d58f15b9c2b35202f690188ea7165bdd8cd9`, local-only Orchestrator
 `4179d390342c9e59d55cc662d589b03bde764544`. Source full disposable PostgreSQL
