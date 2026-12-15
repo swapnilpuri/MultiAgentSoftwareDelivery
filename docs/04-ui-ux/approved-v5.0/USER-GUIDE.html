@@ -1,0 +1,337 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MASD v5.0 — Consolidated review guide</title><style>
+:root{--ink:#201730;--violet:#7138c6;--muted:#675b75;--line:#e4dced;--paper:#fbf9fe}*{box-sizing:border-box}body{margin:0;font:15px/1.62 "Segoe UI",Arial,sans-serif;color:var(--ink);background:#f3eff9}header{background:linear-gradient(105deg,#211231,#3a1e56);color:white;padding:24px max(24px,calc((100vw - 1160px)/2));border-bottom:4px solid #9c66e8}header strong{font-size:25px;letter-spacing:.4px}header small{display:block;color:#e6d7fb;font-size:13px;margin-top:2px}main{max-width:1200px;margin:24px auto 60px;background:white;padding:38px 44px;border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 30px #29153d0b}h1{font-size:32px;line-height:1.2;letter-spacing:-.6px;color:#2c1748;margin-top:0}h2{font-size:23px;line-height:1.3;color:#503178;border-top:1px solid var(--line);padding-top:24px;margin-top:36px}h3{color:#51327f}p,li{max-width:102ch}strong{font-weight:700}code{font:13px Consolas,monospace;background:#f1eafa;color:#4c2b7d;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow:auto;background:#251737;color:#f4eafd;padding:16px;border-radius:9px}pre code{background:transparent;color:inherit;padding:0}table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.5;margin:16px 0;overflow-wrap:break-word}thead{background:#eee7f8;color:#4c2d7b;text-align:left}th,td{padding:12px 10px;border:1px solid var(--line);vertical-align:top}tbody tr:nth-child(even){background:#fcfaff}th:first-child,td:first-child{font-weight:650}ol,ul{padding-left:25px}li{margin:6px 0}a{color:var(--violet)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;padding:12px 0 18px}.toolbar a,.toolbar button{border:1px solid #d9cce9;border-radius:8px;padding:8px 12px;text-decoration:none;background:#f7f2fc;color:#5e319e;font:600 14px "Segoe UI",Arial;cursor:pointer}.toc{background:#f6f0fd;border:1px solid #e3d7f1;border-radius:10px;padding:14px 18px;margin-bottom:24px}.toc strong{display:block;margin-bottom:6px}.toc a{display:inline-block;margin:3px 13px 3px 0;font-size:13px}footer{text-align:center;color:#625773;padding:0 16px 28px;font-size:12px}.scroll-table{overflow-x:auto}a:focus-visible,button:focus-visible{outline:3px solid #aa75ed;outline-offset:2px}@media(max-width:720px){main{margin:12px;padding:20px 15px;border-radius:9px}h1{font-size:25px}h2{font-size:20px}table{min-width:620px}.scroll-table{max-width:100%;overflow-x:auto}}@media print{body,main{background:white;box-shadow:none;margin:0;border:0;padding:0}header{background:white;color:#2c1748;padding:8px 0;border-bottom:2px solid #7138c6}header small{color:#625773}.toolbar,.toc{display:none}table{font-size:10px}th,td{padding:6px}tr{break-inside:avoid}h2,h3{break-after:avoid}main{max-width:none}pre{color:#201730;background:#f4f0fa}footer{display:none}}
+</style></head><body><header><strong>⬡ MASD</strong><small>MultiAgentSoftwareDelivery · Full-Project Autonomous Engineering</small></header><main><div class="toolbar"><a href="index.html">Open application prototype</a><button onclick="window.print()">Print guide</button></div><nav class="toc" aria-label="Guide contents"><strong>Review guide contents</strong><a href="#section-1">1. What this package contains</a><a href="#section-2">2. Start the prototype on Windows</a><a href="#section-3">3. What changed in the application</a><a href="#section-4">4. Fastest complete review: the isolated engineering example</a><a href="#section-5">5. Functional verification scenarios</a><a href="#section-6">6. Review using the existing local design studios (not the isolated example)</a><a href="#section-7">7. Original workflow regression checks</a><a href="#section-8">8. Evidence and package navigation</a><a href="#section-9">9. Validation boundary and consolidated acceptance</a></nav><h1>MASD v5.0 — Full-Project Autonomous Engineering</h1>
+<p><strong>Consolidated user guide and functional review scenarios</strong><br />
+Design prototype | December 10, 2026 | For consolidated human design acceptance</p>
+<h2 id="section-1">1. What this package contains</h2>
+<p>This is an additive enhancement of the exact accepted <code>MASD-wireframes-v4.2-WF024.zip</code>. Its original SHA-256 was verified as <code>87377298834d394f23f50112a01a92649db37c9c9dad6d17f818c4ac0e2f8299</code>. The source HTML/CSS/JavaScript is the primary design authority. Historical screenshots, acceptance records and source files are retained. Four new wireframe identifiers (WF-025–028) extend the original cumulative inventory. Four additional logical views reuse original workspaces rather than duplicating their domains.</p>
+<p><strong>Every new execution, verification, checkpoint, provider request, price, decision and merge reference is simulated.</strong> No live model, coding agent, GitHub repository, production database, secret, authentication provider, or deployment is connected. Browser storage is a prototype convenience, not a security boundary. Approving an example does not approve MASD or another real project.</p>
+<p>The existing accepted v4.2 prototype is not a fully implemented copy of every historical UI-01 screen: it contains five HTML entry points and the shared integrated studios. It does not include a standalone login page or a unique mapping of all older WF-001–014 identifiers. The original bytes are preserved; missing historical artifacts have not been recreated from assumptions. See <code>WIREFRAME-REGISTER.csv</code> for the evidence-based inventory and <code>DESIGN-RECONCILIATION.md</code> for design decisions, architecture implications and open gates.</p>
+<h2 id="section-2">2. Start the prototype on Windows</h2>
+<ol>
+<li>Extract the <strong>entire</strong> ZIP into a new directory, not over the accepted v4.2 archive or a production source checkout.</li>
+<li>Open the extracted <code>MASD-wireframes-v5.0-FPA</code> folder in VS Code or File Explorer.</li>
+<li>Open <code>index.html</code> in Chrome or Edge. Use the local HTTP option below if your browser restricts file-origin storage, downloads or cross-page handoff. The HTTP option is recommended for review.</li>
+</ol>
+<pre><code class="language-powershell">cd C:\Projects\MASD-wireframes-v5.0-FPA
+python -m http.server 8080 --bind 127.0.0.1
+</code></pre>
+<p>Then open <code>http://127.0.0.1:8080/index.html</code> in Chrome or Edge. Stop the server with Ctrl+C when finished. No Node installation, package installation, compilation or network-connected services are required to use the prototype. Do not point the command at your production repository or expose the local server to the network. A different unused port is fine; keep using the same origin to preserve browser-local demo data. Opening another browser profile or port starts with different storage.</p>
+<p>The top-level Home / Projects page has the existing project cards, Create Project and Import Project actions. Click <strong>Open Project →</strong> on HRMS Platform or use the project selector. Open <strong>Design readiness</strong> in the new project dashboard strip. All eight new/enhanced autonomous views are accessible through the project-scoped navigation. <strong>Project Dashboard</strong> returns to the original Overview tab. <strong>Review guide</strong> opens this document. The new views have System, Light and Dark appearance previews; the original v4.2 light content canvas and violet shell retain their original styling.</p>
+<h2 id="section-3">3. What changed in the application</h2>
+<div class="scroll-table"><table>
+<thead>
+<tr>
+  <th>Screen or workspace</th>
+  <th>How to open</th>
+  <th>Main purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Home / Projects (WF-002, historical mapping)</td>
+  <td><code>index.html</code></td>
+  <td>Shows delivery-mode/readiness metadata on cards; original search, sort, filters, grid/list and Create/Import remain.</td>
+</tr>
+<tr>
+  <td>Project Dashboard / shell (WF-004, historical mapping)</td>
+  <td>Open a project</td>
+  <td>Adds the five-stage lifecycle summary and autonomous readiness, control and intervention entry points; retains existing project tabs and overview.</td>
+</tr>
+<tr>
+  <td>Discovery &amp; Requirements (WF-017)</td>
+  <td>Delivery Lifecycle → Discovery / Requirements</td>
+  <td>Existing project-scoped discovery, draft PRD, requirements and approval; links to consolidated readiness.</td>
+</tr>
+<tr>
+  <td>Architecture (WF-018)</td>
+  <td>Delivery Lifecycle → Architecture</td>
+  <td>Existing architecture, ADRs, contracts and traceability; links to controlled design evolution.</td>
+</tr>
+<tr>
+  <td>UX Design (WF-019)</td>
+  <td>Delivery Lifecycle → UX Design</td>
+  <td>Existing concept, HTML/CSS/JS previews and individual review; new <strong>Review consolidated wireframe bundle</strong> permits a single explicit review of all mapped screens against current approved architecture.</td>
+</tr>
+<tr>
+  <td>Planning / roadmap (WF-020 / WF-020.1)</td>
+  <td>Project Planning → Autonomous roadmap &amp; policy</td>
+  <td>Original arbitrary nested tree, split/merge, deletion, complexity policy, checkpoints and revision history; new dependency-aware execution manifest, repository assignments and execution waves.</td>
+</tr>
+<tr>
+  <td>Development (WF-021)</td>
+  <td>Delivery Lifecycle → Development → Autonomous execution control</td>
+  <td>Project-wide scheduling, active packages, safe controls, failure injection, evidence and resource usage. Original per-milestone studio remains available for Guided Delivery and isolated legacy examples.</td>
+</tr>
+<tr>
+  <td>QA (WF-022)</td>
+  <td>Delivery Lifecycle → QA → Consolidated product acceptance</td>
+  <td>Original quality studio retained; project-level acceptance requires all verified packages, independent review and explicit owner decisions.</td>
+</tr>
+<tr>
+  <td>Release &amp; Operations (WF-023 / WF-024)</td>
+  <td>Delivery Lifecycle → Release &amp; Operations</td>
+  <td>Original release/environment/approval and operations/incident/remediation workflows; links to controlled evolution. No automatic deployment.</td>
+</tr>
+<tr>
+  <td>Design Readiness Center (WF-025, new)</td>
+  <td>Dashboard → Design readiness</td>
+  <td>Mandatory design completeness, approval, review evidence and immutable consolidated snapshot.</td>
+</tr>
+<tr>
+  <td>Project Execution Policy (WF-026, new)</td>
+  <td>Autonomous Engineering → Execution policy</td>
+  <td>Delivery mode, allowed scope, repositories, roles, adapters, models, budgets, concurrency, mandatory checks and explicit execution authority.</td>
+</tr>
+<tr>
+  <td>Human Intervention Center (WF-027, new)</td>
+  <td>Dashboard → Human interventions, or global Approvals</td>
+  <td>Project-scoped decisions and grouped compatible exceptions; audit history and safe resolution.</td>
+</tr>
+<tr>
+  <td>Product Acceptance Studio (WF-028, new)</td>
+  <td>Autonomous Engineering → Product acceptance</td>
+  <td>Consolidated traceability, independent findings/corrections, owner acceptance and exact-reference manual merge authorization.</td>
+</tr>
+<tr>
+  <td>Recovery &amp; checkpoints (shared Background Operations / WF-021 view)</td>
+  <td>Execution Control → Recovery &amp; checkpoints, or global Background Operations</td>
+  <td>Durable local execution record, interrupted work, checkpoint ledger, handoff reconstruction and uncertain-outcome reconciliation.</td>
+</tr>
+<tr>
+  <td>Controlled Design Evolution (shared WF-018 / WF-020.1 view)</td>
+  <td>Autonomous Engineering → Design evolution</td>
+  <td>Impact analysis, owner decision, revision history, stale approval fencing and selective evidence invalidation.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The original <code>create.html</code>, <code>import.html</code>, <code>export.html</code> and <code>ux-preview.html</code> and their JS/CSS files are unchanged. Existing cross-project navigation remains; Background Operations, Approvals and AI Agents additionally show a local execution ledger across loaded projects, with a link into the affected project. The original shell's placeholder views are not represented as new production capabilities.</p>
+<h2 id="section-4">4. Fastest complete review: the isolated engineering example</h2>
+<p>This scenario is intentionally separate from your existing workspace's local design drafts. It requires no real provider credentials or network access.</p>
+<ol>
+<li>Open <strong>HRMS Platform → Design readiness</strong>. Confirm that <strong>Approve consolidated design</strong> is disabled when mandatory evidence is incomplete. Click <strong>Load isolated engineering example</strong>. It starts with all readiness checks incomplete. The banner explicitly identifies the isolated example.</li>
+<li>Click <strong>Complete example evidence</strong>, check the consolidated review acknowledgment, and click <strong>Approve consolidated design</strong>. Inspect the approved snapshot if desired. This records an illustrative design baseline; it does not approve the original project.</li>
+<li>Open <strong>Autonomous roadmap</strong> → <strong>Prepare execution manifest</strong>. The seven illustrative packages span contracts, service, orchestration, security, web, infrastructure and integrated verification. Observe execution waves, dependency references and allowed repository mappings. Use <strong>Open original milestone tree</strong> to see the existing WF-020.1 tree/decomposition workflow.</li>
+<li>Open <strong>Execution policy</strong>. The default draft mode is Project Autonomous Delivery, with local-only model, $0 spending, two concurrent agents, feature-branch checkpoint authority and mandatory tests/CI/security/independent review. Review the scope and controls. Check <strong>I authorize only the displayed scope and simulated execution limits</strong> and select <strong>Authorize execution scope</strong>. Inspect the Execution Authority Envelope. This is explicit authorization, not a consent bypass for real provider requests.</li>
+<li>Open <strong>Execution control</strong> and select <strong>Start authorized scope</strong>. WP-001 starts. Select <strong>Advance simulated work</strong> once; WP-001 verifies and WP-002 and WP-003 run concurrently. Each package can be inspected. The simulator grants at most one concurrent write lease for the same repository/branch. Verify the evidence and checkpoint ledger.</li>
+<li>Select <strong>Run to next human gate</strong>. With no injected fault, every remaining eligible package executes in dependency order; the run ends at Completed and requires independent review. This deterministic simulation does not perform real asynchronous work.</li>
+<li>Open <strong>Product acceptance</strong>. Check the requirement-to-package traceability and verification matrix. Enter independent reviewer findings/evidence and click <strong>Record independent acceptance</strong>. The simulated independent verification role is distinct from implementation roles.</li>
+<li>Check the human acceptance acknowledgment, enter limitations or notes, and click <strong>Accept complete product (demo)</strong>. Review the simulated exact repository references. Check manual merge acknowledgment and click <strong>Authorize manual merge (demo)</strong>. The application must still say no actual merge or deployment occurred.</li>
+<li>Select <strong>Export consolidated handoff</strong> to download a JSON record with the design, manifest, authorization, package states, exceptions, evidence, checkpoints, decision log, costs and acceptance state.</li>
+<li>To repeat a scenario, return to <strong>Design readiness → Reset isolated example</strong> and confirm. <strong>Exit example</strong> restores the pre-example local state. Export the isolated record first if you want to keep it. Do not reset browser storage if you need existing v4.2 draft data.</li>
+</ol>
+<h2 id="section-5">5. Functional verification scenarios</h2>
+<p>Use a fresh isolated example for each independent test unless stated otherwise. The initial four actions are the fast-review steps 1–5 above. A single click of <strong>Advance simulated work</strong> executes a deterministic wave; <strong>Run to next human gate</strong> repeatedly advances it while eligible. New state is saved after each operation.</p>
+<div class="scroll-table"><table>
+<thead>
+<tr>
+  <th>Scenario</th>
+  <th>Review steps</th>
+  <th>Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>S01 — Missing design prerequisites</td>
+  <td>Start original project or isolated example without marking evidence complete; inspect policy and control.</td>
+  <td>Design approval and execution are blocked; row status distinguishes incomplete, not approved and human decision.</td>
+</tr>
+<tr>
+  <td>S02 — Consolidated design approval</td>
+  <td>Complete all example evidence and explicitly acknowledge. Inspect snapshot.</td>
+  <td>Immutable design fingerprint and revision are recorded; no execution begins.</td>
+</tr>
+<tr>
+  <td>S03 — Delivery-mode choice</td>
+  <td>Choose Guided, Batched or Project under Execution policy. In Guided select WP-001 only; in Batched select a dependency-valid subset no larger than the batch limit.</td>
+  <td>Guided stops after one selected package; Batch stops at its authorized scope; Project runs all eligible authorized packages. No mode bypasses mandatory dependencies.</td>
+</tr>
+<tr>
+  <td>S04 — Scope and authorization</td>
+  <td>Prepare manifest, inspect policy, attempt authorization with missing repository mapping or a protected branch name; then correct it and acknowledge.</td>
+  <td>Authorization blocked until constraints and dependency-valid scope are satisfied. Current authority is versioned and inspectable.</td>
+</tr>
+<tr>
+  <td>S05 — Parallel scheduling</td>
+  <td>Start Project mode; verify WP-001.</td>
+  <td>WP-002 and WP-003 run in parallel, bounded by concurrency and repository/branch lease.</td>
+</tr>
+<tr>
+  <td>S06 — Blocking exception</td>
+  <td>At the parallel wave choose <strong>Blocking architecture exception</strong> in Next execution outcome and advance.</td>
+  <td>One package receives a blocking exception; independent package verifies. Downstream work waits. Review the exception, enter evidence/rationale, select <strong>Authorize bounded in-scope alternative</strong> and confirm. The affected package becomes eligible without expanding architecture authority.</td>
+</tr>
+<tr>
+  <td>S07 — Nonblocking exception</td>
+  <td>Inject <strong>Nonblocking documentation exception</strong>.</td>
+  <td>Exception remains visible in the intervention queue and does not prevent unrelated verified work. Review and Defer if appropriate; carried-forward limitations appear in product acceptance.</td>
+</tr>
+<tr>
+  <td>S08 — Consolidated human decision</td>
+  <td>Create two compatible nonblocking documentation exceptions on successive active waves (do not resolve the first immediately). Open Human interventions, select both and choose <strong>Review selected decision package</strong>.</td>
+  <td>One compatible group can receive a common decision/rationale with individual decision histories. Incompatible classifications must be reviewed separately.</td>
+</tr>
+<tr>
+  <td>S09 — Reject a blocking decision</td>
+  <td>Inject a blocking exception, choose Reject with rationale, attempt retry.</td>
+  <td>Rejected blocking exception remains a gate; retry cannot bypass it. Resolve it through a new bounded decision or approved design change.</td>
+</tr>
+<tr>
+  <td>S10 — Safe pause/resume</td>
+  <td>While packages are active choose <strong>Pause safely</strong>. Inspect checkpoints, then Resume.</td>
+  <td>Active work reaches a simulated safe boundary; verified packages are not repeated. Resume requires current authorization.</td>
+</tr>
+<tr>
+  <td>S11 — Safe cancellation</td>
+  <td>Click <strong>Cancel at safe boundary</strong> and confirm.</td>
+  <td>Future scheduling stops, completed evidence remains, and no rollback or instant termination of an irreversible operation is implied. Reauthorization/resume controls must respect the saved scope.</td>
+</tr>
+<tr>
+  <td>S12 — Agent failure</td>
+  <td>Choose <strong>Agent failure / process restart</strong> and advance. Open recovery.</td>
+  <td>A package becomes Interrupted; handoff includes manifest, scope, dependency, checkpoint, role and repository context. Recover only with current authority.</td>
+</tr>
+<tr>
+  <td>S13 — Context exhaustion</td>
+  <td>Choose <strong>Agent context exhausted</strong>, advance, then inspect the reconstructed agent handoff and Recover from checkpoint.</td>
+  <td>New simulated agent reconstructs work from persistent records, not a manually written continuation prompt. Previously verified work remains verified.</td>
+</tr>
+<tr>
+  <td>S14 — Process restart</td>
+  <td>In Recovery choose <strong>Simulate process restart</strong>, confirm, inspect state.</td>
+  <td>Active agents become Interrupted at a safe simulated boundary, cache reloads from saved storage, and recovery is available. Locally close/reopen the same HTTP origin to manually verify real browser persistence.</td>
+</tr>
+<tr>
+  <td>S15 — Uncertain external operation</td>
+  <td>Inject <strong>Uncertain external operation</strong>. Open recovery or the intervention queue.</td>
+  <td>No blind retry. Choose Reconcile: not applied, or Reconcile: completed and verify with supporting rationale; verification-only recovery avoids replaying the simulated external action. Defer/clarification keeps it blocked.</td>
+</tr>
+<tr>
+  <td>S16 — Mandatory dependency gate</td>
+  <td>Inject <strong>Mandatory dependency gate</strong>; inspect queue and dependent packages.</td>
+  <td>Dependency remains blocked until evidence-backed human decision; unrelated eligible packages can continue.</td>
+</tr>
+<tr>
+  <td>S17 — Automated verification failure</td>
+  <td>With automatic correction enabled, inject <strong>Automated verification failure</strong>.</td>
+  <td>Failed test/CI evidence is recorded and correction automatically queued. A later successful wave verifies the corrected package without repeated approval. With automatic correction disabled, a failed package waits for explicit retry within authority.</td>
+</tr>
+<tr>
+  <td>S18 — Independent-review correction</td>
+  <td>Complete all packages; at Product acceptance choose affected work package(s), enter finding, select <strong>Record findings / request correction</strong>.</td>
+  <td>Affected/dependent evidence is invalidated; in-scope routine corrections run without a new authorization if the policy allows. Unaffected evidence remains. New independent acceptance is needed.</td>
+</tr>
+<tr>
+  <td>S19 — Controlled design evolution</td>
+  <td>Complete or pause execution; select a material Wireframes/Architecture/Requirements change, describe it, choose WP-005, Analyze impact, enter rationale and approve.</td>
+  <td>WP-005, WP-006 and WP-007 evidence is invalidated; unrelated verified WP-001–004 retained. Design authority becomes stale; owner must reconcile changed sources and reconfirm current design/manifest/policy before resuming.</td>
+</tr>
+<tr>
+  <td>S20 — Resource boundary</td>
+  <td>Before authorization set duration to one simulated minute; start and advance. Alternatively configure an explicit simulated cloud model and spend cap.</td>
+  <td>Runtime pauses before exceeding authorized resource limits. Cloud simulation requires positive cap and allowed cloud model; no actual paid request.</td>
+</tr>
+<tr>
+  <td>S21 — Final product acceptance</td>
+  <td>Complete all packages but do not record independent review. Try owner acceptance. Record reviewer findings/pass and then owner acknowledgment.</td>
+  <td>Green simulated CI alone is not sufficient; final product acceptance must follow independent acceptance and current evidence.</td>
+</tr>
+<tr>
+  <td>S22 — Manual merge authorization</td>
+  <td>After acceptance review all simulated current references, acknowledge and authorize manual merge. If automatic checkpoint commits were disabled, supply separately reviewed <code>manual-demo-...</code> references first.</td>
+  <td>No real merge or deployment. Merge authority is tied to current evidence and references; protected branch stays outside autonomous authority.</td>
+</tr>
+<tr>
+  <td>S23 — Project isolation and cross-project monitoring</td>
+  <td>Load example for HRMS; switch to AgroSphere. Open its readiness. Use global Background Operations / Approvals / AI Agents.</td>
+  <td>Other fixture project does not inherit HRMS example state. Cross-project ledger identifies each project's scenario and opens the appropriate scoped view. Production isolation requires immutable project IDs and authorization.</td>
+</tr>
+<tr>
+  <td>S24 — Appearance and responsiveness</td>
+  <td>Change new-view appearance from System to Dark to Light; use browser responsive viewport and keyboard navigation.</td>
+  <td>New view palette switches; existing violet shell remains. Content stacks and tables scroll on narrow screens. Full manual accessibility and supported-browser acceptance remain required.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-6">6. Review using the existing local design studios (not the isolated example)</h2>
+<p>For an original or newly created demo project, the new Readiness Center reads existing local workspace approval state instead of trusting the old dashboard's illustrative progress metrics.</p>
+<ul>
+<li>Use WF-017 to generate/review the simulated discovery proposal, create requirements with stable IDs and acceptance criteria, and approve the local requirements baseline. Use WF-018 to record architecture decisions and requirement traceability, resolve ADRs (Accepted or Superseded), and approve a local architecture baseline.</li>
+<li>Use WF-019 to fill screen names, briefs and comma-separated requirement IDs. Every requirement must map to a screen for this prototype's conservative readiness rule. In real product design, an explicitly justified non-UI/not-applicable classification may be needed; that contract is not yet approved. Existing individual wireframe review is available. Alternatively open <strong>Review consolidated wireframe bundle</strong>, expand and interact with each embedded source preview, and acknowledge the complete bundle. This records one local consolidated approval of current screen revisions and retains prior snapshots.</li>
+<li>In Design readiness, <strong>Record review evidence</strong> for security, data, integration, ADR review, outstanding decisions and integrated acceptance plan. Enter an artifact reference/review notes and explicitly confirm no blocking issue remains for that item. These are local human attestations, not automated evidence verification. Resolve missing upstream approvals in their workspaces. Approve the consolidated design once all gates are complete.</li>
+<li>In Planning, create or propose a dependency-aware plan, assign tasks with acceptance criteria, predecessor IDs, agents and estimated effort, and approve the plan against current upstream snapshots. Use the existing tree and 50-service complexity example for decomposition. The new Autonomous roadmap prepares an execution package per approved task, preserves dependencies and tracking milestone references, and requires an allowed repository mapping per package. It does not infer repository mappings from unverified architecture text.</li>
+<li>Set the policy to the actual intended scope and repository names (the defaults are MASD demonstration fixtures). Authorize only the current manifest. Any upstream baseline change or policy revision makes current execution authority stale. A material change is handled through Controlled Design Evolution, not by directly expanding agent permission.</li>
+</ul>
+<p>The existing individual-per-milestone execution UI is a historical Guided Delivery workflow. In an authorized Project/Batched run, use the new Control Center. Legacy standalone examples remain independent and their evidence cannot satisfy consolidated acceptance. Likewise the original QA and release prototypes retain their own sample state; the new acceptance screen does not assert real QA/release integration.</p>
+<h2 id="section-7">7. Original workflow regression checks</h2>
+<p>Open the retained original studios from the Dashboard and use the existing <code>README.md</code> and historical <code>WF-020.1-...-ACCEPTANCE.md</code>, <code>WF-022-ACCEPTANCE.md</code>, <code>WF-023-ACCEPTANCE.md</code>, and <code>WF-024-ACCEPTANCE.md</code> instructions. Specifically verify:</p>
+<ul>
+<li>Home search, sorting, filters, grid/list, project icon selection during creation, and project-scoped export. The Home page should still offer Create and Import, not global Export Project.</li>
+<li>Original Discovery, Architecture, UX, Planning, QA, Release and Operations tabs; collapsed sidebar and project selector; project-scoped navigation and Back/Continue where applicable.</li>
+<li>WF-020.1: nested roadmap expand/collapse, selected state, scroll, Execution Package, Request Replanning, deletion confirmation, complexity policy, and revision history. The new Autonomous roadmap does not replace that tree.</li>
+<li>WF-024: use its isolated operations scenario to observe a breach, triage, approve simulated remediation, verify recovery only after a new healthy observation, create an improvement and preview its Planning handoff. No change is automatically imported or deployed.</li>
+</ul>
+<h2 id="section-8">8. Evidence and package navigation</h2>
+<div class="scroll-table"><table>
+<thead>
+<tr>
+  <th>File</th>
+  <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>index.html</code></td>
+  <td>Executable application entry point.</td>
+</tr>
+<tr>
+  <td><code>autonomous.js</code>, <code>autonomous.css</code></td>
+  <td>New additive project-scoped views, state machine and styling.</td>
+</tr>
+<tr>
+  <td><code>README.md</code></td>
+  <td>New quick-start at top; original cumulative documentation retained below.</td>
+</tr>
+<tr>
+  <td><code>USER-GUIDE.html</code>, <code>USER-GUIDE.md</code></td>
+  <td>This consolidated guide in browser and editable Markdown formats.</td>
+</tr>
+<tr>
+  <td><code>DESIGN-RECONCILIATION.md</code></td>
+  <td>Product requirements, architecture impacts, proposed decisions, governance, readiness and limitations.</td>
+</tr>
+<tr>
+  <td><code>WIREFRAME-REGISTER.csv</code></td>
+  <td>Existing and new screen mapping, change status, backend implications and scenario links.</td>
+</tr>
+<tr>
+  <td><code>REQUIREMENTS-TRACEABILITY.csv</code></td>
+  <td>Requirement IDs mapped to master-prompt sections, workspaces, acceptance criteria and verification status.</td>
+</tr>
+<tr>
+  <td><code>FPA-VALIDATION.json</code>, <code>test-autonomous.py</code></td>
+  <td>Actual new browser harness results and reproducible test script.</td>
+</tr>
+<tr>
+  <td><code>BASELINE-INTEGRITY.json</code></td>
+  <td>Exact baseline checksum and file-by-file retention/changes.</td>
+</tr>
+<tr>
+  <td><code>MASTER-PROMPT.md</code></td>
+  <td>The complete revised design-phase master prompt with Section 22. Not a Codex execution prompt.</td>
+</tr>
+<tr>
+  <td><code>screenshots/FPA-*.png</code></td>
+  <td>New browser-harness captures; original screenshots retained.</td>
+</tr>
+<tr>
+  <td><code>WF-*-ACCEPTANCE.md</code></td>
+  <td>Historical original acceptance records. They remain historical and do not certify the new revision.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-9">9. Validation boundary and consolidated acceptance</h2>
+<p>The source ZIP checksum was verified. All original JavaScript, CSS, standalone HTML and historical evidence files are preserved byte-for-byte; only the original <code>index.html</code> (additive loader references) and <code>README.md</code> (new quick-start, historical text retained) are changed. The new behavior is in separate files. JavaScript syntax, ZIP integrity, source references, browser-harness flows and representative desktop/mobile visual layouts were checked. The test record reports <strong>31 passed checks</strong> and zero observed JavaScript page errors in the tested flows.</p>
+<p>Direct file and loopback HTTP navigation was blocked by the browser administrator policy of the generation environment. The Chromium harness therefore injects the exact package HTML/CSS/JS and uses mock browser storage; real disk/HTTP navigation, real cross-session storage persistence, cross-browser regression and full accessibility audit remain <strong>manual acceptance items</strong>. The harness verifies simulated reload/rehydration, not actual OS process recovery or server durability. The legacy prototype's production placeholders and limitations remain unchanged. No actual production repository, independent review, CI, model, cloud, secret, data migration, external adapter or security boundary was exercised.</p>
+<p>After reviewing the complete package, provide one consolidated list of design feedback or accept the complete revised prototype. No individual wireframe approvals are needed. The next phase is consolidated design/architecture reconciliation and authorization for implementation. <strong>Do not start production implementation or generate the final Codex implementation prompt before consolidated human design acceptance.</strong></p>
+</main><footer>Design prototype only · Consolidated review package · December 10, 2026</footer></body></html>

@@ -7,6 +7,40 @@ from pathlib import Path
 from detect_secrets.core.secrets_collection import SecretsCollection
 from detect_secrets.settings import default_settings
 
+from scripts.execution_guard import AUTHORITY_HASH, BASES, QUARANTINE
+
+
+def reviewed_hash_metadata(name: str, line: str, finding_type: str) -> bool:
+    """Only hash-shaped fields in specific provenance records are nonsecret."""
+    if finding_type != "Hex High Entropy String":
+        return False
+    path = Path(name).as_posix()
+    fields = {
+        "docs/governance/STANDARDS_MANIFEST.yaml": r"(?:source|imported)_sha256",
+        "docs/04-ui-ux/approved-v5.0/BASELINE-INTEGRITY.json": r"(?:baseline_|current_)?sha256",
+        "docs/autonomous-execution/approved-baseline-v1.0.6.json": (
+            r"sha256_utf8_lf|original_attachment_sha256|tree_sha256|approved_commit|commit"
+        ),
+        "docs/autonomous-execution/requirements-inventory.json": r"sha256_utf8_lf|commit",
+        "docs/autonomous-execution/execution-manifest.json": (
+            r"requirements_inventory_sha256_utf8_lf|commit"
+        ),
+    }
+    if path in fields and re.fullmatch(
+        r'\s*"(?:' + fields[path] + r')": "(?:[a-f0-9]{64}|[a-f0-9]{40})",?', line
+    ):
+        return True
+    if path == "scripts/execution_guard.py":
+        constants = {AUTHORITY_HASH, QUARANTINE, *(sha for _, sha in BASES.values())}
+        return any('"' + digest + '"' in line for digest in constants) and bool(
+            re.fullmatch(
+                r'(?:AUTHORITY_HASH|QUARANTINE) = "[a-f0-9]+"|'
+                r'    "[a-z-]+": \("[A-Za-z-]+", "[a-f0-9]+"\),',
+                line,
+            )
+        )
+    return False
+
 
 def within_repository(root: Path, name: str) -> bool:
     return (root / name).resolve().is_relative_to(root.resolve())
@@ -33,14 +67,10 @@ def main() -> int:
     for name, findings in secrets.data.items():
         lines = Path(name).read_text(encoding="utf-8", errors="replace").splitlines()
         for finding in findings:
-            is_manifest_hash = (
-                Path(name).as_posix() == "docs/governance/STANDARDS_MANIFEST.yaml"
-                and finding.type == "Hex High Entropy String"
-                and re.fullmatch(
-                    r'\s*"(?:source|imported)_sha256": "[a-f0-9]{64}",?',
-                    lines[finding.line_number - 1] if 0 < finding.line_number <= len(lines) else "",
-                )
-                is not None
+            is_manifest_hash = reviewed_hash_metadata(
+                name,
+                lines[finding.line_number - 1] if 0 < finding.line_number <= len(lines) else "",
+                finding.type,
             )
             if not is_manifest_hash:
                 print(f"Potential secret: {name}:{finding.line_number} ({finding.type})")

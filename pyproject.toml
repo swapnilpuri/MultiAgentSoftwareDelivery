@@ -11,6 +11,9 @@ testpaths = ["tests"]
 [tool.ruff]
 target-version = "py312"
 line-length = 100
+# Immutable accepted design references contain historical prototype scripts, not shipped tooling.
+# execution_guard verifies every retained byte; application/tooling lint remains mandatory.
+extend-exclude = ["docs/04-ui-ux/approved-v5.0"]
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
 [tool.mypy]

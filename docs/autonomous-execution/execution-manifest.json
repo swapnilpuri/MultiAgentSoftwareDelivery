@@ -1,0 +1,1434 @@
+{
+  "schema_version": "2.0.0",
+  "baseline_id": "MASD-v1.0.6-2026-12-14",
+  "baseline_revision": 1,
+  "approved_baseline": "approved-baseline-v1.0.6.json",
+  "authority_id": "recovery-v1.0.6",
+  "document_status": "active_reconciled_engineering_checkpoint",
+  "phase": "G2",
+  "gates": {
+    "R1.2b": "conditionally_closed_with_obligations_preserved",
+    "G1": "baseline_revalidated_v1.0.6",
+    "G2": "in_progress",
+    "G3": "pending",
+    "G4": "pending",
+    "G5": "owner_acceptance_pending"
+  },
+  "engineering_authority": "Owner-v1.0.6 plus retained master; bounded engineering only",
+  "product_execution_authority_issued": false,
+  "requirements_inventory": "requirements-inventory.json",
+  "requirements_inventory_sha256_utf8_lf": "69b3e3fd03d642d5965ba696a941758229e003b9776e60df64665ca9a80ed49a",
+  "packages": [
+    {
+      "id": "engineering-foundation",
+      "tracking_milestone": "G2",
+      "scope": "Pin interfaces, runtime topology and ownership decisions for the existing independently deployable stack.",
+      "source_references": [
+        "FPA-ADR-01–08",
+        "docs/architecture/AGENT_EXECUTION_MODEL.md",
+        "docs/governance/QUALITY_GATES.md",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-033",
+        "FPA-REQ-035"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-infrastructure",
+        "masd-orchestrator"
+      ],
+      "dependencies": [],
+      "verification": "Confirm independent builds, contract compatibility, migration rehearsal, OIDC/BFF and local stack provenance.",
+      "security": "Require tenant ownership and deny unauthorized provider, tool and network effects.",
+      "migration": "Design additive migrations and verify existing records and application rollback on disposable PostgreSQL.",
+      "deliverable": "Approved ADR, isolated Compose Temporal/PostgreSQL, independently buildable Orchestrator and real worker replay evidence.",
+      "state": "in_progress",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "project-workspace",
+      "tracking_milestone": "M3.2 D/E/F and R1.2b",
+      "scope": "Preserve Home, Dashboard, settings, model policy and durable intake. Reconcile the delta for import, export and existing-project onboarding.",
+      "source_references": [
+        "WF-002–005",
+        "WF-015",
+        "WF-016",
+        "docs/milestones/R1_2B_HANDOFF.md"
+      ],
+      "requirements": [
+        "FPA-REQ-030"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "engineering-foundation"
+      ],
+      "verification": "Test authorized round-trip, exclusion review, invalid import, resume/replay and accepted intake browser regressions.",
+      "security": "Enforce export allowlists and owner access. Treat imported material as untrusted and exclude secrets.",
+      "migration": "Assess additive storage for validated import provenance only if needed.",
+      "deliverable": "Compatible owner-scoped project management and portability.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "collaborative-discovery",
+      "tracking_milestone": "M2 / M3.2 G / M3.3A",
+      "scope": "Reconcile existing Requirements Studio and G.2, then close approved conversational discovery, FR/NFR revision, approval and traceability gaps.",
+      "source_references": [
+        "WF-017",
+        "docs/milestones/M2_REQUIREMENTS.md#21-m2-acceptance-criteria",
+        "docs/milestones/M3_2_DEPENDENCIES.md"
+      ],
+      "requirements": [
+        "FPA-REQ-002"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "engineering-foundation",
+        "project-workspace"
+      ],
+      "verification": "Verify actual local discovery, stable requirement IDs, revisions, traceability, stale approval and outage recovery.",
+      "security": "Require explicit provider authorization and immutable approved revisions.",
+      "migration": "Reuse owned revisions, use additive fields or records for confirmed gaps.",
+      "deliverable": "Durable discovery and approved requirements baseline.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "architecture-ux",
+      "tracking_milestone": "M3 / collaborative design",
+      "scope": "Close approved architecture and UX gaps including ADRs, tech/security/data/integration design, diagrams, interactive wireframes and review.",
+      "source_references": [
+        "WF-018",
+        "WF-019",
+        "docs/milestones/M3_REQUIREMENTS.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md"
+      ],
+      "requirements": [
+        "FPA-REQ-003",
+        "FPA-REQ-005"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "collaborative-discovery"
+      ],
+      "verification": "Check diagram source fidelity, revisions and owner approval, including unknown and inapplicable requirement mappings.",
+      "security": "Keep arbitrary assets and diagrams nonprivileged. Enforce authorized draft and approval scope.",
+      "migration": "Version architecture and UX artifact metadata additively.",
+      "deliverable": "Traceable approved architecture and UX artifacts.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "design-readiness",
+      "tracking_milestone": "Execution readiness",
+      "scope": "Assess current artifacts, decisions, tests, dependencies and traceability. Record an immutable consolidated readiness snapshot.",
+      "source_references": [
+        "WF-025",
+        "FPA-ADR-01"
+      ],
+      "requirements": [
+        "FPA-REQ-004"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "architecture-ux"
+      ],
+      "verification": "Check incomplete and stale inputs, provenance and genuine current readiness.",
+      "security": "Only authorized human review can approve a snapshot using server-derived prerequisites.",
+      "migration": "Add snapshot and evidence records without replacing historical revisions.",
+      "deliverable": "Design Readiness Center and approved snapshot APIs.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "roadmap",
+      "tracking_milestone": "Delivery planning",
+      "scope": "Plan hierarchical milestones, executable leaves, decomposition, complexity, dependencies, resource estimates, revisions and progress.",
+      "source_references": [
+        "WF-020",
+        "WF-020.1",
+        "FPA-ADR-03"
+      ],
+      "requirements": [
+        "FPA-REQ-010",
+        "FPA-REQ-011",
+        "FPA-REQ-012"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "design-readiness"
+      ],
+      "verification": "Check nested and oversized work, cycle rejection, deterministic eligibility and history.",
+      "security": "Prevent proposal changes from expanding approved scope or executing tracking parents.",
+      "migration": "Preserve revisions while adding package and dependency persistence.",
+      "deliverable": "Approved plan and versioned executable manifest.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "execution-authority",
+      "tracking_milestone": "Execution readiness",
+      "scope": "Implement Guided, Batched and Project mode policy, allowlists, budgets, time and concurrency, checkpoints and signed-in owner authority.",
+      "source_references": [
+        "WF-026",
+        "FPA-ADR-02",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-001",
+        "FPA-REQ-006",
+        "FPA-REQ-007",
+        "FPA-REQ-008",
+        "FPA-REQ-009",
+        "FPA-REQ-028"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "roadmap"
+      ],
+      "verification": "Test expired/stale authority, deny-by-default side effects, cost accounting, version binding and all three modes.",
+      "security": "Exclude protected data/branches, paid inference, implicit fallback and deployment without separate authority.",
+      "migration": "Add versioned policy, authority, reservations and related audit records.",
+      "deliverable": "Versioned execution authority and Project Execution Policy UI.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "durable-orchestration",
+      "tracking_milestone": "M3.3 B–E / autonomous engineering",
+      "scope": "Temporal project/package workflows own dispatch, queues, pause/resume, approvals, exceptions and recovery. MASD owns dependency checks, fencing, effects and evidence. Agent Service runs task-scoped LangGraph.",
+      "source_references": [
+        "WF-021",
+        "SHARED-BO",
+        "FPA-ADR-03/05",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-013",
+        "FPA-REQ-014",
+        "FPA-REQ-015",
+        "FPA-REQ-020",
+        "FPA-REQ-021",
+        "FPA-REQ-023"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "engineering-foundation",
+        "execution-authority"
+      ],
+      "verification": "Run actual Temporal, LangGraph and PostgreSQL. Interrupt and restart workers, reconcile externally consequential effects, fence stale results and revalidate current authority.",
+      "security": "Revalidate current authorization at each boundary. Distinguish requested cancellation from confirmed cancellation.",
+      "migration": "Use isolated Temporal workflow and visibility databases. Add service-owned execution evidence and LangGraph task checkpoints through independent migrations.",
+      "deliverable": "Dependency scheduler, role handoffs and recovery ledger.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "local-coding-adapter",
+      "tracking_milestone": "Autonomous engineering",
+      "scope": "Validate local coding-agent capability and implement bounded repository checkout, isolated workspace, build/test, checkpoints and artifact collection. Integrate through Temporal activities or approved scoped worker interfaces with durable reservation and reconciliation.",
+      "source_references": [
+        "WF-021",
+        "WF-026",
+        "FPA-ADR-04",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-024"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-agent-service",
+        "masd-infrastructure",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "durable-orchestration"
+      ],
+      "verification": "Prove an actual disposable source change, build, tests, cancellation, and restart/reconciliation with scoped credentials.",
+      "security": "Use bounded local authority, shell/filesystem/network restrictions and an explicit operation allowlist. Break out actual vs simulated capabilities.",
+      "migration": "Use existing attempt and evidence records for adapter sessions.",
+      "deliverable": "Validated local adapter integration and capability evidence.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "execution-and-intervention-ui",
+      "tracking_milestone": "M3.2 H / autonomous engineering",
+      "scope": "Integrate real Control Center, Background Operations and Human Intervention Center, including bounded decisions and related evidence.",
+      "source_references": [
+        "WF-007A/B",
+        "WF-021",
+        "WF-027",
+        "SHARED-BO",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-016",
+        "FPA-REQ-017",
+        "FPA-REQ-018",
+        "FPA-REQ-019",
+        "FPA-REQ-022"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "durable-orchestration"
+      ],
+      "verification": "Test pending/confirmed actions, compatible group decisions, blocked descendants, unrelated eligible work and truthful display.",
+      "security": "Enforce owner-only decisions, auditable rationale and dependent-work gates.",
+      "migration": "Persist immutable decision and exception history.",
+      "deliverable": "Live execution workspace and intervention audit trail.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "controlled-change",
+      "tracking_milestone": "Controlled design evolution",
+      "scope": "Assess and apply authorized material changes with impact over requirements, architecture, wireframes, APIs, policy, packages, budgets and evidence.",
+      "source_references": [
+        "SHARED-EV",
+        "FPA-ADR-07",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-029",
+        "FPA-REQ-034"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "durable-orchestration",
+        "design-readiness"
+      ],
+      "verification": "Verify selective invalidation, new required authority, stale approval rejection and unaffected work preservation.",
+      "security": "Prohibit implicit scope or security policy expansion.",
+      "migration": "Version change requests and impact records while retaining historical evidence.",
+      "deliverable": "Affected-only revision and verification workflow.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "qa-and-independent-verification",
+      "tracking_milestone": "M4+ / quality and verification",
+      "scope": "Record requirements, architecture, UI, functional, nonfunctional and security evidence. Route routine defects for bounded correction.",
+      "source_references": [
+        "WF-022",
+        "WF-028",
+        "FPA-ADR-06",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-025",
+        "FPA-REQ-026"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "local-coding-adapter",
+        "controlled-change"
+      ],
+      "verification": "Trace tests, CI and conformance evidence to exact heads. Verify reviewer separation and rejection or correction flows.",
+      "security": "Implementation identities cannot independently approve their work or waive criteria.",
+      "migration": "Add reviewer findings and verification evidence links where needed.",
+      "deliverable": "QA Studio, independent evidence and defect correction.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "acceptance-and-release",
+      "tracking_milestone": "Product acceptance / release and operations",
+      "scope": "Bind product acceptance and manual merge authority to reviewed refs; integrate QA, release readiness, environments, incidents, maintenance and improvement handoffs.",
+      "source_references": [
+        "WF-023",
+        "WF-024",
+        "WF-028"
+      ],
+      "requirements": [
+        "FPA-REQ-027"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-web",
+        "masd-infrastructure"
+      ],
+      "dependencies": [
+        "qa-and-independent-verification",
+        "execution-and-intervention-ui"
+      ],
+      "verification": "Check end-to-end evidence, stale authorization, release and rollback artifacts, and operations handoff. No production deployment.",
+      "security": "Separate product acceptance, human merge and deployment decisions. Exclude unapproved monitoring and infrastructure effects.",
+      "migration": "Add release/operations records consistent with confirmed service boundaries.",
+      "deliverable": "Product Acceptance Studio and locally verified release/operations workflow.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    },
+    {
+      "id": "integrated-demonstration",
+      "tracking_milestone": "M3.2 I/J / G4 / G5",
+      "scope": "Run an actual bounded disposable project from discovery to release readiness, including a blocking exception and recovery.",
+      "source_references": [
+        "Master execution prompt sections 19–20",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "USER-GUIDE.html",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-031",
+        "FPA-REQ-032"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-web",
+        "masd-infrastructure",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "acceptance-and-release"
+      ],
+      "verification": "Record real commits, build and test output, recovery, architecture/security/contract checks, browsers, native accessibility, exact CI and independent evidence.",
+      "security": "Use disposable data and local authorized resources. Preserve retained environments and human release controls.",
+      "migration": "Exercise forward compatibility and application rollback on disposable PostgreSQL.",
+      "deliverable": "Locally executable application, demonstration and consolidated independent review and owner acceptance package.",
+      "state": "pending_requalification",
+      "completion_credit": false,
+      "baseline_id": "MASD-v1.0.6-2026-12-14",
+      "acceptance_evidence": [],
+      "historical_candidate_state": "excluded_pending_individual_requalification",
+      "legacy_requirement_sources": [
+        "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+        "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+        "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+        "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+        "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+        "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+        "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+        "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+        "docs/04-ui-ux/UI-01/NAVIGATION.md",
+        "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+        "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+        "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+        "docs/04-ui-ux/UI-01/README.md",
+        "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+        "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+        "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+        "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+        "docs/ROADMAP.md",
+        "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M0_REQUIREMENTS.md",
+        "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M1_REQUIREMENTS.md",
+        "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M2_REQUIREMENTS.md",
+        "docs/milestones/M3_1_REQUIREMENTS.md",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+        "docs/milestones/M3_PROMPT/00_START_HERE.md",
+        "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+        "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+        "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+        "docs/milestones/M3_REQUIREMENTS.md"
+      ],
+      "legacy_reconciliation_status": "pending_source_by_source_requalification_no_completion_credit",
+      "obligation_sources": [
+        "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+        "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "id": "FPA-BL-001",
+      "disposition": "approved_governance_safeguard_and_existing_scope_extension",
+      "packages": [
+        "engineering-foundation",
+        "execution-authority",
+        "durable-orchestration"
+      ],
+      "extends": [
+        "FPA-REQ-004",
+        "FPA-REQ-006",
+        "FPA-REQ-020",
+        "FPA-REQ-021",
+        "FPA-REQ-029",
+        "FPA-REQ-034"
+      ],
+      "acceptance_ids": [
+        "BL-AT-01",
+        "BL-AT-02",
+        "BL-AT-03",
+        "BL-AT-04",
+        "BL-AT-05",
+        "BL-AT-06",
+        "BL-AT-07",
+        "BL-AT-08",
+        "BL-AT-09"
+      ],
+      "operational_status": "baseline_guard_in_progress",
+      "product_status": "not_implemented"
+    },
+    {
+      "id": "FPA-CONT",
+      "disposition": "approved_reconciliation_into_existing_packages",
+      "packages": [
+        "execution-authority",
+        "durable-orchestration",
+        "execution-and-intervention-ui",
+        "integrated-demonstration"
+      ],
+      "aliases": [
+        {
+          "id": "FPA-CONT-001",
+          "canonical_requirements": [
+            "FPA-REQ-001",
+            "FPA-REQ-006"
+          ]
+        },
+        {
+          "id": "FPA-CONT-002",
+          "canonical_requirements": [
+            "FPA-REQ-006",
+            "FPA-REQ-034"
+          ]
+        },
+        {
+          "id": "FPA-CONT-003",
+          "canonical_requirements": [
+            "FPA-REQ-016",
+            "FPA-REQ-019"
+          ]
+        },
+        {
+          "id": "FPA-CONT-004",
+          "canonical_requirements": [
+            "FPA-REQ-011"
+          ]
+        },
+        {
+          "id": "FPA-CONT-005",
+          "canonical_requirements": [
+            "FPA-REQ-020"
+          ]
+        },
+        {
+          "id": "FPA-CONT-006",
+          "canonical_requirements": [
+            "FPA-BL-001",
+            "FPA-REQ-006",
+            "FPA-REQ-020"
+          ]
+        },
+        {
+          "id": "FPA-CONT-007",
+          "canonical_requirements": [
+            "FPA-REQ-008",
+            "FPA-REQ-015",
+            "FPA-REQ-021"
+          ]
+        },
+        {
+          "id": "FPA-CONT-008",
+          "canonical_requirements": [
+            "FPA-REQ-016",
+            "FPA-REQ-017",
+            "FPA-REQ-018"
+          ]
+        },
+        {
+          "id": "FPA-CONT-009",
+          "canonical_requirements": [
+            "FPA-REQ-006",
+            "FPA-REQ-014"
+          ]
+        },
+        {
+          "id": "FPA-CONT-010",
+          "canonical_requirements": [
+            "FPA-REQ-020",
+            "FPA-REQ-034"
+          ]
+        },
+        {
+          "id": "FPA-CONT-011",
+          "canonical_requirements": [
+            "FPA-REQ-013",
+            "FPA-REQ-022"
+          ]
+        },
+        {
+          "id": "FPA-CONT-012",
+          "canonical_requirements": [
+            "FPA-REQ-024",
+            "FPA-REQ-025",
+            "FPA-REQ-027"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AEP-001",
+      "disposition": "approved_phased_reconciliation",
+      "packages": [
+        "durable-orchestration",
+        "execution-and-intervention-ui",
+        "integrated-demonstration"
+      ],
+      "canonical_requirements": [
+        "FPA-REQ-008",
+        "FPA-REQ-013",
+        "FPA-REQ-014",
+        "FPA-REQ-020",
+        "FPA-REQ-022"
+      ],
+      "supplemental_wireframe_alias": "AEP-WF-025",
+      "preserve_existing_WF_025": "Design Readiness Center",
+      "source_gap": "Original supplemental prompt/wireframe referenced by supplied register are not accessible in local files or connected Spaces; preserve supplied intent without fabricating source. Backend progress remains eligible.",
+      "phases": [
+        {
+          "id": "AEP-001-P1",
+          "status": "prioritize_first_eligible_end_to_end_boundary",
+          "scope": "durable real progress/events/checkpoints with truthful blocked and acceptance states"
+        },
+        {
+          "id": "AEP-001-P2",
+          "status": "after_verified_telemetry",
+          "scope": "evidence-weighted progress and authorized usage/cost attribution"
+        },
+        {
+          "id": "AEP-001-P3",
+          "status": "after_adequate_history",
+          "scope": "ETA ranges/confidence; unavailable without defensible evidence"
+        }
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "id": "AUTH-06",
+      "description": "Microsoft authenticated access_denied journey",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "AUTH-09",
+      "description": "Fresh registration and real email verification",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "ENV-AUTH-01",
+      "description": "Retained identity compatibility and R0 recovery restrictions",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "R11B-RETAINED-COMPAT",
+      "description": "Retained-user compatibility",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "R11B-SPOKEN-AT",
+      "description": "Actual spoken screen-reader acceptance",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "R11B-NATIVE-A11Y",
+      "description": "Remaining native accessibility coverage",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "R11B-BROWSER",
+      "description": "Broader Firefox/WebKit feature regressions",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "R11B-OLD-PASSWORD",
+      "description": "Actual rejection of old password",
+      "state": "open",
+      "source": "accepted R1.2b handoff preserving R1.1b"
+    },
+    {
+      "id": "R12-SECOND-ACCOUNT",
+      "description": "Actual second retained-account isolation",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    },
+    {
+      "id": "R12-RETAINED-RECOVERY",
+      "description": "Retained sign-out/re-sign-in and interruption recovery",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    },
+    {
+      "id": "R12-ROLLBACK",
+      "description": "Separately authorized deployment/rollback rehearsal; preserve additive data",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    },
+    {
+      "id": "R12-PREICON",
+      "description": "Original pre-icon image invalid after migration0012",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    },
+    {
+      "id": "R12-HISTORICAL-EVIDENCE",
+      "description": "Preserve historical captures and unrelated work",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    },
+    {
+      "id": "R12-PAID-PROVIDER",
+      "description": "Paid provider evidence unverified; no paid calls authorized",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    },
+    {
+      "id": "R12-BRANCH-PROTECTION",
+      "description": "Future merge protection unresolved; prior bounded exception exhausted",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    },
+    {
+      "id": "R12-BEASTIES",
+      "description": "Dependency override compatibility and security auditing",
+      "state": "open",
+      "source": "accepted R1.2a/R1.2b carry-forward"
+    }
+  ],
+  "obligation_source_rule": "Tracking aliases do not replace complete original obligation text; all inherited acceptance criteria remain binding.",
+  "quarantine": [
+    {
+      "repository": "swapnilpuri/masd-orchestrator",
+      "local_directory": "masd-orchestrator",
+      "branch": "feat/temporal-workflow-foundation",
+      "commit": "c68f207198830b4faf32a0f4089cd68df35bf251",
+      "actions_allowed": [
+        "read_for_requalification"
+      ],
+      "actions_forbidden": [
+        "push",
+        "merge",
+        "delete",
+        "repurpose",
+        "implementation_parent"
+      ],
+      "ci_run": 49470073806,
+      "ci_status": "completed",
+      "ci_conclusion": "cancelled"
+    }
+  ],
+  "next_eligible": [
+    "engineering-foundation"
+  ],
+  "next_actions": [
+    "Complete tested operational stale-checkpoint guard",
+    "Create clean owning-service worktrees at the approved commits",
+    "Develop an independent local Orchestrator foundation and actual application authority/dispatch in dependency order",
+    "Prioritize actual end-to-end lifecycle and durable progress; defer unsupported ETA"
+  ],
+  "historical_progress_imported": false,
+  "runtime_dispatch_enabled": false,
+  "external_orchestrator_publication_allowed": false
+}

@@ -1,0 +1,73 @@
+# MASD autonomous engineering recovery v1.0.6
+
+Status: G2 in progress; G3/G4 pending; G5 owner acceptance pending. No historical
+G2 candidate has received completion credit. R1.2b conditional closure and its
+unresolved obligations remain preserved.
+
+Start with `authority/recovery-v1.0.6.md`, `approved-baseline-v1.0.6.json`,
+`requirements-inventory.json` and `execution-manifest.json`. These identify all
+seven owner-approved main commits, accepted architecture/design, authority,
+dependency packages, scope and retained obligations. The complete master and
+overlays are retained under `authority/`; read them before acting. Earlier
+specifications remain binding where compatible. Section locators and ID mappings
+do not narrow full source requirements or turn historical planning directions
+into current authority.
+
+`historical/` preserves the supplied drafts, superseded working manifest and
+complete accepted R1.1b/R1.2a/R1.2b handoffs. Their next-action instructions are
+historical. Original branches, worktrees, dirty files and evidence remain intact.
+The accepted v5 package is retained byte-for-byte under
+`../04-ui-ux/approved-v5.0`; its scripts are immutable design evidence and are
+excluded only from production Python style checks. All bytes are checked by the
+baseline guard and all Git-visible sources remain subject to secret scanning.
+
+## Resume safely
+
+Run from this clean Central worktree on `docs/fpae-v106-baseline`:
+
+```powershell
+uv sync --frozen
+uv run --frozen python -m scripts.execution_guard
+uv run --frozen python -m scripts.execution_guard --role central --action edit
+uv run --frozen python -m scripts.check
+```
+
+Use the owning repository worktrees/branches declared in the approved baseline,
+each descended from its exact approved commit. Before an eligible feature push
+or draft PR, run the guard with the role, `--action feature_publish` or `draft_pr`
+and `--expected-head` equal to the prepared committed source head. The guard
+checks local identity/ancestry and current remote main. A changed main requires
+reconciliation; never silently substitute it. The guard is an operational aid,
+not a universal command interceptor or product execution authorization service.
+
+Revision 1 intentionally rejects all package completion credit and product
+dispatch. Advance the evidence schema and its tests explicitly when newly
+qualified evidence is available; never import old progress or switch dispatch
+on by changing a manifest flag. Real application authority must be enforced by
+owning services and trusted workers.
+
+Next eligible work: finish foundation verification, create only the required
+clean owning worktrees, then implement application execution authority and the
+independent local Temporal worker with fail-closed dispatch. Integrate a genuine
+application-originated workflow, recovery, intervention and independently
+verified result. AEP Phase 1 records actual durable progress at that boundary;
+cost/ETA remain unavailable until backed by verified measurements.
+
+The original supplemental AEP prompt and monitor HTML are not accessible in
+the local or connected sources inspected. Preserve the reference as AEP-WF-025;
+existing WF-025 remains Design Readiness Center. Do not invent an accepted visual
+design or let optional cost forecasting delay the integrated workflow.
+
+## Protected boundaries
+
+`swapnilpuri/masd-orchestrator` / `feat/temporal-workflow-foundation` /
+`c68f207198830b4faf32a0f4089cd68df35bf251` remains quarantined. Its only recorded
+workflow run, 49470073806, is completed/cancelled. Do not push, merge, delete,
+repurpose or use it as an implementation parent. New Orchestrator work is local
+only, with no remote. Repository creation, paid providers, protected merges,
+identity/data changes and production deployment remain unauthorized.
+
+Continue eligible G2–G4 work without routine owner approval. Keep mandatory CI,
+exact-head independent verification, manual merge, branch-protection and
+deployment gates. Stop affected work only at a genuine material, protected,
+environment or mandatory human gate, or final consolidated G5 acceptance.

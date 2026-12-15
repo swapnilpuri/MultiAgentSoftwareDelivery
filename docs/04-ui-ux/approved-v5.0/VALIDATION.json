@@ -1,0 +1,61 @@
+{
+  "tests": [
+    [
+      "Open Project Planning",
+      "PASS"
+    ],
+    [
+      "Load 50-service fixture",
+      "PASS"
+    ],
+    [
+      "Complexity policy dialog",
+      "PASS"
+    ],
+    [
+      "Preview decomposition",
+      "PASS"
+    ],
+    [
+      "Expand and collapse one",
+      "PASS"
+    ],
+    [
+      "Collapse all",
+      "PASS"
+    ],
+    [
+      "Expand all",
+      "PASS"
+    ],
+    [
+      "Selection and inline package",
+      "PASS"
+    ],
+    [
+      "Checkpoint request",
+      "PASS"
+    ],
+    [
+      "Revision history modal",
+      "PASS"
+    ],
+    [
+      "Delete confirmation blocked on evidenced milestone",
+      "PASS"
+    ],
+    [
+      "Successful deletion of eligible milestone",
+      "PASS"
+    ],
+    [
+      "Scrollable roadmap",
+      "PASS"
+    ],
+    [
+      "No runtime errors",
+      "PASS"
+    ]
+  ],
+  "browser_errors": []
+}
