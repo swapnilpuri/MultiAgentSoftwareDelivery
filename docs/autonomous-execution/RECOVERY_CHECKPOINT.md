@@ -1,5 +1,31 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest completed context slice is now published to existing feature branches:
+Source `13ee4a0a1415c86a54e368bdafd98010f9f08143`, own CI49863345755 pending;
+Web `555b51c0380c6bfeca87c57b13e46db78d64b878`, own CI49863367735 pending;
+Contracts `475e8812c9f8fb9a124816e1013fc8cead4d7b8c`, CI49863389749 pending.
+Source full789 passed/two retained skips/126 typed/zero secrets/clean audit.
+Web full563 Angular/41 Python/static/build/security/audits passed; initial bundle
+588.11KB warning and retained CSS/DecimalPipe/dependency obligations remain.
+Contracts148 tests/46 independently validated OpenAPI documents/all gates passed.
+Final actual9-case non-inference proof is Infrastructure
+`artifacts/masd-v106-portability-eaf037c4924d.json`, fixture
+`C:\Users\Owner\AppData\Local\Temp\masd-v106-portability-w9curvq6`.
+Three engines each proved one explicit context copy, original raw hash, nonextended
+expiry, lost-ack readonly recovery/reload and no390px overflow. Screenshot visually
+inspected. Preserve report9921209b8362 and failedfixturel35yjh_y too.
+Web92b2d50 failed inherited unscoped Retry lookup; targeted scoped correction passed,
+and is included in555b51c. No unchanged-head CI rerun or claim that92b2d50 qualified.
+
+Source/Contracts/Web worktrees are clean after publication; no local process remains.
+Next eligible slice is richer WF-016 inventory/purpose/content selection and bounded
+portable unverified source-context exchange. Preserve the immutable shell/1 codec,
+strict archive safety/credential screening, fresh model choices, exact-key recovery,
+source retention and exclusion of all approvals, grants, credentials, identity and
+worker/repository configuration. Continue remaining source/GitHub provenance,
+worker hosting, correction/intervention, canonical packages/enhancements and all
+historical/G4/G5 obligations. No production deployment, protected merge or new repo.
+
 Current continuation after80088c0 (itself independently green CI49852006066):
 Sourcec4f48f44b900237279ee873240f99907fa41ca0d mandatory full CI49851342328
 succeeded. Contractsdaba8e3 CI49851250561, Infrac0777c5 CI49851056437 and
