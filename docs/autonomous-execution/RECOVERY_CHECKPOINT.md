@@ -1,5 +1,46 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest durable assessment publication checkpoint:
+Infrastructure CI49851056437 has since succeeded at exactc0777c5. Source/Web/
+Contracts checks below remain pending at last observation. Central's updated
+manifest/checkpoint passed full92 tests/7 typed/zero secrets/clean audit.
+Source `c4f48f44b900237279ee873240f99907fa41ca0d` own CI49851342328 pending;
+Web `92b2d5054c67f345c263b17243a41ecaef296965` CI49851037598 pending;
+Contracts `daba8e3786cec682951aab147eb6333d0355af69` CI49851250561 pending;
+Infrastructure `c0777c5c6900fbe665d7cb19f0f03529440d8d42` CI49851056437 pending.
+All are published only to existing authorized feature branches. Agent
+`bd9ffdbf06f8f62f5c2f841dda1dda656003a05c` own CI49849074856 succeeded.
+
+Source full run91253 ended739 passed/two retained skips/four old-contract exporter
+view failures. Adding the missing assessment-schema exclusions fixed all four;
+39 focused PostgreSQL compatibility/assessment/collection checks passed afterward.
+An exhaustive exporter audit found pre-existing0.15 disclosure/model-label/status
+filter drift; only that historical producer view changed. All30 producer snapshots
+now reproduce their immutable pins exactly.123 typed/static/format/zero secrets/
+clean audit passed after the final correction. The unchanged739 application checks
+were not redundantly repeated locally; mandatory final-head CI runs the whole suite.
+Do not claim a complete final Source full-suite pass until that CI succeeds.
+Web553 Angular/41 Python full gate, Contracts147/45 OpenAPI documents full gate,
+Infra112/one retained skip full gate and Central92 full gate all passed.
+
+Actual12-case proof remains reportcd633ac29b84 and fixture9t5_vd9o below. Human
+applied findings are retained draft history; source/proposal payload removal does
+not erase that separately reviewed history, disclosed before apply. No artifact
+approval, execution grant, paid/tool operation or production acceptance was inferred.
+Continue remaining approved onboarding context transfer/repository provenance,
+richer portable inventories, production worker packaging, correction/intervention,
+broader canonical packages/enhancements and historical obligations. No routine stop.
+
+Agent bd9ffdbf06f8f62f5c2f841dda1dda656003a05c is now published ONLY to existing
+`feat/fpae-v106-agents`; own exact-head CI49849074856 is running. Its236 tests/
+10 retained opt-in skips/41 typed/clean security and actual three-engine assessment
+proof support publication, not product acceptance. No old CI credit transferred.
+Infrastructure's expanded real-model verifier passed full112 tests/one retained
+skip/26 typed, static/security/audit/Compose; its changes remain local for now.
+Source full91253 reached100 percent test execution; failure reporting/cleanup is
+still pending. Keep it frozen and collect the exact failure summary before editing.
+No active runner remains for the completed12-case actual local assessment proof.
+
 Actual complete12-case proof now PASSED, superseding earlier pending statements:
 Infrastructure `artifacts/masd-v106-portability-cd633ac29b84.json`, preserved fixture
 `C:\Users\Owner\AppData\Local\Temp\masd-v106-portability-9t5_vd9o`.

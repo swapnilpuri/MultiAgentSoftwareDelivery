@@ -1886,7 +1886,7 @@
       "contracts",
       "infrastructure"
     ],
-    "status": "uploaded_sources_exact_head_CI_passed_local_assessment_proved_compatibility_regression_under_correction",
+    "status": "consented_local_assessment_proved_published_successor_exact_head_CI_pending",
     "source_files": [
       "project_service/delivery_controls.py",
       "project_service/control_database.py",
@@ -1931,27 +1931,29 @@
       "Source onboarding708 tests/two skips/116 typed passed; a fictitious negative-test credential literal was constructed without changing its runtime value;29 relevant tests/all static/zero-secret scan/clean audit passed. Source9a47aec published for ownCI49734411729 with finite25-minute engineering timeout, not a financial-limit change. Web529 Angular/41 Python/all gates, Contracts144/42 documents/all gates, Infra112/one skip/all gates passed. Combined6 actual cases in3 browser engines passed report23955ed981e5:7 immutable onboarding revisions,1 real import with simulated lost ack, readonly recovery/reload, no390px overflow, zero execution grants. Development login fixture; all references remain uncollected/unverified.",
       "Agent local-only uncommitted-then-locally-committed source assessment dependency passes236 tests/10 retained opt-in skips/41 typed/clean security. NewAgent0.9 binds real draft_id, bounded exact-text hashes and citations, local-only consented LangGraph, private Gateway cancellation identity, no tools/approval/durable deduplication. Gateway is an explicit double in new tests; no Source caller or actual inference is yet qualified. Keep published Agent47319fe CI49669681676 as separate prior-head evidence; do not transfer it to the local successor.",
       "Published Source bfe44a866658f9abaa67a8565cae36554fce141d CI49842193516, Web00e7ba6788f3329c072b7dd2d395699933b03edf CI49842397644 plus inherited push49842374957, Contracts09a42a182386cff4f5c378352a97be23b971eb47 CI49842416172 and Infra0ada49de85fdc04960a4a6a321338093dbbc2b75 CI49842436773 all succeeded. Source723/two skips/119 typed, Web542 Angular/41 Python, Contracts146/44 documents and Infra112/one skip passed full gates. Actual nine browser cases passed reportfd44088c1700. No merges or acceptance credit.",
-      "Unpublished Source0.47/0027 immutable assessment consent, app-owned local-only generation, exact-hash citations and explicit human apply/dismiss passed19 focused PostgreSQL checks; full regression91253 still running with compatibility failures under investigation. Web assessment integration passed548 Angular tests. Actual12 browser cases passed Infrastructure artifacts/masd-v106-portability-cd633ac29b84.json, fixture masd-v106-portability-9t5_vd9o: actual Source to Agent LangGraph to local Gateway/Ollama qwen2.5:7b, reviewed excerpts and separate consent, one generation and one human draft application per engine, simulated acknowledgement losses recovered by reads, reconciliation and unverified shell import. Zero execution grants; no paid/tool operation. Development login remains a fixture. Agentbd9ffdb remains local-only; no previous CI transferred."
+      "Unpublished Source0.47/0027 immutable assessment consent, app-owned local-only generation, exact-hash citations and explicit human apply/dismiss passed19 focused PostgreSQL checks; full regression91253 still running with compatibility failures under investigation. Web assessment integration passed548 Angular tests. Actual12 browser cases passed Infrastructure artifacts/masd-v106-portability-cd633ac29b84.json, fixture masd-v106-portability-9t5_vd9o: actual Source to Agent LangGraph to local Gateway/Ollama qwen2.5:7b, reviewed excerpts and separate consent, one generation and one human draft application per engine, simulated acknowledgement losses recovered by reads, reconciliation and unverified shell import. Zero execution grants; no paid/tool operation. Development login remains a fixture. Agentbd9ffdb remains local-only; no previous CI transferred.",
+      "Assessment candidates are now published: Sourcec4f48f44b900237279ee873240f99907fa41ca0d ownCI49851342328 pending; Web92b2d5054c67f345c263b17243a41ecaef296965 CI49851037598 pending; Contractsdaba8e3786cec682951aab147eb6333d0355af69 CI49851250561 pending; Infrac0777c5c6900fbe665d7cb19f0f03529440d8d42 CI49851056437 pending. Agentbd9ffdbf06f8f62f5c2f841dda1dda656003a05c ownCI49849074856 succeeded. Source full initial739 passed/two skips/four exporter-view failures, then39 focused PostgreSQL and30 exhaustive producer-pin checks passed after compatibility-only corrections; static123 typed/zero secrets/clean audit. Web553 Angular/41 Python full gate; Contracts147/45 documents; Infra112/one skip; Central92 passed full gates. No complete Source final-head full-suite pass claimed before its mandatory CI."
     ],
     "remaining": [
-      "Publish and qualify the scoped Central guard successor",
-      "Implement ordered durable human pause/resume/cancel controls and honest in-flight status",
-      "Implement/requalify project portability/onboarding and every broader canonical package",
-      "Preserve historical obligations, independent review, protected merge/post-merge and G5 acceptance"
+      "Collect mandatory own exact-head CI for published Source/Web/Contracts/Infrastructure assessment candidates and preserve independent review/protected merge/post-merge/G5 requirements",
+      "Complete approved onboarding repository-permission/snapshot provenance, broader source collection, context transfer/readiness and portable package inventory/reimport scope",
+      "Complete production worker packaging, broader in-flight correction/recovery/intervention and all remaining canonical packages and registered enhancement dependencies",
+      "Preserve all outstanding historical retained-account, password, native accessibility, rollback/recovery and acceptance obligations"
     ],
     "limitations": [
       "Actual local demonstration uses deterministic planning and identity fixtures; not complete product acceptance",
       "Native source proof remains local registered Git, without remote GitHub/protection attestation",
       "Production worker host packaging and broad in-flight intervention/recovery paths remain unqualified",
-      "Fresh local Orchestrator has no remotes or external CI; do not publish or repurpose quarantined repository",
       "AEP Phase 1 remains partial; supplemental original design unavailable; ETA and cost unknown",
-      "All canonical package completion credit remains false"
+      "All canonical package completion credit remains false",
+      "Only the separately owner-authorized private masd-orchestrator-runtime repository is published and independently qualified; historical masd-orchestrator remains quarantined. Runtimecf7cfbf CI49722643644 is prior-head evidence only."
     ],
     "historical_limitations_superseded_by_current_evidence": [
       "No public/production coding or worker API is registered",
       "Local model proposal is engineering fixture evidence, not application coding or QA evidence",
       "Native source proof is local_registered_git; no remote GitHub/protection attestation",
-      "All canonical package completion credit remains false"
+      "All canonical package completion credit remains false",
+      "Fresh local Orchestrator has no remotes or external CI; do not publish or repurpose quarantined repository"
     ]
   },
   "publication_history": [
