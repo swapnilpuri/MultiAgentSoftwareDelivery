@@ -1,5 +1,24 @@
 # Recovery checkpoint — owner v1.0.6
 
+Current successor checkpoint: ordered owner controls passed the complete isolated
+Web-originated delivery scenario, actual Temporal history replay and owned service
+replacement. Explicit post-delivery cancellation revoked future authority and did
+not claim in-flight cessation. Report: Infrastructure
+`artifacts/v106-delivery-runtime-9f4d0e5ed948.json`; planning/login remain explicit
+engineering fixtures. Original source unchanged; no paid providers, merge or deployment.
+
+Successor heads: Source55dd550 (653 tests/two skips/108 typed), Webda29c204
+(500 Angular/41 Python), Contracts8d2d1b8 (142 tests/40 documents),
+Orchestratorcf7cfbf (43 tests/14 typed), Infra76064f7 (112 tests/one opt-in skip).
+Exact-head CI: Orchestrator49722643644, Contracts49722660940 and
+Infrastructure49723617408 succeeded. Source49723438279 and Web49723456604 /
+inherited push49723447862 remain in progress at last read-back; do not claim green.
+Earlier entries below are historical snapshots, superseded where they conflict.
+
+Continue G3 portability/onboarding implementation and remaining approved scope while
+successor CI runs. No canonical product completion credit or formal acceptance given.
+The historical Orchestrator remains quarantined. Preserve every outstanding obligation.
+
 G2 automated foundation checks passed at the exact heads recorded in
 `G2_ENGINEERING_CHECKPOINT.md`, including new Central guard CI49678383688 and
 private Orchestrator CI49677416766. Gateway's unchanged approved main has retained

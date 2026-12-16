@@ -1,5 +1,12 @@
 # Local application delivery evidence — v1.0.6 candidate
 
+Current successor checkpoint: ordered owner controls passed the complete isolated
+Web-originated delivery scenario, actual Temporal history replay and owned service
+replacement. Explicit post-delivery cancellation revoked future authority and did
+not claim in-flight cessation. Report: Infrastructure
+`artifacts/v106-delivery-runtime-9f4d0e5ed948.json`; planning/login remain explicit
+engineering fixtures. Original source unchanged; no paid providers, merge or deployment.
+
 Observed December 15, 2026 (America/Chicago). These are engineering demonstration
 results, not consolidated MASD acceptance or production qualification.
 
