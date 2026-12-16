@@ -1,5 +1,28 @@
 # Recovery checkpoint — owner v1.0.6
 
+December 16 upload-collection continuation (supersedes earlier running statements):
+Source9a47aec917d65dd9b01eae58ac906443dea025c6 mandatory CI49734411729 FAILED
+after708 tests/two skips passed: scanner identified two fictitious negative-test
+literals. Both inputs are now constructed with identical runtime values; scanner
+policy is unchanged. No unchanged-head rerun is authorized or needed.
+Uncommitted Source0.46/migration0026 stages bounded local-only parsed uploads in
+Source-owned draft storage, with immutable metadata, actual text removal/expiry,
+separate consent and evidence-hash-bound shell-import receipts.41 focused checks
+passed. Full Source gate session3582 is running; keep that worktree frozen.
+No retained database has been migrated. These changes are not yet published.
+Web794654341ebf9028f737f034ba91de6ddf0eeb0d BOTH own CI49732718736 and inherited
+push49732712517 succeeded. Uncommitted collection client/upload panel and parent
+integration are under focused qualification; actual browser upload proof remains
+outstanding. No model dispatch or source-artifact acceptance credit applies.
+Contracts327880ffa486fb0a1ca677a98c5ca3c836b7b09e CI49732872942 and
+Infra574c663111cafc3e253b95f8b9e060ab85d8012b CI49732855665 succeeded.
+Agent local-only bd9ffdbf06f8f62f5c2f841dda1dda656003a05c passed236 tests/
+10 retained opt-in skips/41 typed; Source caller and actual new model path remain
+outstanding. Published Agent CI is not evidence for this successor.
+Quarantine, all historical obligations, independent review, exact-head/post-merge
+requirements and G5 owner acceptance remain unchanged. No protected merge, release,
+deployment, paid provider operation or additional repository creation occurred.
+
 Latest completed qualification supersedes older running statements below:
 Source9a47aec917d65dd9b01eae58ac906443dea025c6 is published for own mandatory
 CI49734411729 (running). PostgreSQL708 passed/two skips/116 typed; a deliberately
