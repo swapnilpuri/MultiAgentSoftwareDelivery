@@ -1,5 +1,35 @@
 # Recovery checkpoint — owner v1.0.6
 
+Current continuation after80088c0 (itself independently green CI49852006066):
+Sourcec4f48f44b900237279ee873240f99907fa41ca0d mandatory full CI49851342328
+succeeded. Contractsdaba8e3 CI49851250561, Infrac0777c5 CI49851056437 and
+Agentbd9ffdb CI49849074856 succeeded. Web92b2d50 CI49851037598 FAILED one
+inherited intake cancellation selector: unscoped Retry matched connectivity and
+generation buttons. Scoped `app-project-intake` Retry assertion passed the exact
+failed case locally (one test,9.2s), evidence `artifacts/intake-selector-v106-7e238f6a`.
+No unchanged-head CI rerun and no product/security behavior was weakened.
+
+Source has UNPUBLISHED0.48/0028 context-retention inventory, immutable transfer
+receipts and explicit reviewed-source copies into ordinary untrusted project Sources.
+Original expiry cannot be extended; stricter current limits shorten it. Owner/scanner/
+archive/source-hash checks, one-copy-per-snapshot fencing, atomic mixed refusals and
+retained provenance are implemented.15 focused PostgreSQL checks passed, including
+physical expiry/deletion. Earlier14 context+31 producer checks passed45.126 typed/
+static passed. Full mandatory Source gate69392 is now running; keep Source frozen.
+Unpublished Web context page/API/dashboard route passed559 Angular tests and strict
+typechecking, with consent, stale evidence, account/route privacy and readback guards.
+
+Actual9 non-inference browser cases passed report
+`fpae-v106-infrastructure/artifacts/masd-v106-portability-9921209b8362.json`, fixture
+`masd-v106-portability-r_68riqe`: one explicit context copy per engine, real Source
+availability, simulated lost acknowledgement and readonly inspection/reload.
+Preserve failed fixturel35yjh_y: its incorrect Source field assertion used `preview`
+instead of the existing `excerpt`; no full success credit was given. A final9-case
+run80305 adds explicit original-hash and nonextended-expiry assertions. Keep Web/
+Source/Infra frozen until it exits. No new model/paid/tool operation or retained DB
+migration, no artifact approval or execution authority inferred. All broader packages,
+GitHub permission/revision proof, portability inventory and historical gates remain.
+
 Latest durable assessment publication checkpoint:
 Infrastructure CI49851056437 has since succeeded at exactc0777c5. Source/Web/
 Contracts checks below remain pending at last observation. Central's updated
