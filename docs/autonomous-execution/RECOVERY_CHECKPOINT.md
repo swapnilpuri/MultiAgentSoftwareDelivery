@@ -1,5 +1,20 @@
 # Recovery checkpoint — owner v1.0.6
 
+Assessment continuation: Source has uncommitted0.47/0027 consent journal, app-owned
+local-only assessment caller, bounded exact-hash source excerpts and explicit human
+apply/dismiss receipts.19 focused PostgreSQL checks passed after human decisions/
+SQL guards/retention; the earlier combined assessment+collection run passed28.
+Static/type checks passed123 sources. A new additive-contract response check is
+included in the full mandatory gate, which is restarting after a formatting-only
+readiness-probe failure. Keep Source frozen while it runs. Agent remains local-only
+bd9ffdb; new Source path has only an explicit Agent double so far. No actual assessment
+inference or formal product credit yet. A Web assessment API client is uncommitted;
+assessment UI and actual local Agent/Gateway/browser integration remain next.
+Contracts09a42a182386cff4f5c378352a97be23b971eb47 CI49842416172 and
+Infra0ada49de85fdc04960a4a6a321338093dbbc2b75 CI49842436773 succeeded.
+Sourcebfe44a8 CI49842193516 and Web00e7ba6 CI49842397644 were still running.
+No new owner blocker, protected action, deployment, paid operation or quarantine change.
+
 Latest qualification (supersedes earlier running/WIP statements below):
 Source bfe44a866658f9abaa67a8565cae36554fce141d, Web
 00e7ba6788f3329c072b7dd2d395699933b03edf, Contracts
