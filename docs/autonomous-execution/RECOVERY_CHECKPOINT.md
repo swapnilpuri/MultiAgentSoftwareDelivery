@@ -1,5 +1,38 @@
 # Recovery checkpoint — owner v1.0.6
 
+Current continuation: mandatory exact-head CI succeeded for published Source
+`13ee4a0a1415c86a54e368bdafd98010f9f08143` /49863345755, Web
+`555b51c0380c6bfeca87c57b13e46db78d64b878` /49863367735 and Contracts
+`475e8812c9f8fb9a124816e1013fc8cead4d7b8c` /49863389749.
+No unchanged-head reruns, merges, releases, deployments or paid operations.
+Historical Orchestrator repository remains quarantined and untouched. Authorized
+private runtime remains cf7cfbf65625225fceb49c462817e68bdb0e8a9c, CI49722643644 green.
+
+UNPUBLISHED Source0.49/0029 work adds a separate masd-project-context/1 codec,
+exact-content export review/download and owner-scoped atomic fresh-project import.
+Strict ZIP/member/size/hash/credential boundaries preserve the shell/1 format.
+Only selected extracted text transfers. Original-file hashes remain claims; new
+Sources hash the actual imported UTF-8 text. No configuration, identities, approvals,
+models, repository contents or execution authority transfer. Fresh model selection,
+scanner policy, session revalidation, immutable metadata receipts and original-or-
+shorter expiry are enforced. No retained database has been migrated.
+80 focused PostgreSQL codec/export/import/concurrency/retention/contract checks
+passed;131 typed sources passed. Initial SQLite run had four failures: timestamp
+serialization inconsistency and omitted readiness version update; both corrected
+before PostgreSQL qualification. All32 frozen producer exporters passed there.
+Disposable owned PostgreSQL container masd-v106-context-package-pg-e53f9c is running
+on loopback55851 for remaining checks; stop only this owned container after testing.
+
+UNPUBLISHED Web context export/import UI now typechecks;12 focused Angular tests
+passed including legacy shell recovery and four new export review/privacy scenarios.
+No complete0.49 full regression, real browser proof or new exact-head CI yet.
+Continue privacy/recovery and security review, full local qualification, real three-
+engine package demonstration, additive consumer pins and controlled feature CI.
+Continue all remaining approved G2/G3/G4 scope and registered enhancements afterward.
+Do not confuse this partial WF-016 slice or qualified earlier app delivery with
+canonical package completion, independent acceptance, protected merge or G5.
+
+
 Latest completed context slice is now published to existing feature branches:
 Source `13ee4a0a1415c86a54e368bdafd98010f9f08143`, own CI49863345755 pending;
 Web `555b51c0380c6bfeca87c57b13e46db78d64b878`, own CI49863367735 pending;
