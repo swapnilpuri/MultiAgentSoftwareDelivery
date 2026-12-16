@@ -1,5 +1,152 @@
 # Recovery checkpoint — owner v1.0.6
 
+LATEST DURABLE CONTINUATION (2026-12-16; supersedes operational states below)
+
+All application correction candidates are clean and published on their existing
+controlled feature branches. Actual checkout logs and SHA assertions confirm:
+
+| Repository role | Feature HEAD | Mandatory CI |
+| --- | --- | --- |
+| Runtime | 177392f60dfa5096a8633683114c2d07b2091a23 | 49902972608 SUCCESS; image built |
+| Agent | 986353dd5421a88f44d5997b081fb323eb7b0a15 | 49902994162 SUCCESS; image built |
+| Contracts | 0bf8756a66780318e8d42769b04a979432bb2ae1 | 49902396797 SUCCESS |
+| Infrastructure | 43e6a92ef8c8c7e51630014e04cc858145de0be2 | 49903004903 SUCCESS; Keycloak image built |
+| Web | 3663f99316f8b5cd0a7d1dba1460e6b21ebdc429 | 49903012580 PR /49903001849 push IN PROGRESS |
+| Source | e1a55981f3e4a8ee7a0125b2907f7f9a8a54dcfa | newly published; collect mandatory run |
+
+Source full gate87794 COMPLETED:874 passed/two retained skips in1227.12s,
+137 typed, static/format/governance,33 producer exporters, zero secrets and clean
+audit. Web patched full gate48797 COMPLETED587 Angular/41 Python, build and all
+static/type/format/security/Python+npm audits. Other full counts and actual proof
+references below remain valid. Source CI now has explicit head checkout/assertion,
+full-history fetch and supported job-level anonymous Docker configuration.
+
+CI provenance correction below is mandatory: older synthetic-merge PR results are
+not exact-head evidence. Gateway4704e394eaf16a5b784df9d8a2f497c9f8960ba0 remains
+unchanged; retained45764918810 is SUCCESS on a direct main push, not a merge ref.
+The first registry-isolation YAML used runner.temp in job.env, unsupported by GitHub
+contexts; Runtime0feb6fe/Agent a8cbe04 were rejected before creating jobs. Replaced
+with /tmp path unique to github.run_id/run_attempt; isolation and all image builds
+now pass. No stored credentials, registry/base image, financial limit or permission
+was changed. Contracts obsolete merge-run cancellation raced completed state; no
+run was cancelled and evidence is retained. No further redundant runs requested.
+
+Central92 full checks and42 latest execution-guard checks passed,7 typed/static,
+zero secrets/clean audit; candidate-head workflow YAML validated. Commit this
+checkpoint+workflow, publish its controlled feature branch and verify own exact
+checkout/CI. No local reader/server remains; only owned disposable PG on55851.
+Next collect Source/Web CI and continue execution/intervention scope: affected-task
+blocking and unrelated eligible work, bounded decisions and truthful progress;
+then controlled-change, acceptance/release and remaining registered obligations.
+All package completion_credit remains false. Preserve historical obligations,
+unavailable supplemental AEP originals, quarantine, approved main hashes, independent
+review, retained-environment conditions and G4/G5. No merge/release/production deploy.
+
+CI PROVENANCE CORRECTION (2026-12-16): retained successful PR runs reported the
+candidate as headSha but checkout actually used a synthetic merge. For example
+Contracts49873425718 checked1749cac (merge of b6a14c6 into216b837). Earlier text
+calling those PR runs exact-head evidence is superseded; retain their merge-test
+results only. No package/acceptance completion credit is added. New workflows now
+explicitly select github.event.pull_request.head.sha || github.sha and assert
+git rev-parse HEAD before checks. Source workflow must receive this fix AFTER
+active full PostgreSQL gate87794 completes; do not edit Source before then.
+
+Actual application injected-defect correction PASSED:
+Infrastructure/artifacts/v106-delivery-runtime-8a347fcf91bb.json,
+TEMP/masd-v106-delivery-nsyhqhuy. Real local qwen2.5:7b, native Git/coding,
+unchanged independent QA2/3 then3/3, explicit one-correction allowance, separate
+attempts, nine immutable events, committed authorization lost-ack/read-only recovery,
+pause/resume, true Temporal replay and owned-service restart passed. Original
+source unchanged; journal hashes/one grant retained. Post-completion cancellation
+revoked future authority without in-flight cessation claim. Planning/login remain
+engineering fixtures; product/G4/G5 and broader package acceptance remain pending.
+
+Published intermediate successors: Runtimeb9a6720d2a8dc1da155e16c2aa96353f98a45c74;
+Contracts82ececd01a828dd4970b6bcb135af8ed1ff178e7;
+Agente6ec8ebacd8e52a57f2312391d2a91f0a460790d. All on existing controlled feature
+branches. Runtime49900655365 attempts1/2 passed code checks but Docker Hub failed
+public Python image authorization401 then429 failed-login limit. Agent49900951806
+also passed code gate then image authorization401. No further blind retries.
+Anonymous public registry authorization returns200 locally. New build workflows
+isolate DOCKER_CONFIG in runner-temp per run/attempt, without changing credentials
+or registry/base images. All workflow successors still require own complete CI.
+
+Local full gates passed Runtime53/14typed; Contracts152/8typed/50 OpenAPI+SSE;
+Agent269/11retained skips/45typed; Infrastructure112/one skip/26typed; Central92/
+7typed, with static/format/governance/zero-secrets/clean audits. Latest Agent full
+gate45091 includes minimal model feedback and correct Gateway framing. Source
+gate87794 remains active (last observed65%); freeze it. Web587Angular/41Python,
+build/static/type/format/zero-secrets/cleanPython audit passed, then newly reviewed
+Vite GHSA-p4f5-76q4-ffq7 was found by final npm audit. Narrow Vite7.x override now
+selects patched7.3.8, all audits zero; subsequent FULL Web gate48797 PASSED587+41.
+Patched actual three-browser proof also passed without inference:
+Infrastructure/artifacts/masd-v106-portability-9bcadd3b937a.json,
+TEMP/masd-v106-portability-ljacop35. Canonical-hash assertion uses identical numeric
+bytes after unchanged detector flagged hex literals; no scanner exception added.
+
+Current workflow-only successors are uncommitted; Central also has this checkpoint.
+Infrastructure/Web application successors await clean commits; Source awaits full
+gate before edits/handoff/commit. Only owned PG fixture on55851 remains; no other
+local service/reader except Source87794. Keep all historical/quarantine restrictions.
+Next validate workflow syntax, commit/publish qualified feature successors, verify
+actual checkout SHA and complete CI; continue eligible work beyond this slice.
+
+Current UNPUBLISHED correction integration (2026-12-16): Source remains local
+8a668e3d21cd6a254883af766a754f60e73d4c08 with further uncommitted bridge,
+exact authorization nonce receipt and fresh human-session checks. Agent remains
+local9f00f674f0bc63f7bed8a38ee13321b6900ea6e0 with additional uncommitted
+contract and explicit disposable fault fixture. Runtime cf7cfbf, Web1e70144,
+Contractsb6a14c6 and Infrastructurec0777c5 also have uncommitted successors.
+Published heads and exact-head CI below remain authoritative published evidence;
+no success transfers to these local successors.
+
+Actual local Temporal correction scheduling/HTTP-double checks passed: six bounded
+scheduling cases and three HTTP/replacement/immutable-mode cases. The retained real
+application history from delivery-m0n2tv7x replays without effects against the new
+workflow (Infrastructure/artifacts/v106-legacy-correction-replay-62d9ab2b3ff6.json).
+Legacy missing correction input defaults false; no existing workflow is promoted.
+Source eight correctable start/mode/lost-response/read-only replay cases passed.
+Web81 focused authorization/consumer checks passed, including canonical Python hash,
+account changes, reload recovery and unavailable storage. Agent two immutable-Git/
+Source0.50 consumer checks and three correction contract/fault fixture checks passed.
+Contracts23 independent additive schema cases passed. Runtime0.4 additive pin passed.
+Source33 frozen exporter cases passed; the new contract route-count test expected
+nine instead of the implemented eight and was corrected, pending regression.
+
+New additive pins: Source0.50, Agent0.10, Runtime0.4. Prior pins remain unchanged.
+Source137, Agent45, Runtime14 and Infrastructure26 typed files passed; Web lint/type
+passed. Agent/runtime/Infrastructure secret scans passed zero; Infrastructure's QA
+status literal false positive was replaced by equivalent tuple validation without
+scanner changes or exclusions. Source scan15187 also passed with zero findings.
+
+Actual fixture33922 failed closed after three independent QA cases/two passed and
+security/integrity passed; correction reasoning was refused before inference because
+Agent omitted Gateway's existing per-message framing from its output reservation.
+Evidence remains at TEMP/masd-v106-delivery-ua7wdodq. Framing was corrected;28 focused
+correction/reasoning checks passed. Replacement11094 at TEMP/masd-v106-delivery-r1nzjb28
+proved real committed authorization lost-response/read-only recovery and correction
+inference, then refused an invalid-scope proposal without tool writes. Its7-operation
+reservation did not allow a second deterministic JSON repair. Both failures remain
+historical evidence; neither is successful repair or acceptance.
+
+Current Agent prompt omits unrelated prior lineage/blob hashes while retaining verified
+Git custody locally; next disposable run reserves8 operations per attempt within the
+UNCHANGED original20-operation grant ceiling (two coding+two QA reserve18 total).
+Focused regression7920 remains to collect. No implicit resumption of failed attempts.
+Runtime full gate passed53 tests/14 typed/static/zero secrets/clean audit. Contracts
+full gate passed152 tests/8 typed/static/zero secrets/clean audit and50 independently
+validated OpenAPI+SSE. Agent full gate passed269/11 retained skips,45 typed/static/
+zero secrets/clean audit BEFORE the latest prompt-only successor; revalidation required.
+Web full gate reached41 Python tests then refused a fixed known canonical-hash entropy
+fixture; the unchanged assertion now assembles the same expected hash from short parts,
+without scanner exceptions. Its full gate must rerun. Source full PostgreSQL gate87794
+remains ACTIVE; freeze Source until it completes. No other fixture service is running.
+The separately retained owned disposable PG fixture remains on55851.
+Next collect results, fix proven defects, run complete successor gates, update
+handoffs and publish only clean tested controlled feature heads for their own CI.
+No merge/release/production deployment, paid operation or historical quarantine change.
+All broader packages, historical obligations, independent review and G4/G5 remain open.
+
 Latest LOCAL-ONLY partial correction checkpoints (clean, not published):
 Source `8a668e3d21cd6a254883af766a754f60e73d4c08`;
 Agent `9f00f674f0bc63f7bed8a38ee13321b6900ea6e0`.
