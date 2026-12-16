@@ -1,5 +1,50 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest controlled feature publication:
+Source `590e1964cb55ec3dbc61271a45fb7551d9c6ab4e`, own CI49874132201 running;
+Web `1e70144799e1aac059ff432aba69e003db6289eb`, own CI49873396863 running;
+Contracts `b6a14c66cc51747149250fa5789ce6a2c5a9ff80`, CI49873425718 running;
+Agent `bbc6e24ece0db93b7193bf2ac3d6d26aed8eaaae`, own CI49873503267 SUCCESS.
+All four worktrees are clean. No unchanged-head reruns or protected actions.
+Source full gate completed839 PostgreSQL tests/two retained skips/131 typed,
+static/security/audit all passed. Web576 Angular/41 Python/full gates passed;
+final label clarification typechecked and passed actual three-engine proof.
+Contracts149 tests/47 OpenAPI documents/SSE/static/security/audit all passed.
+Agent253 full tests/11 retained skips/42 typed/full gates passed;18 separate
+native-host checks passed including real temporary TLS, role separation and an
+owned loopback HTTPS smoke. No production host or configuration was deployed.
+
+Actual package proof: Infrastructure artifacts/masd-v106-portability-ad901259f10a.json,
+fixture masd-v106-portability-pym6lkni. Source/Web/Contracts0.49 and optional native
+worker-host qualification are engineering slices, without canonical/G3/G4 completion.
+Seven remote main SHAs were revalidated against the immutable approved baseline.
+Authorized Orchestrator runtime remains PRIVATE, default feat/fpae-v106-foundation,
+head cf7cfbf65625225fceb49c462817e68bdb0e8a9c/CI49722643644 green. Historical
+masd-orchestrator/c68f207 remains quarantined and untouched.
+
+Only remaining owned local process is disposable PostgreSQL container
+masd-v106-context-package-pg-e53f9c on loopback55851. Retain for further disposable
+checks, then stop only this exact owned container; no retained database was changed.
+Next: collect new CI and continue approved GitHub provenance, bounded functional
+correction/intervention, canonical packages, registered enhancements and historical
+G4/G5 obligations. Independent review and protected merge/deployment boundaries
+remain binding. No routine owner interruption is needed.
+
+
+Latest real nine-case non-inference package proof passed: Infrastructure
+`artifacts/masd-v106-portability-ad901259f10a.json`, fixture
+`C:\Users\Owner\AppData\Local\Temp\masd-v106-portability-pym6lkni`.
+Three engines each proved reviewed context export, fresh project/Sources import,
+one actual commit followed by simulated lost acknowledgement, readonly recovery/
+reload, actual imported-text hashes, nonextended source expiry and zero grants.
+390px Chromium dashboard screenshot visually inspected. Development login is a
+fixture; no inference, paid provider, tool dispatch or product acceptance inferred.
+Web full576 Angular/41 Python/security/audits passed; final label clarification
+typechecked and is covered by this actual browser run. Contracts149/security/audit
+passed; Source full regression39625 remains running. Keep Source frozen.
+Continue final qualification and coherent feature publication; no routine approval.
+
+
 Current continuation: mandatory exact-head CI succeeded for published Source
 `13ee4a0a1415c86a54e368bdafd98010f9f08143` /49863345755, Web
 `555b51c0380c6bfeca87c57b13e46db78d64b878` /49863367735 and Contracts

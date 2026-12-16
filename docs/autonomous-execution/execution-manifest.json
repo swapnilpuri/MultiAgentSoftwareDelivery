@@ -1812,56 +1812,55 @@
   },
   "publication": {
     "central": {
-      "commit": "b3e89716ebfa21d334516a8b1667ab7b0ef6ed2f",
+      "commit": "80088c078300a07dd4e4d52a4cddb10845ac2b6e",
       "pr": 36,
       "ci": "completed_success",
-      "ci_run": 49726804370,
+      "ci_run": 49852006066,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "contracts": {
-      "commit": "327880ffa486fb0a1ca677a98c5ca3c836b7b09e",
+      "commit": "b6a14c66cc51747149250fa5789ce6a2c5a9ff80",
       "pr": 17,
-      "ci": "completed_success",
-      "ci_run": 49732872942,
+      "ci": "in_progress",
+      "ci_run": 49873425718,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "9a47aec917d65dd9b01eae58ac906443dea025c6",
+      "commit": "590e1964cb55ec3dbc61271a45fb7551d9c6ab4e",
       "pr": 18,
       "ci": "in_progress",
-      "ci_run": 49734411729,
+      "ci_run": 49874132201,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "794654341ebf9028f737f034ba91de6ddf0eeb0d",
+      "commit": "1e70144799e1aac059ff432aba69e003db6289eb",
       "pr": 30,
-      "ci": "primary_success_inherited_push_in_progress",
-      "ci_run": 49732718736,
+      "ci": "in_progress",
+      "ci_run": 49873396863,
       "independent_review": "pending",
       "merged": false,
-      "draft": true,
-      "additional_push_ci_run": 49732712517
+      "draft": true
     },
     "agent-service": {
-      "commit": "47319fe555ac12c7f488ba72429277cf27975fe9",
+      "commit": "bbc6e24ece0db93b7193bf2ac3d6d26aed8eaaae",
       "pr": 5,
       "ci": "completed_success",
-      "ci_run": 49669681676,
+      "ci_run": 49873503267,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "infrastructure": {
-      "commit": "574c663111cafc3e253b95f8b9e060ab85d8012b",
+      "commit": "c0777c5c6900fbe665d7cb19f0f03529440d8d42",
       "pr": 15,
       "ci": "completed_success",
-      "ci_run": 49732855665,
+      "ci_run": 49851056437,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1884,16 +1883,25 @@
       "project-service",
       "web",
       "contracts",
-      "infrastructure"
+      "infrastructure",
+      "agent-service"
     ],
-    "status": "consented_local_assessment_proved_published_successor_exact_head_CI_pending",
+    "status": "context_package_049_and_native_worker_host_qualified_successor_CI_in_progress",
     "source_files": [
       "project_service/delivery_controls.py",
       "project_service/control_database.py",
       "orchestrator/workflows.py",
       "orchestrator/main.py",
       "web/src/app/delivery-controls-panel.ts",
-      "scripts/verify_delivery.py"
+      "scripts/verify_delivery.py",
+      "project_service/portable_context_package.py",
+      "project_service/context_portability.py",
+      "project_service/context_package_import.py",
+      "project_service/context_package_database.py",
+      "web/src/app/context-package-export.ts",
+      "web/src/app/context-package-api.ts",
+      "web/src/app/project-import.ts",
+      "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
@@ -1932,10 +1940,13 @@
       "Agent local-only uncommitted-then-locally-committed source assessment dependency passes236 tests/10 retained opt-in skips/41 typed/clean security. NewAgent0.9 binds real draft_id, bounded exact-text hashes and citations, local-only consented LangGraph, private Gateway cancellation identity, no tools/approval/durable deduplication. Gateway is an explicit double in new tests; no Source caller or actual inference is yet qualified. Keep published Agent47319fe CI49669681676 as separate prior-head evidence; do not transfer it to the local successor.",
       "Published Source bfe44a866658f9abaa67a8565cae36554fce141d CI49842193516, Web00e7ba6788f3329c072b7dd2d395699933b03edf CI49842397644 plus inherited push49842374957, Contracts09a42a182386cff4f5c378352a97be23b971eb47 CI49842416172 and Infra0ada49de85fdc04960a4a6a321338093dbbc2b75 CI49842436773 all succeeded. Source723/two skips/119 typed, Web542 Angular/41 Python, Contracts146/44 documents and Infra112/one skip passed full gates. Actual nine browser cases passed reportfd44088c1700. No merges or acceptance credit.",
       "Unpublished Source0.47/0027 immutable assessment consent, app-owned local-only generation, exact-hash citations and explicit human apply/dismiss passed19 focused PostgreSQL checks; full regression91253 still running with compatibility failures under investigation. Web assessment integration passed548 Angular tests. Actual12 browser cases passed Infrastructure artifacts/masd-v106-portability-cd633ac29b84.json, fixture masd-v106-portability-9t5_vd9o: actual Source to Agent LangGraph to local Gateway/Ollama qwen2.5:7b, reviewed excerpts and separate consent, one generation and one human draft application per engine, simulated acknowledgement losses recovered by reads, reconciliation and unverified shell import. Zero execution grants; no paid/tool operation. Development login remains a fixture. Agentbd9ffdb remains local-only; no previous CI transferred.",
-      "Assessment candidates are now published: Sourcec4f48f44b900237279ee873240f99907fa41ca0d ownCI49851342328 pending; Web92b2d5054c67f345c263b17243a41ecaef296965 CI49851037598 pending; Contractsdaba8e3786cec682951aab147eb6333d0355af69 CI49851250561 pending; Infrac0777c5c6900fbe665d7cb19f0f03529440d8d42 CI49851056437 pending. Agentbd9ffdbf06f8f62f5c2f841dda1dda656003a05c ownCI49849074856 succeeded. Source full initial739 passed/two skips/four exporter-view failures, then39 focused PostgreSQL and30 exhaustive producer-pin checks passed after compatibility-only corrections; static123 typed/zero secrets/clean audit. Web553 Angular/41 Python full gate; Contracts147/45 documents; Infra112/one skip; Central92 passed full gates. No complete Source final-head full-suite pass claimed before its mandatory CI."
+      "Assessment candidates are now published: Sourcec4f48f44b900237279ee873240f99907fa41ca0d ownCI49851342328 pending; Web92b2d5054c67f345c263b17243a41ecaef296965 CI49851037598 pending; Contractsdaba8e3786cec682951aab147eb6333d0355af69 CI49851250561 pending; Infrac0777c5c6900fbe665d7cb19f0f03529440d8d42 CI49851056437 pending. Agentbd9ffdbf06f8f62f5c2f841dda1dda656003a05c ownCI49849074856 succeeded. Source full initial739 passed/two skips/four exporter-view failures, then39 focused PostgreSQL and30 exhaustive producer-pin checks passed after compatibility-only corrections; static123 typed/zero secrets/clean audit. Web553 Angular/41 Python full gate; Contracts147/45 documents; Infra112/one skip; Central92 passed full gates. No complete Source final-head full-suite pass claimed before its mandatory CI.",
+      "Published Source13ee4a0a1415c86a54e368bdafd98010f9f08143 ownCI49863345755, Web555b51c0380c6bfeca87c57b13e46db78d64b878 ownCI49863367735 and Contracts475e8812c9f8fb9a124816e1013fc8cead4d7b8c CI49863389749 all succeeded. Source0.48 immutable context transfer passed789/two skips; Web563 Angular/41 Python; Contracts148/46 OpenAPI. Actual nine-case upload/context proof eaf037c4924d passed without inference or grants.",
+      "Unpublished Source0.49/0029 context codec, exact-content export and fresh-project atomic import passed80 focused PostgreSQL checks plus separate actual-commit/lost-ack recovery;131 typed sources. Web576 Angular/41 Python/full static/build/security/audits passed before final label-only clarification, which typechecked and passed actual browsers. Contracts149 tests/security/audit passed. Actual nine-case report artifacts/masd-v106-portability-ad901259f10a.json, fixture masd-v106-portability-pym6lkni: all three engines exported selected extracted text and imported a new untrusted project/Sources, one actual import plus simulated lost acknowledgement/read-only recovery/reload each, original expiry preserved, actual imported-text hash, zero grants, no inference/paid tools, no390px overflow. Chromium dashboard screenshot visually inspected. Full Source regression39625 remains running; no0.49 publication/exact-head CI yet. No canonical completion credit.",
+      "Source0.49 full mandatory gate39625 finished839 PostgreSQL tests/two retained skips in1087.14s;131 typed/static/format/governance/zero secrets/clean audit. Local commit590e1964cb55ec3dbc61271a45fb7551d9c6ab4e is clean and controlled publication is starting. Web1e70144799e1aac059ff432aba69e003db6289eb, Contractsb6a14c66cc51747149250fa5789ce6a2c5a9ff80 and Agentbbc6e24ece0db93b7193bf2ac3d6d26aed8eaaae are published, own successor CI pending. Agent native host full253/11 retained opt-in skips/42 typed/security/audit passed, with18 separately executed native TLS/role/privacy/ASGI checks including actual owned HTTPS smoke and read-only existing-image preflight. No production deployment, model, grant or delivery tools were invoked in the host smoke. Seven remote main SHAs match the approved immutable baseline; authorized runtime repository remains private. No historical Orchestrator access/publication."
     ],
     "remaining": [
-      "Collect mandatory own exact-head CI for published Source/Web/Contracts/Infrastructure assessment candidates and preserve independent review/protected merge/post-merge/G5 requirements",
+      "Collect own exact-head CI for Source590e196/Web1e70144/Contractsb6a14c6; Agentbbc6e24 CI49873503267 already succeeded. Continue remaining approved engineering without routine review, preserving independent review, protected merges, post-merge obligations and G5.",
       "Complete approved onboarding repository-permission/snapshot provenance, broader source collection, context transfer/readiness and portable package inventory/reimport scope",
       "Complete production worker packaging, broader in-flight correction/recovery/intervention and all remaining canonical packages and registered enhancement dependencies",
       "Preserve all outstanding historical retained-account, password, native accessibility, rollback/recovery and acceptance obligations"
@@ -2186,6 +2197,77 @@
       "pr": 30,
       "ci": "completed_failure_new_semver_advisory",
       "ci_run": 49673397096,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "central",
+      "commit": "b3e89716ebfa21d334516a8b1667ab7b0ef6ed2f",
+      "pr": 36,
+      "ci": "completed_success",
+      "ci_run": 49726804370,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "9a47aec917d65dd9b01eae58ac906443dea025c6",
+      "pr": 18,
+      "ci": "in_progress",
+      "ci_run": 49734411729,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "794654341ebf9028f737f034ba91de6ddf0eeb0d",
+      "pr": 30,
+      "ci": "primary_success_inherited_push_in_progress",
+      "ci_run": 49732718736,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "additional_push_ci_run": 49732712517
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "327880ffa486fb0a1ca677a98c5ca3c836b7b09e",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 49732872942,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "47319fe555ac12c7f488ba72429277cf27975fe9",
+      "pr": 5,
+      "ci": "completed_success",
+      "ci_run": 49669681676,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "574c663111cafc3e253b95f8b9e060ab85d8012b",
+      "pr": 15,
+      "ci": "completed_success",
+      "ci_run": 49732855665,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "13ee4a0a1415c86a54e368bdafd98010f9f08143",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 49863345755,
       "independent_review": "pending",
       "merged": false,
       "draft": true
