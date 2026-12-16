@@ -12,11 +12,16 @@ Successor heads: Source55dd550 (653 tests/two skips/108 typed), Webda29c204
 Orchestratorcf7cfbf (43 tests/14 typed), Infra76064f7 (112 tests/one opt-in skip).
 Exact-head CI: Orchestrator49722643644, Contracts49722660940 and
 Infrastructure49723617408 succeeded. Source49723438279 and Web49723456604 /
-inherited push49723447862 remain in progress at last read-back; do not claim green.
+inherited push49723447862 have now also succeeded at their exact successor heads.
 Earlier entries below are historical snapshots, superseded where they conflict.
 
-Continue G3 portability/onboarding implementation and remaining approved scope while
-successor CI runs. No canonical product completion credit or formal acceptance given.
+Portability is in progress: local Source0.44 bounded shell packages, immutable import
+provenance/migration0024, idempotent fresh-project import, owner-scoped readback and
+reviewed export. Source full PostgreSQL gate is running; keep its worktree frozen.
+Web full gate passed509 Angular/41 Python tests, clean security/audits and retained
+bundle587.39KB/CSS/DecimalPipe warnings. Added browser-runner files passed lint.
+Actual three-browser portability proof is running on isolated owned services.
+Do not claim that result until collected. Continue G3 and remaining approved scope. No canonical product completion credit or formal acceptance given.
 The historical Orchestrator remains quarantined. Preserve every outstanding obligation.
 
 G2 automated foundation checks passed at the exact heads recorded in

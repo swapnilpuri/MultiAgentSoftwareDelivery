@@ -44,6 +44,13 @@ repeated effects. One complete invalid JSON response can be repaired within the
 original budget. This does not qualify the full functional defect correction loop,
 all in-flight uncertainty/recovery paths, human intervention UI or FPA-CONT-012.
 
+FPA-CONT successor controls now have durable ordered pause/resume/cancel intent,
+current-authority resume, receipt inspection and cancellation revocation before RPC.
+Actual Web pause/resume, owned service replacement and post-delivery cancellation
+passed in Infrastructure `artifacts/v106-delivery-runtime-9f4d0e5ed948.json`, with
+mandatory exact-head CI passed for all changed services. This does not qualify all
+in-flight cessation/recovery paths or the full intervention/correction studio.
+
 AEP Phase 1 has Source-checked current task counts/state plus a bounded read-only
 chronology of immutable intent, coding and QA receipts. Actual Chromium delivery,
 timeline inspection, reload and Source/Agent/Orchestrator replacement preserved all
