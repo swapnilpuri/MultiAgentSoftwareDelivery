@@ -1,5 +1,33 @@
 # Recovery checkpoint — owner v1.0.6
 
+G2 automated foundation checks passed at the exact heads recorded in
+`G2_ENGINEERING_CHECKPOINT.md`, including new Central guard CI49678383688 and
+private Orchestrator CI49677416766. Gateway's unchanged approved main has retained
+exact-head CI45764918810. Continue G3 engineering; this is not formal acceptance or
+permission to merge/deploy. Canonical completion-credit flags remain false.
+
+In-flight owner controls: uncommitted Orchestrator0.3 has ordered command identity,
+gap-safe irreversible cancellation, honest requested-vs-safe pause state, fresh
+resume authorization and backward-compatible queries. Full gate43 tests/14 typed
+sources/clean security passed; prior actual application history replay passed with
+no activities/tools. Uncommitted Source0.43/migration0023 has immutable human intent,
+application receipts, scope/profile/fresh-state checks and revocation-before-RPC.
+Twelve focused PostgreSQL control tests and 18 retained delivery/timeline tests pass;
+108 typed sources. The final full Source gate is running; keep its worktree frozen.
+
+Web owner-control UI full gate: 499 Angular/41 Python, static/build/security/audits
+passed with retained warnings. It permits explicit superseding cancellation during
+an unknown pause, blocks repeat unknown cancellation, rejects foreign/false-stop
+evidence, clears stale account responses and protects navigation during mutations.
+Contracts full gate: 142 tests/40 OpenAPI documents passed, including the newly
+authorized Orchestrator interfaces. These successor changes remain uncommitted.
+
+An actual isolated application pause/resume, delivery, history replay and owned
+service-restart scenario is running through Infrastructure. Preserve evidence and
+stop only owned resources; do not yet claim its result. Next: collect those outcomes,
+correct ordinary issues, qualify coherent successor heads/CI, then continue project
+portability/onboarding, production worker hosting and every remaining approved scope.
+
 Authorized publication completed: PRIVATE
 `https://github.com/swapnilpuri/masd-orchestrator-runtime`, controlled branch
 `feat/fpae-v106-foundation`, exact unchanged SHA

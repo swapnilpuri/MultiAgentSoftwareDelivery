@@ -5,12 +5,12 @@
   "approved_baseline": "approved-baseline-v1.0.6.json",
   "authority_id": "recovery-v1.0.6",
   "document_status": "active_reconciled_engineering_checkpoint",
-  "phase": "G2",
+  "phase": "G3",
   "gates": {
     "R1.2b": "conditionally_closed_with_obligations_preserved",
     "G1": "baseline_revalidated_v1.0.6",
-    "G2": "in_progress",
-    "G3": "pending",
+    "G2": "automated_engineering_checkpoint_passed_at_pinned_heads",
+    "G3": "in_progress",
     "G4": "pending",
     "G5": "owner_acceptance_pending"
   },
@@ -47,10 +47,12 @@
       "security": "Require tenant ownership and deny unauthorized provider, tool and network effects.",
       "migration": "Design additive migrations and verify existing records and application rollback on disposable PostgreSQL.",
       "deliverable": "Approved ADR, isolated Compose Temporal/PostgreSQL, independently buildable Orchestrator and real worker replay evidence.",
-      "state": "in_progress",
+      "state": "engineering_verified_formal_acceptance_pending",
       "completion_credit": false,
       "baseline_id": "MASD-v1.0.6-2026-12-14",
-      "acceptance_evidence": [],
+      "acceptance_evidence": [
+        "G2_ENGINEERING_CHECKPOINT.md; automated foundation verification only, not formal product acceptance"
+      ],
       "historical_candidate_state": "excluded_pending_individual_requalification",
       "legacy_requirement_sources": [
         "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
@@ -1420,13 +1422,14 @@
     }
   ],
   "next_eligible": [
-    "engineering-foundation"
+    "project-workspace",
+    "execution-and-intervention-ui"
   ],
   "next_actions": [
-    "Publish and qualify the scoped Central guard successor",
-    "Implement ordered durable human pause/resume/cancel controls and honest in-flight status",
-    "Implement/requalify project portability/onboarding and every broader canonical package",
-    "Preserve historical obligations, independent review, protected merge/post-merge and G5 acceptance"
+    "Collect current full Service gate and actual ordered-control application/recovery evidence",
+    "Qualify coherent successor heads and only necessary exact-head CI",
+    "Continue portability/onboarding, production worker hosting, intervention/correction and all broader approved packages",
+    "Preserve historical obligations, formal independent review, protected merge/post-merge and G5 acceptance"
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -1882,11 +1885,13 @@
       "contracts",
       "infrastructure"
     ],
-    "status": "initial_Orchestrator_external_CI_established_owner_control_slice_next",
+    "status": "ordered_owner_controls_locally_qualified_full_Service_and_actual_application_proof_in_progress",
     "source_files": [
-      "project_service/delivery_events.py",
-      "scripts/export_delivery_events_contract.py",
-      "web/src/app/delivery-run-panel.ts",
+      "project_service/delivery_controls.py",
+      "project_service/control_database.py",
+      "orchestrator/workflows.py",
+      "orchestrator/main.py",
+      "web/src/app/delivery-controls-panel.ts",
       "scripts/verify_delivery.py"
     ],
     "local_evidence": [
@@ -1912,7 +1917,10 @@
       "Source 0.42 receipt timeline has 18 focused PostgreSQL checks including replacement app/runtime unavailability and isolation; Web 487 Angular checks before final contract pin; full successor gates in progress",
       "Actual receipt monitor demonstration artifacts/v106-delivery-runtime-2c32152a9cf6.json passed with five immutable Source receipts, Chromium reload and owned Source/Agent/Orchestrator restart; actual private candidate e9f8e126454d4947c8e68fbbb8c289f03ae8d0d8; source baseline 3f61dce85ef461d721d3688795c8cfd51bab3738 unchanged; Source successor full gate still running",
       "Source successor regression passed 640 tests/two provider skips; final security gates still in progress. Web timeline CI 49673397096 passed 488 Angular tests then failed newly published semver advisory GHSA-rfgr-cjwv-66j6. Compatible override updates only vulnerable semver 7 to 7.8.6, preserving patched semver 6.3.2; clean install/full gate in progress. No audit gate weakened.",
-      "Final Source 640 tests/two skips/104 typed sources and security audit all passed; final clean npm ci Web 488 Angular/41 Python tests, build/static/security and zero-vulnerability audit passed after a one-package semver 7.8.6 correction"
+      "Final Source 640 tests/two skips/104 typed sources and security audit all passed; final clean npm ci Web 488 Angular/41 Python tests, build/static/security and zero-vulnerability audit passed after a one-package semver 7.8.6 correction",
+      "Initial PRIVATE runtime repository own CI49677416766 passed at exact owner-approved 805d04e; Central scoped guard CI49678383688 passed at e86d71a; no quarantine/main/merge/deploy changes",
+      "Owner controls: Orchestrator full43 tests/14 typed/clean security and prior actual history replay passed; Source12 focused PostgreSQL plus18 retained delivery/timeline tests and108 typed sources passed; full Source gate running",
+      "Web full499 Angular/41 Python/static/build/security/audits passed; Contracts142 tests/40 documents passed. Actual application pause/resume and owned-service restart proof in progress; no result claimed"
     ],
     "remaining": [
       "Publish and qualify the scoped Central guard successor",
@@ -2207,7 +2215,7 @@
     "unaffected_local_work_completed": "UX readiness, local Orchestrator and isolated PostgreSQL Temporal recovery candidates preserved; no gate completion credit",
     "implementation_resume_point": "Roadmap and dependency DAG, trusted repository verification, application execution authority and actual dispatch after mandatory CI recovery",
     "central_checkpoint_publication": "Local commit only while Actions account billing is blocked; do not claim remote CI for this checkpoint",
-    "status": "resolved_autonomous_execution_continues"
+    "status": "resolved_owner_authorized_runtime_CI_established_autonomous_G3_engineering_continues"
   },
   "scoped_orchestrator_publication": {
     "authority_id": "orchestrator-repository-authorization-2026-12-15",
