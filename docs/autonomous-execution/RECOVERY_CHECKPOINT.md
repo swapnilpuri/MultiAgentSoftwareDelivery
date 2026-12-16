@@ -1,5 +1,34 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest qualification (supersedes earlier running/WIP statements below):
+Source bfe44a866658f9abaa67a8565cae36554fce141d, Web
+00e7ba6788f3329c072b7dd2d395699933b03edf, Contracts
+09a42a182386cff4f5c378352a97be23b971eb47 and Infrastructure
+0ada49de85fdc04960a4a6a321338093dbbc2b75 are now published ONLY to their existing
+authorized feature branches. Their own exact-head CI is pending; Web PR run
+49842397644 was observed in progress. No prior CI success transfers to these heads.
+Source0.46/0026 full gate723 passed/two retained skips/119 typed/zero secrets/clean
+audit. Web full542 Angular/41 Python and all static/build/security/audits passed;
+post-visual-review file-picker reset also passed strict typechecking/all542 tests.
+Contracts146 tests/44 independently validated OpenAPI documents passed all gates.
+Infrastructure112/one retained opt-in skip/26 typed passed all mandatory gates.
+
+Actual nine-case Chromium/Firefox/WebKit proof succeeded:
+`fpae-v106-infrastructure/artifacts/masd-v106-portability-fd44088c1700.json`, fixture
+`C:\Users\Owner\AppData\Local\Temp\masd-v106-portability-f_2je_c5`.
+Each browser performed an explicitly consented real local text parse, one upload and
+one evidence-bound shell import. A labelled simulated lost acknowledgement after
+the actual Source commit recovered by readonly inspection/reload. Zero grants and
+no model inference/paid/GitHub operations.390px upload screenshot visually inspected;
+development login is a fixture, not retained-account/native-a11y/product acceptance.
+Stage text is not copied into approved project artifacts; remote origins/unverified
+findings remain unverified. Source-authorized model operation journal/caller to
+local-only Agent bd9ffdbf06f8f62f5c2f841dda1dda656003a05c is the next dependency.
+Preserve exact-hash source excerpts, explicit separate model consent, current session,
+durable pre-dispatch intent, no blind resend after restart/uncertain provider outcome,
+and explicit human apply/dismiss without automatic fact approval. Continue eligible
+G3/G4 work and all enhancements/historical obligations; no routine owner stop.
+
 December 16 upload-collection continuation (supersedes earlier running statements):
 Source9a47aec917d65dd9b01eae58ac906443dea025c6 mandatory CI49734411729 FAILED
 after708 tests/two skips passed: scanner identified two fictitious negative-test
