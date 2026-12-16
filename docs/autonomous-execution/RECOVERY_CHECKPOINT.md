@@ -1,5 +1,76 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest LOCAL-ONLY partial correction checkpoints (clean, not published):
+Source `8a668e3d21cd6a254883af766a754f60e73d4c08`;
+Agent `9f00f674f0bc63f7bed8a38ee13321b6900ea6e0`.
+Published own-CI-qualified heads remain Source590e196/Web1e70144/Contractsb6a14c6/
+Agentbbc6e24, all successful as detailed below. No success is transferred to the
+local partial successors. Source scanner found only two literal QA-status false
+positives; equivalent status comparison/variables removed those without exclusions,
+corrected files scanned zero and both security/integrity refusal tests passed.
+
+Source:25 initial scope/legacy grant,27 migration/legacy attempt,14 admission and
+concurrency cases, populated SQLite roundtrip, exact correction instruction and
+legacy-path refusal passed;135 typed. All32 producer exporters reproduce frozen
+pins after isolating new routes. Agent44 focused actual-Git/reasoning/authority
+cases,43 typed/static and zero secrets passed. No complete functional repair has
+run. Temporal known-failure scheduling/recovery, Web opt-in, coherent new contracts,
+full regressions and actual local repair/replay/restart proof remain next.
+
+No local reader/server is running; only owned disposable PostgreSQL container
+masd-v106-context-package-pg-e53f9c remains on55851. Source and Agent are clean.
+Orchestrator remains clean cf7cfbf65625225fceb49c462817e68bdb0e8a9c, authorized
+private runtime only. Its edit guard passed; begin correction scheduling work next.
+Preserve authority hashes, original resource ceilings, mandatory intervention,
+independent QA, historical evidence, all broader packages and G4/G5 obligations.
+
+
+All latest published successors now have SUCCESS own exact-head CI:
+Source590e1964cb55ec3dbc61271a45fb7551d9c6ab4e/49874132201;
+Web1e70144799e1aac059ff432aba69e003db6289eb/49873396863;
+Contractsb6a14c66cc51747149250fa5789ce6a2c5a9ff80/49873425718;
+Agentbbc6e24ece0db93b7193bf2ac3d6d26aed8eaaae/49873503267.
+
+Unpublished Source correction work passed27 migration/legacy-attempt checks,14
+known-failure admission checks, populated SQLite preservation and exact correction
+instruction/legacy-path refusal.135 typed/static passed. A producer regression
+found14 leaked-new-route failures; historical live exporters now select original
+interfaces and all32 frozen pins reproduce unchanged. Source security scan74280
+is currently running; keep Source frozen until it exits.
+
+Unpublished Agent correction feedback passed44 actual-Git/reasoning/authority
+checks with explicit model/QA doubles,43 typed/static and zero secrets. It reads
+receipt-bound Git objects instead of mutable worktree files, uses original blobs
+for patch validation, excludes sealed answers and charges one journaled feedback
+operation within the original reservation. The first negative test used a truncated
+fictitious token; correcting syntax qualified the unchanged secret scanner.
+
+No real functional repair, Temporal correction scheduling, Web opt-in, new contracts,
+full successor regression or successor publication is claimed. Continue these next.
+The only owned process is disposable PostgreSQL masd-v106-context-package-pg-e53f9c
+on55851; no production service, retained migration, paid operation or protected merge.
+
+
+CI update: Web1e70144799e1aac059ff432aba69e003db6289eb/49873396863 and
+Contractsb6a14c66cc51747149250fa5789ce6a2c5a9ff80/49873425718 succeeded.
+Agentbbc6e24ece0db93b7193bf2ac3d6d26aed8eaaae/49873503267 succeeded.
+Source590e1964cb55ec3dbc61271a45fb7551d9c6ab4e/49874132201 still running.
+
+Current Source UNCOMMITTED correction work adds correction_schema/api/admission/
+database modules,0030_attempt_corrections, guarded claim/current checks and latest-
+attempt predecessor selection. Human opt-in grant scope passed25 PostgreSQL tests.
+135 typed/static checks passed.0030/legacy attempt tests79151 remain running;
+keep Source worktree frozen until they exit. New grants cannot raise budgets,
+change original baselines, bypass unknown/security intervention or silently upgrade
+old grants. No repair has been executed, no0.50 contract/publication exists yet,
+and downstream Agent/Orchestrator/UI integration and full qualification remain.
+
+Continue known-failure admission, immutable migration/SQL guard/retained-evidence
+tests, then bounded functional correction without sealed QA answers or uncertainty
+retries. Preserve original resources, profiles, source custody and all human gates.
+Protected main heads and historical Orchestrator quarantine remain unchanged.
+
+
 Latest controlled feature publication:
 Source `590e1964cb55ec3dbc61271a45fb7551d9c6ab4e`, own CI49874132201 running;
 Web `1e70144799e1aac059ff432aba69e003db6289eb`, own CI49873396863 running;
