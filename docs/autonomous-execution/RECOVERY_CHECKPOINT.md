@@ -1,5 +1,66 @@
 # Recovery checkpoint — owner v1.0.6
 
+LATEST ACTIVE SLICE (2026-12-16; all following operational states are historical)
+
+Published qualified heads remain Runtime177392f/Agent986353d/Contracts0bf8756/
+Infrastructure43e6a92/Web3663f99; their complete exact-head CI is SUCCESS, with
+actual checkout SHA assertions confirmed. Web49903012580 PR and49903001849 push
+both succeeded; Central1d90c789f458aee6d54b1f08a31e5544a103b025/49904024377
+also succeeded with actual checkout verified. Gateway unchanged main4704e394 and
+direct-push CI45764918810 remains valid.
+
+Source published bf9154953f04f87a70f6a89793668d066e248978, feature delivery:
+CI49917969565 currently IN PROGRESS. Its predecessor8f9cbf6/49904678287 had exact
+checkout and owned PG readiness, then874/two skips passed in1312.87s;25-minute
+job deadline cancelled during remaining checks. Finite job deadline is now35m;
+all checks remain, no account spending limit changed. Source local full874/two
+skips/137 typed/static/security/audit passed before these CI-only changes. Earlier
+e1a5598 initialization429 was fixed by ordinary owned PG setup after Docker config
+isolation, preserving same image/loopback DB and always cleanup. Current Source
+API work was preserved in stash692f1ded908a3e724119f35c80dc7bc1f9899ce0, then
+applied without dropping it; stash is an earlier safety copy, not latest authority.
+
+LOCAL ONLY, UNCOMMITTED next intervention slice:
+Runtime (parent177392f) adds Temporal-patched known-functional-exhaustion blocking
+and independent dependency-ready task continuation. Unknown/security outcomes keep
+global reconciliation; exhausted roots/descendants cannot be bypassed or resumed
+into another attempt. Query returns bounded failure lineage, new scoped read-only
+intervention snapshot and additive0.5 pin; all0.1–0.4 views unchanged. Full60,
+14 typed/static/format/governance, zero secrets/clean audit passed. Actual local
+Temporal worker replacement/resume/replay passed with labelled activity doubles;
+both retained real application histories replay without effects (Infrastructure/
+artifacts/v106-independent-progress-replay-5550547ed12d.json; earlier workflow-file
+hash predates query-only additions). No multi-task real coding acceptance is claimed.
+
+Source (parentbf91549) adds read-only0.51 intervention projection: exact current
+runtime profile/scope, latest exhausted Source attempt and immutable complete failed
+QA receipt/counts/hash/profile, derived descendants, separate dependency/resource
+readiness, no decision or new authority. Focused PG+historical pin43 passed; extra
+security/incomplete/passing-QA/changed-profile refusal5 passed; additive new pin+
+all producer exporters35 passed.138 typed/static passed before new exporter. First
+fixture exhausted its six-operation envelope before separate QA; explicit seven
+child reservation within unchanged total20 fixed it. Four historical schema-view
+leaks were isolated without pin rewrites; all now reproduce.
+
+Web (parent3663f99) adds manual read-only intervention panel inside current delivery
+workspace, Source0.51 consumer pin, scoped metadata/count validation, direct tenant/
+account/route fences, archived inspection and no persistent payload or write.
+19 focused panel/retained delivery checks and typecheck passed. Contracts (parent
+0bf8756) has producer-identical0.51/0.5 pins and25 focused independent schema checks;
+full gate46712 remains ACTIVE. Infrastructure (parent43e6a92) extends optional
+delivery proof with explicit intervention readback after completed correction;
+static/26 typed passed. Human grouped decisions, broader intervention coverage and
+real exhausted-group multi-task application proof remain open, with no completion
+credit or new implementation publication.
+
+ACTIVE READER73717: actual disposable delivery with local Ollama/correction plus
+read-only intervention projection, replay/restart; result pending. Freeze Source,
+Runtime, Web, Infrastructure, Agent and Gateway until it exits. Contracts46712 also
+freezes Contracts. Only separately retained owned PG on55851 plus this run's owned
+temporary services exist. Collect both, fix proven issues, then complete successor
+gates and clean checkpoints. Continue remaining eligible registered work; G4/G5 and
+all historical/quarantine/protected-action/retained-environment obligations persist.
+
 LATEST DURABLE CONTINUATION (2026-12-16; supersedes operational states below)
 
 All application correction candidates are clean and published on their existing
