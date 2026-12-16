@@ -1,5 +1,74 @@
 # Recovery checkpoint — owner v1.0.6
 
+LATEST LIVE PROOF / CI UPDATE (2026-12-16)
+
+Reader80457 FAILED; owned resources cleaned, ozt8b38f evidence preserved. Real
+JSON-mode coding completed three immutable attempts. TASK-1 base and correction
+each recorded complete independent QA1/3/security passed (two injected faults,
+with additional model defects); TASK-2 confirmed syntax-check exit1 on truncated
+Python. Source correctly refused QA admission; Temporal globally reconciled the
+unknown execution outcome rather than inventing verification. No positive
+exhausted-group application acceptance, no resend of any failed attempt.
+
+Fresh disposable proof96621 is ACTIVE with unchanged service heads. Web/Infra
+contain qualified local proof-only changes: record complete known failed counts
+as0..2 of3 instead of assuming exactly2 (QA criteria/pass threshold unchanged),
+and explicitly require fresh health source to use json.dumps/UTF-8 rather than
+manually escaped JSON literals. Infra full112/one skip/26 typed/security/audit;
+Web proof formatting/typecheck passed. Fresh original grant/policy only; no
+existing scope/ceiling change. Freeze all six participating worktrees until exit.
+
+Gateway5f8cbf5/49932839369 and Agentb8033a0/49932867378 are SUCCESS; actual
+checkout/asserted exact SHA and full136/285 tests/security/audit verified in logs.
+Contracts36ee474a3301b48f13f26d07bccfe5184fea0cba clean published;
+CI49933115268 IN PROGRESS. Sourcee308806 and Web46434ac mandatory runs below
+remain in progress. Central64021 completed92/7 typed/static/security/audit.
+Next collect96621, preserve truthful outcome, establish final proof-only successor
+CI if qualified, then grouped human decision audit and remaining eligible scope.
+No acceptance/protected merge/release/deployment/financial/quarantine change.
+
+LATEST STRUCTURED-OUTPUT CONTINUATION (2026-12-16)
+
+Local reader1098 FAILED and owned cleanup completed; evidence g79t7ny7 remains.
+The attempted owned-browser early-stop raced normal exit: identity guard refused,
+so no process was stopped by that command. No failed task was resent. Second
+proposal had valid JSON but wrong schema; strengthened feedback alone was not a
+positive result. Both failed fixture roots xu4yvjcr/g79t7ny7 remain preserved.
+
+New clean published successors:
+- Gateway5f8cbf571420ffe00c5e287ce41966fd6796d9e6,
+  feat/fpae-v106-runtime, draftPR6, CI49932839369 IN PROGRESS. Full136/8 typed/
+  static/format/governance/security/audit PASSED. Optional output_format=text|
+  json_object, default text; only Ollama supported, other providers denied before
+  generation. Available local streaming model advertises capability. No arbitrary
+  provider args, credential, paid call, retry or output/context budget changes.
+- Agentb8033a0826e9cd05052eaad0c4f3991e4dc44815,
+  feat/fpae-v106-agents, CI49932867378 IN PROGRESS. Full285/11 retained skips,
+  46 typed/static/security/audit PASSED. Requests JSON only when current catalog
+  advertises it; old catalogs keep original request. Strict schema/path/blob/
+  security validation and independent QA remain mandatory.
+- Contracts36ee474a3301b48f13f26d07bccfe5184fea0cba,
+  feat/fpae-v106-contracts, new own CI pending collection. Full155/8 typed/security/
+  audit/53 OpenAPI+SSE PASSED. Gateway0.5 pin producer-identical SHA256
+  ee1dd74cf99cfa551bc5d692d38a3746ee09d45beba1b8bcfc1f7bcfe6c3f7cc;
+  prior Gateway0.4 exporter/pin and Source/Runtime pins reproduce unchanged.
+
+Actual checkout/asserted SHA logs now verified for Runtime5441f9f/49930919215,
+Agent005c98e/49930858819 and Infrastructure8be6e0e/49931068903 successes.
+These do not qualify their later successors. Source e308806/49930542824 and
+Web46434ac push49931042125/PR49931052033 are still executing mandatory gates;
+Web is in retained browser regressions, Source in full owning-service gate.
+
+ACTIVE READER80457: fresh actual application proof with explicit local JSON mode,
+TEMP/masd-v106-delivery-ozt8b38f. Freeze Source/Agent/Runtime/Web/Infrastructure/
+Gateway until exit. First TASK-1 reached checks_completed at5 logical calls;
+independent receipts, exhausted group, unrelated progress/replay/restart result
+remain PENDING. No positive or acceptance credit before collection. Same fresh
+32-operation disposable policy and unchanged original issued scope/budgets; no
+paid calls. Continue successor CI and grouped human decision/remaining approved
+scope after collection. All completion_credit=false, independent review/G4/G5,
+historical obligations and original quarantine remain intact.
+
 LATEST PUBLISHED SUCCESSORS / ACTIVE RECOVERY (2026-12-16)
 
 All following candidates are clean published feature branches, no merges:
