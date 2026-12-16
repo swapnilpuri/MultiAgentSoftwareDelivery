@@ -1832,7 +1832,7 @@
     "project-service": {
       "commit": "b2a6a626a928f187144d54e503dec96543a29dc0",
       "pr": 18,
-      "ci": "in_progress",
+      "ci": "cancelled_job_timeout_15_minutes_successor_correction_in_progress",
       "ci_run": 49728052604,
       "independent_review": "pending",
       "merged": false,
@@ -1841,7 +1841,7 @@
     "web": {
       "commit": "e348a6206a22bb49ea267aa81c23d9ce2a1a2173",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "failed_inherited_unavailable_import_assertion_successor_correction_in_progress",
       "ci_run": 49727864112,
       "independent_review": "pending",
       "merged": false,
@@ -1886,7 +1886,7 @@
       "contracts",
       "infrastructure"
     ],
-    "status": "existing_project_onboarding_draft_revisions_in_progress_portability_successor_CI_pending",
+    "status": "onboarding_full_gates_running_browser_proof_prepared_CI_corrections_qualified",
     "source_files": [
       "project_service/delivery_controls.py",
       "project_service/control_database.py",
@@ -1925,7 +1925,9 @@
       "Ordered owner controls qualified: Source653 tests/two skips/108 typed, Web500 Angular/41 Python, Contracts142 tests/40 documents, Orchestrator43 tests/14 typed, Infrastructure112 tests/one opt-in skip. Actual Web pause/resume, three independent booking HTTP cases, Temporal replay, owned service replacement and post-delivery cancellation passed: artifacts/v106-delivery-runtime-9f4d0e5ed948.json. Cancellation revokes future authority; no in-flight cessation claim. Source/Web exact-head CI still in progress at last read-back.",
       "Owner-control successors now all pass mandatory exact-head CI, including Source49723438279 and Web PR49723456604 plus inherited push49723447862. Portability WIP: 14 package tests, 39 focused PostgreSQL checks then24 updated API/retained-control checks passed, including concurrent idempotent shell import and immutable provenance rollback retention; Source full gate running. Web9 focused review/recovery/account-isolation/dashboard checks passed.",
       "Actual Chromium/Firefox/WebKit reviewed ZIP export, fresh shell import, immutable receipt reload and unverified dashboard provenance passed: artifacts/masd-v106-portability-1079a3a63ddc.json. Every original unchanged, zero grants, zero repeated import writes. No inference/paid operations; development login fixture only. Web full509 Angular/41 Python plus40 final consumer/import checks, Contracts143/41 documents, Infra112/one skip all gates passed. Source678/two skips passed; final Source security gate pending. Prior selector-failed fixture0t96mky9 preserved; role-based combobox lookup corrected only the test.",
-      "Source complete portability gate678 tests/two skips/112 typed/zero secrets/clean audit passed; b2a6a626 published for CI49728052604. Web/Contracts/Infra portability successors published; Infra49727716308 passed. Fresh onboarding schema/reference rules29 targeted tests passed, including retained shell codec. New pre-project owner/tenant draft plus immutable revisions and migration0025 are uncommitted; focused disposable PostgreSQL verification is running. No source fetch, verified fact, project creation or execution authority is inferred from draft input."
+      "Source complete portability gate678 tests/two skips/112 typed/zero secrets/clean audit passed; b2a6a626 published for CI49728052604. Web/Contracts/Infra portability successors published; Infra49727716308 passed. Fresh onboarding schema/reference rules29 targeted tests passed, including retained shell codec. New pre-project owner/tenant draft plus immutable revisions and migration0025 are uncommitted; focused disposable PostgreSQL verification is running. No source fetch, verified fact, project creation or execution authority is inferred from draft input.",
+      "Source onboarding schema/draft/finalization and retained boundary focused suite68 passed;116 strictly typed sources. Includes fresh human revalidation after model discovery for both import paths. Web7 onboarding recovery/guard tests and retained6 portable import tests passed; corrected inherited Home assertion passed3 actual browser engines. New full Source session5944 and Web78842 are running; freeze both until completed. Combined six-case three-engine browser proof is prepared, not yet run.",
+      "Published Source portability CI49728052604 was cancelled at configured15-minute job timeout; exact GitHub annotation retained in recovery checkpoint. No billing failure inferred. A finite25-minute job timeout preserves all mandatory checks and does not change account spending limits. Published Web49727864112/49727859036 failed inherited not-available-yet assertion after enabling shell import; corrected test passed3 engines locally. Do not rerun obsolete heads or call them CI qualified."
     ],
     "remaining": [
       "Publish and qualify the scoped Central guard successor",

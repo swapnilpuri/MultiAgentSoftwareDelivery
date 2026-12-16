@@ -1,5 +1,39 @@
 # Recovery checkpoint — owner v1.0.6
 
+December 16 continuation: no owner decision or material blocker is pending.
+Published Source portability CI49728052604 was cancelled: exact GitHub annotation
+"The job has exceeded the maximum execution time of 15m0s". Source workflow has an
+uncommitted finite25-minute bound for the expanded mandatory regression; no billing
+or spending limit changed. Do not rerun the unchanged obsolete head. Published Web
+49727864112/49727859036 failed inherited e2e/r12a-projects.spec.ts assertion that
+import was unavailable; corrected truthful shell-import assertion passed all3 engines.
+Contracts7112906 CI49727788581 and Infra2eb2bed CI49727716308 succeeded.
+
+Uncommitted Source0.45/0025 onboarding records durable pre-project references, immutable
+input revisions, conflict/replay fencing and explicit reviewed-revision-bound atomic
+shell import. No source bytes/GitHub permission/verified fact/approval or execution
+authority is inferred. Request-key lookup supports readonly creation/save recovery.
+Fresh session revalidation after model discovery covers both import paths. Focused68
+PostgreSQL/schema/retained-boundary checks passed;116 typed sources. Full mandatory
+Source gate is running in session5944. Keep its worktree frozen until completion.
+
+Uncommitted Web seven-step reference-review flow has owner-scoped metadata-only
+browser recovery, no blind repeats, unsaved/unadded-input guards, correction/discard,
+review acknowledgement, saved-draft reopen and bounded pagination. Source0.45 pin
+and consumer security checks added.7 focused onboarding +6 retained portable-import
+checks passed, plus11 onboarding/dashboard checks. Full Web gate78842 is running.
+Do not edit Web while this or actual browser proof reads it. Infrastructure runner
+has an uncommitted extension collecting both portability and onboarding3-engine
+proofs, preserving per-run Playwright diagnostics. Static/type checks passed.
+Actual combined proof is prepared, not yet run.
+
+Next: collect both full gates; run MASD_RUN_PORTABILITY_SMOKE=1 verify_portability
+on the frozen candidates; correct ordinary issues; qualify coherent successor heads
+and only necessary own exact-head CI. Complete actual consented source collection/
+assessment, richer export inventory and all remaining approved scope. Current draft
+reference review is partial WF-015, not full onboarding/product acceptance.
+All quarantine, historical obligations, protected actions and G5 conditions remain.
+
 Source portability successor `b2a6a626a928f187144d54e503dec96543a29dc0` passed
 all678 tests/two skips/112 typed/security/audit checks and was published for own
 CI49728052604. Infra portability CI49727716308 passed. Web49727864112 /49727859036
