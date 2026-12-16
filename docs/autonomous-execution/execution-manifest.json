@@ -1426,10 +1426,10 @@
     "execution-and-intervention-ui"
   ],
   "next_actions": [
-    "Collect current Source/Web mandatory exact-head CI without redundant reruns",
-    "Implement bounded portable shell export/import and existing-project onboarding, preserving unverified provenance and no transferred approvals or execution authority",
-    "Continue production worker hosting, in-flight recovery/correction and all remaining approved packages",
-    "Preserve independent review, security, historical obligations, protected merge/post-merge and G5 acceptance"
+    "Correct unpublished assessment compatibility views without rewriting old contracts; finish all mandatory local and own exact-head checks",
+    "Retain actual12-case local assessment proof and all failed-fixture evidence; complete missing onboarding/source artifact transfer and portable package scope",
+    "Continue production worker hosting, in-flight recovery/correction, registered enhancements and every remaining approved canonical package",
+    "Preserve independent review, security, historical obligations, protected merge/post-merge and G5 owner acceptance"
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -1886,7 +1886,7 @@
       "contracts",
       "infrastructure"
     ],
-    "status": "reference_review_locally_proved_successor_CI_running_next_consented_source_collection_and_assessment",
+    "status": "uploaded_sources_exact_head_CI_passed_local_assessment_proved_compatibility_regression_under_correction",
     "source_files": [
       "project_service/delivery_controls.py",
       "project_service/control_database.py",
@@ -1929,7 +1929,9 @@
       "Source onboarding schema/draft/finalization and retained boundary focused suite68 passed;116 strictly typed sources. Includes fresh human revalidation after model discovery for both import paths. Web7 onboarding recovery/guard tests and retained6 portable import tests passed; corrected inherited Home assertion passed3 actual browser engines. New full Source session5944 and Web78842 are running; freeze both until completed. Combined six-case three-engine browser proof is prepared, not yet run.",
       "Published Source portability CI49728052604 was cancelled at configured15-minute job timeout; exact GitHub annotation retained in recovery checkpoint. No billing failure inferred. A finite25-minute job timeout preserves all mandatory checks and does not change account spending limits. Published Web49727864112/49727859036 failed inherited not-available-yet assertion after enabling shell import; corrected test passed3 engines locally. Do not rerun obsolete heads or call them CI qualified.",
       "Source onboarding708 tests/two skips/116 typed passed; a fictitious negative-test credential literal was constructed without changing its runtime value;29 relevant tests/all static/zero-secret scan/clean audit passed. Source9a47aec published for ownCI49734411729 with finite25-minute engineering timeout, not a financial-limit change. Web529 Angular/41 Python/all gates, Contracts144/42 documents/all gates, Infra112/one skip/all gates passed. Combined6 actual cases in3 browser engines passed report23955ed981e5:7 immutable onboarding revisions,1 real import with simulated lost ack, readonly recovery/reload, no390px overflow, zero execution grants. Development login fixture; all references remain uncollected/unverified.",
-      "Agent local-only uncommitted-then-locally-committed source assessment dependency passes236 tests/10 retained opt-in skips/41 typed/clean security. NewAgent0.9 binds real draft_id, bounded exact-text hashes and citations, local-only consented LangGraph, private Gateway cancellation identity, no tools/approval/durable deduplication. Gateway is an explicit double in new tests; no Source caller or actual inference is yet qualified. Keep published Agent47319fe CI49669681676 as separate prior-head evidence; do not transfer it to the local successor."
+      "Agent local-only uncommitted-then-locally-committed source assessment dependency passes236 tests/10 retained opt-in skips/41 typed/clean security. NewAgent0.9 binds real draft_id, bounded exact-text hashes and citations, local-only consented LangGraph, private Gateway cancellation identity, no tools/approval/durable deduplication. Gateway is an explicit double in new tests; no Source caller or actual inference is yet qualified. Keep published Agent47319fe CI49669681676 as separate prior-head evidence; do not transfer it to the local successor.",
+      "Published Source bfe44a866658f9abaa67a8565cae36554fce141d CI49842193516, Web00e7ba6788f3329c072b7dd2d395699933b03edf CI49842397644 plus inherited push49842374957, Contracts09a42a182386cff4f5c378352a97be23b971eb47 CI49842416172 and Infra0ada49de85fdc04960a4a6a321338093dbbc2b75 CI49842436773 all succeeded. Source723/two skips/119 typed, Web542 Angular/41 Python, Contracts146/44 documents and Infra112/one skip passed full gates. Actual nine browser cases passed reportfd44088c1700. No merges or acceptance credit.",
+      "Unpublished Source0.47/0027 immutable assessment consent, app-owned local-only generation, exact-hash citations and explicit human apply/dismiss passed19 focused PostgreSQL checks; full regression91253 still running with compatibility failures under investigation. Web assessment integration passed548 Angular tests. Actual12 browser cases passed Infrastructure artifacts/masd-v106-portability-cd633ac29b84.json, fixture masd-v106-portability-9t5_vd9o: actual Source to Agent LangGraph to local Gateway/Ollama qwen2.5:7b, reviewed excerpts and separate consent, one generation and one human draft application per engine, simulated acknowledgement losses recovered by reads, reconciliation and unverified shell import. Zero execution grants; no paid/tool operation. Development login remains a fixture. Agentbd9ffdb remains local-only; no previous CI transferred."
     ],
     "remaining": [
       "Publish and qualify the scoped Central guard successor",

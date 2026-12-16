@@ -1,5 +1,25 @@
 # Recovery checkpoint — owner v1.0.6
 
+Actual complete12-case proof now PASSED, superseding earlier pending statements:
+Infrastructure `artifacts/masd-v106-portability-cd633ac29b84.json`, preserved fixture
+`C:\Users\Owner\AppData\Local\Temp\masd-v106-portability-9t5_vd9o`.
+Chromium/Firefox/WebKit each drove consented source upload, bounded reviewed excerpt,
+separate local-model consent, actual Source→Agent LangGraph→Gateway→Ollama
+qwen2.5:7b, unverified proposal, explicit human draft apply, reconciliation and
+evidence-bound shell import. Exactly one generation and one decision write per
+engine; labelled simulated lost acknowledgements recovered by readonly inspection.
+No approvals or execution grants. The other9 shell/reference/upload cases passed too.
+Development login remains a fixture; paid provider keys and execution tools disabled.
+Web's inherited push49842374957 also succeeded at exact00e7ba6.
+
+Preserve partial failed fixture `masd-v106-portability-t_njbo9h`: all3 assessment
+cases and10 total tests passed, then unchanged account login throttling denied the
+eleventh redundant sign-in. Fixture now reuses each browser worker's authenticated
+session only in memory; no credential evidence file or security-limit change.
+Final12-case proof above passed with that correction. Source full gate91253 still
+running with old-contract compatibility failures; all assessment changes remain
+unpublished and unaccepted. Do not call this a fully qualified Source successor.
+
 Latest observed CI: all published upload heads now have successful own exact-head
 checks: Sourcebfe44a866658f9abaa67a8565cae36554fce141d/49842193516,
 Web00e7ba6788f3329c072b7dd2d395699933b03edf/49842397644,
