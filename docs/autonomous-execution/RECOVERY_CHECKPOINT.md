@@ -1,5 +1,26 @@
 # Recovery checkpoint — owner v1.0.6
 
+Source portability successor `b2a6a626a928f187144d54e503dec96543a29dc0` passed
+all678 tests/two skips/112 typed/security/audit checks and was published for own
+CI49728052604. Infra portability CI49727716308 passed. Web49727864112 /49727859036
+still run; Contracts49727788581 succeeded. Prior pending-security statements
+below are superseded. Actual three-browser shell proof passed as recorded below.
+
+Continue active existing-project onboarding, not a routine review stop. Source has
+uncommitted fresh onboarding_schema/database/router/migration0025 and tests, plus a
+shared credential-screen helper extraction. Schema/static/type tests passed29 cases.
+Focused PostgreSQL suite is running in session29699; keep Source frozen until done.
+The draft records references and human reconciliation as UNVERIFIED input, never
+fetches a source, creates a project, certifies a Git commit or grants execution.
+Next: collect outcomes, complete explicit revision-bound shell finalization and the
+approved seven-step Web flow, then actual local consented source collection/assessment
+and broader export inventory. Qualify coherent successors without redundant CI.
+
+Historical onboarding at fpae-g2-project-service/6b143b8 was inspected read-only for
+technical fit, not adopted or executed. It presupposes an existing project; it does
+not supply the approved pre-project seven-step lifecycle. All historical code and
+quarantine remain preserved, with no ancestry or authority transfer.
+
 Current portability proof passed in Chromium, Firefox and WebKit:
 Infrastructure `artifacts/masd-v106-portability-1079a3a63ddc.json`, fixture
 `masd-v106-portability-e8_gmweq`. Original projects unchanged; new shells remain
