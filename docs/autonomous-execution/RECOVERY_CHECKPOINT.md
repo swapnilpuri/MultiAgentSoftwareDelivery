@@ -1,5 +1,32 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest observed CI: all published upload heads now have successful own exact-head
+checks: Sourcebfe44a866658f9abaa67a8565cae36554fce141d/49842193516,
+Web00e7ba6788f3329c072b7dd2d395699933b03edf/49842397644,
+Contracts09a42a182386cff4f5c378352a97be23b971eb47/49842416172 and
+Infra0ada49de85fdc04960a4a6a321338093dbbc2b75/49842436773.
+No redundant unchanged-head CI was initiated; no protected merge or acceptance.
+
+Local assessment successor remains UNPUBLISHED. Web client/panel/parent integration
+passed548 Angular tests and strict typechecking. Separate model consent, previewed
+bounded excerpts, preserved request identity, readonly polling/recovery, explicit
+same-request re-review/retry and unverified human apply/dismiss are implemented.
+Source full gate session91253 is still running and has reported compatibility test
+failures; do not publish or claim this successor qualified. Investigation found the
+old contract-runtime schema exclusion list lacks new assessment-only schemas;
+confirm final failure details and correct that view without rewriting old contracts.
+Keep Source frozen while the full gate and actual integration runner read it.
+
+First real assessment integration fixture `masd-v106-portability-g85tvcus` stopped
+before inference during Agent construction: fixture overrode the shared PM context
+budget to8192, below its fixed PM schema overhead. That override was removed; the
+assessment itself still obeys the selected local model's8192 context ceiling.
+Retain failed fixture evidence; no success credit. Owned integration session27201
+is now running against actual Agent/Gateway/Ollama with all paid keys/tools disabled.
+Source/Web/Agent/Infrastructure worktrees must remain frozen until it exits.
+No actual new assessment model result has yet been observed. Continue through
+remaining eligible G3/G4/enhancements/historical obligations, not a routine stop.
+
 Assessment continuation: Source has uncommitted0.47/0027 consent journal, app-owned
 local-only assessment caller, bounded exact-hash source excerpts and explicit human
 apply/dismiss receipts.19 focused PostgreSQL checks passed after human decisions/
