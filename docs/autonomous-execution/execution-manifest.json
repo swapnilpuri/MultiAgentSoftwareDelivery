@@ -1812,19 +1812,19 @@
   },
   "publication": {
     "central": {
-      "commit": "e86d71a6690e1ab9b9b2ce93b62b097a3211d95a",
+      "commit": "b3e89716ebfa21d334516a8b1667ab7b0ef6ed2f",
       "pr": 36,
       "ci": "completed_success",
-      "ci_run": 49678383688,
+      "ci_run": 49726804370,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "contracts": {
-      "commit": "8d2d1b82c25e846c15959862cd72c69973115e18",
+      "commit": "7112906413609a651a36396d145feacb30eb0f0a",
       "pr": 17,
-      "ci": "completed_success",
-      "ci_run": 49722660940,
+      "ci": "published_awaiting_exact_head_result",
+      "ci_run": null,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1839,14 +1839,14 @@
       "draft": true
     },
     "web": {
-      "commit": "da29c204e671ca8edfcb438f298745bd81f3299c",
+      "commit": "e348a6206a22bb49ea267aa81c23d9ce2a1a2173",
       "pr": 30,
-      "ci": "completed_success",
-      "ci_run": 49723456604,
+      "ci": "published_awaiting_exact_head_result",
+      "ci_run": null,
       "independent_review": "pending",
       "merged": false,
       "draft": true,
-      "additional_push_ci_run": 49723447862
+      "additional_push_ci_run": null
     },
     "agent-service": {
       "commit": "47319fe555ac12c7f488ba72429277cf27975fe9",
@@ -1858,10 +1858,10 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "76064f73b7d58749308d72dc827d007308fb8e7e",
+      "commit": "2eb2bedf56880fdbd15f881cc1502e331328c991",
       "pr": 15,
-      "ci": "completed_success",
-      "ci_run": 49723617408,
+      "ci": "published_awaiting_exact_head_result",
+      "ci_run": null,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1886,7 +1886,7 @@
       "contracts",
       "infrastructure"
     ],
-    "status": "bounded_portable_shell_integrity_and_human_only_inspection_in_progress",
+    "status": "portable_shell_three_browser_proof_passed_successor_security_and_exact_head_CI_in_progress",
     "source_files": [
       "project_service/delivery_controls.py",
       "project_service/control_database.py",
@@ -1923,7 +1923,8 @@
       "Owner controls: Orchestrator full43 tests/14 typed/clean security and prior actual history replay passed; Source12 focused PostgreSQL plus18 retained delivery/timeline tests and108 typed sources passed; full Source gate running",
       "Web full499 Angular/41 Python/static/build/security/audits passed; Contracts142 tests/40 documents passed. Actual application pause/resume and owned-service restart proof in progress; no result claimed",
       "Ordered owner controls qualified: Source653 tests/two skips/108 typed, Web500 Angular/41 Python, Contracts142 tests/40 documents, Orchestrator43 tests/14 typed, Infrastructure112 tests/one opt-in skip. Actual Web pause/resume, three independent booking HTTP cases, Temporal replay, owned service replacement and post-delivery cancellation passed: artifacts/v106-delivery-runtime-9f4d0e5ed948.json. Cancellation revokes future authority; no in-flight cessation claim. Source/Web exact-head CI still in progress at last read-back.",
-      "Owner-control successors now all pass mandatory exact-head CI, including Source49723438279 and Web PR49723456604 plus inherited push49723447862. Portability WIP: 14 package tests, 39 focused PostgreSQL checks then24 updated API/retained-control checks passed, including concurrent idempotent shell import and immutable provenance rollback retention; Source full gate running. Web9 focused review/recovery/account-isolation/dashboard checks passed."
+      "Owner-control successors now all pass mandatory exact-head CI, including Source49723438279 and Web PR49723456604 plus inherited push49723447862. Portability WIP: 14 package tests, 39 focused PostgreSQL checks then24 updated API/retained-control checks passed, including concurrent idempotent shell import and immutable provenance rollback retention; Source full gate running. Web9 focused review/recovery/account-isolation/dashboard checks passed.",
+      "Actual Chromium/Firefox/WebKit reviewed ZIP export, fresh shell import, immutable receipt reload and unverified dashboard provenance passed: artifacts/masd-v106-portability-1079a3a63ddc.json. Every original unchanged, zero grants, zero repeated import writes. No inference/paid operations; development login fixture only. Web full509 Angular/41 Python plus40 final consumer/import checks, Contracts143/41 documents, Infra112/one skip all gates passed. Source678/two skips passed; final Source security gate pending. Prior selector-failed fixture0t96mky9 preserved; role-based combobox lookup corrected only the test."
     ],
     "remaining": [
       "Publish and qualify the scoped Central guard successor",

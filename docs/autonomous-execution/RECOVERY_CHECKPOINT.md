@@ -1,5 +1,26 @@
 # Recovery checkpoint — owner v1.0.6
 
+Current portability proof passed in Chromium, Firefox and WebKit:
+Infrastructure `artifacts/masd-v106-portability-1079a3a63ddc.json`, fixture
+`masd-v106-portability-e8_gmweq`. Original projects unchanged; new shells remain
+unverified, zero execution grants and zero repeated import writes after reload.
+No inference or paid operations. Prior failed fixture0t96mky9 is preserved without
+success credit; native combobox-role lookup fixed only the test.
+
+Source full regression678 passed/two provider skips; final security gate is still
+running (session16926), keep Source frozen until completion. Web full509 Angular/
+41 Python plus40 final consumer/import checks and zero secrets passed; published
+`e348a6206a22bb49ea267aa81c23d9ce2a1a2173`. Contracts143/41 documents all gates
+passed; published `7112906413609a651a36396d145feacb30eb0f0a`. Infra112/one opt-in
+skip,26 typed/all gates passed; published `2eb2bedf56880fdbd15f881cc1502e331328c991`.
+Collect each mandatory exact-head CI, without transferring prior-head results.
+Central b3e89716ebfa21d334516a8b1667ab7b0ef6ed2f CI49726804370 succeeded.
+
+Next: finish Source security, document/commit/publish that coherent successor;
+update draft PR metadata and durable evidence, then continue full existing-project
+source onboarding and every remaining approved package. Shell exchange is partial
+WF-015/016, not product acceptance. All obligations/restrictions remain binding.
+
 Current successor checkpoint: ordered owner controls passed the complete isolated
 Web-originated delivery scenario, actual Temporal history replay and owned service
 replacement. Explicit post-delivery cancellation revoked future authority and did
