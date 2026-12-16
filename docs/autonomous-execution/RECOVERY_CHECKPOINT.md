@@ -1,5 +1,102 @@
 # Recovery checkpoint — owner v1.0.6
 
+LATEST PUBLISHED SUCCESSORS / ACTIVE RECOVERY (2026-12-16)
+
+All following candidates are clean published feature branches, no merges:
+- Source e308806d0155bb9ef5cc9d2e679a55cf12897693, CI49930542824 IN PROGRESS.
+- Contracts044779a8e9330df63f4869c1438b3700e0da6649, CI49925540002 SUCCESS;
+  checkout/asserted exact SHA independently inspected.
+- Agent005c98e373c8a4f705ef64e1e95194a40c0993d4, CI49930858819 SUCCESS.
+- Runtime5441f9f2aaeae78f4d5d1346a877a4f2d4a30073, CI49930919215 SUCCESS.
+- Web46434ac2435d8ef22bf3418d91c935936cf8dbe7, push49931042125 /
+  PR49931052033 still IN PROGRESS; full local599 Angular/41 Python/build/audits PASS.
+- Infrastructure8be6e0e39aa237db8c05f8d77b32dd96e7624774,
+  CI49931068903 SUCCESS. Agent/Runtime/Infrastructure actual checkout log assertions
+  still need collection; run headSha alone is not proof of checkout provenance.
+
+ACTIVE local reader1098 is a fresh three-task proof using these published heads;
+fixture TEMP/masd-v106-delivery-g79t7ny7. Freeze Source/Agent/Runtime/Web/Infra/
+Gateway until exit and collect cleanup. Its first TASK-1 proposal failed JSON
+escaping; bounded repair improved encoding but failed strict schema. Journal
+reasoning_interrupted at3 logical calls, no patch or QA; positive result is not
+claimed. No attempt is resent, no validation or retry limit relaxed. Next preserve
+failure/cleanup and qualify explicit local structured JSON output support before
+another fresh proof. Installed frozen LiteLLM1.110.2 Ollama chat adapter already
+maps response_format json_object to format=json (transformation.py181); current
+Gateway API has no such opt-in. Any additive implementation must keep prior
+contracts reproducible, deny unsupported providers before inference, preserve
+budgets/cancellation/auth, and run its own full/contract/security/exact-head CI.
+Grouped human decisions and all remaining G3/G4 work remain open. Central full
+92/7 typed/static/security/audit passed before this status-only addition. All
+historical obligations/quarantine, independent review and G5 conditions persist.
+
+LATEST VERIFIED UPDATE (2026-12-16; supersedes live states below)
+
+Source0.51 full gate16775 PASSED891/two retained skips in1332.32s,139 typed,
+all34 exporters/static/security/audit. Published clean feature candidate is
+e308806d0155bb9ef5cc9d2e679a55cf12897693; own exact-head CI49930542824 is
+IN PROGRESS. Priorbf91549/49917969565 is SUCCESS, not evidence for e308806.
+Contracts0.51/0.5 clean published044779a8e9330df63f4869c1438b3700e0da6649:
+CI49925540002 SUCCESS154, actual checkout/asserted SHA verified from logs.
+
+Actual multi-task reader27978 FAILED and cleaned only owned resources; evidence
+TEMP/masd-v106-delivery-xu4yvjcr preserved. TASK-1 model returned invalid JSON
+escaping twice (completed local Gateway generations), exhausting the existing
+bounded proposal repair. Worker journal reasoning_interrupted, no patch or QA
+credit; scheduling-pause UI could not reach its safe boundary. No resending that
+attempt or relaxing validation. Independent-progress positive acceptance remains
+open. Agent's existing repair feedback now provides a correct JSON encoding
+example/single-quote guidance. Full283/11 retained skips,46 typed/static/security/
+audit passed;16 focused reasoning tests passed. Task-map and fault-wrapper checks
+remain qualified. Runtime full60/14 typed/security/audit passed after partial
+history replay helper extension. Infrastructure112/one skip/full passed. Web
+successor full66297 still ACTIVE; freeze Web until exit. No actual services remain;
+owned PG55851 remains. Central last full92/7 typed/security/audit passed before
+this status-only update. Local successor commits/CI and fresh bounded actual proof
+are next, followed by grouped decisions and remaining approved G3/G4 scope.
+
+All completion_credit flags remain false; no protected merge/release/deployment,
+financial ceiling, paid call, scope approval or quarantine change occurred.
+
+LATEST LIVE CONTINUATION (2026-12-16; operational states below are historical)
+
+Source bf9154953f04f87a70f6a89793668d066e248978 mandatory exact-head CI
+49917969565 is SUCCESS. Other published heads/qualified CI in the following
+checkpoint remain unchanged; no protected merge, release, deployment, financial
+limit, repository or historical quarantine change occurred.
+
+Local intervention successor remains uncommitted. Source full gate16775 is ACTIVE
+(at96%); freeze its worktree. Web full599 Angular/41 Python, Contracts154/52
+OpenAPI+SSE and Infrastructure112/one skip passed all static/security/audit gates.
+Runtime60/full remains qualified before replay-helper-only extension.
+Actual completed-correction/read-only intervention proof passed:
+Infrastructure/artifacts/v106-delivery-runtime-0e758e2a915e.json, disposable fixture
+TEMP/masd-v106-delivery-v_c56dri. No positive exhausted-group credit from that proof.
+
+Agent local successor now supports optional operator-sealed task recipe maps,
+whole-map profile binding, unknown-task denial and host-credential alias refusal;
+empty-map legacy profiles are byte-compatible. Full282/11 retained skips,46 typed,
+static/format/governance, zero secrets/clean audit PASSED (78290). Smoke-only fault
+instrumentation permits at most two distinct TASK-1 injections, never an unrelated
+task or same-attempt proposal retry. No application retry budget is changed.
+
+ACTIVE READER27978 is the real three-task independent-progress disposable proof.
+Freeze Source/Agent/Runtime/Web/Infrastructure/Gateway until exit. It uses installed
+local Ollama, actual PG-backed Temporal, separate QA and existing owning APIs.
+TASK-1 intentionally receives base and correction booking faults; TASK-3 depends
+on TASK-1; TASK-2 independently implements health. Fresh disposable policy32 logical
+operations/zero paid calls is configured before the one human fixture grant; no
+existing grant or account spending ceiling is raised. Target is truthful partial
+progress/exhaustion, immutable receipts, replay/restart and future-authority
+revocation, not final acceptance. This result is PENDING. Collect before editing;
+preserve failure evidence if unsuccessful. Only the separately owned PG55851 and
+this invocation's owned resources may be cleaned by their exact identities.
+
+Next qualify and publish coherent successors once these readers finish, establish
+their own exact-head CI, then continue grouped human intervention decisions and
+remaining approved integrated scope. All completion_credit fields remain false;
+G4/G5, independent review, retained-environment and historical obligations persist.
+
 LATEST ACTIVE SLICE (2026-12-16; all following operational states are historical)
 
 Published qualified heads remain Runtime177392f/Agent986353d/Contracts0bf8756/
