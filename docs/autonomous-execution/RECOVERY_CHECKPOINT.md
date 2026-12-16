@@ -1,5 +1,47 @@
 # Recovery checkpoint — owner v1.0.6
 
+Latest completed qualification supersedes older running statements below:
+Source9a47aec917d65dd9b01eae58ac906443dea025c6 is published for own mandatory
+CI49734411729 (running). PostgreSQL708 passed/two skips/116 typed; a deliberately
+invalid Basic-Auth URL test literal triggered the secret scan. Its identical runtime
+input is now constructed;29 relevant tests/all static/zero-secret scan/clean audit
+passed, with no scan suppression or redundant900-second regression. Finite25-minute
+CI deadline fixes the independently confirmed former15-minute timeout, not billing.
+
+Web794654341ebf9028f737f034ba91de6ddf0eeb0d is published; primaryCI49732718736
+succeeded, inherited push49732712517 running at last read. Contracts327880f/
+49732872942 and Infra574c663/49732855665 succeeded. Web529 Angular/41 Python,
+Contracts144/42 documents and Infra112/one opt-in skip all gates passed.
+Actual combined six-case Chromium/Firefox/WebKit shell exchange and seven-step
+reference review/import passed: Infrastructure
+`artifacts/masd-v106-portability-23955ed981e5.json`, fixture
+`masd-v106-portability-cfu5y4vr`. Seven immutable onboarding revisions, one real import
+across a simulated lost acknowledgement, readonly inspection/reload, zero grants
+and no390px overflow. All source references remain UNCOLLECTED/UNVERIFIED. No model
+inference or GitHub operation occurred; login is an explicit development fixture.
+
+Agent has a clean locally committed0.9 dependency after236 tests/10 opt-in skips/
+41 typed/clean security, from published47319fe parent. New assessment.py/schema and
+exporter implement local-only explicit-consent LangGraph source proposals, exact
+text-hash citations, private Gateway request identity and no tools or approval.
+Real draft_id is Gateway correlation only, never a fabricated project/grant. New
+Gateway behavior is an explicit double; Source has no caller yet. Do not transfer
+published Agent CI to this local successor. Publish once coherent integration is
+qualified, preserving exact-head requirements and avoiding unnecessary CI.
+
+Next eligible concrete slice: actual consented pre-project document/AI-export
+collection, immutable input snapshot hashes and bounded extracted sections, using
+existing Source read_body/upload_format/scanned/extract/sections helpers. Preserve
+configured fail-closed scanner behavior and parser environment isolation. Stage
+content in Source-owned draft storage; no hidden project creation, token collection,
+GitHub permission assumption or model dispatch before explicit separate consent.
+Raw/derived source content needs real retention/redaction with retained provenance.
+Then wire Source's durable operation intent, owned snapshots, current consent and
+uncertain-outcome recovery to Agent0.9; no blind inference retry or automatic fact
+approval. Complete all remaining onboarding, exports, production hosting, correction,
+intervention, broader requirements, G4/G5 and historical obligations. Do not stop
+for routine review. No material blocker currently pending; quarantine unchanged.
+
 December 16 continuation: no owner decision or material blocker is pending.
 Published Source portability CI49728052604 was cancelled: exact GitHub annotation
 "The job has exceeded the maximum execution time of 15m0s". Source workflow has an

@@ -1821,32 +1821,32 @@
       "draft": true
     },
     "contracts": {
-      "commit": "7112906413609a651a36396d145feacb30eb0f0a",
+      "commit": "327880ffa486fb0a1ca677a98c5ca3c836b7b09e",
       "pr": 17,
       "ci": "completed_success",
-      "ci_run": 49727788581,
+      "ci_run": 49732872942,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "b2a6a626a928f187144d54e503dec96543a29dc0",
+      "commit": "9a47aec917d65dd9b01eae58ac906443dea025c6",
       "pr": 18,
-      "ci": "cancelled_job_timeout_15_minutes_successor_correction_in_progress",
-      "ci_run": 49728052604,
+      "ci": "in_progress",
+      "ci_run": 49734411729,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "e348a6206a22bb49ea267aa81c23d9ce2a1a2173",
+      "commit": "794654341ebf9028f737f034ba91de6ddf0eeb0d",
       "pr": 30,
-      "ci": "failed_inherited_unavailable_import_assertion_successor_correction_in_progress",
-      "ci_run": 49727864112,
+      "ci": "primary_success_inherited_push_in_progress",
+      "ci_run": 49732718736,
       "independent_review": "pending",
       "merged": false,
       "draft": true,
-      "additional_push_ci_run": 49727859036
+      "additional_push_ci_run": 49732712517
     },
     "agent-service": {
       "commit": "47319fe555ac12c7f488ba72429277cf27975fe9",
@@ -1858,10 +1858,10 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "2eb2bedf56880fdbd15f881cc1502e331328c991",
+      "commit": "574c663111cafc3e253b95f8b9e060ab85d8012b",
       "pr": 15,
       "ci": "completed_success",
-      "ci_run": 49727716308,
+      "ci_run": 49732855665,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1886,7 +1886,7 @@
       "contracts",
       "infrastructure"
     ],
-    "status": "onboarding_full_gates_running_browser_proof_prepared_CI_corrections_qualified",
+    "status": "reference_review_locally_proved_successor_CI_running_next_consented_source_collection_and_assessment",
     "source_files": [
       "project_service/delivery_controls.py",
       "project_service/control_database.py",
@@ -1927,7 +1927,9 @@
       "Actual Chromium/Firefox/WebKit reviewed ZIP export, fresh shell import, immutable receipt reload and unverified dashboard provenance passed: artifacts/masd-v106-portability-1079a3a63ddc.json. Every original unchanged, zero grants, zero repeated import writes. No inference/paid operations; development login fixture only. Web full509 Angular/41 Python plus40 final consumer/import checks, Contracts143/41 documents, Infra112/one skip all gates passed. Source678/two skips passed; final Source security gate pending. Prior selector-failed fixture0t96mky9 preserved; role-based combobox lookup corrected only the test.",
       "Source complete portability gate678 tests/two skips/112 typed/zero secrets/clean audit passed; b2a6a626 published for CI49728052604. Web/Contracts/Infra portability successors published; Infra49727716308 passed. Fresh onboarding schema/reference rules29 targeted tests passed, including retained shell codec. New pre-project owner/tenant draft plus immutable revisions and migration0025 are uncommitted; focused disposable PostgreSQL verification is running. No source fetch, verified fact, project creation or execution authority is inferred from draft input.",
       "Source onboarding schema/draft/finalization and retained boundary focused suite68 passed;116 strictly typed sources. Includes fresh human revalidation after model discovery for both import paths. Web7 onboarding recovery/guard tests and retained6 portable import tests passed; corrected inherited Home assertion passed3 actual browser engines. New full Source session5944 and Web78842 are running; freeze both until completed. Combined six-case three-engine browser proof is prepared, not yet run.",
-      "Published Source portability CI49728052604 was cancelled at configured15-minute job timeout; exact GitHub annotation retained in recovery checkpoint. No billing failure inferred. A finite25-minute job timeout preserves all mandatory checks and does not change account spending limits. Published Web49727864112/49727859036 failed inherited not-available-yet assertion after enabling shell import; corrected test passed3 engines locally. Do not rerun obsolete heads or call them CI qualified."
+      "Published Source portability CI49728052604 was cancelled at configured15-minute job timeout; exact GitHub annotation retained in recovery checkpoint. No billing failure inferred. A finite25-minute job timeout preserves all mandatory checks and does not change account spending limits. Published Web49727864112/49727859036 failed inherited not-available-yet assertion after enabling shell import; corrected test passed3 engines locally. Do not rerun obsolete heads or call them CI qualified.",
+      "Source onboarding708 tests/two skips/116 typed passed; a fictitious negative-test credential literal was constructed without changing its runtime value;29 relevant tests/all static/zero-secret scan/clean audit passed. Source9a47aec published for ownCI49734411729 with finite25-minute engineering timeout, not a financial-limit change. Web529 Angular/41 Python/all gates, Contracts144/42 documents/all gates, Infra112/one skip/all gates passed. Combined6 actual cases in3 browser engines passed report23955ed981e5:7 immutable onboarding revisions,1 real import with simulated lost ack, readonly recovery/reload, no390px overflow, zero execution grants. Development login fixture; all references remain uncollected/unverified.",
+      "Agent local-only uncommitted-then-locally-committed source assessment dependency passes236 tests/10 retained opt-in skips/41 typed/clean security. NewAgent0.9 binds real draft_id, bounded exact-text hashes and citations, local-only consented LangGraph, private Gateway cancellation identity, no tools/approval/durable deduplication. Gateway is an explicit double in new tests; no Source caller or actual inference is yet qualified. Keep published Agent47319fe CI49669681676 as separate prior-head evidence; do not transfer it to the local successor."
     ],
     "remaining": [
       "Publish and qualify the scoped Central guard successor",
