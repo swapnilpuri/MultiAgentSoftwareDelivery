@@ -1,5 +1,163 @@
 # Recovery checkpoint — owner v1.0.6
 
+LATEST COHERENT PUBLISHED HUMAN-DECISION CANDIDATES (2026-12-16)
+
+Actual45988 PASSED and owned cleanup completed: Infrastructure/artifacts/
+v106-delivery-runtime-afd59e1964b6.json SHA256
+03cd034548523a6606be669c35f7879e3d18b6a98f55b10f83a266fa1780fb7f,
+fixture TEMP/masd-v106-delivery-m0j6qhtf. One explicit browser reject, deliberately
+lost committed response, reload/exact-key+semantic-hash GET recovery, same immutable
+individual audit after owned Source/Agent/Runtime restart. Blocking gate preserved,
+TASK-2 independently verified, TASK-1 exhausted and TASK-3 unclaimed,13 events/
+one grant/unchanged original and journals. Real history replay/future-authority
+revocation passed, no cessation or G5 claim. Six runtime-file fingerprints matched
+pre/post. Later clean Source/Web/Infra commits were separately checked against
+those same runtime fingerprints; all six clean candidates MATCHED. Dirty parent
+head labels in the original report remain truthful historical provenance.
+
+Source47414 COMPLETED:913/two retained skips in1532.95s,143 typed/static/
+format/governance/all35 exporters/zero secrets/clean audit. Web97214 COMPLETED:
+618 Angular/41 Python/full build/lint/type/format/security/Python+npm audits.
+Retained Starlette/CSS/588.26KB/DecimalPipe warnings remain. Infra final113/one
+skip/27 typed/full/security/audit/Compose and Contracts157/54 OpenAPI+SSE/full
+remain qualified. No local reader or actual service remains; only owned PG55851.
+
+Clean published existing feature branches, their OWN mandatory CI:
+- Sourcecc514f87a5af7a009ea31b3fc0682ae6e54d148a,49942378747 IN PROGRESS.
+- Contracts809edb31439dd4bb7cc98dba1a607d8313ecad7c,49942395157 IN PROGRESS.
+- Web72b29073d52ad578fd5b2e8494df648ed997f4d3,
+  PR49942413946/push49942401951 IN PROGRESS.
+- Infradfcdf0515c3f7490c96ba80b2cd1d0b49a236591,49942422825 SUCCESS;
+  actual checkout/assertion logs still to collect.
+Unchanged Agentb8033a0/49932867378, Gateway5f8cbf5/49932839369 and
+Runtime5441f9f/49930919215 remain SUCCESS with exact checkout logs verified.
+No obsolete head reruns, protected merges, release/deployment, paid calls,
+financial-limit changes or quarantine operations. New formal independent review,
+G4/G5 and all historical/retained-environment obligations remain open.
+
+Next collect current exact-head CI without redundant runs and continue eligible
+controlled changes (FPA-REQ-029/034) and broader intervention/QA/acceptance scope.
+Do not stop merely because CI billing is resolved or this engineering slice passed.
+All completion_credit fields remain false. Original starting mains/authority and
+quarantined historical Orchestrator remain unchanged.
+
+LATEST LIVE VALIDATION UPDATE (2026-12-16)
+
+Actual14244 FAILED before any human decision submission: native coding/QA reached
+the expected exhausted TASK-1/verified TASK-2 state, but Playwright could not find
+an exact Decision label because a wrapping label included select option text.
+Fixture TEMP/masd-v106-delivery-_f2l6pk_ preserved, owned cleanup completed;
+no human browser/restart acceptance from this run. Web now uses explicit label/
+control IDs and keeps Source-only immutable audit/recovery accessible even if
+live runtime inspection fails.26 focused new/retained UI checks/lint/type passed.
+These corrections remain dirty on local9042721, whose preceding full gate617/
+41 Python/build/security/audits passed; own exact-head CI remains outstanding.
+
+Fresh actual45988 ACTIVE with the corrected UI and all opt-ins. Freeze six
+participating worktrees until exit. Source47414 is separately ACTIVE past55%;
+freeze Source until both exit. No Source code edits occurred during either reader.
+Infra is dirty on localf8bfdf6 only to add runtime fingerprint metadata to failed
+reports too; static/27 typed/zero secrets passed after the one-field change.
+Contracts809edb is clean local-only/full157/54 schema qualified. All new candidates
+remain distinct from their parents' published CI; no new feature CI was requested
+while awaiting coherent interaction proof. Central latest published3a99c24 own
+CI49934005487 SUCCESS; current checkpoint changes local only until committed.
+
+Next collect both readers, preserve truthful outcome, complete Source qualification
+and coherent commits/publication/own exact-head CI, then remaining approved G3/G4
+work including controlled changes. All completion_credit=false and historical/
+security/independent review/G5/quarantine/protected-action obligations persist.
+
+LATEST ACTIVE HUMAN-DECISION QUALIFICATION (2026-12-16)
+
+Source0.52 remains UNCOMMITTED on e308806. PostgreSQL54 (18 decision/security/
+migration cases, new pin and all35 historical exporters) PASSED, including actual
+two-item compatible custody, lost commit response, logout/profile races, append-only
+guards and retained populated/empty rollback. Two further strict-ack/sensitive-text
+refusal cases are included in full gate47414, ACTIVE at31% last collection.
+Freeze Source until exit;143 typed/static/format/governance passed. No parent CI
+credit is transferred to this dirty successor. Source0.51/e308806 own CI remains
+qualified separately.
+
+Clean local ONLY successors, publication deferred until coherent result:
+Contracts809edb31439dd4bb7cc98dba1a607d8313ecad7c,157 full/8 typed/54
+OpenAPI+SSE/security/audit PASS; Web9042721528db73d250833f8ed8c0ebed39a2b7f0,
+617 Angular/41 Python/full build/lint/type/format/security/Python+npm audits PASS,
+retained588.26KB/CSS/DecimalPipe warnings; Infrastructuref8bfdf6f25f2ec01ffa58f358237847b161b77fb,
+113 full/one retained skip/27 typed/static/security/audit/Compose PASS.
+Published prior heads and their CI are unchanged below; no redundant CI requested.
+
+ACTIVE actual reader14244, fixture TEMP/masd-v106-delivery-_f2l6pk_, exercises
+explicit reject, committed-response loss, browser reload/exact-key recovery and
+unchanged audit after owned-service restart, retaining the old blocking gate,
+13 delivery events/one grant and no additional tasks/allowance. Result PENDING.
+All six participating worktrees frozen. New report fingerprints runtime files,
+including untracked candidates, records head/dirty state, and refuses pre/post
+implementation drift. This binds actual working code without pretending dirty
+Source0.52 was tested by parent CI. Source47414 is a separate read-only regression
+reader using only the independently retained owned PG55851.
+
+After14244 exits, inspect whether immutable decision history remains reachable in
+the UI when live runtime inspection is unavailable: server GET is independent,
+but current child placement requires a successful runtime snapshot. Correct that
+targeted UI accessibility path if confirmed, preserving write/ownership fences.
+Then collect full Source gate, commit coherent successors, own exact-head CI and
+continue controlled changes/broader intervention/remaining approved scope. All
+completion_credit=false, G4/G5 and independent/historical/quarantine obligations
+remain; no protected merge/release/production deployment or financial change.
+
+LATEST QUALIFIED PARTIAL DELIVERY / HUMAN REVIEW SUCCESSOR (2026-12-16)
+
+Actual reader96621 PASSED and owned cleanup completed. Infrastructure/artifacts/
+v106-delivery-runtime-a224db3d502e.json SHA256
+163dfdbea31a672bb8cdb3927c09e4e957c14ea13aa238d1a6dfed1ade0d0c64,
+fixture TEMP/masd-v106-delivery-ua3sneuj. Installed local JSON-mode coding/native
+Git/separate HTTP QA: TASK-1 original+correction each complete1/3/security passed
+(two explicit injected faults plus natural defects); allowance1 exhausted.
+TASK-2 independently verified1/1; TASK-3 dependent never claimed. Real browser
+display/reload,13 Source events/one grant, true history replay, owned Source/Agent/
+Runtime restart and unchanged journals/original source PASSED. Post-proof cancel
+revoked future authority, no in-flight cessation or successful correction claim.
+Original report retained; SHA-bound qualification sidecar corrects two inherited
+generic labels suggesting completed delivery/successful correction. Future runner
+labels fixed. Planning/identity are explicit engineering fixtures; this is partial
+engineering evidence, not product acceptance. Earlier three failures preserved.
+
+All published integration candidates have SUCCESS mandatory exact-head CI:
+Sourcee308806/49930542824 (891/two skips, actual checkout/assertion verified),
+Runtime5441f9f/49930919215, Agentb8033a0/49932867378,
+Gateway5f8cbf5/49932839369, Contracts36ee474/49933115268,
+Infrastructure8be6e0e/49931068903, Web46434ac PR49931052033 /
+push49931042125. Actual checkout/assertion logs verified for all except Web push
+duplicate; PR checkout verified. Central3a99c24/49934005487 SUCCESS. Full SHAs in
+preceding checkpoint entries remain applicable. No merge/release/deploy occurred.
+
+Local clean ONLY proof/documentation successors (not yet published):
+Infrastructurebbcb76838ed785345ce46f77679abde324207bef (112/one skip/full),
+Webce0dbff5a1810441d51f35559573a77e96a227e2 (proof/lint/type/format/security
+passed, unchanged application599 tests/41 Python qualified on46434ac). Defer own
+publication until coherent next interaction proof to avoid redundant CI.
+
+LOCAL UNCOMMITTED next Source0.52/migration0031 human review ledger and Web
+decision UI/pin. Only Source-qualified exhausted functional selections; reject,
+request_change or defer with explicit rationale/ack, common compatible batch plus
+individual immutable receipts. No workflow signal, retry/reset, new permission or
+acceptance. Same-key hash readback, fresh human/project/profile/custody rechecks,
+append-only DB/ORM guards and populated rollback refusal. First SQLite16 checks
+passed including real two-item Source custody, mismatches, lost commit response,
+security/ownership/archive and rollback. Additional PostgreSQL race/empty rollback
+and all exporters ACTIVE84936; freeze Source until exit. Static143 passed before
+last tests; new0.52 producer generated separately, old pins must reproduce.
+
+Web related-decision form is explicit, owner/tenant/project/route guarded; nonce/
+hash/binding only in sessionStorage, no rationale/source payload. Unknown result
+reload uses GET only. Receipt semantic hash reconstructed against original input;
+history preserves blocked status.39 focused new+retained tests/lint/type passed.
+Full gates, new API independent contract validation and actual human browser
+decision/restart proof remain PENDING. Continue these and all remaining approved
+G3/G4 scope; all completion_credit=false, G5/independent review and historical/
+quarantine/retained-environment obligations remain. Only owned PG55851 retained.
+
 LATEST LIVE PROOF / CI UPDATE (2026-12-16)
 
 Reader80457 FAILED; owned resources cleaned, ozt8b38f evidence preserved. Real
