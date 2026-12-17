@@ -1,5 +1,25 @@
 # AEP Phase1 Source task observations — unpublished preparation
 
+CURRENT two observer owning exact-head CIs SUCCESS; actual checkout/asserted SHA
+and complete job logs verified. Contracts11b34a998cd65e018f0631de6691530d4f61186d
+CI50106643102/job154492287839:190 passed76.50s/66 independently validated OpenAPI
+documents+SSE/8 typed/governance/static/security0/audit clean. Infra3b61af6be3225a361a1624f0deb468486d28a7a9
+CI50106662029/job154492357332:172 Linux/33 typed/governance/static/security0/audit/
+Compose/20 Java tests and Keycloak image BUILD SUCCESS. Local retained skip remains
+disclosed separately (171/one skip); Linux172 is owning CI result, no transfer.
+Webc896174 CI50106625618/job154492219454 active in browser suites. Source305
+CI50097407122/job154459624169 still active scripts.check. Source task-activity prep
+whole30102 remains ACTIVE past43%, no failure reported, frozen until command exits.
+Central dc3bb849 complete local100/7 typed/security0/audit passed; later docs-only
+evidence index/register updates require final scanner, not a repeated whole gate.
+All three observer successors published once; no reruns or protected actions.
+Native18 preparation/clean observer qualification scopes unchanged. Source promotion,
+all-six clean qualification and new Source exact-head CI remain outstanding. Approved
+WF025 evidence gaps mapped; continue existing-lifecycle scope after current gates.
+All14 credits false, G3 active/G4/G5 and independent/historical/quarantine/protected
+and postmerge obligations retained. Earlier ACTIVE statuses below are historical.
+
+
 CURRENT three observer successors CLEAN/PUBLISHED once after successful separate
 NETWORK feature guards: Webc89617442b8e277fdec572505916a8c1a89e7776 PR30 own
 CI50106625618 ACTIVE; Contracts11b34a998cd65e018f0631de6691530d4f61186d PR17

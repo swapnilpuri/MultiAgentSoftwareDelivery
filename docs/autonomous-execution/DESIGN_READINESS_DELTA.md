@@ -1,5 +1,10 @@
 # Design readiness reconciliation for the next eligible scope
 
+The subsequent DESIGN_READINESS_EVIDENCE_MATRIX.md maps the exact approved WF-025
+twelve AE_CHECKS and manual note/attestation semantics to current Source behavior.
+It identifies concrete migration/integration category evidence and ADR disposition
+review gaps without inventing a new approval domain or claiming acceptance.
+
 The approved WF-025 register and FPA-REQ-002–005 require current approved source
 assessment, source-workspace links, evidence review and immutable consolidated
 approval. Master sections6.3/6.11/6.12 remain the governing product scope. This note

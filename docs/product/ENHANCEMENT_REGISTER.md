@@ -2,6 +2,24 @@
 
 # MASD — Product Enhancement Register
 
+Current engineering evidence supplement: AEP-001 Phase1 successor Source0.62 adds
+bounded Source-owned task/recorded-worker/elapsed/reservation/receipt observations.
+Three actual tasks retained identical recorded evidence through owned service
+replacement and revocation in native proof18, reportb34571dad4f9 SHA256
+ba75eeeab8c01759c6c7d47186676079e57fa01460be662e3122e4e99e2f0587; cleanup completed.
+Tool liveness stays not_observed, current-scope verification not_assessed, cost/ETA
+unknown; metadata failure does not control engineering. Source preparation remains
+unpublished/frozen pending its full gate, with51 focused PostgreSQL/exporter checks
+and183 typed passed. Clean Webc896174 and Infra3b61af6 match executed observer bytes;
+Contracts11b34a9 independently passed190/66 documents+SSE. Owning CI remains separate:
+Web50106625618/Contracts50106643102 active; Infra50106662029 exact-head success172
+Linux/33 typed/security/audit/Compose/20 Java/image. No all-six clean successor,
+complete enhancement, independent review or acceptance credit. Supplemental original
+AEP inputs remain unavailable; Phase2/3 still depend on verified telemetry. Existing
+registered scope, historical obligations and protected/G5 gates are unchanged.
+TASK_ACTIVITY_REVIEW.md and RECOVERY_CHECKPOINT.md hold the continuation evidence.
+The earlier dated qualifications below remain historical, not current head pointers.
+
 **Document version:** 1.1-reconciled
 **Prepared:** 2026-12-14 (America/Chicago)  
 **Intended home:** Central repository, `docs/product/ENHANCEMENT_REGISTER.md`  

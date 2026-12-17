@@ -1,5 +1,38 @@
 # Local application delivery evidence — v1.0.6 candidate
 
+Current native successor: task-observation proof18 completed EXIT0 and owned cleanup.
+Original report is preserved in the Infrastructure task-activity preparation:
+`artifacts/v106-delivery-runtime-b34571dad4f9.json`, SHA256
+`ba75eeeab8c01759c6c7d47186676079e57fa01460be662e3122e4e99e2f0587`.
+Actual Web, Source, PostgreSQL-backed Temporal, Agent, Gateway and installed local
+qwen3:14b/16K/thinking-disabled produced three independently checked tasks, including
+fresh same-grant assembly with four HTTP cases. No corrections were used. Three
+artifact catalogues and Source task observations survived owned service replacement
+and revocation; source and worker journals stayed unchanged. Partial application
+history replay, owner controls, browser phases, cancellation and cleanup passed.
+
+The observer reports retain task/worker/claim/reservation/outcome/QA facts, never
+tool liveness, actual spend, ETA or acceptance. Revoked evidence stays historical.
+Planning and identity are explicit engineering fixtures; semantic criterion coverage,
+cross-revision carry-forward and complete product qualification remain unassessed.
+Root `task-activity-native18-preparation-evidence.json` preserves all six executed
+runtime fingerprints. Clean Webc896174 and Infra3b61af6 match their executed runtime
+bytes; Source preparation at305a643 remains dirty/frozen while its full gate runs.
+No all-six clean successor qualification or Source0.62 publication is claimed.
+Independent Contracts11b34a9 passed190 local tests and66 OpenAPI documents plus SSE.
+Owning exact-head CI is a separate mandatory gate: Web50106625618/Contracts50106643102
+active; Infra50106662029 succeeded at exact3b61af6 with172 Linux/33 typed/security/
+audit/Compose/20 Java/image checks. Formal independent review and G5 remain pending.
+
+Earlier whole artifact proof17 remains separately qualified to its clean recorded
+commits: report04c2e491a9f0, SHA256
+`83e80e1940fbc172768cf834338f15805fbd7fc83d90a5ca53b52f2f0a921a21`.
+Its clean-runtime qualifier1040122c and representation addendumc73a3b35 do not
+qualify later changed task-observation preparations. Failed trials14/16 and all
+previous failed/successful evidence remain preserved with their original limits.
+The entries below are historical checkpoint observations, including older uses of
+“current” and “latest”; RECOVERY_CHECKPOINT.md governs continuation.
+
 Current successor checkpoint: ordered owner controls passed the complete isolated
 Web-originated delivery scenario, actual Temporal history replay and owned service
 replacement. Explicit post-delivery cancellation revoked future authority and did
