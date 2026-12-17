@@ -1,5 +1,16 @@
 # Delivered artifact inspection — engineering qualification review
 
+CURRENT Source305a643 published/CLEAN, own full CI50097407122 active. Fresh actual17
+report83e80e1940fbc172768cf834338f15805fbd7fc83d90a5ca53b52f2f0a921a21
+and exclusive qualifier1040122c7e957696fc26cd93c7e0bd31432a3138e57cda848dec8be5bfc16a21
+verify all SIX clean runtime fingerprints, native whole delivery and source inspection
+before/after recovery and revocation. Three artifacts/six files, source/journals
+unchanged, one grant/13 receipts/partial replay/cancellation/cleanup passed. Current
+screenshot visually inspected. Source full-run1132/2/scanner-fixture failure and
+separate corrected security/audit +later client/fixture20/7/native17 scope disclosed;
+complete final exact-head CI is still pending. Four other current owning CIs passed.
+Earlier pending/failure sections below preserve history, not current continuation.
+
 CURRENT Source original1132/2 tests completed; its run failed one synthetic fixture
 scanner finding, preserved. Exact-line annotation/remainder succeeded scanner0/audit.
 Actual16 passed native task QA and replacement but whole failed cancellation browser

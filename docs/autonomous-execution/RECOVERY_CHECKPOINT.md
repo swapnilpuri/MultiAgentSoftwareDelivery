@@ -1,5 +1,40 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT Source305a643e889ddc5607502759a8a5be1852571420 CLEAN/PUBLISHED once,
+feat/fpae-v106-delivery /PR18 draft/unmerged, own full exact-head CI50097407122 ACTIVE.
+Successful NETWORK feature guard inspected AFTER clean-runtime qualification and
+BEFORE separate push. Four other current own CIs SUCCESS: Agentaf83348/50086925724,
+Web2ae887e/50086943721, Infra1542f05/50086964421, Contracts429d489/50086990816.
+Gatewayd00b3ac/Runtime5441f9f unchanged qualified. Source old61 preps now stale for
+execution, preserve all work/evidence; do not continue them without guard/isolation.
+
+Fresh actual17 fixtureb_tebcpn PASS/exit0/mandatory cleanup. Original report
+v106-delivery-runtime-04c2e491a9f0.json SHA256
+83e80e1940fbc172768cf834338f15805fbd7fc83d90a5ca53b52f2f0a921a21.
+All SIX CLEAN canonical runtime files/counts MATCH exclusive qualification
+1040122c7e957696fc26cd93c7e0bd31432a3138e57cda848dec8be5bfc16a21.
+Source .60 extra existing CRLF representation initially refused; original preserved
+exclusively root artifacts/artifact-inspection-source-original-representations,
+restored ONLY unchanged existing Git LF blob, no staged content diff. Total72 with
+prior71; immutable addendumc73a3b3596e97ac1d9161b7c38c1646cd68e19261d10f86fff66d20b7ad07efa.
+Native booking3/3 health1/1 fresh assembly4/4, zero corrections, actual browser
+catalogue/escaped preview for3 artifacts/6 files, service replacement and revoked
+historical reads (current passes become historical), one grant/13 receipts/source+
+journals unchanged/partial replay/cancellation/cleanup PASSED. Screenshot777462 bytes
+visually inspected. Planning/identity fixtures; semantic coverage/G5 remain pending.
+
+Isolated Web proof helper9718b4cbc32700387f25d7d8eb609c62d7399f0379d21bd83b8b13f91d669cff
+waits revoked parent state; base2ae/runtime255 files EXACT canonical match, e2e-only
+unpublished prep. Preserve/reconcile in next Web slice; no new product Web change/CI.
+Original Source1132/2/180 typed run EXIT1 synthetic .invalid fixture scanner; exact
+fixture annotation and separate security/audit EXIT0 scanner0/audit clean, then later
+client/fixture20 focused/7 PG/180 typed/scoped0/native17 scopes preserved explicitly.
+Do not call predecessor whole tests current exact-head tests. Final Source own CI
+must pass whole305 candidate; no reruns unless a genuine failed mandatory check.
+Actual14/15/16 and older negative evidence remain immutable. No merge/release/prod/
+paid operation/new repo/quarantine modification. G3 active/G4/G5 open/all14 false
+credits. CONTINUE remaining eligible scope while Source immutable CI runs.
+
 CURRENT actual17/session66128 ACTIVE; freeze SIX selected runtime trees.
 Source original tests1132/2 passed2597.40s/180 typed, whole run92002 EXIT1 on one
 synthetic .invalid userinfo fixture finding. Narrow comment correction only; separate

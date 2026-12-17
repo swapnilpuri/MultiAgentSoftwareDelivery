@@ -1935,7 +1935,7 @@
     {
       "repository_role": "project-service",
       "commit": "7338c1b1c316f04c664711cec2821738840c1973",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 1001,
       "independent_ci": "completed_success",
@@ -2011,7 +2011,7 @@
     {
       "repository_role": "project-service",
       "commit": "782f94423c6e0017dc69dc7764bf6412bee70262",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 1080,
       "independent_ci": "success",
@@ -2033,7 +2033,7 @@
     {
       "repository_role": "project-service",
       "commit": "61cd4613d90b66f618919aba13b8bd6742b24080",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 1091,
       "independent_ci": "success",
@@ -2124,6 +2124,16 @@
       "ci_run": 50086990816,
       "independent_review": "pending",
       "evidence_scope": "Full owning local gate passed before exact-file promotion; final changed artifact scanner0. Actual15 original8eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c passed native owner artifact reads/recovery/revocation and assembly. Runtime bytes match promoted canonical files; all-six CLEAN equivalence awaits Source promotion. Explicit successful network publication guard inspected before separate one-time controlled feature push. Own exact-head CI pending; no product acceptance or independent review credit. Own exact-head CI SUCCESS, actual checkout/asserted SHA logs verified: 185/65 independently validated OpenAPI+SSE/8 typed/security/audit."
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "305a643e889ddc5607502759a8a5be1852571420",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50097407122,
+      "independent_review": "pending",
+      "evidence_scope": "Original local1132/2/180 typed then synthetic fixture scanner EXIT1; exact fixture annotation, separate scanner0/audit EXIT0; later HTTP/fixture20 focused/7 PG/180 typed/current scoped scan0. Complete exact-head CI still mandatory. Fresh actual17 report83e80e19 and clean runtime qualifier1040122c match all six. Isolated proof-only Web helper9718b4c, published runtime unchanged2ae. Network publication guard inspected successful before single separate feature push. No acceptance/independent-review transfer."
     }
   ],
   "verified_progress": {
@@ -2166,10 +2176,10 @@
       "draft": true
     },
     "project-service": {
-      "commit": "61cd4613d90b66f618919aba13b8bd6742b24080",
+      "commit": "305a643e889ddc5607502759a8a5be1852571420",
       "pr": 18,
-      "ci": "success",
-      "ci_run": 50071030459,
+      "ci": "in_progress",
+      "ci_run": 50097407122,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2232,7 +2242,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "source_tests_and_security_remainder_completed_native16_historical_failure_isolated_native17_active",
+    "status": "owner_artifact_inspection_published_all_six_clean_runtime_qualified_source_exact_ci_active_continue_eligible_scope",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2282,6 +2292,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Fresh actual17 fixtureb_tebcpn PASS/exit0/owned cleanup, report v106-delivery-runtime-04c2e491a9f0.json SHA25683e80e1940fbc172768cf834338f15805fbd7fc83d90a5ca53b52f2f0a921a21. Three artifacts/six files exact before/after Source/Agent/Runtime replacement and revocation (current passes become historical); native booking3/3 health1/1 fresh assembly4/4 zero corrections, one grant/13 receipts/source+journals unchanged/partial replay/cancellation/cleanup. Current screenshot777462 bytes visually inspected.17 exact Source proof files promoted after all gates; canonical305a643 CLEAN. All SIX clean runtime fingerprints match exclusive qualifier1040122c7e957696fc26cd93c7e0bd31432a3138e57cda848dec8be5bfc16a21. Initial source comparison correctly refused existing .60 CRLF working representation; original preserved exclusively under artifacts/artifact-inspection-source-original-representations/provenance.json, restored only existing unchanged Git LF blob, no commit content diff. Total72 representations including prior71; exclusive qualifier addendumc73a3b3596e97ac1d9161b7c38c1646cd68e19261d10f86fff66d20b7ad07efa. Source NETWORK guard inspected successful after qualification before separate single feature push; own full exact CI50097407122 active. Source PR18 reconciled/current305/draft/unmerged verified. Four other own exact CIs already success. Source preps at61 become stale after canonical advance, preserve/do not execute without new guard/isolation. Isolated Web proof prep at2ae remains verification-only, no publication; future Web product slice must preserve/reconcile helper9718b4c. Original full Source run EXIT1 scanner fixture,1132/2 plus separate security0/audit and later20/7/native17 scopes disclosed; final exact CI will cover whole final candidate. Actual14/15/16/earlier negatives preserved without transfer. All14 false credits/G3 active/G4/G5/independent/protected/postmerge/historical/quarantine obligations retained. Continue remaining approved AEP telemetry/readiness/carry-forward/acceptance/release scope while immutable CI runs.",
       "Original Source92002 EXIT1 only at synthetic .invalid userinfo fixture scanner finding after1132/2 tests2597.40s/180 typed. Corrected exact fixture comment; separate security/audit17542 EXIT0, scanner0/no known vulnerabilities. Original failed log unchanged; no original full-run-success claim. After actual16 exited, exact annotation synchronized to Source proof, final changed artifact scan03 zero. Actual16 fixture9cvsb1zo whole FAILED during cancellation browser historical inventory assertion, after native booking3/3 health1/1 assembled4/4/replacement/partial replay passed. Original failure-observation SHA2561af17be2b462a5c806cd52e627dd98097b665e3bf276ea7d9b473710d3df45c7,8209 bytes, owned cleanup complete. Snapshot artifact region empty/no error while revoked state appeared; no trace.zip available, so exact request timing not independently captured. Existing component scope effect and revocation tests explain discarded/declined in-flight reads while parent grant refreshes. Isolated Web proof worktree feat/fpae-v106-artifact-cancellation-proof at2ae887e, guard permits inspect/edit/test only; helper now waits parent unavailable heading and disabled revocation input before historical reads. Lint passed; runtime255 bytes EXACTLY matches clean publishedWeb2ae, only e2e helper differs; Source0.61 pin working bytes copied from canonical to preserve CRLF representation. Harness SHA2569718b4cbc32700387f25d7d8eb609c62d7399f0379d21bd83b8b13f91d669cff retained artifacts/artifact-cancellation-proof-harness.json. No product Web change/new commit/push/CI. Fresh actual17/session66128 ACTIVE using Source proof and this Web proof override, clean other canonical services; freeze all selected trees. Source promotion helper gates original1132/2 + separate security0/audit + actual17 PASS/cleanup + exact annotation/17 files; no Source publication/clean sidecar yet. All14 credits false, all mandatory histories/gates/quarantine remain.",
       "Source original complete run92002 EXIT1 after1132 passed/two expected skips/Starlettewarning2597.40s/180 typed/static/format/governance. Secret scanner flagged ONLY tests/test_artifact_reader_settings.py:36 Basic Auth Credentials, the intentionally rejected literal https user:pass at reserved example.invalid. Original failed log preserved and finally owned DB cleanup observed via process completion. No full-gate success claim. After original reader exited, valid Source preparation edit guard61cd461 passed and ONLY that exact synthetic negative-fixture line gained narrow pragma allowlist with reason rejected .invalid test; scanner/rules unchanged, test behavior unchanged, Ruff passed. Security/audit remainder17542 ACTIVE writing separate artifact-inspection-source-security-02.log; no redundant43min test rerun. Source PROOF tree still frozen under actual16/68805 and has NOT yet received that comment; MUST sync exact annotation after proof exit before final screening/promotion. Original production full run does not cover later transport/fixture follow-ups;20 focused/7 PG/180 typed and fresh actual16 remain separately scoped. Promotion helper now gates original1132/2 tests plus separate zero-secret/clean-audit remainder, native16 PASS/cleanup and presence of exact fixture annotation. All four other exact CIs passed; Source stays unpublished. No actual runtime credential represented by reserved invalid URI; no private logs published. Continue after gates, preserving originals and all obligations.",
       "All FOUR new owning exact-head CIs succeeded, including Web2ae887e/50086943721 job154422588727773 Angular/41 Python/security/audits/browser suites/image; actual checkout/asserted SHA verified. Source original full reader92002 still active past95%; no gate success inference. Final transport review found compressed decode and per-read timeout alone insufficient hard bounds. ONLY separate Source proof tree changed: identity encoding requested/nonidentity denied before body decoding;16K chunks checked before accumulation; total25s asyncio deadline converted to generic read failure.20 focused checks passed0.22s including no-read compressed responses, finite overflow and stalled-stream close;7 affected owner/fixture PG passed27.79s;180 typed/static passed; final changed artifact scanner0. Original full reader remains UNCHANGED and does not cover this later production client or fixture follow-up. Fresh actual16 session68805 ACTIVE in canonical Infra1542 with Source proof override, clean Agentaf833/Web2ae/Gatewayd00/Runtime544. Freeze ALL selected runtime trees until exit. Actual15 original8eb6ce97 preserved for former Source bytes, no current equivalence transfer. Obsolete prepared actual15 qualifier explicitly disabled; current Source promotion helper now requires complete original gate/security and actual16 PASS plus cleanup,17 exact files, no commit/publication. New actual16-specific all-six clean qualifier must be written after fresh report, with explicit original-full versus targeted-client/fixture scopes and owning exact-head full CI required. G3/G4/G5/14 false credits/history/quarantine/protected/independent obligations retained.",
