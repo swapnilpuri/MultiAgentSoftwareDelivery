@@ -1428,8 +1428,8 @@
     "qa-and-independent-verification"
   ],
   "next_actions": [
-    "Collect each current published candidate own exact-head full CI and actual checkout logs; do not rerun obsolete heads or transfer parent evidence",
-    "Continue approved QA Studio test-plan/case/manual-evidence and requirement-criterion traceability under current authority; no acceptance or tool authority from task receipts",
+    "Collect Source7338c1b own exact-head CI50008368065 and actual checkout logs; every other current published component CI succeeded; preserve independent review/post-merge requirements",
+    "Continue reviewed automated test-plan/case semantics and explicit criterion-to-test mapping; opaque expected hashes, task counts and human manual links cannot establish semantic coverage",
     "Continue integrated artifact carry-forward/reverification, broader interventions, acceptance/release and every remaining eligible canonical requirement in dependency order",
     "Preserve security, independent review, historical obligations, protected merge/post-merge and G5 consolidated owner acceptance"
   ],
@@ -1835,7 +1835,7 @@
     {
       "repository_role": "project-service",
       "commit": "917c1e041e7e05c89d2b5da893ce36101e99fd00",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_published_candidate_superseded_by_named_evidence",
       "completion_credit": false,
       "independent_ci": "cancelled_job_timeout_security_audit_image_incomplete",
       "ci_run": 49995859499,
@@ -1907,10 +1907,10 @@
       "commit": "76cba8d0fbc56afade39f6bf1ff718c3b956d639",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 50004904458,
       "independent_review": "pending",
-      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
+      "evidence_scope": "Own exact-head CI50004904458 SUCCESS726 Angular/41 Python/security/audits/browser suites/image; actual checkout/asserted SHA logs verified; runtime matchesactualf677e19bff70; no product acceptance credit"
     },
     {
       "repository_role": "contracts",
@@ -1931,6 +1931,17 @@
       "ci_run": 50004933135,
       "independent_review": "pending",
       "evidence_scope": "Own exact-head CI succeeded with checkout/asserted SHA logs verified; actualf677e19bff70 runtime hash matched clean head; semantic criterion/product acceptance not qualified"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "7338c1b1c316f04c664711cec2821738840c1973",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 1001,
+      "independent_ci": "in_progress",
+      "ci_run": 50008368065,
+      "independent_review": "pending",
+      "evidence_scope": "Local full1001/2 skips/164 typed/security/audit; actualf677e19bff70 all six clean runtime hashes match; own exact-head CI pending; semantic criterion/product acceptance not qualified"
     }
   ],
   "verified_progress": {
@@ -1972,10 +1983,10 @@
       "draft": true
     },
     "project-service": {
-      "commit": "917c1e041e7e05c89d2b5da893ce36101e99fd00",
+      "commit": "7338c1b1c316f04c664711cec2821738840c1973",
       "pr": 18,
-      "ci": "cancelled_job_timeout_security_audit_image_incomplete",
-      "ci_run": 49995859499,
+      "ci": "in_progress",
+      "ci_run": 50008368065,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1983,7 +1994,7 @@
     "web": {
       "commit": "76cba8d0fbc56afade39f6bf1ff718c3b956d639",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50004904458,
       "independent_review": "pending",
       "merged": false,
@@ -2037,7 +2048,7 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "named_case_successors_published_source_full_gate_pending",
+    "status": "named_case_candidates_published_source_exact_head_ci_active",
     "source_files": [
       "agent_service/verification_cases.py",
       "agent_service/verification_client.py",
@@ -2082,6 +2093,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Source full34685 COMPLETED1001/2 retained provider skips2155.46s/164 typed/static/security/audit. Clean7338c1b published once for ownCI50008368065 active; finite job timeout60 after measured parent35-minute failure, no financial limit change. ALL SIX clean runtime hashes match actualf677e19bff70; immutable qualification sidecar SHA256f0971713c315b690abfc3a35a29e2ece2b4062d483285c43b16d3e7c4262ea26. Web76cba8d CI50004904458 SUCCESS726/41/browser suites/image with exact logs verified; Agent/Contracts/Infra ownCI also successful. Draft PR18/30/5/17/15 descriptions updated to current cumulative scope and limitations; no merges. Continue next eligible G3/G4 work, all14 completion credits false.",
       "Source full34685 regression PASSED1001/two retained provider skips2155.46s,164 typed/static/format/governance. Security/audit still active; no whole-command success or Source0.57 commit/publication yet. Source remains frozen. Five targeted SQLite checks passed25.37s. Web76cba8d ownCI50004904458 at Docker image build after browser suites; Agent/Contracts/Infra ownCI success with exact logs verified. Actualf677e19bff70 and runtime hashes remain qualified, no criterion/product acceptance credit.",
       "Agentedf00b6 ownCI50004889854 SUCCESS308 tests/12 retained opt-in skips/48 typed/security/audit/image. Infrastructure50e5b09 ownCI50004933135 SUCCESS125/one retained skip/28 typed/security/audit/Compose and optional Keycloak image checks. Both actual checkout/asserted SHA logs verified. Web/Contracts CI still active; Source full34685 still active past57%, no successor Source publication yet.",
       "Named-case actual50594 PASSED four Chromium phases/owned cleanup, reportf677e19bff70 SHA256ebe0d7cff7d03e8169037ce02563831d632abee9356c0c30f60e909fa33c6f72, fixturefsxxzc5b. Three exact Source/Agent named receipts survive restart and all become historical on material approval;13 events/one grant/original+journals unchanged/actual partial replay. ALL SIX runtime fingerprints match after clean Agentedf00b6/Web76cba8d/Contractsbdc4a67/Infra50e5b09 commits and controlled existing-branch publication. Own CI50004889854/50004904458/50004918481/50004933135 active. Source alone frozen for full34685; no new Source commit or full gate yet. All criterion/product/independent-review/G4/G5/historical obligations preserved.",
@@ -2695,6 +2707,16 @@
       "pr": 15,
       "ci": "completed_success",
       "ci_run": 49993512522,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "917c1e041e7e05c89d2b5da893ce36101e99fd00",
+      "pr": 18,
+      "ci": "cancelled_job_timeout_security_audit_image_incomplete",
+      "ci_run": 49995859499,
       "independent_review": "pending",
       "merged": false,
       "draft": true
