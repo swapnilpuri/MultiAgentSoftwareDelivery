@@ -1,5 +1,67 @@
 # Recovery checkpoint — owner v1.0.6
 
+CRITERION ACTUAL PROOF QUALIFIED; THREE COHERENT SUCCESSORS PUBLISHED
+
+Fresh actual23794 PASSED, all four Chromium phases and owned cleanup complete.
+Infrastructure/artifacts/v106-delivery-runtime-d84ea154a7c6.json SHA256
+294cb656c4c080ad5350f0b7aeb8117006366fe437c540108a8a3d9a7f02da02,
+fixtureTEMP/masd-v106-delivery-6ujqhmuw. One criterion mapping write committed
+despite503, reload exact-GET recovery and metadata-only storage passed. Raw history
+survived replacements; explicit material approval removed current links. Current
+5135abd1243732df7e7f2d5617674a17471f7cd1f0ad21021adabd9cdad2aac2 and stale
+c71c59e4a8b0017ed454fbf7f2755ef8a93c34ebd604155234d1b3cf43a83aa0 inventory
+hashes each survived corresponding replacements. Independent criterion coverage
+not_assessed, product acceptance pending. Native13 receipts/one grant/original/
+journals retained and partial replay passed. Earlier two failed fixtures retained.
+
+Clean qualified Web95f57c306da4d041205e0fcd78fb510fd47feb28,
+Contracts11a8283fd188da111408678a424203a1d41bcc13 and
+Infrastructureea6523d4a5d5af193cdd9f269bb188c71bb4b329 published once to existing
+feature branches/draft PRs30/17/15. Own mandatory CI49993497206/49993480097/
+49993512522 IN PROGRESS. Draft descriptions now describe cumulative v1.0.6 scope
+and current limitations; returned exact heads/draft=true/merged=false. No old CI
+transfer. All SIX runtime fingerprints matched after these clean commits; Source
+still dirty/frozen on570458e while full75834 continues (past58%, no reported failure).
+
+Qualified local gates: Web full700/41/build/security/audits plus later DOM-only
+Angular701/lint with unchanged runtime; Contracts165/58 schemas/8 typed/full;
+Infra113/one skip/27 typed/full. Source66 focused plus additive contract,160 typed;
+no full0.56 result yet. Its actual runtime fingerprint
+ecf1bdcf94bca9f4a93362dad17dd8550afc4ac32eee837228e9518dd387327e.
+No actual reader remains; SOURCE ALONE remains FROZEN until full75834 exits.
+Then handoff/clean coherent commit/hash comparison/publication/own exact-head CI.
+Continue independent criterion evidence, broader QA/consolidated verification and
+remaining G3/G4 afterward. All completion/G5/historical obligations remain open.
+Latest durable local Central786a53a; newer status updates local until next commit.
+
+ALL PUBLISHED MANUAL-QA HEAD CI SUCCEEDED; CRITERION PROOF RETRY ACTIVE
+
+Source570458e1f73346f3bfd4c7c2a718a715d5713376 CI49988103393 SUCCESS. Actual
+checkout/asserted SHA logs verified,962 passed/two retained skips in1228.23s,
+156 typed, zero secrets/clean audit and image build. Every currently published
+candidate now has its own successful exact-head CI; no billing blocker. This is
+not CI or acceptance credit for the dirty0.56 successor. All current package/G5
+completion credits remain false.
+
+Second criterion actual50208 timed out selecting the Angular multi-select's raw
+case value before any criterion mapping write. FixtureTEMP/masd-v106-delivery-
+_09xi5fb and failure-observation.json SHA256
+effc5c069d6eb22a5a7c637001d55574bdf26f851111b578aa07929f233bd74a
+preserved; owned cleanup complete. Snapshot shows loaded mapping version0, a
+visible TC-1 option and untouched rationale/acknowledgement. Proof now selects
+the visible option label; production code unchanged. Added an actual DOM change
+event regression proving the Angular form returns plain TC-1; full Angular
+regression40618 PASSED701/lint. Prior full90439 passed700/41/build/security/audits;
+runtime unchanged by this additional regression/proof fix.
+
+Fresh actual23794 ACTIVE, fixtureTEMP/masd-v106-delivery-6ujqhmuw. ALL SIX runtime
+trees FROZEN until exit. Source0.56 full75834 remains ACTIVE and Source also frozen
+until it finishes (past36%, two provider skips retained). No fresh proof outcome
+yet, no failed grant reuse, no expiry/budget/lock/authority change. Contracts0.56
+165/58 schemas/full and Infra113/one skip/27 typed/full passed as below. Continue
+ordinary qualification, coherent publication/own CI and remaining G3/G4. No
+protected/paid/production/quarantine operations; historical obligations retained.
+
 CRITERION FULL CONSUMER GATES PASSED; FRESH ACTUAL PROOF ACTIVE
 
 Web90439 COMPLETED full700 Angular/41 Python/build/static/format/zero secrets/
