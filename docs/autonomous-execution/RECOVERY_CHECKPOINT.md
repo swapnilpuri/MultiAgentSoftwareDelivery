@@ -2,6 +2,24 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+LATEST: actual55185 FAILED, owned cleanup complete, fixtureyuvuaytf,
+failure SHA2564b87dea844d2d8a41f777d4577280d2add98d65203c8e97603af95b14a612d20.
+Typed diagnostics show two COMPLETE responses rejected invalid_schema; no patch/QA.
+Gateway completed them20.672s/7.313s. Reinspection also confirms prior54p3t8m2
+completed52.922s/15s and rejected invalid_schema. Earlier deadline explanations were
+incorrect and are corrected here; broad reasoning_interrupted phase alone did not
+identify cause. No automatic replay of either exhausted bounded response budget.
+
+New Agent candidate adds canonical output schema and field-only bounded repair
+diagnostics, no model values/arbitrary property names/sealed QA input.47 focused
+checks PASSED52.77s;52 typed/static passed. Schema bytes consume original context
+ceiling; oversized correction feedback denied before generation, fitting case still
+tests framing. Agent full03 now ACTIVE, Agent frozen until exit. Source full owned
+PostgreSQL13288 ACTIVE past93%, Source frozen. No actual reader remains; other trees
+may advance coherently. All14 credits false and assembled application still unqualified.
+
+Earlier CURRENT READERS/LATEST/ACTIVE blocks below are historical.
+
 CURRENT READERS actual55185 ACTIVE, fixtureTEMP/masd-v106-delivery-yuvuaytf,
 qwen3.5:9b with explicit operator thinking-disable; Source PostgreSQL13288 ACTIVE
 past66%. Freeze all six runtime trees/docs/Git until actual exits, Source until
