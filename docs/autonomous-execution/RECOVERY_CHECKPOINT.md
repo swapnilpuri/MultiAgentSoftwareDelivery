@@ -1,5 +1,25 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT exact-head CI reconciliation: Agentaf83348/50086925724 SUCCESS409/12 opt-in
+skips/58 typed/security/audit/image; Infra1542f05/50086964421 SUCCESS166 Linux/32 typed/
+security/audit/Compose/Keycloak image; Contracts429d489/50086990816 SUCCESS185/65
+independent OpenAPI+SSE/8 typed/security/audit. Actual checkout/asserted SHAs verified
+in job logs. Web2ae887e/50086943721 job154422588727 ACTIVE in intake browser checks.
+Source original full PG92002 ACTIVE past82%, only two expected provider skips and
+no failure so far; its worktree remains frozen and success is not inferred.
+Source proof prep guard61cd461/diff --check clean; production files plus later typed
+fixture extension exactly bound to actual15. Root artifacts/promote-owner-artifact-
+source.py and qualify-owner-artifact-inspection.py prepared but NOT executed; both
+gate on successful full-source/security output and exact source/runtime integrity.
+Do not run until reader exit0/owned cleanup observed. Promotion requires canonical
+edit guard first, then clean commit, all-six qualifier and network guard before push.
+All previous active CI text below is historical. Private failed14 Source profile
+validation log is excluded from publication; its ephemeral services/credentials are
+inactive and hide-input fixture fix separately tested. DESIGN_READINESS_DELTA.md
+records the already existing Source/UX consolidated approval lifecycle and remaining
+evidence gaps; no duplicate approval domain is authorized. G3 active, all14 false
+credits and historical/independent/protected/post-merge/G4/G5 obligations preserved.
+
 CURRENT owner artifact inspection actual15 PASSED; four candidates published:
 Agentaf83348b7e77365c795d6d2b9db8a2eca1ec18b5 /CI50086925724 ACTIVE;
 Web2ae887e0c3b1c6cf5f085e449de0294a1e2a2040 /CI50086943721 ACTIVE;

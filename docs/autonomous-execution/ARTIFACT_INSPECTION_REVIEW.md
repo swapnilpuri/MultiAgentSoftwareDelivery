@@ -1,4 +1,4 @@
-# Delivered artifact inspection — unpublished preparation review
+# Delivered artifact inspection — engineering qualification review
 
 CURRENT actual15 PASSED; Source remains unpublished pending its original full gate.
 Report ecd4e06dab93 SHA2568eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c
@@ -12,6 +12,13 @@ Git LF blobs. All selected runtime bytes match report, all-six CLEAN sidecar awa
 Source promotion. Original full Source prep frozen; later fixture-only extension
 separately tested in Source proof prep. See CURRENT recovery checkpoint for exact SHAs.
 Earlier pending/active qualifications below are historical unless explicitly retained.
+
+The failed actual14 fixture's Source validation log remains private retained evidence,
+excluded from publication; malformed operator profiles can otherwise echo input in
+Pydantic errors. Its ephemeral services/credentials are no longer active after owned
+cleanup. The separately tested fixture follow-up sets hide_input_in_errors and checks
+that invalid input does not reveal the generated credential. Publish only screened
+source/test artifacts and digest-qualified proof metadata, never those private logs.
 
 This engineering slice implements artifact collection/inspection and acceptance
 visibility within approved master sections6.7/6.11/6.12, subject to implementation
