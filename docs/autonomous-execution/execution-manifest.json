@@ -1814,11 +1814,11 @@
     },
     {
       "repository_role": "central",
-      "commit": "40b8c4caf9a482c40379f0929873b07ce7581032",
+      "commit": "7eb9d6fcd7058341250230d3e474d5df069d5ec0",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "independent_ci": "completed_success",
-      "ci_run": 49953507790,
+      "ci_run": 49988365168,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
     },
@@ -1847,7 +1847,7 @@
       "commit": "525eb5b6e1342a1a4c02a682b93a46098919c2b2",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49987001885,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
@@ -1913,10 +1913,10 @@
   },
   "publication": {
     "central": {
-      "commit": "40b8c4caf9a482c40379f0929873b07ce7581032",
+      "commit": "7eb9d6fcd7058341250230d3e474d5df069d5ec0",
       "pr": 36,
       "ci": "completed_success",
-      "ci_run": 49953507790,
+      "ci_run": 49988365168,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1942,7 +1942,7 @@
     "web": {
       "commit": "525eb5b6e1342a1a4c02a682b93a46098919c2b2",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49987001885,
       "independent_review": "pending",
       "merged": false,
@@ -1996,8 +1996,14 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "manual_quality_and_native_QA_studio_qualified_published_criterion_traceability_next",
+    "status": "criterion_traceability_0_56_local_full_and_actual_qualification_active",
     "source_files": [
+      "project_service/quality_trace_api.py",
+      "project_service/quality_trace_schema.py",
+      "project_service/quality_trace_database.py",
+      "migrations/versions/0034_quality_criteria.py",
+      "web/src/app/criterion-traceability-panel.ts",
+      "web/e2e/criterion-proof.ts",
       "project_service/quality_plan_api.py",
       "project_service/quality_plan_schema.py",
       "project_service/quality_plan_database.py",
@@ -2029,6 +2035,8 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Criterion candidate Web90439 full700 Angular/41 Python/build/static/security/audits passed; Contracts70733 full165/58 OpenAPI/SSE/8 typed/security/audit passed; Infra full113/one skip/27 typed passed. Source full75834 active. First actual37201 fixturel3eiq5mq preserved failure-observation SHA2569938491e3b4ee68158336e9cab49eb10167a715dcdd06141d6644c73d705b135: extra proof GET raced the UI snapshot lock and correctly received409. Server locking unchanged; fixture now waits for UI read. Fresh actual50208 fixture_09xi5fb active; all six trees frozen. No criterion actual/product/CI credit yet.",
+      "Criterion0.56 uncommitted: Source66 PostgreSQL/manual/mapping/exporters passed308.39s plus one additive contract;160 typed/static/format. Source full75834 active. Web700 Angular passed; full90439 collect pending. Infra full113/one skip/27 typed/security/audit/Compose passed. Contracts full70733 active. Actual37201 fixturel3eiq5mq active, all six trees frozen. Independent criterion coverage not_assessed, manual claims unverified, product acceptance false. No0.56 CI or actual credit yet.",
       "Source62470 completed962 tests/two retained provider skips in2121.10s,156 typed/static/format/zero secrets/clean audit. Clean570458e published once for own CI49988103393. All six clean runtime fingerprints match actual34fd204a1760. Web525eb5b own CI49987001885 active; Contracts/Infra own CI success verified. No local readers remain; criterion inventory and explicit manual-case links next, without independent criterion or product acceptance credit.",
       "Corrected actual13862 PASSED with owned cleanup complete: v106-delivery-runtime-34fd204a1760.json SHA256c3533e1d3a068a398ae2e01c9025cf6348bee4c15a569a9fb9ddbd94c47d6fa6, fixture7yku6_0b. Native QA receipt inspection within QA Studio current/stale across service replacement/material approval, manual once-only503 reload exact GET, raw history retained, native13 receipts/one grant/journals unchanged/partial replay; acceptance pending. Web full684/41/build/security/audits; clean525eb5b runtime fingerprint matches actual. Own CI49987001885 active; parent5964d31 CI49984438522 success with exact checkout logs verified. Failed38730 fixturefyz5w618/failure-observation SHA25666c9208c3bd588867a73bc52147a3cc79eaabbe91972933ae5009772365cefef retained: public binding was incorrectly compared against complete envelope hash; corrected and regression fixture now distinguishes scopes. Source full62470 still active past82%.",
       "Manual QA actual44307 PASSED, owned cleanup complete. v106-delivery-runtime-0d04435e7bf4.json SHA256a5535b0dceee0820d0490776ae470da732df7441e99bb472c0cbe430a9a02011, fixturex7z7087v. Once-only manual plan/review/result committed503 reload exact GET recovery, unchanged history across owned replacements, stale manual credit after material approval. Claims unverified; acceptance false. Native13 receipts/one grant/original and journals retained; partial replay passed. Six runtime fingerprints matched. Source focused53, Contracts full163/57 schemas, Web full671/41/build/security/audits, Infra113/one skip/27 typed/full passed. Source full62470 active; no successor Source commit/CI credit.",
@@ -2529,6 +2537,20 @@
           "pr": 18,
           "ci": "completed_success",
           "ci_run": 49971272969,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        }
+      }
+    },
+    {
+      "classification": "superseded_central_before_full_manual_quality_checkpoint",
+      "repositories": {
+        "central": {
+          "commit": "40b8c4caf9a482c40379f0929873b07ce7581032",
+          "pr": 36,
+          "ci": "completed_success",
+          "ci_run": 49953507790,
           "independent_review": "pending",
           "merged": false,
           "draft": true
