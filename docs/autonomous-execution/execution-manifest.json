@@ -1897,10 +1897,10 @@
       "commit": "edf00b6f35f5876c65160faaf1b6c5223066f5a4",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 50004889854,
       "independent_review": "pending",
-      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
+      "evidence_scope": "Own exact-head CI succeeded with checkout/asserted SHA logs verified; actualf677e19bff70 runtime hash matched clean head; semantic criterion/product acceptance not qualified"
     },
     {
       "repository_role": "web",
@@ -1927,10 +1927,10 @@
       "commit": "50e5b09dbf334cd0151231655b14597995887167",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 50004933135,
       "independent_review": "pending",
-      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
+      "evidence_scope": "Own exact-head CI succeeded with checkout/asserted SHA logs verified; actualf677e19bff70 runtime hash matched clean head; semantic criterion/product acceptance not qualified"
     }
   ],
   "verified_progress": {
@@ -1992,7 +1992,7 @@
     "agent-service": {
       "commit": "edf00b6f35f5876c65160faaf1b6c5223066f5a4",
       "pr": 5,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50004889854,
       "independent_review": "pending",
       "merged": false,
@@ -2010,7 +2010,7 @@
     "infrastructure": {
       "commit": "50e5b09dbf334cd0151231655b14597995887167",
       "pr": 15,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50004933135,
       "independent_review": "pending",
       "merged": false,
@@ -2082,6 +2082,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Agentedf00b6 ownCI50004889854 SUCCESS308 tests/12 retained opt-in skips/48 typed/security/audit/image. Infrastructure50e5b09 ownCI50004933135 SUCCESS125/one retained skip/28 typed/security/audit/Compose and optional Keycloak image checks. Both actual checkout/asserted SHA logs verified. Web/Contracts CI still active; Source full34685 still active past57%, no successor Source publication yet.",
       "Named-case actual50594 PASSED four Chromium phases/owned cleanup, reportf677e19bff70 SHA256ebe0d7cff7d03e8169037ce02563831d632abee9356c0c30f60e909fa33c6f72, fixturefsxxzc5b. Three exact Source/Agent named receipts survive restart and all become historical on material approval;13 events/one grant/original+journals unchanged/actual partial replay. ALL SIX runtime fingerprints match after clean Agentedf00b6/Web76cba8d/Contractsbdc4a67/Infra50e5b09 commits and controlled existing-branch publication. Own CI50004889854/50004904458/50004918481/50004933135 active. Source alone frozen for full34685; no new Source commit or full gate yet. All criterion/product/independent-review/G4/G5/historical obligations preserved.",
       "Fresh named-case actual50594 ACTIVE fixturefsxxzc5b, actual Web/local Ollama/owned PostgreSQL-Temporal. All six participating trees frozen until actual exit; Source also frozen until full34685 exits (past28%,164 typed). Web full80457 passed726 Angular/41 Python/build/static/security/Python+npm audits, unchanged588.49KB/CSS/DecimalPipe warnings. Synthetic enum scanner finding fixed via constant without new allowlist. Contracts full11494 passed168/60 schemas/8 typed/security/audit. Infra125/one skip/28 typed/full and Agent313/seven skips plus affected23/security/audit retained. No new application proof result or acceptance credit. Source917 CIcancelledtimeout with exact SHA logs verified; no unchanged redundant rerun.",
       "Named-case Source focused29370 passed47 PostgreSQL in191.81s plus additive0.57 contract; full34685 active164 typed/static. Agent full20715 passed313/7 opt-in skips96.09s including actual QA containers, then public status-enum scanner false positive; reused existing SCREEN_PASSED constant, affected96784 passed23/48 typed/static/zero secrets/clean audit. Web38 focused passed, full pending. Infra125/one retained skip/28 typed/full passed. Contracts cross-producer schemas identical/full11494 active. Source917 CI49995859499 cancelled35-minute timeout after977/2 skips1901.83s; security/audit/image incomplete, no full CI success or billing blocker. Successor timeout adjustment deferred until Source full exits. No new commit/CI/application/acceptance credit; all obligations retained.",

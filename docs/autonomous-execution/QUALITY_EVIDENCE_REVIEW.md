@@ -129,6 +129,38 @@ them. Central full100/security/audit passed for the current checkpoint updates.
 
 ## Remaining product scope
 
+### Next implementation boundary after named-case qualification
+
+The approved WF-022 acceptance record describes a prototype with simulated automated
+execution and no real agents/CI. Its illustrative passing state is not implementation
+or acceptance evidence for this application. The current named protocol supplies the
+missing individual measured observations, but deliberately leaves semantic criterion
+coverage unassessed. Preserve that distinction in the next implementation slice.
+
+An automated test-plan review must pin the approved requirements revision/content
+hash, current design/policy/roadmap binding, task identity, verifier profile, sealed
+recipe hash and named case identity. A declared requirement or manually linked
+procedure is insufficient. Review must explain which given/when/then assertion the
+case exercises, identify the expected-behavior evidence and preserve its provenance.
+Opaque expected JSON hashes alone do not establish that a case tests the criterion.
+No worker/model-supplied acceptance flag or mutable aggregate count can replace that
+review. Implementation identities cannot supply independent approval of their work.
+
+Plan revisions and review decisions must be immutable and recoverable after uncertain
+writes using exact request reads. New source revisions, recipe/profile changes,
+corrected candidates and material approval must invalidate current coverage while
+retaining the original plan, review and measured observations. Inspection and review
+must not dispatch tools, renew grants or increase budgets. Existing manual-only
+plans and every0.55/0.56/0.57 published interface retain their original meaning.
+
+Qualify missing/foreign/duplicate case links, stale sources, failed/unrun checks,
+reviewer separation, rehashed tampering, committed-response loss and owned restart
+before current criterion qualification is claimed. Broader security/nonfunctional/
+migration and independent product review gates remain separate. Then integrate
+artifact carry-forward and re-verification against the changed approved scope,
+consolidated readiness, acceptance/release/operations and the complete G4 lifecycle.
+No partial proof or simulated prototype approval closes those obligations.
+
 Passing task checks do not establish acceptance-criterion coverage, an approved
 test plan, manual test results, broader nonfunctional/security/migration review,
 independent product review, exact-reference CI, human acceptance, merge or

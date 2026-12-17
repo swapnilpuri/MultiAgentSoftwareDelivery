@@ -16,11 +16,15 @@ not_assessed/product acceptance pending. Execution-authority screenshot visually
 inspected; named QA display qualified by actual browser assertions, not that screenshot.
 
 ALL SIX runtime fingerprints MATCHED after clean coherent commits. Existing feature
-branches published once, draft PRs retained; own exact-head CI active:
-Agent edf00b6f35f5876c65160faaf1b6c5223066f5a4, run50004889854;
+branches published once, draft PRs retained; own exact-head CI:
+Agent edf00b6f35f5876c65160faaf1b6c5223066f5a4, run50004889854 SUCCESS,
+308 tests/12 retained skips/48 typed/security/audit/image, exact checkout logs verified;
 Web76cba8d0fbc56afade39f6bf1ff718c3b956d639, run50004904458;
 Contractsbdc4a67af1743c33d13dc506cf1cf933ed6a0ee9, run50004918481;
-Infrastructure50e5b09dbf334cd0151231655b14597995887167, run50004933135.
+Infrastructure50e5b09dbf334cd0151231655b14597995887167, run50004933135 SUCCESS,
+125/one retained skip/28 typed/security/audit/Compose/Keycloak image, exact logs verified.
+Web and Contracts CI remain active. Central full85630 passed100/7 typed/security/audit
+before later status-only checkpoint updates; execution guard still validates current manifest.
 Source remains dirty on917c1e0 and ALONE FROZEN until full34685 exits (past35%,
 two retained skips). No Source0.57 full result or publication yet. After exit adjust
 measured CI job timeout, handoff/coherent commit/hash comparison/once-only publication/
