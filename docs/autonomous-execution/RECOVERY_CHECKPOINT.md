@@ -2,6 +2,25 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+CURRENT READERS: actual90900 ACTIVE, fixtureTEMP/masd-v106-delivery-54p3t8m2,
+explicit already-installed local qwen3.5:9b selected in Source/Web grant. Original
+backend8/policy32/expiry/independent checks unchanged, no download/paid operation.
+All six runtime trees/docs/Git frozen until actual exit; Source full PostgreSQL13288
+also ACTIVE past46%. Infra full04 PASSED142/one skip/31 typed/security/audit/Compose;
+new installed-only model selector rejects missing/remote/oversize catalog values,
+and legacy proof default staysqwen2.5:7b. Web proof formatting/discovery passed.
+
+Prior actual10850 FAILED; owned cleanup complete, fixturemve4o39b, immutable
+failure-observation SHA25648ce8294f2282070da269e0091458bb9728b3907f4d6ef57bfb0529ae2d0d859.
+Original and correction each measured2/3; health passed and dependent integration
+remained blocked. Screened source retained incorrect URL segment extraction in both
+drafts. Generic reasoner improvement is independently locally verified but not a
+model-quality success claim. All three negative proofs preserved; no exhausted
+project/grant or failed artifact resumed. Larger model qualification is a separately
+labelled fresh fixture, and cannot transfer credit to the failed7B model.
+
+Earlier LATEST READERS/CURRENT/ACTIVE blocks below are historical.
+
 LATEST READERS: actual10850 ACTIVE, fixtureTEMP/masd-v106-delivery-mve4o39b;
 Source full PostgreSQL13288 ACTIVE past39%. Freeze all six runtime trees/docs/Git
 until actual exits, and Source until its full gate exits. Agent revised full02
