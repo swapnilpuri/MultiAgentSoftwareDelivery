@@ -1,5 +1,27 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT Source late transport hardening/native16 supersedes actual15 promotion plan:
+All FOUR new owning CIs SUCCESS; Web2ae887e/50086943721 exact checkout/asserted SHA
+verified773 Angular/41 Python/security/audits/browser suites/image. Source original
+full92002 remains ACTIVE past95%; frozen original inspection tree UNCHANGED.
+ONLY Source proof tree additionally changed HTTPArtifactReader: identity encoding,
+reject compression before decode, bounded16K chunks before accumulation, total25s
+stream deadline/generic denial.20 focused passed0.22s/7 affected owner+fixture PG
+passed27.79s/180 typed/static/final changed artifact scanner0. Original full gate
+does NOT cover this later client hardening or fixture-only extension; preserve scope.
+Fresh actual16/session68805 ACTIVE in canonical Infra1542 with Source proof override,
+clean Agentaf833/Web2ae/Gatewayd00/Runtime544. Freeze ALL SIX selected runtime trees
+until exit. Actual15 original8eb6ce97 remains immutable evidence for earlier bytes,
+not current Source. Obsolete root qualify-owner-artifact-inspection.py now explicitly
+disabled; do NOT execute it. Source promotion helper17 paths now asserts original
+full/security success AND actual16 PASS/owned cleanup; wait both session exits0.
+After fresh report, create report-specific qualifier comparing all SIX CLEAN canonical
+runtime fingerprints and disclose original-full versus targeted client/fixture scopes.
+Then guard/copy Source17 files, commit clean, qualify, network guard and single own
+full exact-head CI push. Do not claim predecessor whole tests are current exact-head
+tests; new own CI covers complete final candidate. Continue remaining approved work;
+no routine approval stop. G3 active, all14 credits false, G4/G5/historical obligations.
+
 CURRENT exact-head CI reconciliation: Agentaf83348/50086925724 SUCCESS409/12 opt-in
 skips/58 typed/security/audit/image; Infra1542f05/50086964421 SUCCESS166 Linux/32 typed/
 security/audit/Compose/Keycloak image; Contracts429d489/50086990816 SUCCESS185/65

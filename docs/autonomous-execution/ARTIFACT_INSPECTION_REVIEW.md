@@ -1,5 +1,15 @@
 # Delivered artifact inspection — engineering qualification review
 
+CURRENT Source proof candidate additionally hardens the read transport: identity-only
+encoding is checked before decoding;16K chunks checked before accumulation; total25s
+stream deadline prevents a stalled/slow peer retaining the request indefinitely.
+20 focused checks passed0.22s/7 owner+fixture PG passed27.79s/180 typed/static/scanner0.
+Original full Source reader unchanged and does not cover this later client/fixture
+follow-up. Fresh actual16 is required and active; actual15 remains original-byte
+evidence, not current Source equivalence. All four other candidates own exact CIs
+passed, including Web773 Angular/41 Python/browser suites/image. No new Source
+publication or all-six CLEAN sidecar yet. See CURRENT recovery checkpoint.
+
 CURRENT actual15 PASSED; Source remains unpublished pending its original full gate.
 Report ecd4e06dab93 SHA2568eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c
 records three native artifacts/six scoped files, identical catalogue/content custody
