@@ -2036,10 +2036,10 @@
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "tests_passed": 1091,
-      "independent_ci": "in_progress",
+      "independent_ci": "success",
       "ci_run": 50071030459,
       "independent_review": "pending",
-      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit. Own CI50071030459 SUCCESS; exact checkout/asserted61cd461 logs verified1091/2 retained skips/176 typed/security/audit/image/owned PostgreSQL cleanup."
     },
     {
       "repository_role": "agent-service",
@@ -2128,7 +2128,7 @@
     "project-service": {
       "commit": "61cd4613d90b66f618919aba13b8bd6742b24080",
       "pr": 18,
-      "ci": "in_progress",
+      "ci": "success",
       "ci_run": 50071030459,
       "independent_review": "pending",
       "merged": false,
@@ -2192,7 +2192,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "qualified_published_runtime_ci_source_pending_next_owner_artifact_inspection_isolated_preparation",
+    "status": "published_candidates_exact_ci_success_unpublished_artifact_inspection_qualification_in_progress",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2242,6 +2242,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Artifact inspection isolated preparations: Agent421 full passed243.16s/58 typed/security/audit including all available coding/QA containers and native TLS host, no skips. Source45 contract/all44 exporter checks passed136.07s,33 client/operator checks passed0.11s,180 typed, proxy retry2 PG passed9.95s after sequential off-thread resolver fix. Web full772 Angular/41 Python/security/audits/build passed; existing bundle/CSS/DecimalPipe warnings retained. Infrastructure full165/one retained skip/32 typed/security/audit/Compose passed. Contracts new pins/additive/offline validation full gate active. Source full disposable PG92002 active; freeze that worktree. Actual14 fixture6bhcze9t failed before coding: strict RuntimeFixtureProfile does not yet declare artifact_readers, causing delivery-policy500 after operator profile update. Owned cleanup complete and original evidence retained; no completed grant/model/QA/proof credit. Add explicit typed fixture field after current Source reader exits, then focused fixture checks and fresh actual proof. All canonical runtime candidates unchanged/clean, prior actual13 qualification valid only for recorded heads. No quarantine changes, merges, deployment, paid calls or new repositories.",
       "New isolated Source fpae-v106-project-service-artifact-inspection at61cd461 and Agent fpae-v106-agent-service-artifact-inspection at77c8e40, same feat/fpae-v106-artifact-inspection branch name in separate existing repositories; guards allow inspect/edit/test only. Canonical runtime candidates remain clean. Agent read-only rehashed catalogue/64k UTF8 preview with separate reader token, no code/journal/snapshot writes or inference:38 focused native/API/QA/dependency passed73.46s, additive private0.12 contract1 passed2.31s,57 typed before exporter. Source metadata47 owned PostgreSQL/all43 exporters passed137.93s, client/owner proxy179 typed/Ruff passed, new transport functional testing pending. Published Agent384/12,Gateway148,Web753 Angular/41 Python/browser suites,Infra161 Linux+20 Java own exact CI succeeded with actual SHA logs; Source50071030459 job154366290128 still active. Prior actual13 sidecar90c9068c immutable, no credit transfer to dirty preparations. All14 credits false; preserve historical/quarantine/protected/independent/G5 obligations.",
       "Canonical Source61cd461 clean after complete1091/two skips/176 typed/security/audit/cleanup, exact guarded eight-file promotion, preserved prep782f944 and32 original CRLF working representations verified equal to unchanged Git LF blobs. Index refresh had zero content/staged changes. All SIX clean runtime fingerprints match actual13 report83599e024866 SHA256d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca. Exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Whole native14B/16K/thinking-disable3/3,1/1,assembled4/4,zero corrections,13 receipts,restart/replay/no repeated effects/owner controls/cancellation/cleanup. Source/Agent/Gateway/Web/Infra published once after separate successful network guards; ownCI50071030459/50071053061/50071086286/50071116895/50071149542 active. Contracts4c ownCI50068950755 success exact logs174/63 documents+SSE/8 typed/security/audit. Continue owner artifact inspection/readiness/carry-forward and all eligibleG3/G4, no stop at CI. All14 credits false, quarantine and every historical/protected/independent/G5 obligation preserved.",
       "Whole fresh actual13 p6_0m1fq PASSED, report83599e024866 SHA256d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca:Source3/3,1/1,assembled4/4,zero corrections,13 receipts,restart/replay/source+journal invariance/owner controls/cancellation/cleanup; actual screenshot inspected. Source.60 regression1091/two skips2747.64s/176 typed passed, security/audit/cleanup command17068 still active, prep frozen. Other clean LOCAL heads Agent77c8e4036493309133b9847390e5a18130ceb4e3,Gatewayd00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50,Webe312e5951a852a44945b177553f024d1016ee6ab,Infraf9d2e3cffca7bd6f472add0cf3c207a208004501. Contracts4c0ae387fc08d320100e47e2a6c6abe7f6ac5953 published once after explicit successful network guard, ownCI50068950755 active. All-six clean runtime equivalence still pending canonical Source promotion; no own CI credit transfer or acceptance. All14 credits false and all historical/protected/quarantine obligations preserved.",

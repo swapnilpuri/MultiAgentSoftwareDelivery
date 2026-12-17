@@ -1,5 +1,37 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT artifact-inspection preparation evidence and continuation:
+Published Source61cd461 own CI50071030459 SUCCESS; checkout/asserted exact SHA logs
+verified1091/two retained skips/176 typed/security/audit/image/owned PG cleanup.
+Billing blocker resolved. All current published runtime/Contracts owning CIs passed.
+Agent prep421 full passed243.16s/58 typed/security/audit/all available native flags;
+Web prep772 Angular/41 Python/static/security/audits/build passed, retained warnings;
+Source45 contract/all44 exporters passed136.07s and33 reader/client checks passed0.11s,
+180 typed; Infrastructure prep165/one retained skip/32 typed/security/audit/Compose.
+Source full disposable PostgreSQL session92002 ACTIVE; freeze Source prep until exit.
+Contracts independent successor pin/negative/full validation ACTIVE session91507.
+Actual14 fixture6bhcze9t failed BEFORE coding: strict RuntimeFixtureProfile lacks the
+new artifact_readers operator field, so fixture profile refresh caused delivery-policy
+HTTP500. Original evidence and owned cleanup preserved; no whole-proof credit.
+Next: add explicit typed fixture field after Source reader exits; focused fixture
+validation; fresh actual browser/service proof with all changed worktrees frozen.
+Canonical runtime candidates clean, preparations inspect/edit/test ONLY. All14 false
+credits and mandatory independent/protected/post-merge/historical/G5 gates retained.
+Earlier CURRENT/ACTIVE sections below are historical, including the fixed parent8
+Web missing API mock (subsequent25 focused passed) and Source CI pending state.
+
+CURRENT evidence update for unpublished artifact-inspection preparation:
+Agent full421 passed243.16s,58 typed/static/format/security/audit; coding/QA containers
+and native TLS host explicitly enabled, no skips. Source transport15 passed; proxy
+retry2 PostgreSQL passed9.95s after fixing async resolver misuse (initial2 failures
+preserved). Native Agent boundary capture is synthetic developer lineage, not
+independent Source QA. Web isolated registered preparation at e312e59 implements
+manual read-only catalogue/escaped preview; first16 focused tests passed, parent8
+failed missing new API test mock, fix in progress. Source0.61 additive producer
+contract generated, tests active. Source owning CI50071030459 still in_progress.
+No new runtime publication, acceptance or whole-proof credit. Historical obligations,
+quarantine and all14 false completion credits preserved. Continue; not a stop boundary.
+
 CURRENT unpublished next slice: owner retained-artifact inspection, per approved
 master sections14/15 and ARTIFACT_INSPECTION_REVIEW.md. Isolated registered worktrees
 Source fpae-v106-project-service-artifact-inspection at61cd4613d90b66f618919aba13b8bd6742b24080

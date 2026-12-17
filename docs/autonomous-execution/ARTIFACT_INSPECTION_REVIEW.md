@@ -28,11 +28,22 @@ destinations receive separate read credentials; caller paths never choose hosts,
 private roots, Git commands or sealed QA inputs. Redirects and inherited proxies are
 disabled; typed bounded responses and content/hash/manifest identity are checked.
 
-Current evidence: Agent38 focused native Git/API/QA/dependency checks passed73.46s;
+Current evidence: full Agent local gate421 passed243.16s with all available coding,
+QA container and native TLS host flags enabled,58 typed/static/format/governance,
+zero secret findings and clean audit. Agent38 focused native Git/API/QA/dependency checks passed73.46s;
 private additive0.12 contract check1 passed2.31s;57 typed sources passed before the
 new exporter. Source47 owned PostgreSQL metadata/retention/project-boundary/all43
 exporter checks passed137.93s;179 typed/static passed after client wiring. The new
-Source transport is not yet functionally qualified. Full successor gates, independent
+Source transport15 focused checks passed0.09s against captured native Agent DTOs
+and negative fixed-destination/hash/bounds cases. Two Source PostgreSQL proxy tests
+initially failed because a synchronous resolver used asyncio.run inside an async
+route; sequential asyncio.to_thread resolution fixed this, retry2 passed9.95s.
+Captured boundary original SHA2562b4eb81527dcea39f8cb2face7d5944ae6be4a96c3c679897ee215c2063be0d6
+uses native Git/read API but synthetic developer receipt, not independent Source QA.
+Agent0.12 normalized pin SHA256a79b3458abb67386910d0792001e6c2aadf8d7c8c41c73cc1bf65e131753948f.
+Web isolated preparation at e312e59 now provides manual catalogue and escaped text
+preview; first16 focused tests passed, parent8 tests require the new API mock.
+No current integrated browser proof is claimed. Full successor Source/Web gates, independent
 contract validation, owner UI, actual service-to-service/browser proof, clean runtime
 equivalence and own exact-head CI remain pending. No current published CI or earlier
 application proof is transferred to these changed preparations. All14 credits false.
