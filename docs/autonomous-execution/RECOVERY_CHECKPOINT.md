@@ -1,6 +1,36 @@
 # Recovery checkpoint — owner v1.0.6
 
-CURRENT READER: actual35553 ACTIVE, fixtureTEMP/masd-v106-delivery-pza1ouzj.
+CURRENT READER: actual58500 ACTIVE, fixtureTEMP/masd-v106-delivery-mtwle3br.
+Freeze all six runtime trees/docs/Git until exit. Source1049/168 typed and Web753/41
+full gates remain valid with unchanged runtime. Infra full now PASSED127/one retained
+skip/29 typed/static/format/security/audit/Compose after browser-header sanitization.
+Contracts eff16f7dd3e4f584f5b0e6e1b979c8646a20a145 published once to existing draft
+PR17, own exact-head CI50025233654 ACTIVE, job154208600915. Producer runtime0.58
+is still unpublished; no integrated proof or acceptance credit transfers.
+
+Actual35553 FAILED same rationale timing: formerly enabled button can precede the
+explicit load's first render. pza1ouzj failure-observation SHA256
+63e0f30123006dc96eac22e5db7452a0c10d43e3322bf5168398eebd27c47072.
+Proof now rendezvous with final authorization GET before editing. Actual55671
+then progressed to review recovery but revealed the underlying acknowledgement
+race: pending banner appears BEFORE POST completes. Reload/GETs could therefore
+race the still-running committed write. 9lhyza34 failure-observation SHA256
+79e5841b980cd0f5f595dc798be72f44028c667a0cd3d9334ac21e704b8b7807.
+Both owned cleanups complete. Proof now awaits the simulated503 response AND its
+completion before reload, still one POST per save/review and exact GET recovery.
+
+One historical raw Playwright failure log included an ephemeral local fixture
+session Cookie header; those services were already stopped. Preserve original raw
+fixture files locally; do not publish or print them. New delivery_logs redacts
+sensitive HTTP headers in captured browser stdout/stderr and text artifacts,
+preserves public evidence/screenshot bytes, checks owned canonical boundaries and
+bounded inventory/size. Two focused tests plus full127 gate passed. Scanner rules
+unchanged. Runner now says owned fixture evidence, without a blanket noncredential
+claim. Future log inspection must sanitize headers before display.
+
+Earlier reader/status blocks below are historical.
+
+Prior reader: actual35553, fixtureTEMP/masd-v106-delivery-pza1ouzj.
 Web full31514 COMPLETED753 Angular/41 Python/build/static/format/security/audits;
 Source full47694 COMPLETED1049/two retained skips/168 typed/full gates.
 All six runtime trees/docs/Git frozen until actual exit. No runtime changes after

@@ -1952,6 +1952,17 @@
       "ci_run": 50008765568,
       "independent_review": "pending",
       "evidence_scope": "Own exact-head CI100/7 typed/security/audit; actual checkout/asserted SHA logs verified; integrated named-case checkpoint only, no complete-product acceptance"
+    },
+    {
+      "repository_role": "contracts",
+      "local_directory": "fpae-v106-contracts",
+      "commit": "eff16f7dd3e4f584f5b0e6e1b979c8646a20a145",
+      "classification": "fresh_locally_verified_automated_behavior_contract",
+      "completion_credit": false,
+      "tests_passed": 170,
+      "independent_ci": "in_progress",
+      "ci_run": 50025233654,
+      "independent_review": "pending"
     }
   ],
   "verified_progress": {
@@ -1984,10 +1995,10 @@
       "draft": true
     },
     "contracts": {
-      "commit": "bdc4a67af1743c33d13dc506cf1cf933ed6a0ee9",
+      "commit": "eff16f7dd3e4f584f5b0e6e1b979c8646a20a145",
       "pr": 17,
-      "ci": "completed_success",
-      "ci_run": 50004918481,
+      "ci": "in_progress",
+      "ci_run": 50025233654,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2058,7 +2069,7 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "automated_behavior_full_gates_passed_fresh_actual_35553_active",
+    "status": "automated_behavior_full_gates_passed_fresh_actual_58500_and_contract_ci_active",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2108,6 +2119,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Contracts eff16f7dd3e4f584f5b0e6e1b979c8646a20a145 published once to existing draft PR17; ownCI50025233654/job154208600915 active. Full170/61 schemas/8 typed/security/audit and final handoff scan0; no runtime proof credit. Source1049/168 typed and Web753 Angular/41 Python full gates valid with unchanged runtime. Infra full now127/one retained skip/29 typed/static/security/audit/Compose after tested sensitive-header sanitization; original raw fixture logs retained locally and must not be printed/published. Actual35553 pza1ouzj failed rationale timing, SHA25663e0f30123006dc96eac22e5db7452a0c10d43e3322bf5168398eebd27c47072. Actual55671 9lhyza34 revealed reload preceded intercepted POST completion; SHA25679e5841b980cd0f5f595dc798be72f44028c667a0cd3d9334ac21e704b8b7807; owned cleanup complete. Proof now awaits completed simulated503 before reload and final explicit-load GET before review editing. Fresh actual58500 fixturemtwle3br ACTIVE, all six runtime trees/docs/Git frozen until exit. No0.58 successful actual/source-web-infra CI/acceptance credit; all14 completion credits false; continue integration and all G3/G4 scope.",
       "Unpublished0.58 Source full47694 COMPLETED1049 tests/two retained provider skips2405.53s/168 typed/static/format/governance/zero secrets/clean audit. Actual52669 failed same enclosing getByLabel locator; tiny native Chromium reproduction proved exact label0/accessibility combobox1; both corrected selections passed. Actual78938 progressed to plan commit503/reload then exact GET conflicted with parent QA load; nonce retained. Failure-observation hashes: exsj2hvg91d60c0949c4f304babd40d6cb9e3809a2b38b0179a347961cbf4d32fc6e910f; fwh4_tfb8b68b6a6d2ab1089ec84416f3edacba8927890d86583fe0097b1aaa3751f145a; both owned cleanups complete. Production regression first1 failed/39 passed, then40 passed after reconcile method/button honor externalBusy; lint/typecheck/format passed84621. Full Web31514 and actual21321 fixturehuf4dhc7 ACTIVE; all six runtime trees/docs/Git frozen until actual exits, Web additionally until full exit. No Source changes since full pass. Contracts170/61 and Infra125/one skip qualified locally; own successor CI pending. All14 completion credits false; G3 active; quarantine and historical obligations preserved.",
       "Source full47694 completed1049/two retained skips2405.53s/168 typed/security/audit. Final Web full31514 completed753 Angular/41 Python/build/static/format/security/Python+npm audits, retained588.49KB/CSS/DecimalPipe warnings. Runtime files unchanged since both full gates. Later test/proof changes passed40 focused and formatting/discovery. Actual21321 recovered saved plan then review GET met transient busy409; huf4dhc7 failure SHA25654f5c9965fda0c0be799c97828c4801aab4a0855d2fb1610700ad928dffab41d. Regression proves explicit subsequent GET recovers without POST resend. Actual8381 recovered saved plan then timed out on disabled review button after entering rationale during unfinished explicit load; bc7d858b failure SHA256ad866f918a3800791e9144ca1d096f3a3a796417277dccb3d2438ca701540184. Both owned cleanups complete. Proof waits load completion and asserts retained rationale/enabled review, exact recovery waits10s and at most3 explicit GETs only for exact busy409. Fresh actual35553 fixturepza1ouzj ACTIVE; all six runtime trees/docs/Git frozen until exit. No0.58 actual/CI/acceptance credit. Next integration sequencing documented without architecture or authority expansion; all14 completion credits false.",
       "Unpublished0.58 Source full47694 COMPLETED1049 tests/two retained provider skips2405.53s/168 typed/static/format/governance/zero secrets/clean audit. Actual52669 failed same enclosing getByLabel locator; tiny native Chromium reproduction proved exact label0/accessibility combobox1; both corrected selections passed. Actual78938 progressed to plan commit503/reload then exact GET conflicted with parent QA load; nonce retained. Failure-observation hashes: exsj2hvg91d60c0949c4f304babd40d6cb9e3809a2b38b0179a347961cbf4d32fc6e910f; fwh4_tfb8b68b6a6d2ab1089ec84416f3edacba8927890d86583fe0097b1aaa3751f145a; both owned cleanups complete. Production regression first1 failed/39 passed, then40 passed after reconcile method/button honor externalBusy; lint/typecheck/format passed84621. Full Web31514 and actual21321 fixturehuf4dhc7 ACTIVE; all six runtime trees/docs/Git frozen until actual exits, Web additionally until full exit. No Source changes since full pass. Contracts170/61 and Infra125/one skip qualified locally; own successor CI pending. All14 completion credits false; G3 active; quarantine and historical obligations preserved.",
@@ -2747,6 +2759,16 @@
       "pr": 36,
       "ci": "completed_success",
       "ci_run": 49988365168,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "bdc4a67af1743c33d13dc506cf1cf933ed6a0ee9",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 50004918481,
       "independent_review": "pending",
       "merged": false,
       "draft": true
