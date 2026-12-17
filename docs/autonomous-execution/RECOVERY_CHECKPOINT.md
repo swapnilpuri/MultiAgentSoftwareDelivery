@@ -1,5 +1,42 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT: Source 782f94423c6e0017dc69dc7764bf6412bee70262 own CI50049743480
+SUCCESS, actual checkout/asserted SHA verified in job154292816341 logs:
+1080 passed/two retained skips,173 typed,zero secrets,clean audit,image passed.
+No redundant rerun. Contracts7268793 own exact-head CI remains successful.
+
+Actual09 a64drgii FAILED; owned cleanup complete. Immutable failure SHA256
+0eb8f4f900030d6911be770ec3186fef7557d10febceefa980078dd9439db2d4.
+Native qwen3.5:9b thinking/16K fresh fixture: original and correction2/3,
+health passed, dependent integration blocked. Pass-through recorder confirms
+all four approved booking criteria and all three health criteria reached the
+actual reasoner unchanged. Input propagation is verified; correction quality
+and assembled application success remain unqualified. No exhausted scope replay.
+
+Active unpublished .60 slice: isolated Source preparation worktree
+C:/Projects/msad/fpae-v106-project-service-failure-diagnostics,
+feat/fpae-v106-failure-diagnostics at782f94423c6e0017dc69dc7764bf6412bee70262.
+Preparation only: inspect/edit/test, no commit/publication. Adds fenced read-only
+Source-bound failed named observations for an already admitted correction;
+no sealed answers, new execution authority, migration or acceptance credit.
+Six owned PostgreSQL checks passed33.68s;176 typed/static passed. Exclusive
+producer boundary capture passed one PostgreSQL test7.66s, SHA256
+cf4468aebe5e8643962ff5df6f7972221b6d573426843300e0aa4b5e71a38903,
+retained at artifacts/correction-hints-source-boundary-original.json outside Git.
+These are synthetic custody checks, not native model success evidence.
+
+Agent full05 before .60 passed376/one retained skip/53 typed/security/audit.
+New .60 private profile opt-in and exact scoped hint consumer:26 focused checks
+passed30.67s;54 typed/static passed, full regression still required. Gateway
+148/8 typed full gate and Infra152/one skip/31 typed full gate retained;
+all changed work remains unpublished. No local reader remains at this checkpoint.
+Next: negative Source/consumer contract checks, bounded native journal custody,
+opt-in assembled proof integration, full gates and fresh application trial.
+All14 package credits false; G3 active, G4/G5 open. Preserve every historical
+obligation, quarantine, independent verification and protected-action boundary.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
 CURRENT: Source782f94423c6e0017dc69dc7764bf6412bee70262 clean/published once;
