@@ -77,6 +77,73 @@ def test_native_git_identity_matches_declared_scope(action_workspace):
     assert result["repository"] == "swapnilpuri/MultiAgentSoftwareDelivery"
 
 
+@pytest.fixture
+def preparation_worktree(action_workspace):
+    prepared = action_workspace.parent / (action_workspace.name + "-qa")
+    guard.git(
+        action_workspace, "worktree", "add", "-b", "feat/fpae-v106-qa-readiness", str(prepared)
+    )
+    return action_workspace, prepared, guard.git(prepared, "rev-parse", "HEAD")
+
+
+def test_registered_preparation_uses_exact_canonical_repository_and_does_not_change_it(
+    preparation_worktree,
+):
+    root, prepared, head = preparation_worktree
+    before = guard.git(root, "status", "--porcelain")
+    result = guard.verify_action(
+        "central", "edit", expected_head=head, root=root, preparation_worktree=prepared
+    )
+    assert result["preparation_only"] == "true" and result["canonical_head"] == head
+    assert guard.git(root, "rev-parse", "HEAD") == head
+    assert guard.git(root, "status", "--porcelain") == before
+
+
+@pytest.mark.parametrize(
+    "action", ["local_commit", "feature_publish", "draft_pr", "merge", "deploy"]
+)
+def test_preparation_cannot_commit_publish_or_invoke_protected_actions(
+    preparation_worktree, action
+):
+    root, prepared, head = preparation_worktree
+    with pytest.raises(guard.BaselineRejected):
+        guard.verify_action(
+            "central", action, expected_head=head, root=root, preparation_worktree=prepared
+        )
+
+
+def test_unregistered_clone_with_the_same_origin_and_commit_is_not_preparation_authority(
+    preparation_worktree,
+):
+    root, prepared, head = preparation_worktree
+    clone = root.parent / (root.name + "-lookalike")
+    guard.git(root, "clone", "--local", str(prepared), str(clone))
+    guard.git(
+        clone,
+        "remote",
+        "set-url",
+        "origin",
+        guard.git(root, "config", "--get", "remote.origin.url"),
+    )
+    with pytest.raises(guard.BaselineRejected, match="registered isolated"):
+        guard.verify_action(
+            "central", "edit", expected_head=head, root=root, preparation_worktree=clone
+        )
+
+
+def test_preparation_cannot_use_a_stale_head_or_protected_branch(preparation_worktree):
+    root, prepared, head = preparation_worktree
+    with pytest.raises(guard.BaselineRejected, match="Source changed"):
+        guard.verify_action(
+            "central", "test", expected_head="0" * 40, root=root, preparation_worktree=prepared
+        )
+    guard.git(prepared, "checkout", "-b", "main")
+    with pytest.raises(guard.BaselineRejected, match="registered isolated"):
+        guard.verify_action(
+            "central", "edit", expected_head=head, root=root, preparation_worktree=prepared
+        )
+
+
 @pytest.mark.parametrize(
     "mutation",
     [

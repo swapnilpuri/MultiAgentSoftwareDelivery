@@ -1,5 +1,104 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT PUBLICATION AND ISOLATED QA PREPARATION
+
+Controlled-change candidates published only to existing feature branches:
+Web7cd9f6e89a28a6e3e3237184a39edd89053ea575, own PR CI49951023319 active;
+Contracts909e3ddbfa0b2044ec498b7bc6b34129c22239c6, own CI49951006744 SUCCESS,
+actual checkout logs next; Infra2a0cf907baad36c27a3ad50e0c0546f34ad26a9d,
+own CI49951035719 SUCCESS and actual checkout/asserted SHA logs verified.
+Web/Infra clean runtime fingerprints separately MATCHED actual corrected report
+df7de1dd2547 before publication. Source0.53 remains dirty oncc514f8, full14840
+ACTIVE: do not edit/commit original Source until it exits. No parent CI transfer.
+
+Isolated fpae-v106-project-service-qa/feat/fpae-v106-qa-readiness holds local0.54
+read-only Source QA matrix,41 PostgreSQL/exporter plus one contract check passed,
+152 typed/static and zero secrets. Current Web dirty successor adds matching
+read-only panel:19 new/parent component checks/lint/type passed. Contracts dirty
+0.54 pin full79378 active. These are unverified successors, no current own CI.
+No workflow/worker/inference dispatch; task receipts remain separate from all
+acceptance criteria, nonfunctional/security/product review, CI/merge/deploy gates.
+
+Central guard now supports explicit --preparation-worktree for inspect/edit/test
+only, requiring exact head, registered same Git common directory, approved-main
+lineage, canonical-head ancestry, direct workspace path and local feature branch.
+It denies local commit, publication and protected actions in preparation; canonical
+publication and private Orchestrator restrictions remain unchanged.50 native guard
+tests passed, including same-origin clone/branch/stale-head/protected refusals.
+Actual Source QA guard call passed preparation_only=true. Preserve the preparation
+worktree, then copy only its QA-specific files/registration onto canonical qualified
+Source0.53 after14840 exits and0.53 is committed; never publish the prep branch.
+Requalify the canonical successor and its own exact head. No package completion
+credit, authority baseline changes, finance/protected/quarantine actions.
+
+LATEST ACTUAL MATERIAL-CHANGE PROOF PASSED
+
+Corrected19379 PASSED; owned cleanup complete. Infrastructure/artifacts/
+v106-delivery-runtime-df7de1dd2547.json SHA256
+7d267433d61f665323907ae7f1daf1d927fb0c6724d82469caa5733a5745d379,
+fixture TEMP/masd-v106-delivery-k2pp4sft. Human approve_replanning, committed
+response loss/reload/exact GET recovery, exact immutable audit after additional
+owned Source restart, unchanged-scope new authority denied,13 events/one grant,
+original/tool journals unchanged, partial history replay passed. TASK-1/TASK-3
+affected; TASK-2 evidence retained for review only. Six runtime fingerprints
+matched; no new authority/cessation/acceptance credit. Original failed78901 kept.
+
+Source corrected full14840 remains ACTIVE; freeze original Source until exit.
+Web full635/41/build/security/audits, Contracts159/55 schemas and Infra113/one
+skip/27 typed/full gate passed. Contracts clean LOCAL909e3ddbfa0b2044ec498b7bc6b34129c22239c6,
+own CI pending. Web/Infra ready for controlled clean feature commits/own CI;
+parent CI does not qualify them. Central current full3613 PASSED92/7 typed/
+security/audit before this status-only update.
+
+New isolated existing-repository worktree fpae-v106-project-service-qa, branch
+feat/fpae-v106-qa-readiness, prepared from exact originalcc514f8 plus current
+Source0.53 dirty candidate. Original HEAD and dirty inventory verified unchanged.
+It is an unverified local continuation workspace, never a new authoritative
+baseline or additional repository. QA work may proceed there without mutating
+the original Source reader. Reconcile onto qualified0.53 before publication.
+
+LIVE CORRECTED CONTROLLED-CHANGE VALIDATION
+
+Source full14614 intentionally stopped after review found proposal-order and
+shared-change supersession defects. Both new PostgreSQL regressions reproduced
+the defects; corrected gate uses latest approval ordering and retains unfulfilled
+criteria across shared changes. Four ordering/new-authority checks passed33.26s.
+Actual78901 failed Web decision retention after real approval/reload GET recovery;
+owned cleanup complete. Fixture TEMP/masd-v106-delivery-2m5qcu7i retained, original
+failure-observation.json SHA256
+e8f57aa86e195ed1db3563dd9f23f55c3af03b8a9e6bac306fb4d70ac1b6384a.
+Revoked-grant refresh test reproduced the UI loss; stable-scope comparison fixed
+it,19 focused combined UI checks passed. Corrected Web8073 full635 Angular/41
+Python/build/static/zero secrets/clean audits PASSED; historical warnings remain.
+Contracts87321 full159/55 documents PASSED; final Infra113/one skip/27 typed/full
+gate PASSED after phase-log/failed-change-audit preservation improvements.
+
+Source corrected full14840 ACTIVE (149 typed/static passed); actual19379 ACTIVE,
+fixture TEMP/masd-v106-delivery-k2pp4sft. Freeze all six runtime worktrees while
+actual reader runs, Source until both readers exit. No new implementation has
+been published; own exact-head CI still required. See CONTROLLED_CHANGE_REVIEW.md.
+No package completion credit, protected actions, financial changes or quarantine
+operations. Continue eligible engineering after qualification; no routine stop.
+
+LATEST CONTROLLED-CHANGE CANDIDATES (2026-12-16)
+
+Published parent Sourcecc514f8/49942378747, Web72b2907/49942413946 and
+Centralc82bf83/49943584899 SUCCESS; actual checkout and asserted exact SHA logs
+verified. Contracts809edb/49942395157 and Infradfcdf05/49942422825 SUCCESS and
+exact logs verified. No reruns or quarantine/protected/paid actions.
+
+Dirty Source0.53 implements append-only conservative material-impact review and
+explicit human approval staling old grants; unchanged authority issuance denied
+until revised sources incorporate reviewed changes. Source SQLite/exporters60
+and focused PostgreSQL44 passed. Web0.53 explicit impact/review/recovery UI10
+and parent integration18 passed after correcting a missing test provider; lint/
+type passed. Contracts28 focused additive/schema/security checks passed. Infra
+optional actual change proof extension static/27 typed passed. Full successor
+gates and actual proof are next; parent CI does not qualify dirty successors.
+Freeze all participating worktrees while readers run. No completion_credit
+changes; preserved unaffected proof remains review metadata, integrated artifact
+reuse/reverification and broader G3/G4/G5/historical obligations stay open.
+
 LATEST COHERENT PUBLISHED HUMAN-DECISION CANDIDATES (2026-12-16)
 
 Actual45988 PASSED and owned cleanup completed: Infrastructure/artifacts/

@@ -842,7 +842,7 @@
       "security": "Prohibit implicit scope or security policy expansion.",
       "migration": "Version change requests and impact records while retaining historical evidence.",
       "deliverable": "Affected-only revision and verification workflow.",
-      "state": "pending_requalification",
+      "state": "in_progress",
       "completion_credit": false,
       "baseline_id": "MASD-v1.0.6-2026-12-14",
       "acceptance_evidence": [],
@@ -923,7 +923,7 @@
       "security": "Implementation identities cannot independently approve their work or waive criteria.",
       "migration": "Add reviewer findings and verification evidence links where needed.",
       "deliverable": "QA Studio, independent evidence and defect correction.",
-      "state": "pending_requalification",
+      "state": "in_progress",
       "completion_credit": false,
       "baseline_id": "MASD-v1.0.6-2026-12-14",
       "acceptance_evidence": [],
@@ -1423,11 +1423,12 @@
   ],
   "next_eligible": [
     "project-workspace",
-    "execution-and-intervention-ui"
+    "execution-and-intervention-ui",
+    "controlled-change"
   ],
   "next_actions": [
-    "Correct unpublished assessment compatibility views without rewriting old contracts; finish all mandatory local and own exact-head checks",
-    "Retain actual12-case local assessment proof and all failed-fixture evidence; complete missing onboarding/source artifact transfer and portable package scope",
+    "Complete Source0.53 controlled-change full PostgreSQL gate and actual explicit human approval/unknown-response/restart proof; freeze participating worktrees until readers exit",
+    "Publish only coherent clean controlled-change candidates after local verification, collect own exact checkout CI without redundant reruns, retain all original and failed-fixture evidence",
     "Continue production worker hosting, in-flight recovery/correction, registered enhancements and every remaining approved canonical package",
     "Preserve independent review, security, historical obligations, protected merge/post-merge and G5 owner acceptance"
   ],
@@ -1895,7 +1896,7 @@
     }
   },
   "active_work": {
-    "package": "project-workspace",
+    "package": "controlled-change",
     "repository_roles": [
       "project-service",
       "web",
@@ -1903,8 +1904,14 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "bounded_functional_correction_admission_unpublished_under_test",
+    "status": "material_change_actual_proof_passed_source_full_active_isolated_quality_foundation_in_progress",
     "source_files": [
+      "project_service/change_api.py",
+      "project_service/change_impact.py",
+      "project_service/change_gate.py",
+      "migrations/versions/0032_design_changes.py",
+      "web/src/app/design-change-panel.ts",
+      "web/e2e/v106-delivery-runtime.spec.ts",
       "project_service/delivery_controls.py",
       "project_service/control_database.py",
       "orchestrator/workflows.py",
@@ -1921,6 +1928,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Corrected actual19379 PASSED, report v106-delivery-runtime-df7de1dd2547.json SHA2567d267433d61f665323907ae7f1daf1d927fb0c6724d82469caa5733a5745d379, fixturek2pp4sft. Explicit material approval, lost-response reload GET recovery, same audit after Source restart, unchanged-authority reissue denied,13 events/one grant/original and journals unchanged. Original failed78901 preserved. Source corrected full14840 remains active/frozen (149 typed); four ordering regressions passed after two demonstrated failures. Web7cd9f6e full635/41 qualified, own CI49951023319 in progress. Contracts909e3dd full159/55 schemas and own CI49951006744 success (checkout logs pending). Infra2a0cf90 full113/one skip/27 typed and own CI49951035719 success with actual checkout logs verified. Six runtime file fingerprints matched the actual proof; no parent CI transfer. Isolated same-repository Source QA worktree has read-only0.54 matrix:41 focused PostgreSQL/exporter checks plus one additive contract check passed,152 typed, zero secrets; no full/actual/CI/product acceptance credit. QA remains preparation only until canonical reconciliation.",
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
       "Non-root rebuilt exact-head Service image verifies read-only source with network disabled, rootfs read-only and capabilities dropped",
       "Current Web 475 Angular plus 41 governance tests; actual three-engine API/PostgreSQL/native Git consent/drift/revocation proof passed",

@@ -1,0 +1,59 @@
+# Controlled-change engineering review
+
+Scope: unpublished Source0.53/Web/Contracts/Infrastructure successors of
+cc514f87,72b29073,809edb31,dfcdf051. This is engineering review, not formal
+independent acceptance. Historical baseline, original evidence and quarantine
+remain unchanged.
+
+## Verified before integrated proof
+
+Source focused SQLite/exporter60 and PostgreSQL44 passed. Web634 Angular plus41
+Python/build/static/security/audits passed. Contracts159/full55 documents passed;
+Infrastructure113/one retained skip/27 typed/full gate passed. Parent exact-head
+CI remains separately verified and does not qualify these unpublished changes.
+
+## Review findings to resolve before publication
+
+1. `change_gate.py` initially orders approved changes by proposal creation time.
+   Overlapping proposals approved in reverse order can incorrectly prefer the
+   earlier human decision. The latest explicit approval must control overlapping
+   replacement criteria. Add a real Source regression with reversed approvals.
+2. The shared-category early exit can skip earlier approved exact task criteria
+   when a later budget-only change is approved. Shared changes do not silently
+   supersede unfulfilled human decisions. Preserve accumulated constraints and
+   test that changing policy alone cannot bypass reviewed task criteria.
+3. `DesignChangePanel` initially resets state on every grant input-object refresh,
+   even if owner/tenant/project/grant/binding are unchanged. Its approval output
+   refreshes authority, so preserved review/recovery history may disappear.
+   Compare stable scope identity before resetting; retain all foreign-scope fences.
+   Reproduce through a refreshed revoked grant and actual browser proof.
+
+Source full gate14614 was intentionally stopped after these findings; no completed
+full-gate claim. Both real PostgreSQL ordering regressions failed before correction,
+then four new-authority/ordering checks passed in33.26s. Corrected gate uses approval
+time and retains accumulated exact criteria across shared changes.
+
+Actual78901 FAILED the expected UI decision-retention assertion after successful
+commit/reload GET recovery. Owned cleanup complete, fixture
+TEMP/masd-v106-delivery-2m5qcu7i retained; original failure-observation.json SHA256
+e8f57aa86e195ed1db3563dd9f23f55c3af03b8a9e6bac306fb4d70ac1b6384a.
+No final material-change browser acceptance. New revoked-grant refresh test
+reproduced the disappearing selection; stable-scope comparison corrected it.
+19 combined Web component checks passed. Corrected full/actual qualification next.
+
+## Remaining scope
+
+Corrected actual19379 PASSED. Report Infrastructure/artifacts/
+v106-delivery-runtime-df7de1dd2547.json SHA256
+7d267433d61f665323907ae7f1daf1d927fb0c6724d82469caa5733a5745d379,
+fixture TEMP/masd-v106-delivery-k2pp4sft. Exact lost-response GET recovery and
+same immutable approved decision survived owned Source restart; unchanged
+authority reissue denied. Original/tool journals/13 receipts/one grant retained,
+actual partial history replay passed. Six runtime-file fingerprints matched.
+Corrected Web full635/41/build/security/audits passed. Original Source full14840
+remains active and frozen. No complete product or integrated artifact reuse credit.
+
+Preserved evidence is explicitly review metadata. Integrated artifact assembly,
+selective carry-forward qualification, broader intervention classes, QA Studio,
+consolidated acceptance/release and historical obligations remain open. No package
+completion credit, new design authority, protected merge or deployment follows.

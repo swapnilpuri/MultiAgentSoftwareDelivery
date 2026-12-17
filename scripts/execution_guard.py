@@ -205,10 +205,17 @@ def git(root: Path, *args: str) -> str:
 
 
 def verify_action(
-    role: str, action: str, *, expected_head: str | None = None, root: Path = ROOT
+    role: str,
+    action: str,
+    *,
+    expected_head: str | None = None,
+    root: Path = ROOT,
+    preparation_worktree: Path | None = None,
 ) -> dict[str, str]:
     baseline = verify_checkpoint(root)
     if role == "local-orchestrator":
+        if preparation_worktree is not None:
+            raise BaselineRejected("Orchestrator worktree authority is separately scoped")
         return verify_local_orchestrator(baseline, action, expected_head, root)
     if role not in BASES or action not in LOCAL_ACTIONS | EXTERNAL_ACTIONS:
         raise BaselineRejected("This operation/repository needs separate valid authority")
@@ -223,6 +230,32 @@ def verify_action(
         raise BaselineRejected("The Git remote differs from the approved repository")
     if git(checkout, "branch", "--show-current") != row["implementation_branch"]:
         raise BaselineRejected("The current branch is not the authorized implementation branch")
+    canonical_head = git(checkout, "rev-parse", "HEAD")
+    if preparation_worktree is not None:
+        if action not in {"inspect", "edit", "test"} or expected_head is None:
+            raise BaselineRejected("Preparation worktrees cannot commit or publish candidates")
+        prepared = preparation_worktree.absolute()
+        resolved = prepared.resolve(strict=True)
+        listed = {
+            Path(item.removeprefix("worktree ")).resolve()
+            for item in git(checkout, "worktree", "list", "--porcelain", "-z").split("\0")
+            if item.startswith("worktree ")
+        }
+        if (
+            resolved != prepared
+            or resolved.parent != root.parent.resolve()
+            or not resolved.name.startswith(checkout.name + "-")
+            or resolved not in listed
+            or Path(git(resolved, "rev-parse", "--show-toplevel")).resolve() != resolved
+            or git(resolved, "rev-parse", "--path-format=absolute", "--git-common-dir")
+            != git(checkout, "rev-parse", "--path-format=absolute", "--git-common-dir")
+            or not git(resolved, "branch", "--show-current").startswith("feat/fpae-v106-")
+        ):
+            raise BaselineRejected(
+                "Preparation must use a registered isolated worktree of this repository"
+            )
+        git(resolved, "merge-base", "--is-ancestor", canonical_head, "HEAD")
+        checkout = resolved
     head = git(checkout, "rev-parse", "HEAD")
     if expected_head is not None and expected_head != head:
         raise BaselineRejected("Source changed after the action was prepared")
@@ -241,13 +274,18 @@ def verify_action(
             raise BaselineRejected(
                 "Remote main changed; reconcile rather than substituting a baseline"
             )
-    return {
+    result = {
         "baseline_id": baseline["baseline_id"],
         "repository": row["repository"],
         "head": head,
         "action": action,
         "authority": "recovery-v1.0.6",
     }
+    if preparation_worktree is not None:
+        result.update(
+            preparation_only="true", worktree=str(checkout), canonical_head=canonical_head
+        )
+    return result
 
 
 def verify_local_orchestrator(
@@ -337,10 +375,16 @@ def main() -> None:
     parser.add_argument("--role", choices=(*BASES, "local-orchestrator"))
     parser.add_argument("--action", default="inspect")
     parser.add_argument("--expected-head")
+    parser.add_argument("--preparation-worktree", type=Path)
     args = parser.parse_args()
     try:
         value = (
-            verify_action(args.role, args.action, expected_head=args.expected_head)
+            verify_action(
+                args.role,
+                args.action,
+                expected_head=args.expected_head,
+                preparation_worktree=args.preparation_worktree,
+            )
             if args.role
             else {"baseline_id": verify_checkpoint()["baseline_id"]}
         )
