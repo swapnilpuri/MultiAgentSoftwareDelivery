@@ -2,6 +2,25 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+CURRENT READERS actual55185 ACTIVE, fixtureTEMP/masd-v106-delivery-yuvuaytf,
+qwen3.5:9b with explicit operator thinking-disable; Source PostgreSQL13288 ACTIVE
+past66%. Freeze all six runtime trees/docs/Git until actual exits, Source until
+both exit. Gateway local full PASSED148/8 typed/security/audit;21 focused checks
+verify caller override denial, unchanged contracts and installed adapter mapping
+reasoning_effort none→thinkFalse without call/token/time changes. Infra full05
+PASSED142/one skip/31 typed/security/audit/Compose. Gateway now DIRTY successor to
+5f8cbf5; no current published CI credit transfers to the changed operator control.
+
+Actual90900 interrupted, mandatory owned cleanup complete; fixture54p3t8m2,
+failure SHA256240a82f5d6ebb491a97efaf982983afb9c4040e5f896cd3060b901642eafd14d.
+No retry of uncertain inference or assembly credit. Old default thinking behavior
+is preserved unless the new private operator Settings opt-in is explicitly enabled.
+Contracts7268793 ownCI50044018366 SUCCESS172/62 independent documents+SSE/8 typed/
+security/audit; actual checkout/asserted full SHA logs verified. Manifest updated
+at ec7700fcandidate checkpoint. All14 completion credits false; no protected action.
+
+Earlier CURRENT READERS/LATEST/ACTIVE blocks below are historical.
+
 CURRENT READERS: actual90900 ACTIVE, fixtureTEMP/masd-v106-delivery-54p3t8m2,
 explicit already-installed local qwen3.5:9b selected in Source/Web grant. Original
 backend8/policy32/expiry/independent checks unchanged, no download/paid operation.
