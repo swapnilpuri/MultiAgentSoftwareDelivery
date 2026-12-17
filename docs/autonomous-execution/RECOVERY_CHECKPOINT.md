@@ -1,5 +1,38 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT READERS: actual84090 ACTIVE, artifacts/correction-actual-assembly-12.log.
+Freeze all six runtime trees/tests/docs/Git until exit. Source preparation full
+PostgreSQL17068 also ACTIVE past39%; keep Source prep frozen until both exit.
+This is a distinct already-installed local qwen3:14b qualification, verified through
+bounded read-only installed catalog and16K context metadata, no pull/inference in
+preflight. Explicit tested Gateway operator thinking-disable enabled for this fresh
+scope. Backend8/policy32/output4096/deadlines/one-correction limits unchanged.
+No9B failure/grant/artifact replay or credit transfer. No paid/provider operation.
+
+Actual11 696m77mt FAILED, owned cleanup complete. Immutable failure SHA256
+e070acb229f1ebd6e53e5086cd92a63278bfa74c029ac892d5aa0efbad20d2be.
+Original/corrected2/3; health1/1; integration blocked. Current code rejected no
+unchanged tree in this run: one complete invalid_json response consumed the existing
+single reserved repair, then a changed but functionally incorrect patch measured2/3.
+Screened source retained the same conflict defect and changed an unrelated route
+condition. Do not attribute the repair to unchanged_failed_candidate. Exact hint
+reply640733d194653f12524a00c2d590d06648a8a674d95c845292caf0673a603954
+matches one native feedback event; no assembled success or semantic coverage credit.
+
+Separate native TLS host opt-in PASSED1 test3.54s with an already present Python
+image, disposable self-issued certificate/loopback host and owned cleanup. Production
+guard configuration is a test fixture, not production deployment. Preflight false
+execution authority; unauthenticated401/browser-origin403 before external services.
+Earlier full395/one skip remains an accurate command result; the retained host check
+is now separately executed successfully, not retroactively reclassified in that run.
+
+Agent full395/54 typed/security/audit, Infra157/31 typed/security/audit/Compose and
+Contracts local11a87fcd174/63 documents/SSE/8 typed/security/audit remain retained.
+No new publication/CI. All14 credits false, G3 active/G4/G5 open. Every historical,
+quarantine, independent verification and protected-action obligation remains binding.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT READERS: fresh actual21084 ACTIVE, artifacts/correction-actual-assembly-11.log.
 All six runtime trees/tests/docs/Git frozen until exit: Source .60 preparation,
 Agent, Gateway, Runtime, Web and Infra. Source full17068 also ACTIVE past32%,
