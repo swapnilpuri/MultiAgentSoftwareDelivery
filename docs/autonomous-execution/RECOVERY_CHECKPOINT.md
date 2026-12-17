@@ -1,5 +1,49 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT actual17/session66128 ACTIVE; freeze SIX selected runtime trees.
+Source original tests1132/2 passed2597.40s/180 typed, whole run92002 EXIT1 on one
+synthetic .invalid userinfo fixture finding. Narrow comment correction only; separate
+security/audit17542 EXIT0 scanner0/no known vulnerabilities. Original failed log
+preserved; no whole-run-success claim. Source proof annotation now synchronized after
+actual16 exit; final changed artifact scan03 zero. Late HTTP/fixture follow-ups retain
+20 focused/7 PG/180 typed scope; final Source exact-head full CI still mandatory.
+
+Actual16 whole FAILED at cancellation browser inventory assertion, after native
+booking3/3 health1/1 assembled4/4 and service recovery/partial replay. Original failure
+1af17be2b462a5c806cd52e627dd98097b665e3bf276ea7d9b473710d3df45c7
+8209 bytes/fixture9cvsb1zo/owned cleanup complete. Snapshot viewer empty/no error
+after revocation; trace.zip absent, exact request ordering not captured. Source scope
+fences correctly discard/decline old-scope reads; proof must wait parent refresh.
+New Web prep fpae-v106-web-artifact-cancellation-proof at2ae887e, branch
+feat/fpae-v106-artifact-cancellation-proof: ONLY e2e helper waits unavailable heading
+and disabled Revocation reason before historical reads. Guard/lint passed; runtime
+255 files EXACT match clean published2ae. Source0.61 pin representation preserved.
+Harness SHA2569718b4cbc32700387f25d7d8eb609c62d7399f0379d21bd83b8b13f91d669cff
+retained root artifacts/artifact-cancellation-proof-harness.json. No product change,
+commit/push/new Web CI. Native17 uses this Web prep +Source proof, other canonicals.
+After17 exit0/cleanup, update final Source handoff, guarded17-file promotion, clean
+commit, new report-specific all-six clean runtime qualifier with exact isolated
+harness provenance (old actual15 qualifier disabled), network guard then one Source
+full exact-head CI push. Source stays unpublished until gates complete. Continue.
+
+CURRENT source gate correction: original92002 EXIT1 after1132 passed/two expected
+skips/Starlettewarning2597.40s/180 typed/static/format/governance. Scanner found ONE
+known synthetic rejected user:pass at example.invalid in test_artifact_reader_settings
+line36. Original failed log preserved; owned DB finally cleanup/process exit observed.
+After reader exit, valid prep edit guard passed and ONLY exact negative-fixture line
+annotated '# pragma: allowlist secret -- rejected .invalid test'; no scanner/rule or
+test behavior change. Ruff passed. Separate security/audit remainder17542 ACTIVE,
+artifact-inspection-source-security-02.log; no redundant full test run. Do not claim
+original full gate success. Its tests remain valid with explicit separate remainder.
+Source PROOF tree remains FROZEN under actual16/68805 and has NOT received annotation.
+After proof exit, copy exact annotation there, focused screening, final handoff update.
+Promotion helper now requires original1132/2 + separate scanner0/audit + actual16 PASS/
+cleanup + exact annotation,17 verified paths. Source still unpublished. Original full
+run does NOT cover later HTTP hardening/fixture extension;20 focused/7 PG/180 typed
+and fresh actual16 remain separate evidence; final exact-head CI must cover all.
+Four other own exact CIs SUCCESS. Older active/full-gate statements below historical.
+Continue eligible scope after gates; no owner decision required for this known fixture.
+
 CURRENT Source late transport hardening/native16 supersedes actual15 promotion plan:
 All FOUR new owning CIs SUCCESS; Web2ae887e/50086943721 exact checkout/asserted SHA
 verified773 Angular/41 Python/security/audits/browser suites/image. Source original

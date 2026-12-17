@@ -1,5 +1,14 @@
 # Delivered artifact inspection — engineering qualification review
 
+CURRENT Source original1132/2 tests completed; its run failed one synthetic fixture
+scanner finding, preserved. Exact-line annotation/remainder succeeded scanner0/audit.
+Actual16 passed native task QA and replacement but whole failed cancellation browser
+inventory timing; its immutable failure1af17be2 remains unqualified. An isolated
+verification-only Web helper now waits parent revoked scope; its runtime is byte-
+identical to clean publishedWeb2ae, no product change or new Web CI. Fresh actual17
+active with explicit harness digest in CURRENT recovery checkpoint. No Source
+publication/current all-six clean qualifier yet; earlier pending text historical.
+
 CURRENT Source proof candidate additionally hardens the read transport: identity-only
 encoding is checked before decoding;16K chunks checked before accumulation; total25s
 stream deadline prevents a stalled/slow peer retaining the request indefinitely.
