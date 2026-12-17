@@ -2,6 +2,18 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+LATEST READERS: new actual assembly06 now ACTIVE, all six runtime trees/docs/Git
+frozen until exit. Agent full03 PASSED365/one skip185.60s/52 typed/static/format/
+security/audit with coding and QA containers opted in.47 focused schema/correction/
+native checks passed. Source full PostgreSQL13288 regression PASSED1080/two retained
+skips/Starlette warning2665.77s;173 typed/static/format passed. Security/audit and
+owned cleanup still ACTIVE, so no whole Source gate success claim; Source frozen.
+Actual06 uses qwen3.5:9b, explicit thinking-disable, canonical761-byte schema and safe
+field-only repair. Same8-call backend/32-call policy/4096 output cap/original deadlines.
+No prior exhausted grant or candidate resumed, no assembled success credit yet.
+
+Earlier LATEST/CURRENT READERS/ACTIVE blocks below are historical.
+
 LATEST: actual55185 FAILED, owned cleanup complete, fixtureyuvuaytf,
 failure SHA2564b87dea844d2d8a41f777d4577280d2add98d65203c8e97603af95b14a612d20.
 Typed diagnostics show two COMPLETE responses rejected invalid_schema; no patch/QA.
