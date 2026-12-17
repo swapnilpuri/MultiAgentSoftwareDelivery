@@ -1,5 +1,40 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT: fresh actual39115 PASSED whole application proof, owned cleanup complete.
+Fixturep6_0m1fq; original Infrastructure report
+artifacts/v106-delivery-runtime-83599e024866.json SHA256
+d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca.
+Installed local14B/16K/explicit tested thinking-disable; independent booking3/3,
+health1/1 and two exact disjoint inputs with fresh integrated4/4. Zero correction
+attempts.13 receipts, all four actual Chromium phases, owner controls, service
+replacement/reload, source/journal invariance, partial Temporal replay, cancellation
+and mandatory cleanup passed. Actual screenshot copied to workspace artifacts/
+assembly-p6_0m1fq-originated.png and visually inspected:3/3 independently verified,
+final acceptance pending, cost/ETA unknown. Planning/identity remain fixtures;
+cross-revision reuse and semantic coverage not exercised/assessed. No9B credit transfer.
+
+No actual reader remains. Source preparation full17068 STILL ACTIVE past92%; keep
+Source prep frozen until exit. Canonical Source782f944 remains CLEAN/unmodified;
+Source .60 reconciliation/promotion must wait for whole local gate success.
+Current clean LOCAL commits with final handoff scans0:
+Agent77c8e4036493309133b9847390e5a18130ceb4e3 (395/one skip plus separate TLS1),
+Gatewayd00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50 (148/8 typed),
+Webe312e5951a852a44945b177553f024d1016ee6ab (753 Angular/41 Python; runtime unchanged),
+Infraf9d2e3cffca7bd6f472add0cf3c207a208004501 (160/one skip/31 typed).
+Contracts11a87fcd174/63 documents+SSE/8 typed passed; final provenance handoff
+scan/local doc commit4520 ACTIVE. Contracts frozen until exit. No successor published
+or CI initiated. Source277/Agent78/Gateway21/Runtime26/Web251/Infra62 runtime files
+recorded in original report. Immutable equivalence sidecar requires all six later
+clean runtime hashes; DO NOT issue it while Source canonical still lacks .60.
+
+Next: Source complete gate, preserve preparation, copy verified exact files to clean
+canonical Source under guard, local commit, compare all six runtime fingerprints,
+write exclusive sidecar, controlled feature publication and own exact-head CI once.
+Continue eligible G3/G4 afterward; all14 completion credits false, review/G5 pending.
+Historical obligations, quarantine and protected merge/deployment boundaries hold.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT READERS: fresh actual39115 ACTIVE,
 artifacts/correction-actual-assembly-13.log. All six runtime trees/tests/docs/Git
 frozen until exit. Source preparation full17068 also ACTIVE past65%; Source prep

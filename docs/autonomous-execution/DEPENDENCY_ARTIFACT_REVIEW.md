@@ -2,6 +2,37 @@
 
 ## Current reconciliation
 
+Latest unpublished qualification: Agent395/one retained host skip/54 typed/security/
+audit, plus the separate native TLS host check1 passed3.54s; Infra160/one retained
+skip/31 typed/security/audit/Compose; Contracts clean local11a87fcd174/63 independent
+documents+SSE/8 typed/security/audit. Source .60 complete PostgreSQL gate remains
+active in its isolated preparation tree;53 focused producer checks passed earlier.
+No owning successor exact-head CI or protected merge is implied by local results.
+
+Actual12 independently verified booking3/3, health1/1 and assembled integration4/4,
+then whole harness failed in its collector before restart/replay. Original immutable
+failure1b51145cac87dab08d57b6d932b748f725d5b5759965d85429f5fa9e7bd95845
+and owned cleanup retained. Collector mock had invented binding_hash on the claim;
+real Source claim has five different fields. Corrected reader joins Source owner's
+exact grant binding, real claim target and native QA context identity/fence/expiry/
+profile/source commit. Adversarial mismatches deny. Fresh actual13 remains pending;
+partial12 is not rewritten or promoted into a whole proof or acceptance result.
+
+Actual9B named correction trials confirmed exact approved criteria delivery and
+Source hint hash custody, but repeatedly failed functional correction. Framework
+now rejects an exactly repeated failed text tree before tools; it does not assert
+that byte changes improve behavior. Native tests prove existing six-call budget
+denial and single charged retry inside an eight-call reservation. Unknown/incomplete
+generations still cannot automatically replay. No resource/deadline/authority widened.
+The fresh already-installed local14B model configuration is separate qualification;
+no prior9B success credit is transferred, no model pull or paid operation occurred.
+
+Source .60 local captured producer-byte pin69afc1215f451f6db5f449d4bb94674434649a79db56cebd81c74d5dbff1fcdc
+and LF-normalized/Git blobdc6fbf7c76ac628db6ed83ee7b2d74b62ff80975a08e8fa13b58c1f106698591
+encode the same document. Preserve this distinction in publication provenance.
+
+The prior reconciliation paragraphs below are historical stages.
+
 Source782f94423c6e0017dc69dc7764bf6412bee70262 exact CI50049743480 passed
 1080/two skips/173 typed/security/audit/image; full checkout/asserted SHA logs
 verified. Contracts7268793253fb4176aa8becf92c1d58402d87d8f0 exact CI50044018366
