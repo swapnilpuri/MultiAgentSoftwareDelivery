@@ -2,6 +2,17 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+ACTIVE READER actual73872, fixtureTEMP/masd-v106-delivery-3qd_e41u,
+owned project masd-v106-delivery-3ce18b34feab. Freeze all six runtime worktrees,
+tests/docs/Git until exit and mandatory cleanup. First actual booking candidate
+completed independent QA1/3; no assembled success credit. This fresh proof had no
+bounded correction allowance and no injected fault. Preserve failure evidence;
+do not edit/replay its artifacts or relax checks. The existing optional bounded
+correction process can be qualified in a separately labelled fresh proof under
+the original backend8/policy32; no exhausted allowance or original journal resets.
+Source full PostgreSQL13288 remains active separately, passing through13% so far;
+no whole gate success claim. Other full gates passed as recorded below.
+
 Published Source83c703e and Web46545f0 exact-head CI both SUCCESS; actual checkout
 and asserted full SHA logs verified. Source1049/two retained skips/168 typed/
 security/audit/image; Web753 Angular/41 Python/security/audits/browser/image.
