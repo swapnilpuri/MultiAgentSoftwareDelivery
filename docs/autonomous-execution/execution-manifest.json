@@ -1424,13 +1424,14 @@
   "next_eligible": [
     "project-workspace",
     "execution-and-intervention-ui",
-    "controlled-change"
+    "controlled-change",
+    "qa-and-independent-verification"
   ],
   "next_actions": [
-    "Complete Source0.53 controlled-change full PostgreSQL gate and actual explicit human approval/unknown-response/restart proof; freeze participating worktrees until readers exit",
-    "Publish only coherent clean controlled-change candidates after local verification, collect own exact checkout CI without redundant reruns, retain all original and failed-fixture evidence",
-    "Continue production worker hosting, in-flight recovery/correction, registered enhancements and every remaining approved canonical package",
-    "Preserve independent review, security, historical obligations, protected merge/post-merge and G5 owner acceptance"
+    "Collect each current published candidate own exact-head full CI and actual checkout logs; do not rerun obsolete heads or transfer parent evidence",
+    "Continue approved QA Studio test-plan/case/manual-evidence and requirement-criterion traceability under current authority; no acceptance or tool authority from task receipts",
+    "Continue integrated artifact carry-forward/reverification, broader interventions, acceptance/release and every remaining eligible canonical requirement in dependency order",
+    "Preserve security, independent review, historical obligations, protected merge/post-merge and G5 consolidated owner acceptance"
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -1810,6 +1811,86 @@
       "tests_passed": 44,
       "independent_ci": "not_run_local_only",
       "independent_review": "pending"
+    },
+    {
+      "repository_role": "central",
+      "commit": "40b8c4caf9a482c40379f0929873b07ce7581032",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49953507790,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "8be87fe3c90a4218faccd250ff82fb7c952a3219",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49971278642,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "29f0b24d4fc3efa50643c561f7ccb0f2866efc2d",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49971272969,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "web",
+      "commit": "58656b90efd882989042619f7ea8777a43840958",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49971292216,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "b8033a0826e9cd05052eaad0c4f3991e4dc44815",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49932867378,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "llm-gateway",
+      "commit": "5f8cbf571420ffe00c5e287ce41966fd6796d9e6",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49932839369,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "932e1947187ff4b3ba7e3c4e6a3d3a11d71aa9d6",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49971306095,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "local-orchestrator",
+      "commit": "5441f9f2aaeae78f4d5d1346a877a4f2d4a30073",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "completed_success",
+      "ci_run": 49930919215,
+      "independent_review": "pending",
+      "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
     }
   ],
   "verified_progress": {
@@ -1826,77 +1907,88 @@
     "agent_dependency_security": "orjson_removed_via_upstream_langgraph_family_updates_audit_and_independent_ci_passed",
     "local_model_proposals": "actual_ollama_gateway_langgraph_in_scope_proposal_passed_no_tools_or_product_execution_credit",
     "private_coding_tools": "actual_local_scoped_coding_and_independent_QA_passed_journals_unchanged_after_restart",
-    "owner_controls": "actual_Web_pause_resume_and_owned_restart_history_preserved_post_delivery_future_authority_revocation_passed_no_inflight_cessation_claim"
+    "owner_controls": "actual_Web_pause_resume_and_owned_restart_history_preserved_post_delivery_future_authority_revocation_passed_no_inflight_cessation_claim",
+    "controlled_change": "actual_human_impact_approval_stale_authority_exact_request_recovery_and_restart_proven_no_integrated_artifact_carry_forward_credit",
+    "quality_review": "actual_read_only_current_and_stale_task_receipt_matrix_and_restart_hashes_proven_no_criterion_or_product_acceptance_credit"
   },
   "publication": {
     "central": {
-      "commit": "80088c078300a07dd4e4d52a4cddb10845ac2b6e",
+      "commit": "40b8c4caf9a482c40379f0929873b07ce7581032",
       "pr": 36,
       "ci": "completed_success",
-      "ci_run": 49852006066,
+      "ci_run": 49953507790,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "contracts": {
-      "commit": "b6a14c66cc51747149250fa5789ce6a2c5a9ff80",
+      "commit": "8be87fe3c90a4218faccd250ff82fb7c952a3219",
       "pr": 17,
       "ci": "completed_success",
-      "ci_run": 49873425718,
+      "ci_run": 49971278642,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "590e1964cb55ec3dbc61271a45fb7551d9c6ab4e",
+      "commit": "29f0b24d4fc3efa50643c561f7ccb0f2866efc2d",
       "pr": 18,
       "ci": "completed_success",
-      "ci_run": 49874132201,
+      "ci_run": 49971272969,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "1e70144799e1aac059ff432aba69e003db6289eb",
+      "commit": "58656b90efd882989042619f7ea8777a43840958",
       "pr": 30,
       "ci": "completed_success",
-      "ci_run": 49873396863,
+      "ci_run": 49971292216,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "agent-service": {
-      "commit": "bbc6e24ece0db93b7193bf2ac3d6d26aed8eaaae",
+      "commit": "b8033a0826e9cd05052eaad0c4f3991e4dc44815",
       "pr": 5,
       "ci": "completed_success",
-      "ci_run": 49873503267,
+      "ci_run": 49932867378,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    "llm-gateway": {
+      "commit": "5f8cbf571420ffe00c5e287ce41966fd6796d9e6",
+      "pr": 6,
+      "ci": "completed_success",
+      "ci_run": 49932839369,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "infrastructure": {
-      "commit": "c0777c5c6900fbe665d7cb19f0f03529440d8d42",
+      "commit": "932e1947187ff4b3ba7e3c4e6a3d3a11d71aa9d6",
       "pr": 15,
       "ci": "completed_success",
-      "ci_run": 49851056437,
+      "ci_run": 49971306095,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "local-orchestrator": {
-      "repository": "swapnilpuri/masd-orchestrator-runtime",
-      "commit": "cf7cfbf65625225fceb49c462817e68bdb0e8a9c",
-      "branch": "feat/fpae-v106-foundation",
-      "private": true,
+      "commit": "5441f9f2aaeae78f4d5d1346a877a4f2d4a30073",
+      "pr": null,
       "ci": "completed_success",
-      "ci_run": 49722643644,
+      "ci_run": 49930919215,
       "independent_review": "pending",
       "merged": false,
-      "pr": null
+      "repository": "swapnilpuri/masd-orchestrator-runtime",
+      "branch": "feat/fpae-v106-foundation",
+      "private": true
     }
   },
   "active_work": {
-    "package": "controlled-change",
+    "package": "qa-and-independent-verification",
     "repository_roles": [
       "project-service",
       "web",
@@ -1904,8 +1996,17 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "material_change_actual_proof_passed_source_full_active_isolated_quality_foundation_in_progress",
+    "status": "manual_quality_0_55_source_full_regression_and_actual_canonical_proof_active",
     "source_files": [
+      "project_service/quality_plan_api.py",
+      "project_service/quality_plan_schema.py",
+      "project_service/quality_plan_database.py",
+      "migrations/versions/0033_manual_quality.py",
+      "web/src/app/quality-studio.ts",
+      "web/e2e/manual-quality-proof.ts",
+      "project_service/quality_api.py",
+      "project_service/quality_schema.py",
+      "web/src/app/quality-review-panel.ts",
       "project_service/change_api.py",
       "project_service/change_impact.py",
       "project_service/change_gate.py",
@@ -1928,6 +2029,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Canonical actual90245 PASSED with owned cleanup complete: v106-delivery-runtime-5fc0e2c655a9.json SHA256d6f8071806646575670b8cdf654ff0a5235545847150a5e1ba07f047e350f35c, fixtureyaud8pzh. All six later clean runtime fingerprints MATCHED. Source0.53 LOCALe00c85b parent full940/two skips/149 typed; canonical0.54 focused42/152 typed/zero secrets/clean audit. Web648 Angular/41 Python/full/security/audits; Contracts161/56 documents/full; Infra113/one skip/27 typed/full passed. Current Source29f0b24, Web58656b9, Contracts8be87fe, Infra932e194 published once for own CI; parent Source0.53 was not separately published. Draft PR descriptions updated, no merges. Preparation-only95584 and expired environment-paused96440 evidence remain distinct.",
       "Corrected actual19379 PASSED, report v106-delivery-runtime-df7de1dd2547.json SHA2567d267433d61f665323907ae7f1daf1d927fb0c6724d82469caa5733a5745d379, fixturek2pp4sft. Explicit material approval, lost-response reload GET recovery, same audit after Source restart, unchanged-authority reissue denied,13 events/one grant/original and journals unchanged. Original failed78901 preserved. Source corrected full14840 remains active/frozen (149 typed); four ordering regressions passed after two demonstrated failures. Web7cd9f6e full635/41 qualified, own CI49951023319 in progress. Contracts909e3dd full159/55 schemas and own CI49951006744 success (checkout logs pending). Infra2a0cf90 full113/one skip/27 typed and own CI49951035719 success with actual checkout logs verified. Six runtime file fingerprints matched the actual proof; no parent CI transfer. Isolated same-repository Source QA worktree has read-only0.54 matrix:41 focused PostgreSQL/exporter checks plus one additive contract check passed,152 typed, zero secrets; no full/actual/CI/product acceptance credit. QA remains preparation only until canonical reconciliation.",
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
       "Non-root rebuilt exact-head Service image verifies read-only source with network disabled, rootfs read-only and capabilities dropped",
@@ -2299,6 +2401,76 @@
       "independent_review": "pending",
       "merged": false,
       "draft": true
+    },
+    {
+      "classification": "superseded_publication_metadata_preserved_before_canonical_quality_candidate",
+      "records": {
+        "central": {
+          "commit": "80088c078300a07dd4e4d52a4cddb10845ac2b6e",
+          "pr": 36,
+          "ci": "completed_success",
+          "ci_run": 49852006066,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "contracts": {
+          "commit": "b6a14c66cc51747149250fa5789ce6a2c5a9ff80",
+          "pr": 17,
+          "ci": "completed_success",
+          "ci_run": 49873425718,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "project-service": {
+          "commit": "590e1964cb55ec3dbc61271a45fb7551d9c6ab4e",
+          "pr": 18,
+          "ci": "completed_success",
+          "ci_run": 49874132201,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "web": {
+          "commit": "1e70144799e1aac059ff432aba69e003db6289eb",
+          "pr": 30,
+          "ci": "completed_success",
+          "ci_run": 49873396863,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "agent-service": {
+          "commit": "bbc6e24ece0db93b7193bf2ac3d6d26aed8eaaae",
+          "pr": 5,
+          "ci": "completed_success",
+          "ci_run": 49873503267,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "infrastructure": {
+          "commit": "c0777c5c6900fbe665d7cb19f0f03529440d8d42",
+          "pr": 15,
+          "ci": "completed_success",
+          "ci_run": 49851056437,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "local-orchestrator": {
+          "repository": "swapnilpuri/masd-orchestrator-runtime",
+          "commit": "cf7cfbf65625225fceb49c462817e68bdb0e8a9c",
+          "branch": "feat/fpae-v106-foundation",
+          "private": true,
+          "ci": "completed_success",
+          "ci_run": 49722643644,
+          "independent_review": "pending",
+          "merged": false,
+          "pr": null
+        }
+      }
     }
   ],
   "material_blockers": [
@@ -2331,14 +2503,12 @@
     }
   ],
   "session_boundary": {
-    "type": "material_blocker_mandatory_independent_ci",
-    "date": "2026-12-15",
-    "reason": "GitHub account billing prevents mandatory jobs from starting",
-    "resume_rule": "After account recovery rerun current failed exact-head jobs, collect results; revalidate all current heads and approved mains before editing/publishing",
-    "unaffected_local_work_completed": "UX readiness, local Orchestrator and isolated PostgreSQL Temporal recovery candidates preserved; no gate completion credit",
-    "implementation_resume_point": "Roadmap and dependency DAG, trusted repository verification, application execution authority and actual dispatch after mandatory CI recovery",
-    "central_checkpoint_publication": "Local commit only while Actions account billing is blocked; do not claim remote CI for this checkpoint",
-    "status": "resolved_owner_authorized_runtime_CI_established_autonomous_G3_engineering_continues"
+    "type": "active_autonomous_engineering",
+    "status": "recovered_environment_pause_fresh_canonical_proof_passed_G3_continues",
+    "reason": "A 6123s environment pause expired a disposable grant. Original expiry preserved; owned cleanup completed; fresh bounded canonical proof90245 passed. No current material blocker or financial/protected change.",
+    "resume_rule": "Revalidate current publication heads, latest durable checkpoint and exact candidate CI; continue eligible G3/G4 without routine approval.",
+    "implementation_resume_point": "QA test plans/cases/manual evidence and criterion traceability, followed by remaining approved integration/acceptance scope.",
+    "product_acceptance": "G5 pending"
   },
   "scoped_orchestrator_publication": {
     "authority_id": "orchestrator-repository-authorization-2026-12-15",
@@ -2349,5 +2519,17 @@
     "status": "created_private_exact_initial_head_CI_passed",
     "ci_run": 49677416766
   },
-  "external_orchestrator_publication_rule": "No blanket publication authority; the separately pinned explicit owner exception applies only to the named private runtime repository and controlled clean-root feature lineage."
+  "external_orchestrator_publication_rule": "No blanket publication authority; the separately pinned explicit owner exception applies only to the named private runtime repository and controlled clean-root feature lineage.",
+  "session_boundary_history": [
+    {
+      "type": "material_blocker_mandatory_independent_ci",
+      "date": "2026-12-15",
+      "reason": "GitHub account billing prevents mandatory jobs from starting",
+      "resume_rule": "After account recovery rerun current failed exact-head jobs, collect results; revalidate all current heads and approved mains before editing/publishing",
+      "unaffected_local_work_completed": "UX readiness, local Orchestrator and isolated PostgreSQL Temporal recovery candidates preserved; no gate completion credit",
+      "implementation_resume_point": "Roadmap and dependency DAG, trusted repository verification, application execution authority and actual dispatch after mandatory CI recovery",
+      "central_checkpoint_publication": "Local commit only while Actions account billing is blocked; do not claim remote CI for this checkpoint",
+      "status": "resolved_owner_authorized_runtime_CI_established_autonomous_G3_engineering_continues"
+    }
+  ]
 }

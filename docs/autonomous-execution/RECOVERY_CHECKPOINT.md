@@ -1,5 +1,178 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT EXECUTION: MANUAL QA 0.55 LOCAL CANDIDATE
+
+All four published 0.54 mandatory CI runs below completed SUCCESS; actual checkout
+and asserted exact candidate SHA logs were independently inspected. Source CI
+946 passed/two retained skips. No old-head CI credit is transferred to dirty0.55.
+
+Current uncommitted Source0.55 adds bounded manual QA plans, explicit procedure
+review and append-only human observations with captured actor/tenant provenance.
+All observations remain human_attestation_unverified, independently_verified=false,
+product acceptance/execution authority false. Material-change approval stales the
+plan without erasing historical observations. Migration0033 applies only to owned
+disposable test databases during this qualification.
+
+Source focused53 passed in182.84s; Contracts full163/57 OpenAPI/SSE documents,
+zero secrets/clean audit passed. Web83568 COMPLETED full671 Angular/41 Python,
+build/static/security/audits; retained initial588.49KB warning. Source62470 ACTIVE.
+Web focused20893 output unavailable after recovery; full current evidence supersedes
+that missing log without inventing its result. Infrastructure full113/one retained
+skip/27 typed/security/audit/Compose passed after fixing a static nullable check.
+Actual manual-QA canonical44307 ACTIVE, fixtureTEMP/masd-v106-delivery-x7z7087v.
+FREEZE all six participating runtime trees until exit. Browser proof is implemented
+but not yet qualified. Central full100/security/audit passed. Existing
+canonical0.54 report below remains unchanged. Continue this narrow slice then
+remaining eligible G3/G4; all package credits/G5/historical obligations retained.
+
+LATEST COHERENT CANONICAL QA CANDIDATES PUBLISHED
+
+Fresh exact canonical90245 PASSED, owned cleanup complete. Infrastructure/
+artifacts/v106-delivery-runtime-5fc0e2c655a9.json SHA256
+d6f8071806646575670b8cdf654ff0a5235545847150a5e1ba07f047e350f35c,
+fixture TEMP/masd-v106-delivery-yaud8pzh. No preparation override. Native coding/
+separate QA, human rejection/material approval, committed-response loss/reload
+GET recovery, partial replay and owned replacements passed. Current and stale
+quality hashes survived their corresponding restarts.13 events/one grant,
+original/journals retained, acceptance false. All six later CLEAN canonical
+runtime fingerprints separately MATCHED this actual proof before publication.
+
+Published existing controlled feature heads and THEIR OWN mandatory CI:
+- Source29f0b24d4fc3efa50643c561f7ccb0f2866efc2d,49971272969 SUCCESS.
+- Contracts8be87fe3c90a4218faccd250ff82fb7c952a3219,49971278642 SUCCESS.
+- Web58656b90efd882989042619f7ea8777a43840958,PR49971292216 SUCCESS.
+- Infra932e1947187ff4b3ba7e3c4e6a3d3a11d71aa9d6,49971306095 SUCCESS.
+Draft PR18/17/30/15 descriptions rewritten around current scope/validation;
+all returned draft=true, merged=false. Source0.53 e00c85b was LOCAL only, avoiding
+an unnecessary intermediate CI. Parent full940/two skips/149 typed and current
+Source focused42/152 typed/security/audit are separate local evidence; mandatory
+full0.54 CI946/two skips now passed. Web648/41/full/security/audits, Contracts161/56
+schemas/full, Infra113/one skip/27 typed/full qualified. No old CI transfer.
+
+Unchanged Agentb8033a0/49932867378, Gateway5f8cbf5/49932839369 and private
+Runtime5441f9f/49930919215 remain SUCCESS with exact checkout logs verified.
+Central40b8c4c/49953507790 SUCCESS with exact checkout logs verified; newer
+checkpoint/manifest updates local until next coherent commit. Publication map
+now records all eight current repositories, retaining its old values in history.
+No live local reader remains. Continue QA plans/cases/manual evidence and broader
+requirements while collecting current immutable-head CI. All14 package completion
+credits remain false; independent consolidated review/G4/G5 and historical
+obligations remain open. No protected/financial/quarantine operations.
+
+FRESH CANONICAL PROOF ACTIVE AFTER ENVIRONMENT RECOVERY
+
+Expired actual96440 exited1 after intentionally stopping only its owned browser;
+owned cleanup completed and old containers are absent. TEMP/masd-v106-delivery-
+akstiyjf retained native journals, screenshots/browser logs and replay history.
+Its failure-observation.json is unavailable (the collector did not persist one);
+do not invent a hash or treat that run as qualified. Expiry was independently
+observed by read-only SQL before cleanup, as recorded below. No expired grant was
+extended or reused. Source96564 finalized42/152 typed/zero secrets/clean audit.
+
+Fresh canonical actual90245 ACTIVE with the same verified file set and all QA/
+change/decision/independent opt-ins, no source preparation override. Freeze all
+six participating canonical runtime trees until exit. Then preserve exact new
+report, clean coherent Source/Web/Infra feature commits, current Contracts local
+8be87fe, and mandatory own exact-head CI. Continue eligible G3/G4 afterward.
+
+EXECUTION ENVIRONMENT PAUSE RECOVERED; EXPIRED FIXTURE CONTAINED
+
+A requested30s wait returned after6123.2324s. On recovery clock read
+2026-12-17T03:45:11Z, canonical actual96440 had passed first native/UI phase
+(2.7m) and only then resumed its owned-service restart. Read-only owned PG query
+confirmed grant expiry2026-12-17T02:10:23.981913Z, current DB time
+2026-12-17T03:45:54.225796Z, expires_at>now false. No expiry/budget was increased.
+Aborted only verified owned Playwright PID39280/parent46360 so runner can preserve
+failure observation and perform owned cleanup; collect96440 exit before edits or
+starting another fixture. This is an expired environment-paused proof, not product
+acceptance or a waiver of current authority. Original native/QA/UI evidence stays.
+
+Source96564 COMPLETED42 canonical PostgreSQL/contract/exporter checks in110.15s,
+152 typed/static/format/zero secrets/clean audit. Parent full940/two skips remains
+separate, and no full0.54 or own CI claim is made. After owned cleanup, run fresh
+exact canonical proof with original bounded policy/new explicit fixture grant,
+then clean coherent feature commits/own CI. Do not renew/reuse expired fixture.
+
+CANONICAL QA RECONCILIATION AND EXACT FILE PROOF ACTIVE
+
+Source full14840 COMPLETED:940/two retained skips in1840.54s,149 typed/static/
+format/governance/all36 exporters/zero secrets/clean audit. Qualified0.53 saved
+as LOCALe00c85b30cda551da5aec5907bf95789407ed19c, not published (no avoidable
+intermediate CI). Copied only six QA-specific files plus two reviewed main/
+historical-view registrations from preparation; retained canonical handoff and
+all existing implementation. Canonical0.54 focused96564 ACTIVE:152 typed/static/
+format passed,42 PostgreSQL/contract/exporter tests reached100%, final result/
+security/audit still to collect. Freeze canonical Source until exit.
+
+Exact reconciliation fingerprint initially differed from preparation report only
+in20 historical JSON pins' LF/CRLF bytes; executable source and parsed JSON values
+were explicitly verified identical. No historical pin was rewritten to force a
+match, and no byte-exact canonical proof was claimed from the preparation report.
+Canonical runtime hash d10889cb2873a18fbad5fecb9c9868c49bb577c13755a87c3c4980f508471b06.
+
+Fresh exact canonical actual96440 ACTIVE, fixture TEMP/masd-v106-delivery-akstiyjf,
+all quality/material-change/decision/independent-progress opt-ins, NO preparation
+override. Freeze canonical Source/Web/Infra/Agent/Gateway/Runtime through exit.
+Then bind clean commits to this actual canonical file set and publish one coherent
+Source successor plus existing feature successors for their own mandatory CI.
+Source preparation worktree preserved; after canonical advancement its old head
+is stale under preparation guard and must not be committed/published.
+
+LATEST ACTUAL QA PROOF PASSED; CANONICAL SOURCE FINAL AUDIT ACTIVE
+
+Actual95584 PASSED with owned cleanup complete. Infrastructure/artifacts/
+v106-delivery-runtime-6cfa80f59ad6.json SHA256
+28aadb6fb59c83b9c74f6b98e2da10aa0463025414d12333c9a723fdd72887a0,
+fixture TEMP/masd-v106-delivery-o9bhfzd8. Original report correctly labels Source
+preparation-only path, dirty heads and six runtime hashes; pre/post fingerprints
+matched. Native independent evidence and read-only QA before/after approval/
+revocation/restarts, partial history replay and exact lost-response GET recoveries
+passed;13 events/one grant/original/tool journals retained. Before-change quality
+content hash and post-change stale quality content hash each survived owning
+service restart. Product acceptance remains false. No new authority/cessation.
+
+Source14840 regression940 PASSED/two retained skips in1840.54s,149 typed/static;
+final secret scan/audit still ACTIVE: original Source frozen until exit. All actual
+readers ended, other runtime trees released. QA local Source42 focused/152 typed/
+zero secrets; Web648/41/full/security/audits; Contracts161/56 schemas/full; Infra113/
+one skip/27 typed/full qualified. Contracts clean LOCAL8be87fe3c90a4218faccd250ff82fb7c952a3219,
+own0.54 CI pending. Web/Infra are dirty successors of7cd9f6e/2a0cf90, parent CI
+does not qualify them. Preserve preparation path and copy only QA-specific delta
+after qualified canonical Source0.53 local commit; match canonical runtime hash
+against the actual preparation report before coherent publication/own exact CI.
+
+LIVE QUALITY EVIDENCE VALIDATION
+
+Central40b8c4caf9a482c40379f0929873b07ce7581032 own CI49953507790 SUCCESS,
+actual checkout/asserted SHA verified; full100/7 typed/security/audit qualified.
+Controlled Web7cd9f6e PR49951023319/push49951015206 SUCCESS, PR actual checkout
+logs verified. Contracts909e3dd/49951006744 and Infra2a0cf90/49951035719 SUCCESS
+with actual exact-checkout logs verified. No redundant reruns.
+
+QA successor local gates: Source preparation0.54 four PostgreSQL behavior tests
+plus all37 exporters PASSED41, additive contract PASSED1,152 typed/zero secrets.
+Web corrected full65597 PASSED648 Angular/41 Python/build/static/security/audits;
+earlier97243 stopped on three nonsecret scan-status enum false positives, now
+three narrowly annotated lines and zero findings with scanner unchanged. Bundle
+588.26KB/CSS/DecimalPipe warnings retained. Contracts79378 full161/56 OpenAPI+SSE/
+security/audit PASSED. Infra final113/one skip/27 typed/full/security/audit/Compose
+PASSED after optional source-preparation and quality proof additions.
+
+Actual QA95584 ACTIVE, fixture TEMP/masd-v106-delivery-o9bhfzd8. It explicitly uses
+guard-verified preparation-only Source fpae-v106-project-service-qa plus canonical
+Web/Agent/Gateway/Runtime/Infra; no production publication. Freeze these six
+participating trees through exit. Original canonical Source full14840 ACTIVE past
+84%; freeze its files and HEAD through both readers, including preparation's
+canonical-head authority. No raw-secret/paid/protected/quarantine action.
+
+Next qualify actual QA before/after material approval and service restart,
+preserve every report/failure, and finish original Source full. Save qualified0.53
+as a clean LOCAL commit, reconcile only QA-specific delta into canonical Source,
+then publish one coherent current Source candidate for mandatory exact-head full
+CI rather than triggering avoidable intermediate Source CI. State the separate
+local parent-full and successor-focused evidence accurately; do not transfer CI
+or invent a full successor result. Continue all remaining eligible G3/G4 work.
+
 CURRENT PUBLICATION AND ISOLATED QA PREPARATION
 
 Controlled-change candidates published only to existing feature branches:
