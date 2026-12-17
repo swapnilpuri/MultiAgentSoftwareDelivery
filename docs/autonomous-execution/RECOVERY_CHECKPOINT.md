@@ -1,5 +1,35 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT READERS: actual54739 ACTIVE, rootlog
+artifacts/correction-actual-assembly-10.log. Freeze all six runtime trees, tests,
+docs and Git until exit: Source preparation fpae-v106-project-service-failure-diagnostics
+at782f944, Agentedf00b6, Gateway5f8cbf5, Runtime5441f9f, Web46545f0, Infra5cbecdf.
+Source .60 full PostgreSQL17068 also ACTIVE, rootlog
+artifacts/correction-source-full-01.log; Source prep stays frozen until both exit.
+Fresh actual explicitly opts named correction hints, installed qwen3.5:9b/native
+thinking/verified16K context, original backend8/policy32/output4096/one-correction
+reservation. No exhausted prior scope/artifact replay or injected failure.
+
+Agent full08 PASSED391/one retained host opt-in skip191.47s/54 typed/static/format/
+zero secrets/clean audit with real coding and QA container opt-ins. Final handoff
+scan0 passed. Independent Source .60 consumer/pin/actual synthetic DTO roundtrip
+and new native feedback hash custody included. Producer pin SHA256
+69afc1215f451f6db5f449d4bb94674434649a79db56cebd81c74d5dbff1fcdc.
+Infra full02 PASSED157/one retained skip/31 typed/static/format/security/audit/
+Compose; final handoff scan0. New qualifier joins exact Source named failure,
+pass-through captured reply and one native feedback hash. Neither qualifies a
+model correction or assembled application until actual independent results pass.
+Contracts full01 regression174/8 typed/security/audit passed; independent63-document
+validation remains ACTIVE2406, so no whole Contracts gate claim yet.
+
+Source53 focused PostgreSQL checks passed177.48s, including nine API negatives/
+custody cases, additive contract and all43 exporter reproductions. Count-only
+failure cannot become named observations. Earlier nine-test batch passed50.57s.
+All14 completion credits false, G3 active/G4/G5 open. No successor publication or
+CI initiated. All historical obligations, quarantine and protected boundaries hold.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT: Source 782f94423c6e0017dc69dc7764bf6412bee70262 own CI50049743480
 SUCCESS, actual checkout/asserted SHA verified in job154292816341 logs:
 1080 passed/two retained skips,173 typed,zero secrets,clean audit,image passed.

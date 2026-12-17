@@ -1,4 +1,34 @@
-# Dependency artifact integration review — unpublished 0.59
+# Dependency artifact integration review — 0.59 and unpublished 0.60
+
+## Current reconciliation
+
+Source782f94423c6e0017dc69dc7764bf6412bee70262 exact CI50049743480 passed
+1080/two skips/173 typed/security/audit/image; full checkout/asserted SHA logs
+verified. Contracts7268793253fb4176aa8becf92c1d58402d87d8f0 exact CI50044018366
+passed172/62 documents/SSE/8 typed/security/audit. New .60 Source preparation at
+the same base adds a read-only named-failure projection for the exact already
+admitted correction.53 owned PostgreSQL checks passed, including all43 exporter
+reproductions. Complete .60 Source gate active; Source prep remains frozen and
+cannot commit/publish. Agent .60 full gate active; no whole successor claim yet.
+
+This resolves an observed correction-quality diagnostic gap, not architecture or
+execution expansion. Actual09 a64drgii confirmed exact approved input propagation
+but original/correction still2/3, health1/1, dependent integration blocked. All
+negative proofs/owned cleanups retained. Source only emits strict names/outcomes
+and immutable receipt references after current assigned-worker/fence/profile and
+complete independent failure validation. Sealed expected requests/status/JSON,
+recipe/output and private paths are excluded. Count-only evidence cannot become
+named evidence; revocation removes access without deleting historical receipts.
+
+Agent opt-in profile1.3 consumes exact scoped hints inside the existing charged
+feedback operation, stores their hash in its native journal and charges prompt
+bytes to the current context. No extra generation/retry/tool allowance. Fixture
+capture is pass-through only; qualifier joins Source named receipt, captured reply
+and exact native event. New Infra157/one skip/31 typed/security/audit/Compose passed.
+Actual assembled success, semantic coverage, carry-forward, independent review,
+own successor CI and final acceptance remain open. All14 completion credits false.
+
+The earlier verification/status paragraphs below record historical stages.
 
 Engineering review under the existing v1.0.6 authority and the sequencing recorded
 in CONTROLLED_CHANGE_REVIEW. This does not replace mandatory independent review.
