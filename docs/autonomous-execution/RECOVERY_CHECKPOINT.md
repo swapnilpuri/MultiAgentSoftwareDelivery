@@ -1,5 +1,69 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT Native task-activity proof18/session90107 EXIT0, owned cleanup complete.
+Original Infra task-activity prep report v106-delivery-runtime-b34571dad4f9.json
+SHA256 ba75eeeab8c01759c6c7d47186676079e57fa01460be662e3122e4e99e2f0587.
+Root artifacts/task-activity-native18-preparation-evidence.json SHA256
+73cbde8ceeaa6e7e070f746f40b413e4dd9b2e3e01c997ecfa0513521a10c794 binds all six
+executed runtime fingerprints to still-current prepared bytes, NOT clean commits.
+Three Source task/worker/claim/reservation/receipt observations survive owned service
+replacement and revocation with identical retained fields. Tool liveness remains
+not_observed, current-scope verification not_assessed, cost/ETA unknown, acceptance
+pending. Existing assembly4/4 and artifact custody/recovery proof passed; source
+and journals unchanged, partial application history replay. Planning/identity remain
+explicit engineering fixtures, no semantic/cross-revision/full-product credit.
+Preserved screenshot task-activity-native18-originated.png visually inspected:
+three truthful recorded QA observations, coding reserved/recorded calls distinct,
+unknown cost/ETA and pending final acceptance. No manual a11y/spoken credit.
+Native reader exited, selected trees thawed EXCEPT Source prep: whole30102 remains
+ACTIVE past25%; do not mutate it. Web whole787/41, Contracts190/66 documents+SSE,
+Infra171/one retained skip passed with their recorded security/audit/static gates.
+Published Source305 owning CI50097407122 remains ACTIVE, no rerun. New task-activity
+preparations remain unpublished; exact-head CI/clean-runtime qualification separate.
+Continue full Source gate, guarded promotion/own CI and remaining approved scope.
+Earlier ACTIVE native18 and Web71017 entries below are historical observations.
+All14 credits false; G3 active, G4/G5/independent/protected/postmerge/history retained.
+
+
+CURRENT AEP Phase1 native18/session90107 ACTIVE; Source whole30102 ACTIVE past12%.
+Freeze ALL SIX native-selected runtime trees: Source/Web/Infra task-activity preps,
+canonical Agentaf833/Gatewayd00/Runtime544; Source whole reader also freezes its prep.
+Web whole787 Angular/41 Python/static/format/build/security/audits PASSED; retained
+bundle/CSS/DecimalPipe warnings. Later e2e-only shared-verifier locator scoped to
+task row, lint passed. Contracts full190/66 independent documents+SSE/8 typed/security/
+audit and Infra full171/one retained skip/33 typed/security/audit/Compose PASSED.
+Source focused51 PostgreSQL/new protocol/all45 exporters/183 typed remains separate.
+Native18 includes assembly/casehints/artifactinspection/taskactivity flags, existing
+local14B16K/thinking-disabled. Validates truthful Source observations across owning
+service replacement/revocation, without liveness/current-scope/cost/ETA assertions.
+Source published305 own exact CI50097407122/job154459624169 still ACTIVE scripts.check;
+no rerun/new CI. No task-activity prep commit/publication. Prior actual17 qualification
+1040122c remains for its recorded heads only. Continue after gates, preserve histories.
+
+CURRENT next eligible AEP Phase1 task activity, isolated UNPUBLISHED preparations:
+Source fpae-v106-project-service-task-activity at305a643, Web fpae-v106-web-task-
+activity at2ae887e, Contracts fpae-v106-contracts-task-activity at429d489, Infra
+fpae-v106-infrastructure-task-activity at1542f05; per-repo branchfeat/fpae-v106-task-
+activity. Guards PASSED edit; inspect/edit/test ONLY, no prep commit/publication.
+Source owner Source-only observations (no runtime/provider/write), reserved vs
+recorded calls, expired unresolved outcome unknown, no liveness/current-scope/cost/
+ETA/acceptance claim.51 PostgreSQL/new contract/all45 exporters passed177.17s,
+183 typed/static. Web21 focused/typecheck passed including omission/foreign/hash/
+authority/liveness/cost denial, delayed identity drop and refresh coalescing.
+Contracts full190/66 independent OpenAPI+SSE/8 typed/security/audit PASSED;
+Infra full171/one retained skip/33 typed/security/audit/Compose PASSED.
+Source0.62 normalized06c2cb80d5e2cad3a588edccc511030de457e17b7f22d3b753050568dafb9b6c
+additive, no migration. Source whole30102 and Web whole71017 ACTIVE; freeze BOTH
+preps until reader exits. Source public305 own CI50097407122/job154459624169 ACTIVE,
+all four other current own CIs SUCCESS. No reruns. Preserve actual17 clean proof
+1040122c for recorded commits only, no transfer to new preparations.
+Next: finish local gates, run fresh native browser/service/recovery/revocation
+observation proof using prepared Source/Web/Infra (freeze all selected trees),
+complete Source305 owning CI verification, then guarded promotion/own successor CI
+only after current slice qualifies. Continue remaining approved scope, no routine
+stop. TASK_ACTIVITY_REVIEW.md records exact semantics/gaps; all14 credits false,
+G3 active/G4/G5 and all historical/quarantine/independent/protected obligations.
+
 CURRENT Source305a643e889ddc5607502759a8a5be1852571420 CLEAN/PUBLISHED once,
 feat/fpae-v106-delivery /PR18 draft/unmerged, own full exact-head CI50097407122 ACTIVE.
 Successful NETWORK feature guard inspected AFTER clean-runtime qualification and
