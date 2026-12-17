@@ -1824,11 +1824,11 @@
     },
     {
       "repository_role": "contracts",
-      "commit": "8be87fe3c90a4218faccd250ff82fb7c952a3219",
+      "commit": "a4f23a244e8582142ba9b675cbee799357b82fbf",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "independent_ci": "completed_success",
-      "ci_run": 49971278642,
+      "ci_run": 49984418754,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
     },
@@ -1844,11 +1844,11 @@
     },
     {
       "repository_role": "web",
-      "commit": "58656b90efd882989042619f7ea8777a43840958",
+      "commit": "5964d31b01e24deb2c70af088cb3d692ae3eb539",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "completed_success",
-      "ci_run": 49971292216,
+      "independent_ci": "in_progress",
+      "ci_run": 49984438522,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
     },
@@ -1874,11 +1874,11 @@
     },
     {
       "repository_role": "infrastructure",
-      "commit": "932e1947187ff4b3ba7e3c4e6a3d3a11d71aa9d6",
+      "commit": "e0f08fff0bc16f2159915f97892dd7613d8d5c4c",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "independent_ci": "completed_success",
-      "ci_run": 49971306095,
+      "ci_run": 49984449348,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
     },
@@ -1922,10 +1922,10 @@
       "draft": true
     },
     "contracts": {
-      "commit": "8be87fe3c90a4218faccd250ff82fb7c952a3219",
+      "commit": "a4f23a244e8582142ba9b675cbee799357b82fbf",
       "pr": 17,
       "ci": "completed_success",
-      "ci_run": 49971278642,
+      "ci_run": 49984418754,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1940,10 +1940,10 @@
       "draft": true
     },
     "web": {
-      "commit": "58656b90efd882989042619f7ea8777a43840958",
+      "commit": "5964d31b01e24deb2c70af088cb3d692ae3eb539",
       "pr": 30,
-      "ci": "completed_success",
-      "ci_run": 49971292216,
+      "ci": "in_progress",
+      "ci_run": 49984438522,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1967,10 +1967,10 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "932e1947187ff4b3ba7e3c4e6a3d3a11d71aa9d6",
+      "commit": "e0f08fff0bc16f2159915f97892dd7613d8d5c4c",
       "pr": 15,
       "ci": "completed_success",
-      "ci_run": 49971306095,
+      "ci_run": 49984449348,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1996,7 +1996,7 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "manual_quality_0_55_source_full_regression_and_actual_canonical_proof_active",
+    "status": "manual_quality_passed_native_QA_receipt_UI_successor_actual_and_full_gates_active",
     "source_files": [
       "project_service/quality_plan_api.py",
       "project_service/quality_plan_schema.py",
@@ -2029,6 +2029,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Manual QA actual44307 PASSED, owned cleanup complete. v106-delivery-runtime-0d04435e7bf4.json SHA256a5535b0dceee0820d0490776ae470da732df7441e99bb472c0cbe430a9a02011, fixturex7z7087v. Once-only manual plan/review/result committed503 reload exact GET recovery, unchanged history across owned replacements, stale manual credit after material approval. Claims unverified; acceptance false. Native13 receipts/one grant/original and journals retained; partial replay passed. Six runtime fingerprints matched. Source focused53, Contracts full163/57 schemas, Web full671/41/build/security/audits, Infra113/one skip/27 typed/full passed. Source full62470 active; no successor Source commit/CI credit.",
       "Canonical actual90245 PASSED with owned cleanup complete: v106-delivery-runtime-5fc0e2c655a9.json SHA256d6f8071806646575670b8cdf654ff0a5235545847150a5e1ba07f047e350f35c, fixtureyaud8pzh. All six later clean runtime fingerprints MATCHED. Source0.53 LOCALe00c85b parent full940/two skips/149 typed; canonical0.54 focused42/152 typed/zero secrets/clean audit. Web648 Angular/41 Python/full/security/audits; Contracts161/56 documents/full; Infra113/one skip/27 typed/full passed. Current Source29f0b24, Web58656b9, Contracts8be87fe, Infra932e194 published once for own CI; parent Source0.53 was not separately published. Draft PR descriptions updated, no merges. Preparation-only95584 and expired environment-paused96440 evidence remain distinct.",
       "Corrected actual19379 PASSED, report v106-delivery-runtime-df7de1dd2547.json SHA2567d267433d61f665323907ae7f1daf1d927fb0c6724d82469caa5733a5745d379, fixturek2pp4sft. Explicit material approval, lost-response reload GET recovery, same audit after Source restart, unchanged-authority reissue denied,13 events/one grant/original and journals unchanged. Original failed78901 preserved. Source corrected full14840 remains active/frozen (149 typed); four ordering regressions passed after two demonstrated failures. Web7cd9f6e full635/41 qualified, own CI49951023319 in progress. Contracts909e3dd full159/55 schemas and own CI49951006744 success (checkout logs pending). Infra2a0cf90 full113/one skip/27 typed and own CI49951035719 success with actual checkout logs verified. Six runtime file fingerprints matched the actual proof; no parent CI transfer. Isolated same-repository Source QA worktree has read-only0.54 matrix:41 focused PostgreSQL/exporter checks plus one additive contract check passed,152 typed, zero secrets; no full/actual/CI/product acceptance credit. QA remains preparation only until canonical reconciliation.",
       "Application authority full Service gate: 552 tests plus two provider skips; final focused authority/verifier/contract suite 32 passed and archived/role readiness tests passed",
@@ -2469,6 +2470,38 @@
           "independent_review": "pending",
           "merged": false,
           "pr": null
+        }
+      }
+    },
+    {
+      "classification": "superseded_before_manual_quality_candidate",
+      "repositories": {
+        "web": {
+          "commit": "58656b90efd882989042619f7ea8777a43840958",
+          "pr": 30,
+          "ci": "completed_success",
+          "ci_run": 49971292216,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "contracts": {
+          "commit": "8be87fe3c90a4218faccd250ff82fb7c952a3219",
+          "pr": 17,
+          "ci": "completed_success",
+          "ci_run": 49971278642,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "infrastructure": {
+          "commit": "932e1947187ff4b3ba7e3c4e6a3d3a11d71aa9d6",
+          "pr": 15,
+          "ci": "completed_success",
+          "ci_run": 49971306095,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
         }
       }
     }

@@ -1,5 +1,17 @@
 # Quality evidence engineering checkpoint
 
+Latest0.55 actual canonical44307 PASSED, owned cleanup complete:
+`artifacts/v106-delivery-runtime-0d04435e7bf4.json`, SHA256
+a5535b0dceee0820d0490776ae470da732df7441e99bb472c0cbe430a9a02011.
+Four browser phases prove once-only manual save/review/result despite committed503,
+reload exact-GET recovery, retained history across owned replacements and stale
+scope after material approval. Same unverified manual claims remain inspectable;
+no product acceptance or independent-review credit. Native13 receipts/one grant,
+original/journals unchanged and partial Temporal replay passed. Six runtime hashes
+still match. Web5964d31/Contractsa4f23a2/Infrae0f08ff published for own
+CI49984438522/49984418754/49984449348; Source full62470 remains active/frozen.
+Earlier active-run notes below are historical; this result supersedes them.
+
 The Source0.54 matrix is a read-only foundation within the existing execution
 workspace. It joins current approved requirement/task scope to independently
 qualified bound-grant receipts. It does not dispatch a workflow, worker or model.

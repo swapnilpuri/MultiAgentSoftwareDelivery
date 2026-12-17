@@ -1,5 +1,53 @@
 # Recovery checkpoint — owner v1.0.6
 
+QA STUDIO NATIVE RECEIPT INTEGRATION IN PROGRESS
+
+Following the qualified manual-QA candidate below, Web has an uncommitted read-only
+QualityTaskEvidence component in the QA Execution view. Explicit bounded grant
+inspection reuses existing Source APIs and QualityReviewPanel, denies foreign/
+tampered/changed task/model scopes, discards late tenant responses, and never
+dispatches or modifies execution authority. No Source API/schema change for this
+slice. Published Web5964d31 remains immutable and its own CI49984438522 active.
+First Angular regression680 passed/one test setup failed (missing API_BASE_URL);
+fixed test providers, then681 passed. Added two task/model-scope cases afterward.
+Full Web11075 ACTIVE and fresh canonical actual38730 ACTIVE, fixtureTEMP/
+masd-v106-delivery-fyz5w618. ALL SIX runtime trees frozen until actual exit; Source
+also remains frozen for full62470. Prior actual0d04435e7bf4 applies to its recorded
+Web runtime, not this changed successor. Do not transfer proof/CI credit.
+
+Contracts49984418754 and Infra49984449348 succeeded; actual checkout/asserted exact
+a4f23a244e8582142ba9b675cbee799357b82fbf/e0f08fff0bc16f2159915f97892dd7613d8d5c4c
+logs verified. Central full3479 passed100/security/audit after the actual-proof
+and publication-map updates. Continue actual/Source full gate, then clean coherent
+Source/Web candidates and own exact-head CI. No G4/G5/completion credit yet.
+
+MANUAL QA ACTUAL PROOF QUALIFIED; SOURCE FULL GATE STILL ACTIVE
+
+Actual44307 PASSED, owned cleanup complete. Report Infrastructure/artifacts/
+v106-delivery-runtime-0d04435e7bf4.json SHA256
+a5535b0dceee0820d0490776ae470da732df7441e99bb472c0cbe430a9a02011,
+fixtureTEMP/masd-v106-delivery-x7z7087v. Four browser phases passed: actual native
+delivery plus manual plan/review/result, owned service recovery, material approval,
+post-approval Source recovery. Each manual write committed once despite503/reload;
+recovery exact GET only. Same manual decision/result persisted; material approval
+made current_sources/approved_for_manual_tests/passing-attestation credit false,
+without deleting history. All manual results explicitly unverified, acceptance
+false. Native13 events/one grant/original and tool journals unchanged; partial
+Temporal replay passed. ALL SIX runtime fingerprints matched after clean Web/Infra
+commits; Source remains dirty/frozen while full62470 runs. No Source commit yet.
+
+Qualified local Web5964d31b01e24deb2c70af088cb3d692ae3eb539,
+Contractsa4f23a244e8582142ba9b675cbee799357b82fbf,
+Infrastructuree0f08fff0bc16f2159915f97892dd7613d8d5c4c published once to existing
+controlled feature branches/draft PRs. Mandatory own CI49984438522/49984418754/
+49984449348 IN PROGRESS. No old-head CI transfer. Initial guard command used the
+unsupported action name publish and correctly denied all three; no push ran until
+the documented feature_publish action passed. No authority or guard change.
+Central local checkpointd99962f556605e1df1937705230e643fb749b592 preserves
+0.54 evidence and0.55 qualification-in-progress; newer status updates local.
+Continue Source gate, coherent publication/own CI, criterion traceability and
+remaining eligible G3/G4. No routine stop; all credits/obligations/G5 remain open.
+
 CURRENT EXECUTION: MANUAL QA 0.55 LOCAL CANDIDATE
 
 All four published 0.54 mandatory CI runs below completed SUCCESS; actual checkout
