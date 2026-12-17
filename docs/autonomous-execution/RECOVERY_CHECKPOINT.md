@@ -2,6 +2,25 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+LATEST: actual1222 FAILED; owned cleanup complete. Fixturem7ihjyk7,
+failure-observation SHA2560c758699d0a8961a450815d112dae88e19624fe44ee134d0a6474c930771a057.
+Original and corrected booking each measured1/3; unrelated health independently
+passed. Source retained13 receipts, onlyTASK-2 current, TASK-3 blocked. No assembly
+was attempted and no acceptance credit. Inspection of screened private source found
+the same first-ID off-by-one in both drafts; correction added an unrequested endpoint.
+All failed originals/journals preserved; no exhausted scope replay/reset.
+
+Agent successor now adds generic exact-criterion/literal/boundary consistency to
+the existing proposal and correction instructions; no booking-specific answer,
+sealed QA content, schema, model call or budget expansion.42 focused reasoner/
+correction/profile/consumer checks passed18.60s. Agent full02 now active; freeze
+Agent until exit. Source full PostgreSQL13288 active past26%, Source frozen.
+Actual readers ended; other trees may advance coherently. Next fresh actual proof
+must identify the new implementation and new fixture; prior failures remain negative
+evidence and do not qualify assembly. No successor publication or exact-head CI yet.
+
+Earlier CURRENT READERS/ACTIVE blocks below are historical.
+
 CURRENT READERS: actual1222 fresh proof ACTIVE; Source full PostgreSQL13288 ACTIVE.
 Freeze all six runtime worktrees/tests/docs/Git until actual exit, and Source until
 both exit. Infra full03 PASSED134/one retained skip/30 typed/security/audit/Compose.
