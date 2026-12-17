@@ -1,5 +1,83 @@
 # Recovery checkpoint — owner v1.0.6
 
+SOURCE MANUAL QA FULL GATE PASSED; ALL CURRENT CANDIDATES PUBLISHED
+
+Source62470 COMPLETED962 tests/two retained provider skips in2121.10s,156 typed,
+static/format, zero secrets, clean dependency audit. Retained Starlette test-client
+warning. Source570458e1f73346f3bfd4c7c2a718a715d5713376 clean committed and
+published once to existing feat/fpae-v106-delivery/draft PR18; own exact-head
+CI49988103393 IN PROGRESS. All SIX canonical clean runtime fingerprints MATCHED
+the expanded actual34fd204a1760 proof below after this commit. No actual reader or
+local test reader remains. Corrected Web525eb5b own CI49987001885 IN PROGRESS;
+Contracts a4f23a2/49984418754 and Infra e0f08ff/49984449348 SUCCESS with checkout
+logs verified. Agent/Gateway/Runtime unchanged, own CI success retained. PR18/30
+metadata names current exact candidates and material limits; both draft/unmerged.
+
+Next eligible QA slice is approved-requirement acceptance-criterion inventory and
+explicit source-bound manual-case traceability. Keep declared human links/claims
+separate from independently verified criterion coverage and product acceptance.
+Preserve exact request recovery, immutable provenance, stale-source denial,
+current0.55 contract and historical API pins. No broader acceptance credit until
+the corresponding evidence exists. Continue all eligible G3/G4; no routine stop.
+Central full58344 passed100/security/audit for the corrected-proof checkpoint;
+new publication statuses local until coherent Central commit/own CI.
+
+CORRECTED QA STUDIO INTEGRATION QUALIFIED AND PUBLISHED
+
+Fresh actual13862 PASSED all four Chromium phases, owned cleanup complete.
+Infrastructure/artifacts/v106-delivery-runtime-34fd204a1760.json SHA256
+c3533e1d3a068a398ae2e01c9025cf6348bee4c15a569a9fb9ddbd94c47d6fa6,
+fixtureTEMP/masd-v106-delivery-7yku6_0b. QA Studio inspected Source TASK-2 current
+and stale task receipts before/after owning-service replacements and explicit
+material approval. Once-only manual save/review/result with committed503/reload
+exact-GET recovery remained intact. Raw manual history retained but current manual
+credit removed after approval. Native13 receipts/one grant/original/journals
+unchanged, partial Temporal replay passed, product acceptance pending. Earlier
+failed38730/fyz5w618 evidence is preserved and superseded only for qualification.
+
+Corrected Web full94812 passed684 Angular/41 Python/build/static/format/security/
+Python+npm audits; existing588.49KB/CSS/DecimalPipe warnings retained. Clean
+Web525eb5b6e1342a1a4c02a682b93a46098919c2b2 runtime fingerprint MATCHES the actual
+proof: bd814ed3240f23fb3d164a369183572c47d843335bbbcabb66ef9d3d33eb45ea.
+All six current runtime fingerprints matched. Published existing feature branch
+once, own exact-head CI49987001885 IN PROGRESS. Previous Web5964d31 own
+CI49984438522 SUCCESS with actual checkout/asserted SHA logs verified; no transfer
+to the successor. Contracts/Infra current own CI success unchanged.
+
+No actual reader remains. Source still FROZEN for full62470 (past82%, no reported
+failure); no Source0.55 commit/publication yet. Source runtime still matches both
+manual-QA actual reports. After successful full gate, update handoff, clean commit,
+compare runtime hash and publish to its existing draft feature branch for own CI.
+Then continue criterion traceability, broader QA/consolidated verification and
+remaining eligible G3/G4. Central newer status updates local after110cd0d checkpoint.
+No protected/financial/production/quarantine operations; G5/completion credits open.
+
+NATIVE QA VIEWER DEFECT CONTAINED; CORRECTED QUALIFICATION ACTIVE
+
+Actual38730 failed the new native-QA viewer after native delivery/manual-QA writes.
+Owned cleanup completed. TEMP/masd-v106-delivery-fyz5w618 preserves browser failure
+and failure-observation.json SHA256
+66c9208c3bd588867a73bc52147a3cc79eaabbe91972933ae5009772365cefef.
+The viewer incorrectly recomputed the complete execution-envelope binding_hash
+from the smaller public source binding. Server producer inspection confirmed the
+hash covers the entire sealed envelope. Valid real authorizations were rejected;
+no execution bypass or acceptance credit. First full Web11075 passed683/41/build/
+security/audits but did not detect this semantic error; do not treat it as actual
+proof. Original failed fixture retained unchanged.
+
+Corrected uncommitted Web keeps the full-envelope hash opaque across existing
+Source GETs, validates exact source-binding shape and compares binding/task/model
+scope between list and fresh grant views. Source quality API still validates full
+envelope custody. Regression fixture now uses a full envelope hash distinct from
+the smaller binding, with extra changed-binding rejection. Full Web94812 ACTIVE;
+fresh actual13862 ACTIVE, fixtureTEMP/masd-v106-delivery-7yku6_0b. No expired or
+failed grant reuse/budget increase. ALL SIX runtime trees frozen until actual
+exits; Source full62470 remains active (past59%, no failure reported so far).
+Source0.55 publication still withheld pending its full gate. Published Web5964d31
+is unchanged and CI49984438522 remains active, now through most mandatory browser
+suites. Contracts/Infra own exact-head CI success/logs verified as below. Continue
+corrected proof, Source gate and remaining eligible work; no routine stop.
+
 QA STUDIO NATIVE RECEIPT INTEGRATION IN PROGRESS
 
 Following the qualified manual-QA candidate below, Web has an uncommitted read-only
