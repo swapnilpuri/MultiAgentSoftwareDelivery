@@ -10,17 +10,33 @@ Centralcc54af320d2a5fe63d0ac13ff0a28d9f50fe9b3e ownCI50028137747 SUCCESS100/
 
 Dirty Source on83c703e: additive0.59/0037 Source-owned dependency manifest binding,
 current role/profile/fenced private GETs and immutable QA lease hash/coder pin.
-14 pure/10 PostgreSQL/one additive contract/all41 historical exporters passed.
+14 pure/10 SQLite/one additive contract/all41 historical exporters passed.
 Dirty Agent onedf00b6: bounded disjoint artifact union, original byte budget,
 direct-parent granted baseline, private manifest/journal/input rehash and independent
 recomputation before fresh application checks.13 native/client checks passed20.90s.
 Broader native/legacy regression76340 PASSED111/eight opt-in skips114.97s;
 strict profile/recipe8 and new verifier-only transport6 passed. Source custody now
-PASSED14 PostgreSQL cases, including historical-lease non-retrofit and current
+PASSED14 SQLite cases, including historical-lease non-retrofit and current
 coding/verifier capability/profile withdrawal. Source173 typed/static/format passed.
-Full Source5158 and Agent24846 now ACTIVE; freeze both trees/docs/Git until exit.
-Agent container proofs explicitly opted in. Central full local100/7 typed/security/
-audit passed. No new successor CI/actual assembled integration proof. Dirty runtime
+Agent full24846 PASSED356/one retained skip/51 typed/static/format/security/audit,
+with coding and QA containers explicitly opted in. Web full94134 PASSED753 Angular/
+41 Python/build/static/format/security/audits; retained bundle/CSS warnings unchanged.
+Contracts full5322 PASSED172/62 independent schemas/8 typed/security/audit. Infra
+full02 PASSED133/one retained skip/30 typed/security/audit/Compose after public enum
+status wording fixed scanner false positives; rules unchanged.9 proof helper tests
+passed. Fresh assembly mode uses three tasks, two disjoint roots, final booking+
+health HTTP recipe and existing backend8/policy32; no injected failure mode mixed.
+
+Source full5158 was intentionally stopped after observed SQLite rollback/readiness
+failure at13%; not a completed gate. Focused diagnostic reproduced readiness503
+after retained Automated QA evidence refused a multi-revision downgrade. New0037
+now preflights immediately preceding retained QA reviews before any DDL; no retained
+data migration performed. Focused SQLite28239 PASSED16/retained Starlette warning
+60.69s, including the failing regression and empty downgrade/restore. Separate full
+owned PostgreSQL13288 ACTIVE; Source frozen until exit. These new local Source
+tests had used SQLite, not PostgreSQL; earlier database labels corrected here.
+Central full local100/7 typed/security/audit passed. No new successor CI/actual proof.
+Dirty runtime
 hashes no longer match old actual proof; no credit transfer. Other trees unchanged.
 Source synthetic DTO original26fbba84a5adff79ee81d4d8b7238a844b70aed61c04075219a90d3abf8e56fe
 preserved; capture now exclusive-create. Synthetic reports are not actual QA proof.
