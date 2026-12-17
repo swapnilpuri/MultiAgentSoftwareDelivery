@@ -1,5 +1,29 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT: Source .60 PostgreSQL regression PASSED1091/two retained skips/Starlette
+warning2747.64s;176 typed/static/format/governance passed. Whole command17068
+STILL ACTIVE at mandatory security/audit/owned-cleanup stage; Source prep remains
+frozen. Do not commit/promote/publish Source until exit0 and final gates verified.
+
+Contracts4c0ae387fc08d320100e47e2a6c6abe7f6ac5953 CLEAN/PUBLISHED ONCE;
+own exact-head CI50068950755 ACTIVE, job154359044564, checkout assertion completed.
+Network-enabled feature_publish guard PASSED and was inspected BEFORE separate push.
+Local174/63 documents+SSE/8 typed/security/audit and final handoff scan0 retained.
+Canonical .60 LF-normalized pin matches producer/Agent/Contracts exactly at
+dc6fbf7c76ac628db6ed83ee7b2d74b62ff80975a08e8fa13b58c1f106698591.
+Producer and Contracts .59 documents also semantically identical. Agent intentionally
+uses composed .60 pin covering .59 dependencies; actual synthetic Source dependency
+DTO validates that pin and independent manifest consumer roundtrips. Test-provider
+wrapper remains refused by actual coding. No native QA/acceptance credit from parity.
+
+No actual/local scanner readers remain except Source17068; all other runtime trees
+are clean local commits listed below. Whole actual13 report d764aeb6 remains preserved;
+Source canonical promotion and all-six clean equivalence sidecar still pending.
+Only Contracts successor CI was started, no redundant CI and no protected action.
+Continue G3/G4; all14 credits false, independent review and G5 remain pending.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT: fresh actual39115 PASSED whole application proof, owned cleanup complete.
 Fixturep6_0m1fq; original Infrastructure report
 artifacts/v106-delivery-runtime-83599e024866.json SHA256

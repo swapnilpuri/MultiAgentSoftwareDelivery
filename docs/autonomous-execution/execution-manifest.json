@@ -2018,6 +2018,17 @@
       "ci_run": 50049743480,
       "independent_review": "pending",
       "evidence_scope": "Full owned PostgreSQL1080/two skips/173 typed/security/audit,16 SQLite rollback/custody,final handoff scan0. Network-enabled guard PASSED before controlled feature publication. Own exact-head CI pending; no assembled application or acceptance credit. Own CI50049743480 SUCCESS: actual checkout/asserted SHA verified;1080 tests/two skips/173 typed/zero secrets/clean audit/image. No application assembly or acceptance credit."
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "4c0ae387fc08d320100e47e2a6c6abe7f6ac5953",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 174,
+      "independent_ci": "in_progress",
+      "ci_run": 50068950755,
+      "independent_review": "pending",
+      "evidence_scope": "Full174/63 independent OpenAPI documents+SSE/8 typed/security/audit and final handoff scan0. Exact normalized producer/consumer pin parity and source synthetic DTO checked. Feature publication guard network-enabled PASSED before separate push. Own exact-head CI pending, no product acceptance."
     }
   ],
   "verified_progress": {
@@ -2051,10 +2062,10 @@
       "draft": true
     },
     "contracts": {
-      "commit": "7268793253fb4176aa8becf92c1d58402d87d8f0",
+      "commit": "4c0ae387fc08d320100e47e2a6c6abe7f6ac5953",
       "pr": 17,
-      "ci": "completed_success",
-      "ci_run": 50044018366,
+      "ci": "in_progress",
+      "ci_run": 50068950755,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2126,7 +2137,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "source060_full_postgres_and_fresh_local14b_native_assembly_qualification_in_progress",
+    "status": "whole_native_assembly_passed_source060_security_pending_contracts060_own_exact_ci_active",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2176,6 +2187,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Whole fresh actual13 p6_0m1fq PASSED, report83599e024866 SHA256d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca:Source3/3,1/1,assembled4/4,zero corrections,13 receipts,restart/replay/source+journal invariance/owner controls/cancellation/cleanup; actual screenshot inspected. Source.60 regression1091/two skips2747.64s/176 typed passed, security/audit/cleanup command17068 still active, prep frozen. Other clean LOCAL heads Agent77c8e4036493309133b9847390e5a18130ceb4e3,Gatewayd00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50,Webe312e5951a852a44945b177553f024d1016ee6ab,Infraf9d2e3cffca7bd6f472add0cf3c207a208004501. Contracts4c0ae387fc08d320100e47e2a6c6abe7f6ac5953 published once after explicit successful network guard, ownCI50068950755 active. All-six clean runtime equivalence still pending canonical Source promotion; no own CI credit transfer or acceptance. All14 credits false and all historical/protected/quarantine obligations preserved.",
       "Current fresh actual39115 active, rootlog correction-actual-assembly-13.log; all six runtime trees frozen. Source preparation full17068 active past65%. Actual12 5k33jx9h Source verified booking3/3,health1/1,assembled4/4 without correction, then harness collector failed before restart/replay because it wrongly expected binding_hash on VerificationClaimView. Failure1b51145cac87dab08d57b6d932b748f725d5b5759965d85429f5fa9e7bd95845 preserved; owned cleanup complete. Partial execution only, no whole report/sidecar/CI/acceptance credit. Collector corrected against actual five-field Source claim, exact Source owner grant and native QA context; wrong grant/claim/context denies. Full Infra160/one skip/31 typed/security/audit/Compose passed2.24s; final Agent/Infra handoff scans0. Same installed14B/16K/tested thinking-disable and original caps in fresh13; no failed scope replay. All14 credits false; own successor CI, independent review and every historical/protected/acceptance obligation remain open.",
       "Actual84090 active, fresh installed qwen3:14b/verified16K/tested private thinking-disable; original8-call backend/32 policy/4096 output/deadlines/one-correction reservation. All six runtime trees frozen. Source.60 isolated preparation full17068 active past39%,176 typed/static passed. Agentedf base current dirty full395/one retained host skip211.06s/54 typed/security/audit; separate native TLS host check1 passed3.54s with owned cleanup, no production deployment. Infra157/one skip/31 typed/security/audit/Compose; Contracts clean local11a87fcd88d78acf47a611a4cd62f9c8f0210264 full174/63 documents+SSE/8 typed/security/audit, unpublished. Actual10 mpsi49se and11 696m77mt both original/corrected2/3,health1/1,integration blocked, owned cleanups complete. Failure hashes ac69424a78aba68019111dca604eaee0e655f89870f03dd8a844962b890f2037 and e070acb229f1ebd6e53e5086cd92a63278bfa74c029ac892d5aa0efbad20d2be. Exact Source named conflict hints matched single native feedback hashes; no semantic success. New byte-identical failed tree rejection verified with native6-call denial/8-call reserved retry; actual11 repair was invalid_json, not that new guard. All seven remote mains freshly re-read and match approved exact hashes;9ec retained ancestor. No new publication/CI, all14 credits false; quarantine, independent review and all historical/acceptance obligations preserved.",
       "Source782 exact-head CI50049743480 SUCCESS1080/two skips/173 typed/security/audit/image; no billing failure. Actual09 a64drgii original/corrected2/3,health passed,integration blocked; exact approved criteria reached reasoner unchanged, no propagation defect. Immutable failure0eb8f4f900030d6911be770ec3186fef7557d10febceefa980078dd9439db2d4 and owned cleanup retained. Source.60 isolated preparation worktree fpae-v106-project-service-failure-diagnostics at782 adds read-only exact named failure hints; no commit/publication allowed there. Six synthetic PostgreSQL custody checks passed; immutable producer DTO capture SHA256cf4468aebe5e8643962ff5df6f7972221b6d573426843300e0aa4b5e71a38903. Agent pre-.60 full376/one skip/53 typed/security/audit; new focused consumer/journal13 passed17.57s,full regression pending. Infra optional named-diagnostic integration full152/one skip/31 typed/security/audit/Compose passed. All14 credits false; assembled app/native diagnostic correction still unqualified; all historical obligations and quarantine preserved.",
@@ -2896,6 +2908,16 @@
       "merged": false,
       "draft": true,
       "repository_role": "project-service"
+    },
+    {
+      "commit": "7268793253fb4176aa8becf92c1d58402d87d8f0",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 50044018366,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "contracts"
     }
   ],
   "material_blockers": [
