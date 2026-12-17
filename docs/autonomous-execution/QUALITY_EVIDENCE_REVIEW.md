@@ -2,6 +2,21 @@
 
 ## Current named observation qualification — local successor, no acceptance credit
 
+Latest named proof50594 PASSED all four Chromium phases/owned cleanup:
+Infrastructure/artifacts/v106-delivery-runtime-f677e19bff70.json SHA256
+ebe0d7cff7d03e8169037ce02563831d632abee9356c0c30f60e909fa33c6f72,
+fixturefsxxzc5b. Three Source named receipts matched Agent journals/private reads;
+two current/one historical before material approval, all historical afterward.
+Source/Agent/Runtime and later Source replacements retained exact raw observations;
+native13 receipts/one grant/original/journals unchanged/partial replay passed.
+Six runtime fingerprints still match clean published Agentedf00b6/Web76cba8d/
+Contractsbdc4a67/Infra50e5b09 and unchanged Gateway5f8/Runtime544; Source is still
+dirty on917 with its full34685 running. Agent/Contracts/Infra own exact-head CI
+succeeded with actual checkout logs verified; Web CI remains active. Five targeted
+SQLite trigger/atomic/recovery checks passed in addition to47 PostgreSQL checks.
+No new Source full result, current semantic criterion credit or product acceptance.
+Earlier qualification notes below retain their historical command outcomes.
+
 Source917/Web95/Infraea/Agentb803/Gateway5f8/Runtime544 clean runtime hashes all
 matched actual criterion proof d84ea154a7c6 before the named successor edits.
 That proof is preserved; its semantic criterion coverage remains not_assessed.

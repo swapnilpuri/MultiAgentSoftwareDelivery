@@ -20,18 +20,22 @@ branches published once, draft PRs retained; own exact-head CI:
 Agent edf00b6f35f5876c65160faaf1b6c5223066f5a4, run50004889854 SUCCESS,
 308 tests/12 retained skips/48 typed/security/audit/image, exact checkout logs verified;
 Web76cba8d0fbc56afade39f6bf1ff718c3b956d639, run50004904458;
-Contractsbdc4a67af1743c33d13dc506cf1cf933ed6a0ee9, run50004918481;
+Contractsbdc4a67af1743c33d13dc506cf1cf933ed6a0ee9, run50004918481 SUCCESS,
+168/60 schemas/8 typed/security/audit, exact checkout/asserted SHA logs verified;
 Infrastructure50e5b09dbf334cd0151231655b14597995887167, run50004933135 SUCCESS,
 125/one retained skip/28 typed/security/audit/Compose/Keycloak image, exact logs verified.
-Web and Contracts CI remain active. Central full85630 passed100/7 typed/security/audit
+Web CI remains active. Central full85630 passed100/7 typed/security/audit
 before later status-only checkpoint updates; execution guard still validates current manifest.
-Source remains dirty on917c1e0 and ALONE FROZEN until full34685 exits (past35%,
+Five targeted SQLite checks82037 also PASSED25.37s: atomic/lost-response recovery,
+legacy non-retrofit, immutable records and populated rollback refusal. No full SQLite
+claim. Source remains dirty on917c1e0 and ALONE FROZEN until full34685 exits (past78%,
 two retained skips). No Source0.57 full result or publication yet. After exit adjust
 measured CI job timeout, handoff/coherent commit/hash comparison/once-only publication/
 own exact-head CI. Do not rerun unchanged cancelled917 run. Continue remaining
 eligible QA semantics/readiness/artifact integration/acceptance-release/G3/G4 after
 this slice; all package completion/G5/independent/historical obligations remain open.
-Current durable Centrald8c8118; newer checkpoint updates pending local commit.
+Checkpoint parent Centrald57ad03; newer updates pending local commit. Resume from
+the latest local docs/fpae-v106-baseline HEAD and validate the execution guard.
 
 NAMED CASE ACTUAL PROOF ACTIVE — FREEZE ALL SIX RUNTIME TREES
 

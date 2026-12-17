@@ -43,6 +43,40 @@ reproduced the disappearing selection; stable-scope comparison corrected it.
 
 ## Remaining scope
 
+Named-case successor proof50594 also PASSED: Infrastructure/artifacts/
+v106-delivery-runtime-f677e19bff70.json SHA256
+ebe0d7cff7d03e8169037ce02563831d632abee9356c0c30f60e909fa33c6f72,
+fixturefsxxzc5b. Current and historical individual observations survive owning
+replacements; material approval removes current credit without deleting raw evidence.
+This confirms custody and invalidation, not integrated artifact carry-forward.
+
+### Artifact integration implementation boundary
+
+The current private coding candidate and independent snapshot verifier require a
+direct parent equal to the granted repository baseline. Each task artifact is
+therefore an individually qualified candidate; unrelated successful tasks are not
+automatically one assembled application. Preserve that existing verification rule
+for legacy profiles rather than silently treating a different parent/tree as current.
+
+An additive integration candidate must identify its exact approved base and every
+input task/correction/coding profile/candidate/independent receipt. Obtain artifact
+bytes through the existing operator-owned registration boundary, rehash all objects
+and refuse symlinks, external Git configuration, overlapping/conflicting paths,
+untracked files, stale/foreign evidence and changed scope. Requests/models cannot
+choose host paths or supply their own acceptance verdicts. Original candidates,
+branches, receipts and journals remain immutable.
+
+Carry-forward requires current approved changed scope and an explicit evidence
+disposition; retain_for_review is insufficient. The assembled bytes require fresh
+independent checks against the exact integrated candidate. Individual task passes
+cannot be copied as an integrated verification verdict. Tool reservation, expiry,
+revocation, uncertainty and original cumulative budgets remain enforced. Any new
+authorization must be separately bound to the new approved scope; do not renew or
+reuse the revoked original grant or reset exhausted corrections. Assembly remains
+private local engineering, with no protected merge, remote publication, release or
+deployment implied. Qualify conflicts, tampering, restart/no replay and failed full
+application checks before any integration completion credit.
+
 Corrected actual19379 PASSED. Report Infrastructure/artifacts/
 v106-delivery-runtime-df7de1dd2547.json SHA256
 7d267433d61f665323907ae7f1daf1d927fb0c6724d82469caa5733a5745d379,

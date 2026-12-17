@@ -1917,10 +1917,10 @@
       "commit": "bdc4a67af1743c33d13dc506cf1cf933ed6a0ee9",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 50004918481,
       "independent_review": "pending",
-      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
+      "evidence_scope": "Own exact-head CI50004918481 SUCCESS168/60 schemas/8 typed/security/audit; actual checkout/asserted SHA logs verified; no semantic criterion or product acceptance credit"
     },
     {
       "repository_role": "infrastructure",
@@ -1965,7 +1965,7 @@
     "contracts": {
       "commit": "bdc4a67af1743c33d13dc506cf1cf933ed6a0ee9",
       "pr": 17,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50004918481,
       "independent_review": "pending",
       "merged": false,
