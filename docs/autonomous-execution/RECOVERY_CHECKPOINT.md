@@ -1,5 +1,33 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT READERS: fresh actual39115 ACTIVE,
+artifacts/correction-actual-assembly-13.log. All six runtime trees/tests/docs/Git
+frozen until exit. Source preparation full17068 also ACTIVE past65%; Source prep
+stays frozen until BOTH exit. Same installed14B/16K/tested thinking-disable and
+original backend8/policy32/output4096/deadlines/one-correction reservation.
+
+Actual12 5k33jx9h reached actual Source-verified booking3/3, health1/1 and assembled
+integration4/4 without correction. Whole harness FAILED before restart/replay:
+collector wrongly expected binding_hash on Source VerificationClaimView. Immutable
+failure SHA2561b51145cac87dab08d57b6d932b748f725d5b5759965d85429f5fa9e7bd95845.
+Owned cleanup complete. This is partial execution evidence, NOT a whole-proof pass,
+runtime-equivalence sidecar, exact-head CI, semantic coverage or acceptance.
+Original failure and generated artifacts remain unmodified; no replay/rewrite.
+
+Collector now reads actual five-field Source claim, validates its coding attempt,
+and joins exact Source owner grant binding to native QA started context, including
+identity/fence/expiry/profile/source commit. Wrong grant/claim/context denies;
+synthetic fixture now follows real claim shape.12 focused checks passed; full04
+PASSED160/one retained skip/31 typed/static/format/zero secrets/clean audit/Compose
+2.24s with three additional adversaries. Final Agent and Infra handoff scans0.
+No product contract, authorization or result was changed by this correction.
+
+All14 credits false, G3 active/G4/G5 open. Source .60 full gates, coherent clean
+commits, fresh whole application proof and own successor exact-head CI remain
+separate pending obligations. Preserve quarantine and every historical requirement.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT READERS: actual84090 ACTIVE, artifacts/correction-actual-assembly-12.log.
 Freeze all six runtime trees/tests/docs/Git until exit. Source preparation full
 PostgreSQL17068 also ACTIVE past39%; keep Source prep frozen until both exit.
