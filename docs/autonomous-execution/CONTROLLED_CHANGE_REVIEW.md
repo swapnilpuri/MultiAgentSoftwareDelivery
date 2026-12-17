@@ -94,3 +94,32 @@ Preserved evidence is explicitly review metadata. Integrated artifact assembly,
 selective carry-forward qualification, broader intervention classes, QA Studio,
 consolidated acceptance/release and historical obligations remain open. No package
 completion credit, new design authority, protected merge or deployment follows.
+
+## Next executable integration slice
+
+FPA-REQ-025/026/029/034 and the existing dependency roadmap require an assembled
+candidate, beyond the individual task receipts already qualified. The next bounded
+implementation will use an opt-in coding profile to consume Source-resolved verified
+dependency artifacts within the same current grant. Existing profile hashes, legacy
+instructions and direct-parent baseline verification must retain their meaning.
+
+Source must resolve the approved task dependency set and exact coding attempt,
+candidate, event/outcome hashes, coding/verifier profiles and independent receipt.
+The application request cannot supply arbitrary artifact paths or select evidence
+outside that set. The worker rehashes operator-registered private artifact bytes,
+refuses overlapping/conflicting paths and records the complete input set before
+assembly. Its original reserved calls, changed-byte ceiling, expiry and revocation
+remain controlling; assembly consumes a reserved operation and cannot replay an
+uncertain journal. The resulting single candidate still has the granted baseline
+as direct parent. Original candidates and receipts remain untouched.
+
+Fresh independent checks must target the assembled bytes and the bound input set;
+individual dependency passes cannot supply an integrated verdict. A full-application
+recipe is separate from earlier task recipes. Qualify conflicting changes, changed
+private bytes/configuration, untracked payloads, missing/foreign/stale receipts,
+withdrawn authority, budget ceilings and restart/no replay with actual native Git
+and isolated QA. First establish assembly under one current grant. Cross-revision
+carry-forward then additionally requires the approved material-change disposition,
+new scope and fresh authority described above; retain_for_review is insufficient.
+This records implementation sequencing, with no acceptance or completed integration
+credit and no new architecture, service, repository or protected action.

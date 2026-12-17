@@ -1,9 +1,32 @@
 # Recovery checkpoint — owner v1.0.6
 
-CURRENT READERS: actual21321 ACTIVE, fixtureTEMP/masd-v106-delivery-huf4dhc7;
-Web full31514 ACTIVE after reconcile parent-busy correction (40 focused plus
-lint/typecheck/format PASSED84621). All six runtime trees/docs/Git frozen until
-actual exits; Web also frozen until full exits. Source full47694 COMPLETED1049/
+CURRENT READER: actual35553 ACTIVE, fixtureTEMP/masd-v106-delivery-pza1ouzj.
+Web full31514 COMPLETED753 Angular/41 Python/build/static/format/security/audits;
+Source full47694 COMPLETED1049/two retained skips/168 typed/full gates.
+All six runtime trees/docs/Git frozen until actual exit. No runtime changes after
+those full passes. Later test/proof-only changes passed40 focused plus formatting.
+
+Actual8381 FAILED after successful saved-plan recovery, while review fields were
+entered during an unfinished explicit load. Retained snapshot has version1/current
+plan and checked acknowledgements but empty rationale/disabled review button; no
+review was dispatched. Owned cleanup complete, bc7d858b failure-observation SHA256
+ad866f918a3800791e9144ca1d096f3a3a796417277dccb3d2438ca701540184.
+Proof now waits the explicit load button re-enabled (version1 alone was already
+visible), asserts retained rationale and enabled review before click. Exact recovery
+response waits are bounded10s. Formatting/discovery passed; no runtime changes or
+new full-suite claim. Fresh35553 must qualify the entire proof; no prior failure credit.
+
+Actual21321 FAILED after plan recovery succeeded and review committed: its exact
+recovery GET received a transient Source busy409. Pending metadata retained; owned
+cleanup complete. huf4dhc7 failure-observation SHA256
+54f5c9965fda0c0be799c97828c4801aab4a0855d2fb1610700ad928dffab41d.
+Regression proves busy409 preserves pending state and a second explicit GET recovers
+without another POST. Proof now permits at most3 explicit read clicks only for the
+exact busy409 detail, requires200, and still asserts exactly1 POST per save/review.
+No automatic application read retry, Source locking change or limit increase.
+Earlier reader/status blocks below are historical.
+
+Prior Source full47694 COMPLETED1049/
 two retained skips/168 typed/static/format/security/audit with no later Source edits.
 Own0.58 exact-head CI, successful actual proof and acceptance remain pending.
 
