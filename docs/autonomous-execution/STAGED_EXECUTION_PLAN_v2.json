@@ -451,7 +451,7 @@
         "Stale source/proof cannot transfer qualification.",
         "Historical obligations, protected decisions and G1â€“G5 criteria remain binding."
       ],
-      "qualification_checkpoint": "G3_R2_CHECKPOINT_v3.md",
+      "qualification_checkpoint": "G3_R2_CHECKPOINT_v4.md",
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
       "requirements_reconciliation": "G3_R2_REQUIREMENTS_RECONCILIATION.md"
     },

@@ -3703,3 +3703,8 @@ G3-R1 publication follow-up: `G3_R1_CHECKPOINT_v2.md` is current. Source36b53af 
 ## G3-R2 final bounded checkpoint
 
 `G3_R2_CHECKPOINT_v3.md`, `STAGED_EXECUTION_PLAN_v2.json` and the append-only final G3-R2 qualification receipt control the current scheduling boundary. All mandatory local gates and owning exact-head CI must pass in the receipt before completion. The requirement reconciliation preserves every original source/criterion and all historical obligations. Stop after G3-R2; `G3_R3_CONTINUATION_PROMPT.md` is for a separately launched session after successful receipt. G1/G2/G3-R1 remain qualified; G3 remains open, G4/G5 pending and formal credits0/14. Earlier CURRENT/next-action paragraphs are historical.
+
+
+## G3-R2 guard attribution correction
+
+`G3_R2_CHECKPOINT_v4.md` supersedes v3 as the final qualification checkpoint. The initial Infrastructure publication guard lacked required `--expected-head`, and push mistakenly continued after denial. The subsequent exact-head remote guard passed. The sandbox attribution in v3 was incorrect and is retained as historical evidence; no protected target or authority changed. This corrected Central candidate requires its own local gate and exact-head CI before the final receipt.

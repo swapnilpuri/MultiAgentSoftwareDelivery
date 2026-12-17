@@ -2206,7 +2206,7 @@
     "central": {
       "branch": "docs/fpae-v106-baseline",
       "pr": 36,
-      "commit_reference": "Exact commit containing G3_R2_CHECKPOINT_v3.md; numeric head/run/job in G3-R2 final qualification receipt and PR36 metadata",
+      "commit_reference": "Exact commit containing G3_R2_CHECKPOINT_v4.md; numeric head/run/job in G3-R2 final qualification receipt and PR36 metadata",
       "ci": "result_in_G3_R2_final_qualification_receipt",
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
       "independent_review": "pending_G5",
@@ -2422,7 +2422,7 @@
     "completion_credit": false,
     "independent_review": "pending_G5_no_self_acceptance",
     "previous_active_work_reference": "Central380fd77 G3-R1 receipt and checkpoint",
-    "verification_checkpoint": "G3_R2_CHECKPOINT_v3.md"
+    "verification_checkpoint": "G3_R2_CHECKPOINT_v4.md"
   },
   "publication_history": [
     {
@@ -3420,7 +3420,7 @@
     "next_stage": "G3-R3_next_session_only",
     "owner_stage_approval_required": false,
     "product_acceptance": "G5_pending",
-    "resume_rule": "Read G3_R2_CHECKPOINT_v3.md, exact final receipt and current stage plan. Reconcile live heads/CI; execute only the explicitly launched next stage."
+    "resume_rule": "Read G3_R2_CHECKPOINT_v4.md, exact final receipt and current stage plan. Reconcile live heads/CI; execute only the explicitly launched next stage."
   },
   "scoped_orchestrator_publication": {
     "authority_id": "orchestrator-repository-authorization-2026-12-15",
@@ -3467,7 +3467,7 @@
     "status": "qualified_only_when_final_receipt_matches_all_exact_heads_and_passed_gates",
     "stop_after_current_stage": true,
     "next_eligible_stage_after_success": "G3-R3",
-    "checkpoint": "G3_R2_CHECKPOINT_v3.md",
+    "checkpoint": "G3_R2_CHECKPOINT_v4.md",
     "requirements_reconciliation": "G3_R2_REQUIREMENTS_RECONCILIATION.md",
     "recovery_inventory": "C:/Projects/msad/artifacts/g3-r2-reconciliation-01.json",
     "independent_review": "pending_G5_no_self_acceptance",
