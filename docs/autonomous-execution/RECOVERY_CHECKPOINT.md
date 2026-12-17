@@ -3685,3 +3685,8 @@ requirements and historical obligations binding. No package/gate completion or
 acceptance credit. Published CI remains d571c8e/55dd856/ec82f1f, all successful;
 the new local slices are intentionally not published separately to avoid CI churn.
 
+
+
+## G3-R1 staged recovery — 2026-12-17
+
+The current bounded recovery record is `G3_R1_CHECKPOINT_v1.md`. It recovers newer inspection proof beyond the preceding historical CURRENT summaries. Execute only G3-R1, collect all qualification and persist its final checkpoint, then stop. No subsequent stage is authorized in this session. G5 remains the consolidated human acceptance boundary.

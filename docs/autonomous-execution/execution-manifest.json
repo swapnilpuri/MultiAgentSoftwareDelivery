@@ -1428,10 +1428,9 @@
     "qa-and-independent-verification"
   ],
   "next_actions": [
-    "Monitor current owning exact-head CI without redundant executions while continuing owner artifact inspection/readiness and remaining eligible G3/G4 work; no routine stop.",
-    "Extend qualified same-grant verified artifact assembly into owner inspection, semantic readiness and separately approved cross-revision disposition/reverification; retain original authority and resource boundaries.",
-    "Continue integrated artifact carry-forward/reverification, broader interventions, acceptance/release and every remaining eligible canonical requirement in dependency order",
-    "Preserve security, independent review, historical obligations, protected merge/post-merge and G5 consolidated owner acceptance"
+    "Complete G3-R1 only: recover newer retained inspection proof, correct interrupted Source gate and qualify current changed candidates.",
+    "Persist versioned G3-R1 checkpoint and continuation prompt; stop before G3-R2.",
+    "Preserve all original requirements, historical obligations, independent review, protected merge/post-merge and G5."
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -2154,7 +2153,8 @@
     "controlled_change": "actual_human_impact_approval_stale_authority_exact_request_recovery_and_restart_proven_no_integrated_artifact_carry_forward_credit",
     "quality_review": "actual_read_only_current_and_stale_task_receipt_matrix_and_restart_hashes_proven_no_criterion_or_product_acceptance_credit",
     "named_independent_case_custody": "actual_f677e19bff70_passed_three_receipts_source_agent_web_restart_revocation_no_semantic_criterion_or_product_acceptance_credit",
-    "automated_behavior_review": "actual_exact_JSON_review_save_and_decision_once_only_503_GET_recovery_owning_restart_and_material_invalidation_passed_human_review_not_semantic_product_acceptance"
+    "automated_behavior_review": "actual_exact_JSON_review_save_and_decision_once_only_503_GET_recovery_owning_restart_and_material_invalidation_passed_human_review_not_semantic_product_acceptance",
+    "readiness_review_inspection": "canonical_three_engine_exact_retained_notes_after_reload_and_stale_source_denial_passed_no_semantic_or_product_acceptance"
   },
   "publication": {
     "central": {
@@ -2167,21 +2167,32 @@
       "draft": true
     },
     "contracts": {
-      "commit": "11b34a998cd65e018f0631de6691530d4f61186d",
+      "commit": "e445d762d3fb12107a8277d6ad6e72a2a875c8fd",
       "pr": 17,
-      "ci": "success",
-      "ci_run": 50106643102,
+      "ci": "in_progress",
+      "ci_run": 50125446004,
       "independent_review": "pending",
       "merged": false,
       "draft": true,
       "previous_qualified_head": {
-        "commit": "429d489c5d32385b15d8d16d2d2edcd6ae268b02",
+        "commit": "11b34a998cd65e018f0631de6691530d4f61186d",
         "pr": 17,
         "ci": "success",
-        "ci_run": 50086990816,
+        "ci_run": 50106643102,
         "independent_review": "pending",
         "merged": false,
-        "draft": true
+        "draft": true,
+        "previous_qualified_head": {
+          "commit": "429d489c5d32385b15d8d16d2d2edcd6ae268b02",
+          "pr": 17,
+          "ci": "success",
+          "ci_run": 50086990816,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "ci_job": 154492287839,
+        "exact_checkout_and_asserted_SHA_logs_verified": true
       },
       "ci_job": 154492287839,
       "exact_checkout_and_asserted_SHA_logs_verified": true
@@ -2189,7 +2200,7 @@
     "project-service": {
       "commit": "30c241c9aab04edfa5e3d8d9b345d4fae6deac88",
       "pr": 18,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50113913752,
       "independent_review": "pending",
       "merged": false,
@@ -2209,21 +2220,32 @@
       }
     },
     "web": {
-      "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
+      "commit": "31e1f95063907e8dec518c5884d547928d1b1f56",
       "pr": 30,
-      "ci": "success",
-      "ci_run": 50106625618,
+      "ci": "in_progress",
+      "ci_run": 50125260764,
       "independent_review": "pending",
       "merged": false,
       "draft": true,
       "previous_qualified_head": {
-        "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+        "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
         "pr": 30,
         "ci": "success",
-        "ci_run": 50086943721,
+        "ci_run": 50106625618,
         "independent_review": "pending",
         "merged": false,
-        "draft": true
+        "draft": true,
+        "previous_qualified_head": {
+          "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+          "pr": 30,
+          "ci": "success",
+          "ci_run": 50086943721,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "ci_job": 154492219454,
+        "exact_checkout_and_asserted_SHA_logs_verified": true
       },
       "ci_job": 154492219454,
       "exact_checkout_and_asserted_SHA_logs_verified": true
@@ -2247,21 +2269,32 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "3b61af6be3225a361a1624f0deb468486d28a7a9",
+      "commit": "0d01ba2ac29e237a4abcbf1de27739213867a030",
       "pr": 15,
-      "ci": "success",
-      "ci_run": 50106662029,
+      "ci": "completed_success",
+      "ci_run": 50124692423,
       "independent_review": "pending",
       "merged": false,
       "draft": true,
       "previous_qualified_head": {
-        "commit": "1542f052b4e88918f593fe8ff0d6d6b13d4bea20",
+        "commit": "3b61af6be3225a361a1624f0deb468486d28a7a9",
         "pr": 15,
         "ci": "success",
-        "ci_run": 50086964421,
+        "ci_run": 50106662029,
         "independent_review": "pending",
         "merged": false,
-        "draft": true
+        "draft": true,
+        "previous_qualified_head": {
+          "commit": "1542f052b4e88918f593fe8ff0d6d6b13d4bea20",
+          "pr": 15,
+          "ci": "success",
+          "ci_run": 50086964421,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        },
+        "ci_job": 154492357332,
+        "exact_checkout_and_asserted_SHA_logs_verified": true
       },
       "ci_job": 154492357332,
       "exact_checkout_and_asserted_SHA_logs_verified": true
@@ -2288,7 +2321,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "readiness_native01_and_contracts_passed_retained_review_inspection_gap",
+    "status": "G3-R1_recovery_readiness_exact_head_qualification_in_progress",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -3137,6 +3170,69 @@
       "merged": false,
       "draft": true,
       "repository_role": "infrastructure"
+    },
+    {
+      "commit": "11b34a998cd65e018f0631de6691530d4f61186d",
+      "pr": 17,
+      "ci": "success",
+      "ci_run": 50106643102,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "previous_qualified_head": {
+        "commit": "429d489c5d32385b15d8d16d2d2edcd6ae268b02",
+        "pr": 17,
+        "ci": "success",
+        "ci_run": 50086990816,
+        "independent_review": "pending",
+        "merged": false,
+        "draft": true
+      },
+      "ci_job": 154492287839,
+      "exact_checkout_and_asserted_SHA_logs_verified": true,
+      "repository_role": "contracts"
+    },
+    {
+      "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
+      "pr": 30,
+      "ci": "success",
+      "ci_run": 50106625618,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "previous_qualified_head": {
+        "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+        "pr": 30,
+        "ci": "success",
+        "ci_run": 50086943721,
+        "independent_review": "pending",
+        "merged": false,
+        "draft": true
+      },
+      "ci_job": 154492219454,
+      "exact_checkout_and_asserted_SHA_logs_verified": true,
+      "repository_role": "web"
+    },
+    {
+      "commit": "3b61af6be3225a361a1624f0deb468486d28a7a9",
+      "pr": 15,
+      "ci": "success",
+      "ci_run": 50106662029,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "previous_qualified_head": {
+        "commit": "1542f052b4e88918f593fe8ff0d6d6b13d4bea20",
+        "pr": 15,
+        "ci": "success",
+        "ci_run": 50086964421,
+        "independent_review": "pending",
+        "merged": false,
+        "draft": true
+      },
+      "ci_job": 154492357332,
+      "exact_checkout_and_asserted_SHA_logs_verified": true,
+      "repository_role": "infrastructure"
     }
   ],
   "material_blockers": [
@@ -3197,5 +3293,16 @@
       "central_checkpoint_publication": "Local commit only while Actions account billing is blocked; do not claim remote CI for this checkpoint",
       "status": "resolved_owner_authorized_runtime_CI_established_autonomous_G3_engineering_continues"
     }
-  ]
+  ],
+  "staged_execution": {
+    "plan": "STAGED_EXECUTION_PLAN_v1.json",
+    "current_stage": "G3-R1",
+    "status": "canonical_readiness_browser_passed_Source_full_gate_active_exact_CI_pending",
+    "stop_after_current_stage": true,
+    "next_eligible_stage_after_success": "G3-R2",
+    "recovery_inventory": "C:\\Projects\\msad\\artifacts\\g3-r1-recovery-01\\inventory.json",
+    "independent_review": "pending_no_self_acceptance",
+    "owner_acceptance": "G5_pending",
+    "checkpoint": "G3_R1_CHECKPOINT_v1.md"
+  }
 }
