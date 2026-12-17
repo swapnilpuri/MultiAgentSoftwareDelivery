@@ -1428,8 +1428,8 @@
     "qa-and-independent-verification"
   ],
   "next_actions": [
-    "Continue unpublished Source0.58/Web automated behavior plan qualification; collect full47694 before editing Source; all current published heads own exact-head CI succeeded",
-    "Continue reviewed automated test-plan/case semantics and explicit criterion-to-test mapping; opaque expected hashes, task counts and human manual links cannot establish semantic coverage",
+    "Collect Source83c703e CI50027393975 and Web46545f0 CI50027412432; Contracts eff16f7 and Infra5cbecdf own exact CI passed. Actual614483684b45 qualified against all six clean runtimes; no routine stop.",
+    "Implement opt-in Source-resolved verified dependency artifact assembly and fresh independent verification of assembled bytes; preserve legacy profiles/direct-parent rule and original authorization/resource/no-replay limits.",
     "Continue integrated artifact carry-forward/reverification, broader interventions, acceptance/release and every remaining eligible canonical requirement in dependency order",
     "Preserve security, independent review, historical obligations, protected merge/post-merge and G5 consolidated owner acceptance"
   ],
@@ -1960,9 +1960,42 @@
       "classification": "fresh_locally_verified_automated_behavior_contract",
       "completion_credit": false,
       "tests_passed": 170,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 50025233654,
       "independent_review": "pending"
+    },
+    {
+      "repository_role": "project-service",
+      "local_directory": "fpae-v106-project-service",
+      "commit": "83c703ef7dcf4b08a9487e0bb0e6f25e9f320184",
+      "classification": "fresh_locally_verified_automated_behavior_candidate",
+      "completion_credit": false,
+      "tests_passed": 1049,
+      "independent_review": "pending",
+      "independent_ci": "in_progress",
+      "ci_run": 50027393975
+    },
+    {
+      "repository_role": "web",
+      "local_directory": "fpae-v106-web",
+      "commit": "46545f0726d2f673274cc335b9507874c4a2ee88",
+      "classification": "fresh_locally_verified_automated_behavior_candidate",
+      "completion_credit": false,
+      "tests_passed": 753,
+      "independent_review": "pending",
+      "independent_ci": "in_progress",
+      "ci_run": 50027412432
+    },
+    {
+      "repository_role": "infrastructure",
+      "local_directory": "fpae-v106-infrastructure",
+      "commit": "5cbecdf7b5f32772ead9c05743597eae31415528",
+      "classification": "fresh_locally_verified_automated_behavior_candidate",
+      "completion_credit": false,
+      "tests_passed": 127,
+      "independent_review": "pending",
+      "independent_ci": "completed_success",
+      "ci_run": 50027172261
     }
   ],
   "verified_progress": {
@@ -1982,7 +2015,8 @@
     "owner_controls": "actual_Web_pause_resume_and_owned_restart_history_preserved_post_delivery_future_authority_revocation_passed_no_inflight_cessation_claim",
     "controlled_change": "actual_human_impact_approval_stale_authority_exact_request_recovery_and_restart_proven_no_integrated_artifact_carry_forward_credit",
     "quality_review": "actual_read_only_current_and_stale_task_receipt_matrix_and_restart_hashes_proven_no_criterion_or_product_acceptance_credit",
-    "named_independent_case_custody": "actual_f677e19bff70_passed_three_receipts_source_agent_web_restart_revocation_no_semantic_criterion_or_product_acceptance_credit"
+    "named_independent_case_custody": "actual_f677e19bff70_passed_three_receipts_source_agent_web_restart_revocation_no_semantic_criterion_or_product_acceptance_credit",
+    "automated_behavior_review": "actual_exact_JSON_review_save_and_decision_once_only_503_GET_recovery_owning_restart_and_material_invalidation_passed_human_review_not_semantic_product_acceptance"
   },
   "publication": {
     "central": {
@@ -1997,26 +2031,26 @@
     "contracts": {
       "commit": "eff16f7dd3e4f584f5b0e6e1b979c8646a20a145",
       "pr": 17,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50025233654,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "7338c1b1c316f04c664711cec2821738840c1973",
+      "commit": "83c703ef7dcf4b08a9487e0bb0e6f25e9f320184",
       "pr": 18,
-      "ci": "completed_success",
-      "ci_run": 50008368065,
+      "ci": "in_progress",
+      "ci_run": 50027393975,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "76cba8d0fbc56afade39f6bf1ff718c3b956d639",
+      "commit": "46545f0726d2f673274cc335b9507874c4a2ee88",
       "pr": 30,
-      "ci": "completed_success",
-      "ci_run": 50004904458,
+      "ci": "in_progress",
+      "ci_run": 50027412432,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2040,10 +2074,10 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "50e5b09dbf334cd0151231655b14597995887167",
+      "commit": "5cbecdf7b5f32772ead9c05743597eae31415528",
       "pr": 15,
       "ci": "completed_success",
-      "ci_run": 50004933135,
+      "ci_run": 50027172261,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2069,7 +2103,7 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "automated_behavior_full_gates_passed_fresh_actual_58500_and_contract_ci_active",
+    "status": "automated_behavior_actual_qualified_published_source_web_ci_active_next_artifact_integration",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2119,6 +2153,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Actual58500 PASSED all four Chromium phases/owned cleanup, fixturemtwle3br, report614483684b45 SHA256cf02979aca4a4aa545918494c829566f1c06d3803001ae941144c1cacbb15393. Completed503 before reload, one POST each plan/review, exact GET recovery, failed booking remains failed, current review preserved owning replacements then stale after material approval/Source restart; raw request/decisions unchanged. One grant/13 receipts/original and nine journals unchanged/partial Temporal replay. ALL SIX clean runtime fingerprints match; immutable qualification sidecar SHA256d7155d28ba259d60e13c6ce19f91691bded4aa0a1421c7ca4b4bbb7695661355. Source83c703e/Web46545f0/Infra5cbecdf clean and published once; final handoff scanners0. Source ownCI50027393975 and Web50027412432 active. Contracts eff16f7 CI50025233654 SUCCESS170/61 schemas/8 typed/security/audit; Infra5cbecdf CI50027172261 SUCCESS128 Linux/29 typed/security/audit/Compose/optional Keycloak20 Java; actual checkout/asserted SHA logs verified. Draft PR18/30/17/15 descriptions reconciled. Local Source1049/two skips/168 typed, Web753 Angular/41 Python, Infra127/one skip/29 typed full gates passed. No runtime readers active; next additive dependency artifact assembly/reverification slice, preserve legacy profiles/direct-parent baseline/current authority/budgets/no replay. Planning/identity/entered review fixtures, criterion coverage unassessed, all14 completion credits false; independent product review/G4/G5/historical obligations open.",
       "Contracts eff16f7dd3e4f584f5b0e6e1b979c8646a20a145 published once to existing draft PR17; ownCI50025233654/job154208600915 active. Full170/61 schemas/8 typed/security/audit and final handoff scan0; no runtime proof credit. Source1049/168 typed and Web753 Angular/41 Python full gates valid with unchanged runtime. Infra full now127/one retained skip/29 typed/static/security/audit/Compose after tested sensitive-header sanitization; original raw fixture logs retained locally and must not be printed/published. Actual35553 pza1ouzj failed rationale timing, SHA25663e0f30123006dc96eac22e5db7452a0c10d43e3322bf5168398eebd27c47072. Actual55671 9lhyza34 revealed reload preceded intercepted POST completion; SHA25679e5841b980cd0f5f595dc798be72f44028c667a0cd3d9334ac21e704b8b7807; owned cleanup complete. Proof now awaits completed simulated503 before reload and final explicit-load GET before review editing. Fresh actual58500 fixturemtwle3br ACTIVE, all six runtime trees/docs/Git frozen until exit. No0.58 successful actual/source-web-infra CI/acceptance credit; all14 completion credits false; continue integration and all G3/G4 scope.",
       "Unpublished0.58 Source full47694 COMPLETED1049 tests/two retained provider skips2405.53s/168 typed/static/format/governance/zero secrets/clean audit. Actual52669 failed same enclosing getByLabel locator; tiny native Chromium reproduction proved exact label0/accessibility combobox1; both corrected selections passed. Actual78938 progressed to plan commit503/reload then exact GET conflicted with parent QA load; nonce retained. Failure-observation hashes: exsj2hvg91d60c0949c4f304babd40d6cb9e3809a2b38b0179a347961cbf4d32fc6e910f; fwh4_tfb8b68b6a6d2ab1089ec84416f3edacba8927890d86583fe0097b1aaa3751f145a; both owned cleanups complete. Production regression first1 failed/39 passed, then40 passed after reconcile method/button honor externalBusy; lint/typecheck/format passed84621. Full Web31514 and actual21321 fixturehuf4dhc7 ACTIVE; all six runtime trees/docs/Git frozen until actual exits, Web additionally until full exit. No Source changes since full pass. Contracts170/61 and Infra125/one skip qualified locally; own successor CI pending. All14 completion credits false; G3 active; quarantine and historical obligations preserved.",
       "Source full47694 completed1049/two retained skips2405.53s/168 typed/security/audit. Final Web full31514 completed753 Angular/41 Python/build/static/format/security/Python+npm audits, retained588.49KB/CSS/DecimalPipe warnings. Runtime files unchanged since both full gates. Later test/proof changes passed40 focused and formatting/discovery. Actual21321 recovered saved plan then review GET met transient busy409; huf4dhc7 failure SHA25654f5c9965fda0c0be799c97828c4801aab4a0855d2fb1610700ad928dffab41d. Regression proves explicit subsequent GET recovers without POST resend. Actual8381 recovered saved plan then timed out on disabled review button after entering rationale during unfinished explicit load; bc7d858b failure SHA256ad866f918a3800791e9144ca1d096f3a3a796417277dccb3d2438ca701540184. Both owned cleanups complete. Proof waits load completion and asserts retained rationale/enabled review, exact recovery waits10s and at most3 explicit GETs only for exact busy409. Fresh actual35553 fixturepza1ouzj ACTIVE; all six runtime trees/docs/Git frozen until exit. No0.58 actual/CI/acceptance credit. Next integration sequencing documented without architecture or authority expansion; all14 completion credits false.",
@@ -2187,7 +2222,7 @@
       "Local-only Source8a668e3d21cd6a254883af766a754f60e73d4c08 checkpoints tested bounded correction admission; Agent9f00f674f0bc63f7bed8a38ee13321b6900ea6e0 checkpoints44 focused correction/reasoning/authority checks. Both are clean local commits without successor CI or complete functional-repair proof. Source full scan reported two literal QA-status false positives; equivalent status variables/tuple comparison preserved checks, corrected files scanned zero with unchanged detectors, and both security/integrity denials passed again. Original published green heads remain590e196/bbc6e24; no CI credit is transferred to local commits."
     ],
     "remaining": [
-      "All latest published Source/Web/Contracts/Agent own exact-head CI succeeded. Finish unpublished bounded correction integration, coherent contracts, full qualification and actual repair/recovery proof; preserve independent review, protected merges, post-merge and G5.",
+      "Collect Source83c703e/Web46545f0 exact-head CI, then continue eligible integration while immutable remote CI runs. Implement Source-resolved verified dependency artifacts, bounded private assembly and fresh independent full-application checks; preserve direct-parent baseline, prior profiles, uncertainty and budgets. Continue independent review, protected/post-merge and G5.",
       "Complete approved onboarding repository-permission/snapshot provenance, broader source collection, context transfer/readiness and portable package inventory/reimport scope",
       "Complete production worker packaging, broader in-flight correction/recovery/intervention and all remaining canonical packages and registered enhancement dependencies",
       "Preserve all outstanding historical retained-account, password, native accessibility, rollback/recovery and acceptance obligations"
@@ -2769,6 +2804,36 @@
       "pr": 17,
       "ci": "completed_success",
       "ci_run": 50004918481,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "7338c1b1c316f04c664711cec2821738840c1973",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 50008368065,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "76cba8d0fbc56afade39f6bf1ff718c3b956d639",
+      "pr": 30,
+      "ci": "completed_success",
+      "ci_run": 50004904458,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "50e5b09dbf334cd0151231655b14597995887167",
+      "pr": 15,
+      "ci": "completed_success",
+      "ci_run": 50004933135,
       "independent_review": "pending",
       "merged": false,
       "draft": true

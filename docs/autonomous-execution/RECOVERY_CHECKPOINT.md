@@ -1,5 +1,49 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT: EXACT AUTOMATED BEHAVIOR SLICE QUALIFIED/PUBLISHED — CONTINUE G3/G4
+
+Actual58500 COMPLETED SUCCESS/owned cleanup, fixtureTEMP/masd-v106-delivery-mtwle3br.
+Report Infrastructure/artifacts/v106-delivery-runtime-614483684b45.json SHA256
+cf02979aca4a4aa545918494c829566f1c06d3803001ae941144c1cacbb15393.
+All four Chromium phases passed. Plan and review each committed once before
+completed503/reload; exact GETs and metadata-only pending storage recovered them.
+Reviewed book stays independently failed; raw request/decision history survives
+Source/Agent/Runtime replacement, loses current credit after material approval,
+then survives another Source restart. One grant/13 receipts/original and nine
+journals unchanged/partial Temporal replay passed. Recorded behavior screenshot
+visually inspected at workspace artifacts/automated-mtwle3br-recorded.png.
+
+ALL SIX clean runtime-file fingerprints MATCHED the original report after commits.
+Immutable sidecar v106-delivery-runtime-614483684b45.qualification.json SHA256
+d7155d28ba259d60e13c6ce19f91691bded4aa0a1421c7ca4b4bbb7695661355.
+Original dirty-parent report is unchanged; runtime equivalence is separate from
+commit identity and own CI. No active runtime readers/freezes now.
+
+Published once to existing draft feature branches:
+Source83c703ef7dcf4b08a9487e0bb0e6f25e9f320184 ownCI50027393975 ACTIVE;
+Web46545f0726d2f673274cc335b9507874c4a2ee88 ownCI50027412432 ACTIVE;
+Contracts eff16f7dd3e4f584f5b0e6e1b979c8646a20a145 CI50025233654 SUCCESS170/
+61 independently validated schemas/8 typed/security/audit, exact logs verified;
+Infra5cbecdf7b5f32772ead9c05743597eae31415528 CI50027172261 SUCCESS128 Linux/
+29 typed/security/audit/Compose/optional Keycloak image20 Java tests, exact logs
+verified. Local full Source1049/two skips/168 typed, Web753 Angular/41 Python,
+Infra127/one skip/29 typed passed. Final handoff scanners0. Draft PR descriptions
+18/30/17/15 reconciled; no merge or protected action. Agent/Gateway/Runtime unchanged.
+
+NEXT: additive Source-resolved verified dependency artifacts/private assembly and
+fresh independent checks on the assembled candidate, per CONTROLLED_CHANGE_REVIEW.
+Preserve old profile hashes, direct-parent granted baseline, current scope/profiles,
+original budgets/expiry/revocation and uncertain-journal no replay. Individual task
+passes are not one integrated application. Cross-revision carry-forward additionally
+requires approved disposition/new scope/fresh authority; no exhausted allowance reset.
+Broader QA/readiness, onboarding permissions/provenance, acceptance/release and every
+historical/protected/post-merge obligation remain open. All14 completion credits
+false; G3 active/G4 pending/G5 owner acceptance pending. Planning/identity/entered
+review remain engineering fixtures, semantic coverage unassessed. Quarantine intact.
+Do not stop after own CI; continue all remaining eligible work.
+
+Earlier active reader/status blocks below are historical.
+
 CURRENT READER: actual58500 ACTIVE, fixtureTEMP/masd-v106-delivery-mtwle3br.
 Freeze all six runtime trees/docs/Git until exit. Source1049/168 typed and Web753/41
 full gates remain valid with unchanged runtime. Infra full now PASSED127/one retained
