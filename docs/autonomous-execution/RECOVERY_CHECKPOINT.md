@@ -2,6 +2,33 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+CURRENT: Source782f94423c6e0017dc69dc7764bf6412bee70262 clean/published once;
+ownCI50049743480 ACTIVE, job154292816341. Full owned PostgreSQL1080/two skips/
+173 typed/security/audit and final handoff scan0 passed; network-enabled guard
+PASSED before push. Source draftPR18 and Contracts draftPR17 descriptions reconciled.
+Contracts7268793 exactCI50044018366 SUCCESS172/62 schemas/8 typed/security/audit.
+
+Actual07 jyps6gq2 FAILED, cleanup complete, failure SHA256
+3a9ca89d109447a55e449e0aef17c958037104424f163adbbdfb9161dd64f0f1.
+Valid original patch measured1/3; complete correction responses were truncated under
+8K model context. Actual08 s19p53zf used a NEW explicit16K context, verified against
+installed262144 capacity, with output4096/call32/byte/deadline caps unchanged. Both
+original and corrected booking still1/3, unrelated health passed, integration blocked;
+no validation failures. Failure SHA25673a8586e1f1d4eab074215e139da11ca75e1c353ee7252f3820c7fe01102238c.
+Cleanup complete; neither scope/artifact is replayed. All prior negatives preserved.
+
+Agent explicit operation invariants full04 PASSED373/one skip/52 typed/security/
+audit;50 focused contract/schema/repair checks passed. New fixture-only pass-through
+recorder checks received criteria exactly against real approved roadmap and captures
+screened typed context outside all code checkouts; no response override or credentials.
+Six fixture tests passed. Agent full05 ACTIVE, Agent frozen until exit. Infra full07
+PASSED152/one skip/31 typed/security/audit/Compose. No actual reader active. Next
+fresh proof verifies input propagation and native model thinking with precise schema/
+16K context; failed faster-mode runs remain unqualified. All14 credits false. Broader
+named independent correction diagnostics/readiness/carry-forward and G4/G5 remain open.
+
+Earlier LATEST/CURRENT READERS/ACTIVE blocks below are historical.
+
 LATEST READERS: new actual assembly06 now ACTIVE, all six runtime trees/docs/Git
 frozen until exit. Agent full03 PASSED365/one skip185.60s/52 typed/static/format/
 security/audit with coding and QA containers opted in.47 focused schema/correction/
