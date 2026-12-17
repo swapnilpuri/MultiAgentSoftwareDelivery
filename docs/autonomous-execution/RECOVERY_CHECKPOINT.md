@@ -1,5 +1,38 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT: actual54739 FAILED; mandatory owned cleanup complete. Fixturempsi49se,
+immutable failure-observation SHA256
+ac69424a78aba68019111dca604eaee0e655f89870f03dd8a844962b890f2037.
+Original/corrected booking2/3; health1/1; integration blocked. Real Source .60
+returned exactly failed name conflict/http_contract_failed. Captured typed reply
+canonical SHA256503708920556f6a67b8ed4a737ea3fedd23efcff9f07d1e5a289d8560416bf15
+matches exactly one native feedback event. Diagnostics delivery/custody is observed;
+correction quality and assembled application remain unqualified. Screened original
+and correction source repeat the same conflict-handling defect unchanged. No replay.
+
+New bounded Agent fix rejects a proposal reproducing the exact prior failed text
+tree before tools. Fixed safe diagnostic may use only the already admitted completed
+response repair budget.48 focused checks passed38.99s; native6-call denial and
+8-call reserved retry both passed4.37s. A changed candidate is not a correctness
+verdict. Initial native fixture used too-small reservation; its expected denial
+was preserved and explicitly tested rather than weakening production caps.
+
+CURRENT READERS: Agent full09 ACTIVE67214, logartifacts/correction-agent-full-09.log;
+Agent frozen until exit. Source .60 full PostgreSQL17068 ACTIVE past26%,176 typed/
+static passed; Source prep frozen until exit. No actual reader active. Infra full03
+PASSED157/one skip/31 typed/static/format/security/audit/Compose2.06s. Qualifier
+now reads actual nested journal details, not a synthetic flat record; adversaries
+use real envelope shape. Contracts11a87fcd88d78acf47a611a4cd62f9c8f0210264 CLEAN
+LOCAL ONLY:174 tests/63 independent documents+SSE/8 typed/security/audit; no new CI.
+Central full01 PASSED100/7 typed/security/audit before this checkpoint update.
+
+Next: finish Agent gate, fresh bounded application proof, reconcile/publish coherent
+fully qualified candidates with own exact-head CI. Source .60 cannot be committed
+or published from preparation tree. All14 credits false; G3 active/G4/G5 open.
+Quarantine, protected actions and every historical/acceptance obligation preserved.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT READERS: actual54739 ACTIVE, rootlog
 artifacts/correction-actual-assembly-10.log. Freeze all six runtime trees, tests,
 docs and Git until exit: Source preparation fpae-v106-project-service-failure-diagnostics
