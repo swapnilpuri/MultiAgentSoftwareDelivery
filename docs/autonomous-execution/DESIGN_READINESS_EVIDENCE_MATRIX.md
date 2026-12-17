@@ -16,7 +16,7 @@ without treating prototype local storage or an example as real authorization.
 | Functional and nonfunctional requirements | Typed requirement kinds, required PRD sections, current approval, source-quality findings | Verify real upstream browser authoring and review; prose presence does not establish adequacy |
 | Acceptance criteria | Stories have bounded Given/When/Then criteria; requirement-to-story coverage; wireframe page criteria | Criterion-to-independent-test semantic coverage remains separate and unassessed |
 | Architecture approval | Current approved architecture revision, PRD revision/hash/approval binding and recomputed content hashes | Existing current-source fencing must remain; stale and changed sources cannot reuse approval |
-| Architecture decisions | ADR IDs/status/review fields and material-alternative ADR references; unresolved architecture questions block readiness | Current quality checks do not demonstrate that every relevant ADR is accepted/superseded or has an explicit resolved disposition; prototype also retains an ADR review note |
+| Architecture decisions | ADR IDs/status/review fields and material-alternative references; unresolved architecture questions block readiness. The existing architecture baseline derives proposed ADRs as effectively accepted under the exact approved revision without rewriting stored content | Preserve that effective-status rule and historical dispositions. The prototype additionally retains an explicit ADR review note; do not reject an approved baseline merely because its immutable stored ADR status remains proposed |
 | Wireframe approval and completeness | Immutable UX revision, retained HTML, five page-state dispositions, consolidated human decision | Real upstream browser review still required; approval is bound to current source hashes |
 | Requirement-to-wireframe traceability | Exact approved requirement inventory mapped to pages or explicit nonvisual rationales; overlap/omission rejected | Existing nonvisual disposition is preserved; no fabricated page is required for a nonvisual requirement |
 | Security review | Architecture trust boundaries, controls/threat relationships and deterministic findings; nonempty immutable UX security_review note | Current consolidated approval is not evidence of independent security testing; category review must be explicit and source-bound |
@@ -27,7 +27,8 @@ without treating prototype local storage or an example as real authorization.
 
 Relevant implementation: Source `design_sources.current_sources/readiness_findings`,
 `requirements_schema.quality`, `architecture_schema.quality`, `ux_schema.findings`,
-`ux.view/decide_design`; Web `ux-studio` source links, review form and decision history.
+`architecture.baseline` effective ADR status, `ux.view/decide_design`; Web `ux-studio`
+source links, review form and decision history.
 Relevant approved inputs: `docs/04-ui-ux/approved-v5.0/autonomous.js` AE_CHECKS,
 AE_ATTEST, aeReadiness and aeDesignFinger; `DESIGN-RECONCILIATION.md` sections1–5;
 retained master section6.3. This matrix refines DESIGN_READINESS_DELTA.md.
@@ -42,7 +43,7 @@ actual project decision. Reuse existing conditional/idempotent owner commands,
 identity/project isolation and uncertain-response reconciliation. No second
 readiness approval domain, new scheduler or new repository is justified.
 
-Qualify missing notes/attestations, proposed/rejected ADR dispositions, changed
+Qualify missing notes/attestations, effective/historical ADR dispositions, changed
 source, foreign project/account, concurrent revision, uncertain write, restart and
 historical approval inspection. Use independent Contracts validation and exact-head
 CI for each changed candidate. Formal independent review, migration authorization,

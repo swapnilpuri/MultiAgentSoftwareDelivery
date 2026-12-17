@@ -1,5 +1,57 @@
 # AEP Phase1 Source task observations — unpublished preparation
 
+CURRENT Source0.62 CLEAN/PUBLISHED30c241c9aab04edfa5e3d8d9b345d4fae6deac88,
+PR18 draft/unmerged, own exact CI50113913752/job154517889517 ACTIVE scripts.check.
+Successful NETWORK guard inspected before separate single push. Whole local30102
+EXIT0/owned cleanup:1145 passed/two expected provider skips/one Starlette warning
+2694.47s,183 typed/static/format/security0/audit. Final handoff-only screening0,
+exact eight-file promotion. Native18 originalba75eeea preserved; ALL SIX clean runtime
+fingerprints match exclusive qualifier18c4f53993679837090dc312d7e400716fea9e2d5c1d4f5355ba978cc76f11c1.
+Runtime equivalence is not execution at clean commit identity or exact-head CI.
+Three original working representations (Web0.61, Source Agent0.12/Source0.61) backed
+up exclusively and restored only to existing unchanged Git LF blobs, no historical
+content diff. Source parent305 ownCI50097407122 SUCCESS1138/2/180 typed/security/
+audit/image/cleanup. Webc896174 own50106625618 SUCCESS787/41/security/audits/browser/
+image; Contracts11b34a9 own50106643102 SUCCESS190/66 documents+SSE/8 typed/security/
+audit; Infra3b61af6 own50106662029 SUCCESS172 Linux/33 typed/security/audit/Compose/
+20 Java/image. Current four draft PR bodies reconciled; no protected merges/release.
+
+Readiness preparation continues, UNPUBLISHED: Source fpae-v106-project-service-
+readiness-evidence safely fast-forwarded to30c241c; every prior modified/untracked
+file backed up under artifacts/readiness-preparation-before-source062/provenance.json.
+Only known two-line main.py delta combined explicitly with new task router; no local
+readiness work lost, no preparation commit/publication. Fresh ancestry guard passed.
+Web readiness prep remainsc896174; independent Contracts readiness prep11b34a9;
+all per-repo feat/fpae-v106-readiness-evidence, inspect/edit/test only.
+Final Source0.63 LF/raw normalized SHA256
+e628624ecdc6385c4e878c69621b8764f56d76d5bb3a4d60f2cecae0ad5efe40
+vendored byte-identically to Contracts/Web; previous paths/components unchanged.
+Attested notes have independent conditional JSON Schema constraints, not just Python.
+Combined20 Source PG/schema/contracts/observer checks passed65.63s after reconciliation,
+188 typed/static. Earlier28 UX/roadmap/review/history/migration + separate lost-response
+PG1 and schema6 passed; all44 pre-0.62 exporters passed140.26s at old305 prep bytes,
+not a claim about final combined whole gate. Additive migration0038 only applied to
+fresh owned disposable databases. Historical approval/hash and fresh replacement
+approval with explicit review binding tested; no rewriting or automatic grandfather.
+Existing architecture effective-ADR approval rule preserved; matrix refined.
+Web full791 Angular/41 Python/static/format/build/security/audits passed EXIT0; retained
+bundle/CSS/DecimalPipe warnings. Later exact0.63 consumer pin plus focused14 passed.
+Before native proof, unchanged Web0.62 working representation copied from canonical
+after original Git LF bytes preserved under readiness-web-source062-representation.
+Independent Contracts196 tests passed77.25s, whole93384 still ACTIVE security/schema,
+freeze prep until exit. Fresh three-engine readiness browser96665 ACTIVE via existing
+delivery_smoke.mjs, MASD_SMOKE_SCENARIO=ux and explicit Source readiness prep. Freeze
+Source+Web readiness preps. Fresh owned PG and fixture identity/reasoning only, no
+model/paid provider. No native success or successor full Source/CI credit yet.
+Next: finish native/Contracts, preserve exact evidence; full final Source gate; qualify
+broader actual delivery with new readiness lifecycle, guarded promotion/own CI and
+remaining acceptance/carry-forward/release scope. Current old observer preps are
+stale after canonical advances, preserve/do not execute without new valid guard.
+All14 credits false; G3 active/G4/G5 and every independent/historical/quarantine/
+protected/postmerge obligation retained. Earlier ACTIVE/dirty-source statuses below
+are historical. READINESS_REVIEW_EVIDENCE.md records the new lifecycle and limits.
+
+
 CURRENT two observer owning exact-head CIs SUCCESS; actual checkout/asserted SHA
 and complete job logs verified. Contracts11b34a998cd65e018f0631de6691530d4f61186d
 CI50106643102/job154492287839:190 passed76.50s/66 independently validated OpenAPI

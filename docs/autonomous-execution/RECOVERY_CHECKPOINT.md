@@ -1,5 +1,131 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT readiness native01/session96665 EXIT0: three actual Source/PostgreSQL/Web
+browser flows passed18.6s in Chromium/Firefox/WebKit, including explicit notes before
+separate exact-bound consolidated approval, sandbox isolation, reload persistence,
+stale-source rejection and responsive approved-state checks. Existing fixture runner
+terminated owned children and stopped its fresh PostgreSQL before exit0. No model or
+paid-provider operation; identity/reasoning are explicit engineering fixtures.
+Exclusive Root readiness-native01-preparation-evidence.json SHA256
+3ec9f01c0d4bffdde36ffb0190940e8681ed70a6f028309bb669d89eeb881953 preserves both
+executed prepared runtime fingerprints, original log hash and12 screenshot/harness
+hashes. NOT a clean commit/CI/product qualification. Approved category-note inspection
+after reload was not exercised and is a real remaining UX gap: add a read-only
+exact-decision evidence view, then rerun changed native scenario before final gates.
+Original native01 and e628624e Source063 pin must be preserved before that follow-up;
+do not transfer proof to changed bytes. No readers currently remain after collecting
+Contracts93384 EXIT0:196 passed77.25s/67 independently validated OpenAPI+SSE/8 typed/
+static/format/security0/audit. These counts apply to the first e628624e pin, not future
+API additions. Web full791/41 plus later14 focused and Source combined20/188 typed
+remain precisely recorded. Source whole final readiness gate, new clean promotion/
+own exact CI, broader full-delivery proof and independent review remain outstanding.
+Source0.62 CLEAN30c241c ownCI50113913752/job154517889517 ACTIVE; all-six native18
+clean qualifier18c4f539 remains for its recorded heads. No routine stop, scope/newrepo/
+protected action or architecture change. Continue the retained-evidence inspection
+gap, then remaining approved G3/G4 work. All14 credits false and G5/historical/
+independent/protected/postmerge/quarantine obligations preserved. Earlier active
+native/Contracts reader statements below are historical observations.
+
+
+CURRENT Source0.62 CLEAN/PUBLISHED30c241c9aab04edfa5e3d8d9b345d4fae6deac88,
+PR18 draft/unmerged, own exact CI50113913752/job154517889517 ACTIVE scripts.check.
+Successful NETWORK guard inspected before separate single push. Whole local30102
+EXIT0/owned cleanup:1145 passed/two expected provider skips/one Starlette warning
+2694.47s,183 typed/static/format/security0/audit. Final handoff-only screening0,
+exact eight-file promotion. Native18 originalba75eeea preserved; ALL SIX clean runtime
+fingerprints match exclusive qualifier18c4f53993679837090dc312d7e400716fea9e2d5c1d4f5355ba978cc76f11c1.
+Runtime equivalence is not execution at clean commit identity or exact-head CI.
+Three original working representations (Web0.61, Source Agent0.12/Source0.61) backed
+up exclusively and restored only to existing unchanged Git LF blobs, no historical
+content diff. Source parent305 ownCI50097407122 SUCCESS1138/2/180 typed/security/
+audit/image/cleanup. Webc896174 own50106625618 SUCCESS787/41/security/audits/browser/
+image; Contracts11b34a9 own50106643102 SUCCESS190/66 documents+SSE/8 typed/security/
+audit; Infra3b61af6 own50106662029 SUCCESS172 Linux/33 typed/security/audit/Compose/
+20 Java/image. Current four draft PR bodies reconciled; no protected merges/release.
+
+Readiness preparation continues, UNPUBLISHED: Source fpae-v106-project-service-
+readiness-evidence safely fast-forwarded to30c241c; every prior modified/untracked
+file backed up under artifacts/readiness-preparation-before-source062/provenance.json.
+Only known two-line main.py delta combined explicitly with new task router; no local
+readiness work lost, no preparation commit/publication. Fresh ancestry guard passed.
+Web readiness prep remainsc896174; independent Contracts readiness prep11b34a9;
+all per-repo feat/fpae-v106-readiness-evidence, inspect/edit/test only.
+Final Source0.63 LF/raw normalized SHA256
+e628624ecdc6385c4e878c69621b8764f56d76d5bb3a4d60f2cecae0ad5efe40
+vendored byte-identically to Contracts/Web; previous paths/components unchanged.
+Attested notes have independent conditional JSON Schema constraints, not just Python.
+Combined20 Source PG/schema/contracts/observer checks passed65.63s after reconciliation,
+188 typed/static. Earlier28 UX/roadmap/review/history/migration + separate lost-response
+PG1 and schema6 passed; all44 pre-0.62 exporters passed140.26s at old305 prep bytes,
+not a claim about final combined whole gate. Additive migration0038 only applied to
+fresh owned disposable databases. Historical approval/hash and fresh replacement
+approval with explicit review binding tested; no rewriting or automatic grandfather.
+Existing architecture effective-ADR approval rule preserved; matrix refined.
+Web full791 Angular/41 Python/static/format/build/security/audits passed EXIT0; retained
+bundle/CSS/DecimalPipe warnings. Later exact0.63 consumer pin plus focused14 passed.
+Before native proof, unchanged Web0.62 working representation copied from canonical
+after original Git LF bytes preserved under readiness-web-source062-representation.
+Independent Contracts196 tests passed77.25s, whole93384 still ACTIVE security/schema,
+freeze prep until exit. Fresh three-engine readiness browser96665 ACTIVE via existing
+delivery_smoke.mjs, MASD_SMOKE_SCENARIO=ux and explicit Source readiness prep. Freeze
+Source+Web readiness preps. Fresh owned PG and fixture identity/reasoning only, no
+model/paid provider. No native success or successor full Source/CI credit yet.
+Next: finish native/Contracts, preserve exact evidence; full final Source gate; qualify
+broader actual delivery with new readiness lifecycle, guarded promotion/own CI and
+remaining acceptance/carry-forward/release scope. Current old observer preps are
+stale after canonical advances, preserve/do not execute without new valid guard.
+All14 credits false; G3 active/G4/G5 and every independent/historical/quarantine/
+protected/postmerge obligation retained. Earlier ACTIVE/dirty-source statuses below
+are historical. READINESS_REVIEW_EVIDENCE.md records the new lifecycle and limits.
+
+
+CURRENT published Source305a643e889ddc5607502759a8a5be1852571420 own
+CI50097407122/job154459624169 SUCCESS, actual checkout/asserted full SHA logs:
+1138 passed/two expected provider skips/one retained warning,180 typed, governance/
+static/format/security0/audit/image/owned PostgreSQL cleanup. Draft PR18 reconciled.
+Published Webc89617442b8e277fdec572505916a8c1a89e7776 ownCI50106625618/
+job154492219454 SUCCESS exact logs787 Angular/41 Python/security0/audits/browser
+suites/image. Contracts11b34a9 own50106643102 and Infra3b61af6 own50106662029
+previously verified SUCCESS. No unchanged-head reruns or automatic protected actions.
+Source task-activity prep whole30102:1145 passed/two expected skips/one Starlette
+warning2694.47s,183 typed/static/format. Whole command STILL ACTIVE in security/audit;
+freeze that prep until EXIT0, no final whole-gate success or Source0.62 publication.
+Native18/preparation and clean observer qualifications retain their exact scopes.
+
+NEXT eligible readiness-evidence preparation is isolated in existing repositories:
+Source fpae-v106-project-service-readiness-evidence at305a643 and Web fpae-v106-web-
+readiness-evidence atc896174, per-repo branch feat/fpae-v106-readiness-evidence.
+Guards PASSED inspect/edit/test ONLY, no prep commits/publication. Source adds two
+append-only tables (review evidence and exact UX decision binding), additive local
+migration0038, no retained database migration, no rewriting historical UX hashes or
+commands. Six manual note/attestation categories, exact project/revision/source/hash
+binding, existing consolidated human approval domain. Legacy approvals remain
+inspectable but cannot establish fresh readiness without explicit bound evidence.
+New review/decision exact-request GETs reconcile committed-but-lost responses, no
+duplicate writes or inferred execution/acceptance. Existing architecture baseline
+already derives stored proposed ADRs as effectively accepted under exact human
+approval; preserve that rule, do not add a raw proposed-status blocker. Matrix refined.
+Source6 schema/28 PostgreSQL UX+roadmap/review/migration/history tests and separate
+one lost-response PG test passed;184 typed/Ruff/format passed. Historical exporter
+reader76486 ACTIVE, freeze Source readiness prep. No whole successor gate/new pin yet.
+Web explicit six initially-unchecked categories, meaningful notes, hash-checked
+receipt, no implicit approval; prepared exact-key retries and late-scope fences.
+Typecheck and13 focused UI/adapter tests passed. First one-include CLI launch failed
+schema-array parsing only; corrected two includes passed. Whole Web44093 ACTIVE,
+freeze Web readiness prep. Updated three-engine native scenario is unexecuted;
+reuse existing scripts/delivery_smoke.mjs with MASD_SMOKE_SCENARIO=ux and explicit
+MASD_SMOKE_SERVICE readiness prep after readers finish, fresh disposable PostgreSQL,
+fixture identity/reasoning only, no model/provider operation. Existing native18 full
+delivery remains separate. Source063 contract/exporter/independent Contracts, final
+full gates, native/recovery/uncertainty proof, clean promotion/own CI remain pending.
+After Source0.62 canonical advance, readiness prep at305 becomes stale: preserve and
+reconcile disjoint new readiness work onto the new canonical head under fresh guard;
+main.py has both slice registrations to combine explicitly, never silently overwrite.
+Continue remaining approved scope. All14 credits false; G3 active/G4/G5 and every
+independent/historical/quarantine/protected/postmerge obligation retained. Earlier
+ACTIVE Source305/Web observer CI statements below are historical, not current status.
+
+
 CURRENT two observer owning exact-head CIs SUCCESS; actual checkout/asserted SHA
 and complete job logs verified. Contracts11b34a998cd65e018f0631de6691530d4f61186d
 CI50106643102/job154492287839:190 passed76.50s/66 independently validated OpenAPI
