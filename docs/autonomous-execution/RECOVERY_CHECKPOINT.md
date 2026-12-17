@@ -1,5 +1,34 @@
 # Recovery checkpoint — owner v1.0.6
 
+NAMED CASE ACTUAL QUALIFIED; FOUR CLEAN SUCCESSORS PUBLISHED
+
+Actual50594 PASSED all four Chromium phases and owned cleanup. Report
+Infrastructure/artifacts/v106-delivery-runtime-f677e19bff70.json SHA256
+ebe0d7cff7d03e8169037ce02563831d632abee9356c0c30f60e909fa33c6f72,
+fixtureTEMP/masd-v106-delivery-fsxxzc5b. Three named Source receipts exactly matched
+Agent journals and private reads: original TASK-1 historical failed1/3; corrected
+TASK-1 current failed1/3; independent TASK-2 current passed1/1. Same records survived
+owned Source/Agent/Runtime replacement. Material approval made all historical;
+raw records survived Source restart. QA Studio showed those exact states/no TASK-3
+receipt. Native13 receipts/one grant/original/journals unchanged/partial replay passed.
+Planning/identity/manual claims remain labelled fixtures. Semantic criterion coverage
+not_assessed/product acceptance pending. Execution-authority screenshot visually
+inspected; named QA display qualified by actual browser assertions, not that screenshot.
+
+ALL SIX runtime fingerprints MATCHED after clean coherent commits. Existing feature
+branches published once, draft PRs retained; own exact-head CI active:
+Agent edf00b6f35f5876c65160faaf1b6c5223066f5a4, run50004889854;
+Web76cba8d0fbc56afade39f6bf1ff718c3b956d639, run50004904458;
+Contractsbdc4a67af1743c33d13dc506cf1cf933ed6a0ee9, run50004918481;
+Infrastructure50e5b09dbf334cd0151231655b14597995887167, run50004933135.
+Source remains dirty on917c1e0 and ALONE FROZEN until full34685 exits (past35%,
+two retained skips). No Source0.57 full result or publication yet. After exit adjust
+measured CI job timeout, handoff/coherent commit/hash comparison/once-only publication/
+own exact-head CI. Do not rerun unchanged cancelled917 run. Continue remaining
+eligible QA semantics/readiness/artifact integration/acceptance-release/G3/G4 after
+this slice; all package completion/G5/independent/historical obligations remain open.
+Current durable Centrald8c8118; newer checkpoint updates pending local commit.
+
 NAMED CASE ACTUAL PROOF ACTIVE — FREEZE ALL SIX RUNTIME TREES
 
 Fresh actual50594 ACTIVE, fixtureTEMP/masd-v106-delivery-fsxxzc5b. Started actual

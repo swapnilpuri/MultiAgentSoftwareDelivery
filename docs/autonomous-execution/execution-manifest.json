@@ -1825,7 +1825,7 @@
     {
       "repository_role": "contracts",
       "commit": "11a8283fd188da111408678a424203a1d41bcc13",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_published_candidate_superseded_by_named_evidence",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 49993480097,
@@ -1845,7 +1845,7 @@
     {
       "repository_role": "web",
       "commit": "95f57c306da4d041205e0fcd78fb510fd47feb28",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_published_candidate_superseded_by_named_evidence",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 49993497206,
@@ -1855,7 +1855,7 @@
     {
       "repository_role": "agent-service",
       "commit": "b8033a0826e9cd05052eaad0c4f3991e4dc44815",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_published_candidate_superseded_by_named_evidence",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 49932867378,
@@ -1875,7 +1875,7 @@
     {
       "repository_role": "infrastructure",
       "commit": "ea6523d4a5d5af193cdd9f269bb188c71bb4b329",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_published_candidate_superseded_by_named_evidence",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 49993512522,
@@ -1891,6 +1891,46 @@
       "ci_run": 49930919215,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "edf00b6f35f5876c65160faaf1b6c5223066f5a4",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50004889854,
+      "independent_review": "pending",
+      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
+    },
+    {
+      "repository_role": "web",
+      "commit": "76cba8d0fbc56afade39f6bf1ff718c3b956d639",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50004904458,
+      "independent_review": "pending",
+      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "bdc4a67af1743c33d13dc506cf1cf933ed6a0ee9",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50004918481,
+      "independent_review": "pending",
+      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "50e5b09dbf334cd0151231655b14597995887167",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50004933135,
+      "independent_review": "pending",
+      "evidence_scope": "Named case actual f677e19bff70 runtime hashes matched after clean commit; exact-head CI pending; semantic criterion coverage not_assessed/product acceptance pending"
     }
   ],
   "verified_progress": {
@@ -1909,7 +1949,8 @@
     "private_coding_tools": "actual_local_scoped_coding_and_independent_QA_passed_journals_unchanged_after_restart",
     "owner_controls": "actual_Web_pause_resume_and_owned_restart_history_preserved_post_delivery_future_authority_revocation_passed_no_inflight_cessation_claim",
     "controlled_change": "actual_human_impact_approval_stale_authority_exact_request_recovery_and_restart_proven_no_integrated_artifact_carry_forward_credit",
-    "quality_review": "actual_read_only_current_and_stale_task_receipt_matrix_and_restart_hashes_proven_no_criterion_or_product_acceptance_credit"
+    "quality_review": "actual_read_only_current_and_stale_task_receipt_matrix_and_restart_hashes_proven_no_criterion_or_product_acceptance_credit",
+    "named_independent_case_custody": "actual_f677e19bff70_passed_three_receipts_source_agent_web_restart_revocation_no_semantic_criterion_or_product_acceptance_credit"
   },
   "publication": {
     "central": {
@@ -1922,10 +1963,10 @@
       "draft": true
     },
     "contracts": {
-      "commit": "11a8283fd188da111408678a424203a1d41bcc13",
+      "commit": "bdc4a67af1743c33d13dc506cf1cf933ed6a0ee9",
       "pr": 17,
-      "ci": "completed_success",
-      "ci_run": 49993480097,
+      "ci": "in_progress",
+      "ci_run": 50004918481,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1940,19 +1981,19 @@
       "draft": true
     },
     "web": {
-      "commit": "95f57c306da4d041205e0fcd78fb510fd47feb28",
+      "commit": "76cba8d0fbc56afade39f6bf1ff718c3b956d639",
       "pr": 30,
-      "ci": "completed_success",
-      "ci_run": 49993497206,
+      "ci": "in_progress",
+      "ci_run": 50004904458,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "agent-service": {
-      "commit": "b8033a0826e9cd05052eaad0c4f3991e4dc44815",
+      "commit": "edf00b6f35f5876c65160faaf1b6c5223066f5a4",
       "pr": 5,
-      "ci": "completed_success",
-      "ci_run": 49932867378,
+      "ci": "in_progress",
+      "ci_run": 50004889854,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1967,10 +2008,10 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "ea6523d4a5d5af193cdd9f269bb188c71bb4b329",
+      "commit": "50e5b09dbf334cd0151231655b14597995887167",
       "pr": 15,
-      "ci": "completed_success",
-      "ci_run": 49993512522,
+      "ci": "in_progress",
+      "ci_run": 50004933135,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1996,7 +2037,7 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "named_independent_case_actual_application_proof_active_runtime_trees_frozen",
+    "status": "named_case_successors_published_source_full_gate_pending",
     "source_files": [
       "agent_service/verification_cases.py",
       "agent_service/verification_client.py",
@@ -2041,6 +2082,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Named-case actual50594 PASSED four Chromium phases/owned cleanup, reportf677e19bff70 SHA256ebe0d7cff7d03e8169037ce02563831d632abee9356c0c30f60e909fa33c6f72, fixturefsxxzc5b. Three exact Source/Agent named receipts survive restart and all become historical on material approval;13 events/one grant/original+journals unchanged/actual partial replay. ALL SIX runtime fingerprints match after clean Agentedf00b6/Web76cba8d/Contractsbdc4a67/Infra50e5b09 commits and controlled existing-branch publication. Own CI50004889854/50004904458/50004918481/50004933135 active. Source alone frozen for full34685; no new Source commit or full gate yet. All criterion/product/independent-review/G4/G5/historical obligations preserved.",
       "Fresh named-case actual50594 ACTIVE fixturefsxxzc5b, actual Web/local Ollama/owned PostgreSQL-Temporal. All six participating trees frozen until actual exit; Source also frozen until full34685 exits (past28%,164 typed). Web full80457 passed726 Angular/41 Python/build/static/security/Python+npm audits, unchanged588.49KB/CSS/DecimalPipe warnings. Synthetic enum scanner finding fixed via constant without new allowlist. Contracts full11494 passed168/60 schemas/8 typed/security/audit. Infra125/one skip/28 typed/full and Agent313/seven skips plus affected23/security/audit retained. No new application proof result or acceptance credit. Source917 CIcancelledtimeout with exact SHA logs verified; no unchanged redundant rerun.",
       "Named-case Source focused29370 passed47 PostgreSQL in191.81s plus additive0.57 contract; full34685 active164 typed/static. Agent full20715 passed313/7 opt-in skips96.09s including actual QA containers, then public status-enum scanner false positive; reused existing SCREEN_PASSED constant, affected96784 passed23/48 typed/static/zero secrets/clean audit. Web38 focused passed, full pending. Infra125/one retained skip/28 typed/full passed. Contracts cross-producer schemas identical/full11494 active. Source917 CI49995859499 cancelled35-minute timeout after977/2 skips1901.83s; security/audit/image incomplete, no full CI success or billing blocker. Successor timeout adjustment deferred until Source full exits. No new commit/CI/application/acceptance credit; all obligations retained.",
       "Named-case successor uncommitted. Source opt-in capability pinned at claim, aggregate/case atomic retention and exact read recovery, bounded human history, additive0.57 exporter. Prior41444 session unavailable/outcome unverified. Source82117:40 exporters passed/47 API setup permission errors; corrected PostgreSQL29370 active. Agent81446 focused23 passed26.76s, later strengthened receipt checks not yet qualified; full20715 active including actual local QA containers,48 typed/static passed. Agent/Source frozen until respective checks exit. No new candidate commit, CI, integrated or acceptance credit. Source917 ownCI49995859499 still active at latest check. Quarantine and all historical obligations retained.",
@@ -2614,6 +2656,46 @@
           "draft": true
         }
       }
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "b8033a0826e9cd05052eaad0c4f3991e4dc44815",
+      "pr": 5,
+      "ci": "completed_success",
+      "ci_run": 49932867378,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "web",
+      "commit": "95f57c306da4d041205e0fcd78fb510fd47feb28",
+      "pr": 30,
+      "ci": "completed_success",
+      "ci_run": 49993497206,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "11a8283fd188da111408678a424203a1d41bcc13",
+      "pr": 17,
+      "ci": "completed_success",
+      "ci_run": 49993480097,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "ea6523d4a5d5af193cdd9f269bb188c71bb4b329",
+      "pr": 15,
+      "ci": "completed_success",
+      "ci_run": 49993512522,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true
     }
   ],
   "material_blockers": [
