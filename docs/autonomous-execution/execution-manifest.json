@@ -2007,6 +2007,17 @@
       "ci_run": 50044018366,
       "independent_review": "pending",
       "evidence_scope": "Exact checkout/asserted SHA logs verified;172 tests/62 independent schemas plus SSE/8 typed/security/audit. Additive Source0.59 interface only; no assembled application or acceptance credit."
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "782f94423c6e0017dc69dc7764bf6412bee70262",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 1080,
+      "independent_ci": "in_progress",
+      "ci_run": 50049743480,
+      "independent_review": "pending",
+      "evidence_scope": "Full owned PostgreSQL1080/two skips/173 typed/security/audit,16 SQLite rollback/custody,final handoff scan0. Network-enabled guard PASSED before controlled feature publication. Own exact-head CI pending; no assembled application or acceptance credit."
     }
   ],
   "verified_progress": {
@@ -2049,10 +2060,10 @@
       "draft": true
     },
     "project-service": {
-      "commit": "83c703ef7dcf4b08a9487e0bb0e6f25e9f320184",
+      "commit": "782f94423c6e0017dc69dc7764bf6412bee70262",
       "pr": 18,
-      "ci": "completed_success",
-      "ci_run": 50027393975,
+      "ci": "in_progress",
+      "ci_run": 50049743480,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2112,9 +2123,10 @@
       "web",
       "contracts",
       "infrastructure",
-      "agent-service"
+      "agent-service",
+      "llm-gateway"
     ],
-    "status": "automated_behavior_actual_qualified_published_source_web_ci_active_next_artifact_integration",
+    "status": "source059_custody_published_own_ci_active_actual_assembly_and_bounded_reasoner_schema_repair_in_progress",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2164,6 +2176,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Source782f944 clean/published once after full1080/two skips2665.77s/173 typed/security/audit and final handoff scan0; ownCI50049743480 active. Contracts7268793 exactCI50044018366 success172/62 schemas/8 typed/security/audit. Source PR18 and Contracts PR17 descriptions reconciled. Actual06 egkk13wf failed before patch: safe diagnostics files.0 invalid_value twice, failure SHA2569cf8701599dc39213af139f1dc99a59616383c5617e568c641225f3f917cfde9; owned cleanup complete. Agent now documents existing file-operation identity invariants in canonical private output schema and fixed typed error codes.50 focused checks passed; full04 active after373/one skip regression, security/audit pending. No patch acceptance widening, token/call/deadline change or public contract drift. All negative model proofs preserved; earlier54p3t8m2 deadline inference was wrong: responses completed52.922s/15s then invalid_schema, and yuvuaytf completed20.672s/7.313s then invalid_schema. Original broad phase alone did not establish timeout. G3/G4 continue, all14 credits false, quarantine untouched.",
       "Contracts7268793 exactCI50044018366 SUCCESS172/62 schemas/8 typed/security/audit, actual checkout/asserted SHA logs verified. Publication guard sequencing incident preserved in RECOVERY_CHECKPOINT; default proxy blocked remote check, network-enabled exact guard subsequently passed unchanged approved main. Source new local custody checks were SQLite; full PostgreSQL13288 now active past66%, no full successor success claim. Agent revised full356/one skip/51 typed/security/audit, Infra142/one skip/31 typed/security/audit/Compose passed. Actual assembly failures3qd_e41u,m7ihjyk7,mve4o39b preserved. Qwen3.5:9b actual54p3t8m2 interrupted at existing reasoning deadline; no retry or credit, owned cleanup complete, failure SHA256240a82f5d6ebb491a97efaf982983afb9c4040e5f896cd3060b901642eafd14d. Operator-only Gateway Ollama thinking opt-in now under full local validation;21 focused checks passed including installed SDK mapping and caller override denial, no contract drift/token/deadline/call increase. All14 package credits false; G3/G4 work continues, quarantine unchanged.",
       "Source83c703e CI50027393975 SUCCESS1049/two retained skips/168 typed/security/audit/image; Web46545f0 CI50027412432 SUCCESS753 Angular/41 Python/security/audits/browser/image; both actual checkout/asserted exact SHA logs verified. Centralcc54af3 CI50028137747 SUCCESS100/7 typed/security/audit. Unpublished Source0.59/0037 pins Source-resolved dependency manifests and immutable QA lease custody; 14 pure,10 PostgreSQL,one additive contract and all41 historical exporters passed. Unpublished Agent dependency union/rehashed private inputs/direct-baseline parent/fresh QA custody: 13 focused native/client tests passed20.90s; broader regression active. No full successor gate, exact-head CI or actual assembled application qualification yet. Current dirty Source/Agent do not inherit prior runtime fingerprint credit. No Runtime change or budget increase required; original policy32/backend8 retained. All14 package completion credits false; G3 active/G4 and G5 pending; quarantine and historical obligations unchanged.",
       "Actual58500 PASSED all four Chromium phases/owned cleanup, fixturemtwle3br, report614483684b45 SHA256cf02979aca4a4aa545918494c829566f1c06d3803001ae941144c1cacbb15393. Completed503 before reload, one POST each plan/review, exact GET recovery, failed booking remains failed, current review preserved owning replacements then stale after material approval/Source restart; raw request/decisions unchanged. One grant/13 receipts/original and nine journals unchanged/partial Temporal replay. ALL SIX clean runtime fingerprints match; immutable qualification sidecar SHA256d7155d28ba259d60e13c6ce19f91691bded4aa0a1421c7ca4b4bbb7695661355. Source83c703e/Web46545f0/Infra5cbecdf clean and published once; final handoff scanners0. Source ownCI50027393975 and Web50027412432 active. Contracts eff16f7 CI50025233654 SUCCESS170/61 schemas/8 typed/security/audit; Infra5cbecdf CI50027172261 SUCCESS128 Linux/29 typed/security/audit/Compose/optional Keycloak20 Java; actual checkout/asserted SHA logs verified. Draft PR18/30/17/15 descriptions reconciled. Local Source1049/two skips/168 typed, Web753 Angular/41 Python, Infra127/one skip/29 typed full gates passed. No runtime readers active; next additive dependency artifact assembly/reverification slice, preserve legacy profiles/direct-parent baseline/current authority/budgets/no replay. Planning/identity/entered review fixtures, criterion coverage unassessed, all14 completion credits false; independent product review/G4/G5/historical obligations open.",
@@ -2870,6 +2883,16 @@
       "merged": false,
       "draft": true,
       "repository_role": "contracts"
+    },
+    {
+      "commit": "83c703ef7dcf4b08a9487e0bb0e6f25e9f320184",
+      "pr": 18,
+      "ci": "completed_success",
+      "ci_run": 50027393975,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "project-service"
     }
   ],
   "material_blockers": [
