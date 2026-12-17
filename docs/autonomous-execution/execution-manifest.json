@@ -699,7 +699,15 @@
         "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
-      ]
+      ],
+      "stage_qualification": {
+        "stage": "G3-R3",
+        "status": "engineering_scope_qualified_only_when_final_receipt_passes",
+        "evidence": "G3_R3_REQUIREMENTS_RECONCILIATION.md",
+        "receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+        "formal_product_acceptance": "pending_G5",
+        "remaining_original_criteria": "Preserved in STAGED_EXECUTION_PLAN_v3.json and scope limitations; G3 remains open"
+      }
     },
     {
       "id": "local-coding-adapter",
@@ -777,7 +785,15 @@
         "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
-      ]
+      ],
+      "stage_qualification": {
+        "stage": "G3-R3",
+        "status": "engineering_scope_qualified_only_when_final_receipt_passes",
+        "evidence": "G3_R3_REQUIREMENTS_RECONCILIATION.md",
+        "receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+        "formal_product_acceptance": "pending_G5",
+        "remaining_original_criteria": "Preserved in STAGED_EXECUTION_PLAN_v3.json and scope limitations; G3 remains open"
+      }
     },
     {
       "id": "execution-and-intervention-ui",
@@ -860,7 +876,15 @@
         "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
-      ]
+      ],
+      "stage_qualification": {
+        "stage": "G3-R3",
+        "status": "engineering_scope_qualified_only_when_final_receipt_passes",
+        "evidence": "G3_R3_REQUIREMENTS_RECONCILIATION.md",
+        "receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+        "formal_product_acceptance": "pending_G5",
+        "remaining_original_criteria": "Preserved in STAGED_EXECUTION_PLAN_v3.json and scope limitations; G3 remains open"
+      }
     },
     {
       "id": "controlled-change",
@@ -939,7 +963,15 @@
         "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
         "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md"
-      ]
+      ],
+      "stage_qualification": {
+        "stage": "G3-R3",
+        "status": "engineering_scope_qualified_only_when_final_receipt_passes",
+        "evidence": "G3_R3_REQUIREMENTS_RECONCILIATION.md",
+        "receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+        "formal_product_acceptance": "pending_G5",
+        "remaining_original_criteria": "Preserved in STAGED_EXECUTION_PLAN_v3.json and scope limitations; G3 remains open"
+      }
     },
     {
       "id": "qa-and-independent-verification",
@@ -1469,13 +1501,11 @@
       "ci_conclusion": "cancelled"
     }
   ],
-  "next_eligible": [
-    "G3-R3_next_session_only_after_successful_G3_R2_receipt"
-  ],
+  "next_eligible": "G3-R4_next_session_only_after_successful_G3_R3_receipt",
   "next_actions": [
-    "Collect every G3-R2 mandatory exact-head CI and final verification receipt, then stop.",
-    "After successful receipt, launch a separate G3-R3 session with G3_R3_CONTINUATION_PROMPT.md; reconcile actual implementation before coding.",
-    "Preserve all original package criteria, G1/G2/G3-R1, formal credits0/14, historical obligations, independent review and G5 acceptance."
+    "Collect required actual proof and all exact-head mandatory CI; write append-only final G3-R3 receipt and stop.",
+    "Only after successful receipt, a separate launched G3-R4 session may reconcile and execute its original scope.",
+    "Preserve all original G3 criteria and sixteen historical obligations; no formal credits or G3/G4/G5 closure."
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -2178,6 +2208,14 @@
       "ci_run": 50097407122,
       "independent_review": "pending",
       "evidence_scope": "Original local1132/2/180 typed then synthetic fixture scanner EXIT1; exact fixture annotation, separate scanner0/audit EXIT0; later HTTP/fixture20 focused/7 PG/180 typed/current scoped scan0. Complete exact-head CI still mandatory. Fresh actual17 report83e80e19 and clean runtime qualifier1040122c match all six. Isolated proof-only Web helper9718b4c, published runtime unchanged2ae. Network publication guard inspected successful before single separate feature push. No acceptance/independent-review transfer."
+    },
+    {
+      "stage": "G3-R3",
+      "classification": "receipt_controlled_stage_engineering_only",
+      "verification_checkpoint": "G3_R3_CHECKPOINT_v3.md",
+      "receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+      "completion_credit": false,
+      "independent_review": "pending_G5"
     }
   ],
   "verified_progress": {
@@ -2207,8 +2245,8 @@
       "branch": "docs/fpae-v106-baseline",
       "pr": 36,
       "commit_reference": "Exact commit containing G3_R2_CHECKPOINT_v4.md; numeric head/run/job in G3-R2 final qualification receipt and PR36 metadata",
-      "ci": "result_in_G3_R2_final_qualification_receipt",
-      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
+      "ci": "self_head_and_successful_owning_CI_resolved_by_final_G3_R3_receipt",
+      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
       "independent_review": "pending_G5",
       "merged": false,
       "draft": true
@@ -2278,66 +2316,90 @@
       }
     },
     "web": {
-      "commit": "7ce06e2af41b7711e80821bbd46912efeec4996f",
+      "commit": "d02865f4dba4bd9eee300e0e9c69abf4a5cfc60b",
       "pr": 30,
-      "ci": "result_in_G3_R2_final_qualification_receipt",
-      "ci_run": 50141491430,
-      "ci_job": 154614804282,
-      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
-      "exact_checkout_and_asserted_SHA_logs_verified": false,
-      "independent_review": "pending_G5",
+      "ci": "result_in_G3_R3_final_qualification_receipt",
+      "ci_run": 50165895855,
+      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
       "merged": false,
       "draft": true,
+      "independent_review": "pending_G5",
       "previous_qualified_head": {
-        "commit": "31e1f95063907e8dec518c5884d547928d1b1f56",
+        "commit": "7ce06e2af41b7711e80821bbd46912efeec4996f",
         "pr": 30,
-        "ci": "completed_success",
-        "ci_run": 50125260764,
-        "independent_review": "pending",
+        "ci": "result_in_G3_R2_final_qualification_receipt",
+        "ci_run": 50141491430,
+        "ci_job": 154614804282,
+        "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
+        "exact_checkout_and_asserted_SHA_logs_verified": false,
+        "independent_review": "pending_G5",
         "merged": false,
         "draft": true,
         "previous_qualified_head": {
-          "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
+          "commit": "31e1f95063907e8dec518c5884d547928d1b1f56",
           "pr": 30,
-          "ci": "success",
-          "ci_run": 50106625618,
+          "ci": "completed_success",
+          "ci_run": 50125260764,
           "independent_review": "pending",
           "merged": false,
           "draft": true,
           "previous_qualified_head": {
-            "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+            "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
             "pr": 30,
             "ci": "success",
-            "ci_run": 50086943721,
+            "ci_run": 50106625618,
             "independent_review": "pending",
             "merged": false,
-            "draft": true
+            "draft": true,
+            "previous_qualified_head": {
+              "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+              "pr": 30,
+              "ci": "success",
+              "ci_run": 50086943721,
+              "independent_review": "pending",
+              "merged": false,
+              "draft": true
+            },
+            "ci_job": 154492219454,
+            "exact_checkout_and_asserted_SHA_logs_verified": true
           },
           "ci_job": 154492219454,
-          "exact_checkout_and_asserted_SHA_logs_verified": true
+          "exact_checkout_and_asserted_SHA_logs_verified": true,
+          "additional_required_ci_runs": [
+            50125246103
+          ],
+          "additional_required_ci_results": {
+            "50125246103": "completed_success",
+            "50125260764": "completed_success"
+          }
         },
-        "ci_job": 154492219454,
-        "exact_checkout_and_asserted_SHA_logs_verified": true,
         "additional_required_ci_runs": [
-          50125246103
-        ],
-        "additional_required_ci_results": {
-          "50125246103": "completed_success",
-          "50125260764": "completed_success"
-        }
+          50141479027
+        ]
       },
       "additional_required_ci_runs": [
-        50141479027
+        50165882131
       ]
     },
     "agent-service": {
-      "commit": "af83348b7e77365c795d6d2b9db8a2eca1ec18b5",
+      "commit": "df56bfd980ad01f95f034a6665db97a3116054bc",
       "pr": 5,
-      "ci": "success",
-      "ci_run": 50086925724,
-      "independent_review": "pending",
+      "ci": "result_in_G3_R3_final_qualification_receipt",
+      "ci_run": 50165342498,
+      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
       "merged": false,
-      "draft": true
+      "draft": true,
+      "independent_review": "pending_G5",
+      "previous_qualified_head": {
+        "commit": "af83348b7e77365c795d6d2b9db8a2eca1ec18b5",
+        "pr": 5,
+        "ci": "success",
+        "ci_run": 50086925724,
+        "independent_review": "pending",
+        "merged": false,
+        "draft": true
+      },
+      "ci_job": 154698924604
     },
     "llm-gateway": {
       "commit": "d00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50",
@@ -2404,25 +2466,17 @@
     }
   },
   "active_work": {
-    "stage": "G3-R2",
+    "stage": "G3-R3",
     "packages": [
-      "project-workspace",
-      "collaborative-discovery",
-      "architecture-ux",
-      "design-readiness",
-      "roadmap",
-      "execution-authority"
-    ],
-    "repository_roles": [
-      "central",
-      "web",
-      "infrastructure"
+      "durable-orchestration",
+      "local-coding-adapter",
+      "execution-and-intervention-ui",
+      "controlled-change"
     ],
     "status": "final_qualification_receipt_controls_stage_boundary",
     "completion_credit": false,
-    "independent_review": "pending_G5_no_self_acceptance",
-    "previous_active_work_reference": "Central380fd77 G3-R1 receipt and checkpoint",
-    "verification_checkpoint": "G3_R2_CHECKPOINT_v4.md"
+    "verification_checkpoint": "G3_R3_CHECKPOINT_v3.md",
+    "independent_review": "pending_G5_no_self_acceptance"
   },
   "publication_history": [
     {
@@ -3415,12 +3469,12 @@
   ],
   "session_boundary": {
     "type": "bounded_stage_execution_boundary",
-    "stage": "G3-R2",
+    "stage": "G3-R3",
     "status": "stop_after_successful_final_qualification_receipt",
-    "next_stage": "G3-R3_next_session_only",
+    "next_stage": "G3-R4_next_session_only",
     "owner_stage_approval_required": false,
     "product_acceptance": "G5_pending",
-    "resume_rule": "Read G3_R2_CHECKPOINT_v4.md, exact final receipt and current stage plan. Reconcile live heads/CI; execute only the explicitly launched next stage."
+    "resume_rule": "Read G3_R3_CHECKPOINT_v3.md, exact final receipt and staged plan v3; reconcile live heads/CI and every unmet mandatory original criterion before dependent work."
   },
   "scoped_orchestrator_publication": {
     "authority_id": "orchestrator-repository-authorization-2026-12-15",
@@ -3459,43 +3513,52 @@
       "owner_stage_approval_required": false,
       "product_acceptance": "G5_pending",
       "resume_rule": "Read G3_R1_CHECKPOINT_v3.md and exact final receipt, reconcile live heads/CI, execute only the explicitly launched next stage. No subsequent stage in this session."
+    },
+    {
+      "type": "bounded_stage_execution_boundary",
+      "stage": "G3-R2",
+      "status": "stop_after_successful_final_qualification_receipt",
+      "next_stage": "G3-R3_next_session_only",
+      "owner_stage_approval_required": false,
+      "product_acceptance": "G5_pending",
+      "resume_rule": "Read G3_R2_CHECKPOINT_v4.md, exact final receipt and current stage plan. Reconcile live heads/CI; execute only the explicitly launched next stage."
     }
   ],
   "staged_execution": {
-    "plan": "STAGED_EXECUTION_PLAN_v2.json",
-    "current_stage": "G3-R2",
-    "status": "qualified_only_when_final_receipt_matches_all_exact_heads_and_passed_gates",
+    "plan": "STAGED_EXECUTION_PLAN_v3.json",
+    "current_stage": "G3-R3",
+    "status": "qualified_only_when_final_receipt_matches_exact_heads_and_passed_gates",
     "stop_after_current_stage": true,
-    "next_eligible_stage_after_success": "G3-R3",
-    "checkpoint": "G3_R2_CHECKPOINT_v4.md",
-    "requirements_reconciliation": "G3_R2_REQUIREMENTS_RECONCILIATION.md",
-    "recovery_inventory": "C:/Projects/msad/artifacts/g3-r2-reconciliation-01.json",
-    "independent_review": "pending_G5_no_self_acceptance",
+    "next_eligible_stage_after_success": "G3-R4",
+    "checkpoint": "G3_R3_CHECKPOINT_v3.md",
+    "requirements_reconciliation": "G3_R3_REQUIREMENTS_RECONCILIATION.md",
+    "recovery_inventory": "C:/Projects/msad/artifacts/g3-r3-entry-local.json",
+    "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
+    "qualification_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+    "qualification_receipt_rule": "Require successful actual frozen-head assembly/monitor/recovery proof, Web push+PR, Agent PR and final Central PR exact-head CI and completed local gates; preserve unchanged owning CI. Absent/failed/stale receipt blocks completion and dependent execution.",
+    "independent_review": "formal_G5_pending_engineering_verification_required_now",
     "owner_acceptance": "G5_pending",
-    "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r1-final-qualification.json",
-    "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
-    "qualification_receipt_rule": "Absent, failed or stale receipt blocks completion. Require Web push+PR, Infrastructure PR and exact final Central PR CI plus completed local gates; unchanged owning exact CI retained.",
-    "continuation_prompt": "G3_R3_CONTINUATION_PROMPT.md",
     "stage_requirement_coverage": {
-      "verified_scope_ids": [
-        "FPA-REQ-001",
-        "FPA-REQ-002",
-        "FPA-REQ-003",
-        "FPA-REQ-004",
-        "FPA-REQ-005",
-        "FPA-REQ-006",
-        "FPA-REQ-007",
-        "FPA-REQ-008",
-        "FPA-REQ-009",
-        "FPA-REQ-010",
-        "FPA-REQ-011",
-        "FPA-REQ-012",
-        "FPA-REQ-028",
-        "FPA-REQ-030"
+      "scheduled_scope_ids": [
+        "FPA-REQ-013",
+        "FPA-REQ-014",
+        "FPA-REQ-015",
+        "FPA-REQ-016",
+        "FPA-REQ-017",
+        "FPA-REQ-018",
+        "FPA-REQ-019",
+        "FPA-REQ-020",
+        "FPA-REQ-021",
+        "FPA-REQ-022",
+        "FPA-REQ-023",
+        "FPA-REQ-024",
+        "FPA-REQ-029",
+        "FPA-REQ-034"
       ],
       "denominator": 14,
       "formal_product_credits": 0
-    }
+    },
+    "continuation_prompt": "G3_R4_CONTINUATION_PROMPT.md"
   },
   "staged_execution_history": [
     {
@@ -3511,6 +3574,42 @@
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r1-final-qualification.json",
       "qualification_receipt_rule": "Absent, failed or stale receipt blocks stage completion; verify exact Central self-head through its successful PR36 CI. Final receipt also records Source whole-gate exit and owning CI.",
       "continuation_prompt": "G3_R2_CONTINUATION_PROMPT.md"
+    },
+    {
+      "plan": "STAGED_EXECUTION_PLAN_v2.json",
+      "current_stage": "G3-R2",
+      "status": "qualified_only_when_final_receipt_matches_all_exact_heads_and_passed_gates",
+      "stop_after_current_stage": true,
+      "next_eligible_stage_after_success": "G3-R3",
+      "checkpoint": "G3_R2_CHECKPOINT_v4.md",
+      "requirements_reconciliation": "G3_R2_REQUIREMENTS_RECONCILIATION.md",
+      "recovery_inventory": "C:/Projects/msad/artifacts/g3-r2-reconciliation-01.json",
+      "independent_review": "pending_G5_no_self_acceptance",
+      "owner_acceptance": "G5_pending",
+      "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r1-final-qualification.json",
+      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
+      "qualification_receipt_rule": "Absent, failed or stale receipt blocks completion. Require Web push+PR, Infrastructure PR and exact final Central PR CI plus completed local gates; unchanged owning exact CI retained.",
+      "continuation_prompt": "G3_R3_CONTINUATION_PROMPT.md",
+      "stage_requirement_coverage": {
+        "verified_scope_ids": [
+          "FPA-REQ-001",
+          "FPA-REQ-002",
+          "FPA-REQ-003",
+          "FPA-REQ-004",
+          "FPA-REQ-005",
+          "FPA-REQ-006",
+          "FPA-REQ-007",
+          "FPA-REQ-008",
+          "FPA-REQ-009",
+          "FPA-REQ-010",
+          "FPA-REQ-011",
+          "FPA-REQ-012",
+          "FPA-REQ-028",
+          "FPA-REQ-030"
+        ],
+        "denominator": 14,
+        "formal_product_credits": 0
+      }
     }
   ]
 }

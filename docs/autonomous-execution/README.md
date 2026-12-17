@@ -1,8 +1,9 @@
 # MASD autonomous engineering recovery v1.0.6
 
 Status: G1/G2 engineering qualification retained; G3 functional integration in
-progress; G4/G5 pending. Execute only G3-R1 under the v1.0.7 scheduling overlay.
-Read the latest versioned `G3_R1_CHECKPOINT_*.md` and `STAGED_EXECUTION_PLAN_v1.json`
+progress; G4/G5 pending. Execute only the explicitly launched scheduling stage.
+G3-R3 qualification is controlled by its append-only final receipt; G3-R4 is not
+started. Read the latest versioned `G3_R3_CHECKPOINT_*.md` and `STAGED_EXECUTION_PLAN_v3.json`
 alongside the canonical manifest. A stage handoff is a session boundary; final
 consolidated human acceptance remains G5. Formal package credits remain 0/14.
 R1.2b conditional closure and unresolved obligations remain preserved.
@@ -49,11 +50,11 @@ qualified evidence is available; never import old progress or switch dispatch
 on by changing a manifest flag. Real application authority must be enforced by
 owning services and trusted workers.
 
-Current eligible work is G3-R1 recovery, readiness evidence inspection and current
-candidate qualification. Preserve completed engineering work and existing worktrees;
-do not restart foundation milestones. Complete mandatory owning exact-head CI,
-persist the final stage checkpoint and next-stage prompt, then stop. G3-R2 becomes
-eligible only in the next explicitly launched stage session after G3-R1 succeeds.
+Current scheduling boundary is G3-R3. Preserve completed engineering work and
+existing worktrees; do not restart foundation milestones. Complete mandatory owning
+exact-head CI and its final qualification receipt, then stop. G3-R4 becomes eligible
+only in a separately launched session after the G3-R3 receipt succeeds and live
+heads/dependencies reconcile. `G3_R4_CONTINUATION_PROMPT.md` records that scope.
 The versioned plan retains broader integration, actual delivery/recovery and AEP
 obligations. Cost/ETA remain unavailable until backed by verified measurements.
 
