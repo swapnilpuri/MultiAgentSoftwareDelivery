@@ -1,5 +1,38 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
+
+Published Source83c703e and Web46545f0 exact-head CI both SUCCESS; actual checkout
+and asserted full SHA logs verified. Source1049/two retained skips/168 typed/
+security/audit/image; Web753 Angular/41 Python/security/audits/browser/image.
+Centralcc54af320d2a5fe63d0ac13ff0a28d9f50fe9b3e ownCI50028137747 SUCCESS100/
+7 typed/security/audit. No unchanged CI rerun. Published .58 proof remains qualified.
+
+Dirty Source on83c703e: additive0.59/0037 Source-owned dependency manifest binding,
+current role/profile/fenced private GETs and immutable QA lease hash/coder pin.
+14 pure/10 PostgreSQL/one additive contract/all41 historical exporters passed.
+Dirty Agent onedf00b6: bounded disjoint artifact union, original byte budget,
+direct-parent granted baseline, private manifest/journal/input rehash and independent
+recomputation before fresh application checks.13 native/client checks passed20.90s.
+Broader native/legacy regression76340 PASSED111/eight opt-in skips114.97s;
+strict profile/recipe8 and new verifier-only transport6 passed. Source custody now
+PASSED14 PostgreSQL cases, including historical-lease non-retrofit and current
+coding/verifier capability/profile withdrawal. Source173 typed/static/format passed.
+Full Source5158 and Agent24846 now ACTIVE; freeze both trees/docs/Git until exit.
+Agent container proofs explicitly opted in. Central full local100/7 typed/security/
+audit passed. No new successor CI/actual assembled integration proof. Dirty runtime
+hashes no longer match old actual proof; no credit transfer. Other trees unchanged.
+Source synthetic DTO original26fbba84a5adff79ee81d4d8b7238a844b70aed61c04075219a90d3abf8e56fe
+preserved; capture now exclusive-create. Synthetic reports are not actual QA proof.
+
+Next: finish focused compatibility and native tests, fresh actual opt-in assembly
+proof with existing backend8/policy32, full gates, coherent publication and own CI.
+No Runtime edit or budget expansion needed. All14 completion credits false, G3
+active/G4/G5 and independent acceptance pending. Preserve every historical/security/
+post-merge obligation and historical Orchestrator quarantine. No protected actions.
+
+Earlier CURRENT/reader blocks below are historical.
+
 CURRENT: EXACT AUTOMATED BEHAVIOR SLICE QUALIFIED/PUBLISHED — CONTINUE G3/G4
 
 Actual58500 COMPLETED SUCCESS/owned cleanup, fixtureTEMP/masd-v106-delivery-mtwle3br.

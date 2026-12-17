@@ -24,7 +24,7 @@
       "tracking_milestone": "G2",
       "scope": "Pin interfaces, runtime topology and ownership decisions for the existing independently deployable stack.",
       "source_references": [
-        "FPA-ADR-01\u201308",
+        "FPA-ADR-01–08",
         "docs/architecture/AGENT_EXECUTION_MODEL.md",
         "docs/governance/QUALITY_GATES.md",
         "docs/adr/0008-durable-delivery-orchestration.md"
@@ -105,7 +105,7 @@
       "tracking_milestone": "M3.2 D/E/F and R1.2b",
       "scope": "Preserve Home, Dashboard, settings, model policy and durable intake. Reconcile the delta for import, export and existing-project onboarding.",
       "source_references": [
-        "WF-002\u2013005",
+        "WF-002–005",
         "WF-015",
         "WF-016",
         "docs/milestones/R1_2B_HANDOFF.md"
@@ -569,7 +569,7 @@
     },
     {
       "id": "durable-orchestration",
-      "tracking_milestone": "M3.3 B\u2013E / autonomous engineering",
+      "tracking_milestone": "M3.3 B–E / autonomous engineering",
       "scope": "Temporal project/package workflows own dispatch, queues, pause/resume, approvals, exceptions and recovery. MASD owns dependency checks, fencing, effects and evidence. Agent Service runs task-scoped LangGraph.",
       "source_references": [
         "WF-021",
@@ -1057,7 +1057,7 @@
       "tracking_milestone": "M3.2 I/J / G4 / G5",
       "scope": "Run an actual bounded disposable project from discovery to release readiness, including a blocking exception and recovery.",
       "source_references": [
-        "Master execution prompt sections 19\u201320",
+        "Master execution prompt sections 19–20",
         "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
         "USER-GUIDE.html",
         "docs/adr/0008-durable-delivery-orchestration.md"
@@ -1428,7 +1428,7 @@
     "qa-and-independent-verification"
   ],
   "next_actions": [
-    "Collect Source83c703e CI50027393975 and Web46545f0 CI50027412432; Contracts eff16f7 and Infra5cbecdf own exact CI passed. Actual614483684b45 qualified against all six clean runtimes; no routine stop.",
+    "Continue unpublished dependency artifact assembly and fresh independent integrated checks; current published component exact-head CI succeeded. No routine stop.",
     "Implement opt-in Source-resolved verified dependency artifact assembly and fresh independent verification of assembled bytes; preserve legacy profiles/direct-parent rule and original authorization/resource/no-replay limits.",
     "Continue integrated artifact carry-forward/reverification, broader interventions, acceptance/release and every remaining eligible canonical requirement in dependency order",
     "Preserve security, independent review, historical obligations, protected merge/post-merge and G5 consolidated owner acceptance"
@@ -2020,10 +2020,10 @@
   },
   "publication": {
     "central": {
-      "commit": "4a23e31d15c2a0cfca21575c010b605af2074b2c",
+      "commit": "cc54af320d2a5fe63d0ac13ff0a28d9f50fe9b3e",
       "pr": 36,
       "ci": "completed_success",
-      "ci_run": 50008765568,
+      "ci_run": 50028137747,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2040,7 +2040,7 @@
     "project-service": {
       "commit": "83c703ef7dcf4b08a9487e0bb0e6f25e9f320184",
       "pr": 18,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50027393975,
       "independent_review": "pending",
       "merged": false,
@@ -2049,7 +2049,7 @@
     "web": {
       "commit": "46545f0726d2f673274cc335b9507874c4a2ee88",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 50027412432,
       "independent_review": "pending",
       "merged": false,
@@ -2153,6 +2153,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Source83c703e CI50027393975 SUCCESS1049/two retained skips/168 typed/security/audit/image; Web46545f0 CI50027412432 SUCCESS753 Angular/41 Python/security/audits/browser/image; both actual checkout/asserted exact SHA logs verified. Centralcc54af3 CI50028137747 SUCCESS100/7 typed/security/audit. Unpublished Source0.59/0037 pins Source-resolved dependency manifests and immutable QA lease custody; 14 pure,10 PostgreSQL,one additive contract and all41 historical exporters passed. Unpublished Agent dependency union/rehashed private inputs/direct-baseline parent/fresh QA custody: 13 focused native/client tests passed20.90s; broader regression active. No full successor gate, exact-head CI or actual assembled application qualification yet. Current dirty Source/Agent do not inherit prior runtime fingerprint credit. No Runtime change or budget increase required; original policy32/backend8 retained. All14 package completion credits false; G3 active/G4 and G5 pending; quarantine and historical obligations unchanged.",
       "Actual58500 PASSED all four Chromium phases/owned cleanup, fixturemtwle3br, report614483684b45 SHA256cf02979aca4a4aa545918494c829566f1c06d3803001ae941144c1cacbb15393. Completed503 before reload, one POST each plan/review, exact GET recovery, failed booking remains failed, current review preserved owning replacements then stale after material approval/Source restart; raw request/decisions unchanged. One grant/13 receipts/original and nine journals unchanged/partial Temporal replay. ALL SIX clean runtime fingerprints match; immutable qualification sidecar SHA256d7155d28ba259d60e13c6ce19f91691bded4aa0a1421c7ca4b4bbb7695661355. Source83c703e/Web46545f0/Infra5cbecdf clean and published once; final handoff scanners0. Source ownCI50027393975 and Web50027412432 active. Contracts eff16f7 CI50025233654 SUCCESS170/61 schemas/8 typed/security/audit; Infra5cbecdf CI50027172261 SUCCESS128 Linux/29 typed/security/audit/Compose/optional Keycloak20 Java; actual checkout/asserted SHA logs verified. Draft PR18/30/17/15 descriptions reconciled. Local Source1049/two skips/168 typed, Web753 Angular/41 Python, Infra127/one skip/29 typed full gates passed. No runtime readers active; next additive dependency artifact assembly/reverification slice, preserve legacy profiles/direct-parent baseline/current authority/budgets/no replay. Planning/identity/entered review fixtures, criterion coverage unassessed, all14 completion credits false; independent product review/G4/G5/historical obligations open.",
       "Contracts eff16f7dd3e4f584f5b0e6e1b979c8646a20a145 published once to existing draft PR17; ownCI50025233654/job154208600915 active. Full170/61 schemas/8 typed/security/audit and final handoff scan0; no runtime proof credit. Source1049/168 typed and Web753 Angular/41 Python full gates valid with unchanged runtime. Infra full now127/one retained skip/29 typed/static/security/audit/Compose after tested sensitive-header sanitization; original raw fixture logs retained locally and must not be printed/published. Actual35553 pza1ouzj failed rationale timing, SHA25663e0f30123006dc96eac22e5db7452a0c10d43e3322bf5168398eebd27c47072. Actual55671 9lhyza34 revealed reload preceded intercepted POST completion; SHA25679e5841b980cd0f5f595dc798be72f44028c667a0cd3d9334ac21e704b8b7807; owned cleanup complete. Proof now awaits completed simulated503 before reload and final explicit-load GET before review editing. Fresh actual58500 fixturemtwle3br ACTIVE, all six runtime trees/docs/Git frozen until exit. No0.58 successful actual/source-web-infra CI/acceptance credit; all14 completion credits false; continue integration and all G3/G4 scope.",
       "Unpublished0.58 Source full47694 COMPLETED1049 tests/two retained provider skips2405.53s/168 typed/static/format/governance/zero secrets/clean audit. Actual52669 failed same enclosing getByLabel locator; tiny native Chromium reproduction proved exact label0/accessibility combobox1; both corrected selections passed. Actual78938 progressed to plan commit503/reload then exact GET conflicted with parent QA load; nonce retained. Failure-observation hashes: exsj2hvg91d60c0949c4f304babd40d6cb9e3809a2b38b0179a347961cbf4d32fc6e910f; fwh4_tfb8b68b6a6d2ab1089ec84416f3edacba8927890d86583fe0097b1aaa3751f145a; both owned cleanups complete. Production regression first1 failed/39 passed, then40 passed after reconcile method/button honor externalBusy; lint/typecheck/format passed84621. Full Web31514 and actual21321 fixturehuf4dhc7 ACTIVE; all six runtime trees/docs/Git frozen until actual exits, Web additionally until full exit. No Source changes since full pass. Contracts170/61 and Infra125/one skip qualified locally; own successor CI pending. All14 completion credits false; G3 active; quarantine and historical obligations preserved.",
@@ -2837,6 +2838,16 @@
       "independent_review": "pending",
       "merged": false,
       "draft": true
+    },
+    {
+      "commit": "4a23e31d15c2a0cfca21575c010b605af2074b2c",
+      "pr": 36,
+      "ci": "completed_success",
+      "ci_run": 50008765568,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "central"
     }
   ],
   "material_blockers": [
