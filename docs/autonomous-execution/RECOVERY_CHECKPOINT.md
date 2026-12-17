@@ -1,5 +1,104 @@
 # Recovery checkpoint — owner v1.0.6
 
+NAMED CASE SOURCE FOCUSED PASSED; FULL QUALIFICATION ACTIVE
+
+Source PostgreSQL29370 PASSED47 in191.81s, including atomic/idempotent aggregate+
+case retention, exact reads, claim-pinned non-retrofit, tampering with recomputed
+hashes, retained expired/revoked/disabled observations, immutable SQL custody and
+populated rollback refusal. Additive0.57 contract test passed; all40 exporters had
+already passed. Source full34685 ACTIVE;164 typed/static/format passed. Source
+tree FROZEN until exit. No new Source commit or complete gate credit yet.
+
+Agent full20715 passed313/seven retained opt-in skips in96.09s, including actual QA
+containers,48 typed/static, then scanner flagged a public status-enum comparison.
+Reused existing SCREEN_PASSED constant without changing scanner or allowlists.
+Affected focused96784 PASSED23 in26.61s,48 typed/static/format, zero secret findings
+and clean dependency audit. No new Agent application proof/commit/CI yet.
+
+Web named read-only case viewer:38 focused Angular checks passed with existing
+authorization viewer; full gate pending. Source receipt, report and journal hashes
+are checked and stale owner/tenant/project responses dropped. No test dispatch or
+semantic criterion credit. Infrastructure opt-in now compares all Source named
+receipts to actual retained Agent journals and exact private reads across restart/
+revocation;125 tests/one retained skip/28 typed/full security/audit/Compose passed.
+Contracts Source0.57/Agent0.11 pins copied; cross-producer case schemas identical.
+Full11494 ACTIVE; no independent CI transfer from earlier heads.
+
+Source917 own CI49995859499 CANCELLED at35-minute job timeout. Actual logs show
+977 passed/two retained skips in1901.83s plus160 typed/static/format; security scan
+was still active, dependency audit/image build not qualified. Checkout assertion
+succeeded; billing was not the blocker. Do not rerun an unchanged timed-out job.
+After local Source full exits, adjust successor job timeout from measured runtime
+and publish once after coherent qualification. No account financial limit change.
+All package/G4/G5/historical and protected-action obligations remain open.
+
+NAMED CASE ATOMIC RETENTION IN PROGRESS — NO NEW QUALIFICATION CREDIT
+
+Recovered after the prior tool-session boundary: focused Source41444 is unavailable,
+so its outcome remains unverified. The only surviving Python process inspected was
+an unrelated verify_identity_storage.py; it was preserved. Owned PostgreSQL fixture
+masd-v106-context-package-pg-e53f9c remains available on loopback55851.
+
+Uncommitted Source0.57 now pins opt-in capability at claim time, forbids aggregate-only
+completion for those leases, validates original retained context and both evidence
+hashes, and commits aggregate plus named observations atomically. Private exact-fence
+read and bounded owner history expose stopped evidence without execution authority.
+Expiry/revocation retain raw history; semantic criterion coverage stays not_assessed.
+Migration0035 is additive and refuses populated rollback. New pure0.57 exporter keeps
+the prior interfaces. All40 historical/current exporters reproduced their pins in
+82117;47 API setup errors were test-directory permission failures, not API execution.
+Corrected PostgreSQL focused29370 uses a fresh explicit isolated directory and is
+ACTIVE. Source tree FROZEN until exit; new API assertions include no aggregate-only
+partial state, tampering, legacy non-retrofit, response-loss reads and stale history.
+
+Agent focused81446 PASSED23 in26.76s including named atomic transport normal/timeout/
+503 recovery without legacy fallback, exact case provenance and pre-tool requirement
+scope. Later strengthened receipt identity/current-state checks require requalification.
+Full20715 ACTIVE, with actual local QA containers enabled; static/48 typed passed.
+Agent tree FROZEN until exit. No new Agent/Source commit, CI or integrated proof yet.
+Source917c1e0 own CI49995859499 remains active at latest check. All14 package completion
+credits remain false, G3 active/G4 pending/G5 owner acceptance pending. Quarantined
+historical repository and protected/paid/production restrictions unchanged.
+
+SOURCE CRITERION FULL GATE PASSED/PUBLISHED; NAMED CASE EVIDENCE NEXT
+
+Source0.56 full75834 COMPLETED977 tests/two retained skips in2136.87s,160 typed,
+static/format, zero secrets/clean audit. Clean917c1e041e7e05c89d2b5da893ce36101e99fd00
+committed and published to existing feat/fpae-v106-delivery/draft PR18; own exact
+head CI49995859499 IN PROGRESS. All SIX canonical CLEAN runtime fingerprints
+MATCHED actuald84ea154a7c6 after Source commit, before next Agent edits. Its exact
+integrated set is Source917c1e0/Web95f57c3/Infraea6523d/Agentb8033a0/Gateway5f8cbf5/
+Runtime5441f9f. Do not transfer that proof to future dirty Agent changes.
+
+Current Web95f57c3 own CI49993497206 SUCCESS,701 Angular/41 Python/security/build/
+browser suites/image; actual checkout/asserted SHA logs verified. Contracts11a8283
+CI49993480097 SUCCESS165/58 schemas/security/audit, exact logs verified. Infra
+ea6523d CI49993512522 SUCCESS, exact logs verified. Central7eb9d6f own CI49988365168
+success retained; latest local durable Central3bc7d36 plus newer status updates.
+PR18 now describes cumulative Source v1.0.6 scope, current917c1e0 and limitations;
+draft/unmerged. No local test/actual reader remains.
+
+Next uncommitted Agent named-case foundation: opt-in verifier profile1.2 writes
+case-observations.json chained to started/completed journals, exact context, profile,
+sealed recipe, candidate and aggregate evidence. Scoped read-only endpoint exposes
+bounded case name/method/path, requirement references, expected/request JSON hashes
+and measured outcome. Coverage remains not_assessed/product acceptance false.
+Legacy profiles/hashes/journals/interfaces are retained. First regression exposed
+the old0.8 exporter including the new route; exporter now excludes the additive
+route and new0.11 pin is separate. Original focused failed1/3 pass retained in tool
+history; corrected focused22/one retained skip passed. Agent full4743 PASSED301/
+12 opt-in skips/48 typed/static/security/audit. Separate actual container tests
+passed2 (legacy and opt-in), rehashing candidate and separate-UID HTTP checks.
+No new Agent commit/CI/application proof yet; Source offline persistence/atomic
+aggregate-plus-case transport and end-to-end opt-in remain to implement/qualify.
+
+Continue within QA-and-independent-verification package: pin named-case capability
+at verification claim, retain stopped evidence even after expiry/revocation, persist
+aggregate/case receipt atomically and recover through exact reads without rerunning
+tools. No automatic semantic criterion credit from counts or human links. Maintain
+all existing scopes/ceilings, historical obligations, independent review, protected/
+post-merge and G5 gates. No protected/paid/production/quarantine operations.
+
 CRITERION ACTUAL PROOF QUALIFIED; THREE COHERENT SUCCESSORS PUBLISHED
 
 Fresh actual23794 PASSED, all four Chromium phases and owned cleanup complete.

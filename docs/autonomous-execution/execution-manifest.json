@@ -1827,18 +1827,18 @@
       "commit": "11a8283fd188da111408678a424203a1d41bcc13",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49993480097,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
     },
     {
       "repository_role": "project-service",
-      "commit": "570458e1f73346f3bfd4c7c2a718a715d5713376",
+      "commit": "917c1e041e7e05c89d2b5da893ce36101e99fd00",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "completed_success",
-      "ci_run": 49988103393,
+      "independent_ci": "in_progress",
+      "ci_run": 49995859499,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
     },
@@ -1847,7 +1847,7 @@
       "commit": "95f57c306da4d041205e0fcd78fb510fd47feb28",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49993497206,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
@@ -1877,7 +1877,7 @@
       "commit": "ea6523d4a5d5af193cdd9f269bb188c71bb4b329",
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
-      "independent_ci": "in_progress",
+      "independent_ci": "completed_success",
       "ci_run": 49993512522,
       "independent_review": "pending",
       "evidence_scope": "See RECOVERY_CHECKPOINT and QUALITY_EVIDENCE_REVIEW for exact local scope; no CI transfer or complete-product acceptance"
@@ -1924,17 +1924,17 @@
     "contracts": {
       "commit": "11a8283fd188da111408678a424203a1d41bcc13",
       "pr": 17,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49993480097,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "570458e1f73346f3bfd4c7c2a718a715d5713376",
+      "commit": "917c1e041e7e05c89d2b5da893ce36101e99fd00",
       "pr": 18,
-      "ci": "completed_success",
-      "ci_run": 49988103393,
+      "ci": "in_progress",
+      "ci_run": 49995859499,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -1942,7 +1942,7 @@
     "web": {
       "commit": "95f57c306da4d041205e0fcd78fb510fd47feb28",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49993497206,
       "independent_review": "pending",
       "merged": false,
@@ -1969,7 +1969,7 @@
     "infrastructure": {
       "commit": "ea6523d4a5d5af193cdd9f269bb188c71bb4b329",
       "pr": 15,
-      "ci": "in_progress",
+      "ci": "completed_success",
       "ci_run": 49993512522,
       "independent_review": "pending",
       "merged": false,
@@ -1996,8 +1996,14 @@
       "infrastructure",
       "agent-service"
     ],
-    "status": "criterion_actual_passed_three_successors_published_source_full_active",
+    "status": "named_independent_case_atomic_retention_under_local_verification",
     "source_files": [
+      "agent_service/verification_cases.py",
+      "agent_service/verification_client.py",
+      "project_service/verification_cases_api.py",
+      "project_service/verification_cases_schema.py",
+      "project_service/verification_cases_database.py",
+      "migrations/versions/0035_named_verification.py",
       "project_service/quality_trace_api.py",
       "project_service/quality_trace_schema.py",
       "project_service/quality_trace_database.py",
@@ -2035,6 +2041,9 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Named-case Source focused29370 passed47 PostgreSQL in191.81s plus additive0.57 contract; full34685 active164 typed/static. Agent full20715 passed313/7 opt-in skips96.09s including actual QA containers, then public status-enum scanner false positive; reused existing SCREEN_PASSED constant, affected96784 passed23/48 typed/static/zero secrets/clean audit. Web38 focused passed, full pending. Infra125/one retained skip/28 typed/full passed. Contracts cross-producer schemas identical/full11494 active. Source917 CI49995859499 cancelled35-minute timeout after977/2 skips1901.83s; security/audit/image incomplete, no full CI success or billing blocker. Successor timeout adjustment deferred until Source full exits. No new commit/CI/application/acceptance credit; all obligations retained.",
+      "Named-case successor uncommitted. Source opt-in capability pinned at claim, aggregate/case atomic retention and exact read recovery, bounded human history, additive0.57 exporter. Prior41444 session unavailable/outcome unverified. Source82117:40 exporters passed/47 API setup permission errors; corrected PostgreSQL29370 active. Agent81446 focused23 passed26.76s, later strengthened receipt checks not yet qualified; full20715 active including actual local QA containers,48 typed/static passed. Agent/Source frozen until respective checks exit. No new candidate commit, CI, integrated or acceptance credit. Source917 ownCI49995859499 still active at latest check. Quarantine and all historical obligations retained.",
+      "Source0.56 full75834 passed977/two retained skips in2136.87s/160 typed/security/audit, clean917c1e0 published for own CI49995859499 active. Six CLEAN runtime fingerprints matched actuald84ea154a7c6 before Agent successor edits. Web95f57c3 CI49993497206, Contracts11a8283 CI49993480097 and Infraea6523d CI49993512522 success; all exact checkout logs verified. New Agent uncommitted opt-in named-case journals/readonly endpoint/additive0.11 pin: focused22/one skip; full4743 passed301/12 opt-in skips/48 typed/security/audit; separate actual two container modes passed. Legacy0.8 exporter regression fixed without changing old pin. No Agent commit/CI or new application proof; Source atomic/offline case receipt still pending. All criterion/product acceptance credit remains unassessed.",
       "Criterion actual23794 PASSED all four Chromium phases/owned cleanup: v106-delivery-runtime-d84ea154a7c6.json SHA256294cb656c4c080ad5350f0b7aeb8117006366fe437c540108a8a3d9a7f02da02, fixture6ujqhmuw. Once-only criterion503/reload exact GET metadata recovery, current/stale hashes retained across replacements, raw history retained but current links removed on material approval; coverage not_assessed/acceptance pending. Native13 receipts/one grant/original and journals unchanged/partial replay. Six runtime fingerprints match. Web95f57c3/Contracts11a8283/Infraea6523d clean published once for own CI49993497206/49993480097/49993512522. Source full75834 remains active past58%; no Source0.56 commit yet. Earlier failed fixtures retained unchanged.",
       "All current published heads now own exact-head CI success. Source570458e CI49988103393 succeeded962/two retained skips/156 typed/security/audit/image; actual checkout logs verified. Criterion actual50208 fixture_09xi5fb failed raw Angular option-value selection before mapping POST; failure-observation SHA256effc5c069d6eb22a5a7c637001d55574bdf26f851111b578aa07929f233bd74a retained/owned cleanup. Visible-label proof selector fixed; actual DOM-change regression confirms plain TC-1 binding, Angular40618 passed701/lint. Runtime unchanged from full90439. Fresh actual23794 fixture6ujqhmuw active, all six trees frozen. Source0.56 full75834 still active. No new proof, CI or product credit.",
       "Criterion candidate Web90439 full700 Angular/41 Python/build/static/security/audits passed; Contracts70733 full165/58 OpenAPI/SSE/8 typed/security/audit passed; Infra full113/one skip/27 typed passed. Source full75834 active. First actual37201 fixturel3eiq5mq preserved failure-observation SHA2569938491e3b4ee68158336e9cab49eb10167a715dcdd06141d6644c73d705b135: extra proof GET raced the UI snapshot lock and correctly received409. Server locking unchanged; fixture now waits for UI read. Fresh actual50208 fixture_09xi5fb active; all six trees frozen. No criterion actual/product/CI credit yet.",
@@ -2585,6 +2594,20 @@
           "pr": 15,
           "ci": "completed_success",
           "ci_run": 49984449348,
+          "independent_review": "pending",
+          "merged": false,
+          "draft": true
+        }
+      }
+    },
+    {
+      "classification": "superseded_manual_quality_source_before_criterion_candidate",
+      "repositories": {
+        "project-service": {
+          "commit": "570458e1f73346f3bfd4c7c2a718a715d5713376",
+          "pr": 18,
+          "ci": "completed_success",
+          "ci_run": 49988103393,
           "independent_review": "pending",
           "merged": false,
           "draft": true
