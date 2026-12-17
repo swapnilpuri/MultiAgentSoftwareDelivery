@@ -1,5 +1,41 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT READERS: actual21321 ACTIVE, fixtureTEMP/masd-v106-delivery-huf4dhc7;
+Web full31514 ACTIVE after reconcile parent-busy correction (40 focused plus
+lint/typecheck/format PASSED84621). All six runtime trees/docs/Git frozen until
+actual exits; Web also frozen until full exits. Source full47694 COMPLETED1049/
+two retained skips/168 typed/static/format/security/audit with no later Source edits.
+Own0.58 exact-head CI, successful actual proof and acceptance remain pending.
+
+ACTUAL78938 FAILED after committed plan503/reload: exact GET conflicted with the
+parent QA workspace load (Project is busy); pending nonce was retained. Owned
+cleanup complete, fixturefwh4_tfb failure-observation SHA256
+8b68b6a6d2ab1089ec84416f3edacba8927890d86583fe0097b1aaa3751f145a.
+Real regression reproduced one unexpected GET while parent externalBusy=true;
+then40 focused Angular checks passed after both reconcile method/button honor
+parent busy. Proof waits parent refresh enabled; no Source lock semantics changed,
+no write retry or tool replay. Source1049 full gate succeeded unchanged. Final
+Web static/format session84621 completing; fresh actual/full requalification next.
+All six trees unfrozen after78938 exit, then freeze again for fresh actual readers.
+Earlier active status blocks below are historical, not current outcomes.
+
+CURRENT: actual78938 ACTIVE, fresh owned fixtureTEMP/masd-v106-delivery-fwh4_tfb.
+Freeze all six runtime worktrees/docs/Git until actual exit. Source full47694
+COMPLETED SUCCESS:1049 tests/two retained provider skips/one Starlette warning in
+2405.53s,168 typed/static/format/governance/zero secrets/clean dependency audit.
+No Source edits occurred during its full gate; actual proof remains unqualified.
+
+Retry52669 FAILED at the same enclosing authorization locator before plan save;
+owned cleanup complete, fixtureexsj2hvg failure-observation SHA256
+91d60c0949c4f304babd40d6cb9e3809a2b38b0179a347961cbf4d32fc6e910f.
+Initial option-only correction was insufficient. Tiny actual Chromium reproduction
+proved exact getByLabel returned0 while accessible combobox returned1 because the
+wrapping label includes option text. Both authorization/case proof selectors now
+use accessible combobox plus actual Angular-rendered option values; both passed
+standalone native Chromium selection. No application runtime or scanner changed.
+New option counts fail within10s; no grant/budget/global timeout increase.
+No current0.58 actual/CI/acceptance credit. Earlier status blocks below are historical.
+
 AUTOMATED BEHAVIOR PROOF RETRY — FREEZE ALL SIX RUNTIME TREES
 
 Original actual55616 FAILED at the browser authorization option locator before any
