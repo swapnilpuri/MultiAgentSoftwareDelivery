@@ -3693,3 +3693,8 @@ The current bounded recovery record is `G3_R1_CHECKPOINT_v1.md`. It recovers new
 
 
 G3-R1 publication follow-up: `G3_R1_CHECKPOINT_v2.md` is current. Source36b53af is published only as a frozen CI candidate; whole local regression and own CI50127899453 remain pending. All 425 Git-visible bytes are unchanged across commit. Contracts and Infrastructure exact-head CI passed; both Web events remain required. Stop at G3-R1 after final qualification; no next-stage execution.
+
+
+## G3-R1 final bounded checkpoint
+
+`G3_R1_CHECKPOINT_v3.md` and its final exact-head qualification receipt are the current stage boundary record. Source pytest passed1160/two expected opt-in skips/one retained warning. Stage completion requires all full command exits, Source CI50127899453 and the exact final Central CI in the append-only receipt; pending results are not inferred. Stop at G3-R1 after qualification. `G3_R2_CONTINUATION_PROMPT.md` is prepared for a separately launched next session; G5 remains consolidated human acceptance. Earlier CURRENT paragraphs are historical.

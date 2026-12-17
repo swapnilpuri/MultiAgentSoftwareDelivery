@@ -78,12 +78,14 @@
         }
       ],
       "exit_criteria": "Preserve all work; reconcile latest proof; correct interrupted Source gate; qualify changed candidates with local gates and exact-head CI; checkpoint and stop.",
-      "status": "in_progress",
+      "status": "qualified_only_when_G3_R1_final_receipt_confirms_all_mandatory_gates",
       "test_plan": "Applicable focused, full owning repository gates, integration/native browser proof and mandatory exact-head CI. Independent review remains distinct from automated engineering.",
       "risks": [
         "Stale source/proof cannot transfer qualification.",
         "Historical obligations, protected decisions and G1–G5 criteria remain binding."
-      ]
+      ],
+      "qualification_checkpoint": "G3_R1_CHECKPOINT_v3.md",
+      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r1-final-qualification.json"
     },
     {
       "id": "G3-R2",
