@@ -2,6 +2,22 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+CURRENT READERS: actual1222 fresh proof ACTIVE; Source full PostgreSQL13288 ACTIVE.
+Freeze all six runtime worktrees/tests/docs/Git until actual exit, and Source until
+both exit. Infra full03 PASSED134/one retained skip/30 typed/security/audit/Compose.
+Web proof-only allowance/chronology edits passed formatting/Playwright discovery;
+application runtime unchanged after full753/41 gate. Agent full356/one skip unchanged.
+
+Prior actual73872 FAILED; mandatory owned cleanup complete. Fixture3qd_e41u,
+failure-observation SHA2561b4bc254f4d10b2bd4c40a4b630beec2b2a6e7ac56a16030a704a043b2024565.
+Booking independent1/3; without correction allowance, intervention held the durable
+pause request before safe-pause state. No assembly credit. New fresh proof explicitly
+authorizes the existing one-correction policy without injecting defects; at most
+four8-call attempts within original32, no expiry/budget increase. Qualifier preserves
+original failed evidence and requires exact13/17 receipts. All HTTP checks unchanged.
+
+Earlier ACTIVE reader blocks below are historical.
+
 ACTIVE READER actual73872, fixtureTEMP/masd-v106-delivery-3qd_e41u,
 owned project masd-v106-delivery-3ce18b34feab. Freeze all six runtime worktrees,
 tests/docs/Git until exit and mandatory cleanup. First actual booking candidate
