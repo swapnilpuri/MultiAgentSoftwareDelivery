@@ -3690,3 +3690,6 @@ the new local slices are intentionally not published separately to avoid CI chur
 ## G3-R1 staged recovery — 2026-12-17
 
 The current bounded recovery record is `G3_R1_CHECKPOINT_v1.md`. It recovers newer inspection proof beyond the preceding historical CURRENT summaries. Execute only G3-R1, collect all qualification and persist its final checkpoint, then stop. No subsequent stage is authorized in this session. G5 remains the consolidated human acceptance boundary.
+
+
+G3-R1 publication follow-up: `G3_R1_CHECKPOINT_v2.md` is current. Source36b53af is published only as a frozen CI candidate; whole local regression and own CI50127899453 remain pending. All 425 Git-visible bytes are unchanged across commit. Contracts and Infrastructure exact-head CI passed; both Web events remain required. Stop at G3-R1 after final qualification; no next-stage execution.

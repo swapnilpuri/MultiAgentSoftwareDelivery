@@ -1,8 +1,11 @@
 # MASD autonomous engineering recovery v1.0.6
 
-Status: G2 in progress; G3/G4 pending; G5 owner acceptance pending. No historical
-G2 candidate has received completion credit. R1.2b conditional closure and its
-unresolved obligations remain preserved.
+Status: G1/G2 engineering qualification retained; G3 functional integration in
+progress; G4/G5 pending. Execute only G3-R1 under the v1.0.7 scheduling overlay.
+Read the latest versioned `G3_R1_CHECKPOINT_*.md` and `STAGED_EXECUTION_PLAN_v1.json`
+alongside the canonical manifest. A stage handoff is a session boundary; final
+consolidated human acceptance remains G5. Formal package credits remain 0/14.
+R1.2b conditional closure and unresolved obligations remain preserved.
 
 Start with `authority/recovery-v1.0.6.md`, `approved-baseline-v1.0.6.json`,
 `requirements-inventory.json` and `execution-manifest.json`. These identify all
@@ -46,12 +49,13 @@ qualified evidence is available; never import old progress or switch dispatch
 on by changing a manifest flag. Real application authority must be enforced by
 owning services and trusted workers.
 
-Next eligible work: finish foundation verification, create only the required
-clean owning worktrees, then implement application execution authority and the
-independent local Temporal worker with fail-closed dispatch. Integrate a genuine
-application-originated workflow, recovery, intervention and independently
-verified result. AEP Phase 1 records actual durable progress at that boundary;
-cost/ETA remain unavailable until backed by verified measurements.
+Current eligible work is G3-R1 recovery, readiness evidence inspection and current
+candidate qualification. Preserve completed engineering work and existing worktrees;
+do not restart foundation milestones. Complete mandatory owning exact-head CI,
+persist the final stage checkpoint and next-stage prompt, then stop. G3-R2 becomes
+eligible only in the next explicitly launched stage session after G3-R1 succeeds.
+The versioned plan retains broader integration, actual delivery/recovery and AEP
+obligations. Cost/ETA remain unavailable until backed by verified measurements.
 
 The original supplemental AEP prompt and monitor HTML are not accessible in
 the local or connected sources inspected. Preserve the reference as AEP-WF-025;
