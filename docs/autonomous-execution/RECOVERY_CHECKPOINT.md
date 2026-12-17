@@ -1,5 +1,29 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT READERS: fresh actual21084 ACTIVE, artifacts/correction-actual-assembly-11.log.
+All six runtime trees/tests/docs/Git frozen until exit: Source .60 preparation,
+Agent, Gateway, Runtime, Web and Infra. Source full17068 also ACTIVE past32%,
+176 typed/static passed; keep Source preparation frozen until BOTH readers exit.
+Fresh proof keeps qwen3.5:9b/native thinking/verified16K, backend8/policy32/output4096,
+original deadlines and one-correction reservation. No earlier failed scope resumed.
+Agent full09 now PASSED395/one retained host opt-in skip211.06s/54 typed/static/
+format/zero secrets/clean audit. Final handoff scan0. New exact failed-candidate
+rejection and existing reserved native retry verified before fresh proof.
+
+All SEVEN remote main refs re-read through read-only git ls-remote and MATCH the
+full approved hashes in authority/recovery-v1.0.6.md and approved-baseline-v1.0.6.json.
+No fetch, main mutation or CI caused.9ec9527a12d3057d87f92576937a95456024ca08
+is retained as ancestor of the current continuation checkpoint, not silently selected
+as a current implementation head. Historical Orchestrator quarantine remains untouched.
+
+Source .60 pin captured local producer-byte SHA69afc1215f451f6db5f449d4bb94674434649a79db56cebd81c74d5dbff1fcdc
+is distinct from its LF-normalized/Git blob SHA256
+dc6fbf7c76ac628db6ed83ee7b2d74b62ff80975a08e8fa13b58c1f106698591.
+Document structure roundtrips independently; no pin/schema content alteration.
+All14 credits false, G3 active/G4/G5 open. Continue without routine approval.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT: actual54739 FAILED; mandatory owned cleanup complete. Fixturempsi49se,
 immutable failure-observation SHA256
 ac69424a78aba68019111dca604eaee0e655f89870f03dd8a844962b890f2037.
