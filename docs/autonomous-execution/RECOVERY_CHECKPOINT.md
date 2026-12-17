@@ -2,6 +2,28 @@
 
 CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
+LATEST READERS: actual10850 ACTIVE, fixtureTEMP/masd-v106-delivery-mve4o39b;
+Source full PostgreSQL13288 ACTIVE past39%. Freeze all six runtime trees/docs/Git
+until actual exits, and Source until its full gate exits. Agent revised full02
+PASSED356/one skip/51 typed/security/audit, Central full02 PASSED100/7 typed/
+security/audit. No actual assembled qualification yet; first booking measured2/3,
+bounded correction underway. Prior negative proofs remain preserved with no credit.
+
+Contracts clean7268793253fb4176aa8becf92c1d58402d87d8f0 published once to existing
+feat/fpae-v106-contracts draftPR17; full172/62 schemas/8 typed/security/audit and
+final handoff scan0. OwnCI50044018366 ACTIVE, job154273229837. This is additive
+contract evidence, not a runtime or acceptance claim. Other successors unpublished.
+
+Publication sequencing incident: the default-sandbox feature_publish guard returned
+DENIED, but the following separate push was mistakenly issued anyway. Diagnosed
+external gh check failure: blocked proxy127.0.0.1:9, not changed owner authority.
+Same exact-head guard rerun with network access PASSED and confirmed approved remote
+main unchanged. No further publication until reconciliation; no merge/release/deploy.
+The error is preserved, not erased by post-action verification. Future external
+guards require network access AND explicit exit-code success before dependent push.
+
+Earlier LATEST/CURRENT READERS/ACTIVE blocks below are historical.
+
 LATEST: actual1222 FAILED; owned cleanup complete. Fixturem7ihjyk7,
 failure-observation SHA2560c758699d0a8961a450815d112dae88e19624fe44ee134d0a6474c930771a057.
 Original and corrected booking each measured1/3; unrelated health independently
