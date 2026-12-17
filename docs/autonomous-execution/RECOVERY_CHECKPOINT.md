@@ -1,5 +1,26 @@
 # Recovery checkpoint — owner v1.0.6
 
+NAMED CASE ACTUAL PROOF ACTIVE — FREEZE ALL SIX RUNTIME TREES
+
+Fresh actual50594 ACTIVE, fixtureTEMP/masd-v106-delivery-fsxxzc5b. Started actual
+Web delivery with installed local Ollama and owned PostgreSQL/Temporal; all ten
+existing/new proof opt-ins enabled. No named-case actual result yet. Preserve every
+runtime tree, docs and Git state for Source/Agent/Web/Infra/Gateway/Runtime until
+actual exit; Source ALSO remains frozen until full34685 exits. Current hashes
+include uncommitted named successors; do not transfer earlier clean proof or CI.
+
+Web full80457 PASSED726 Angular/41 Python/static/format/build/zero secrets and
+Python/npm audits. Initial588.49KB/CSS/DecimalPipe warnings unchanged. New synthetic
+status field initially triggered scanner; used an explicit enum constant without
+new allowlists or scanner changes, then full zero-findings passed. Contracts full
+11494 PASSED168/60 independently validated OpenAPI/SSE/8 typed/security/audit.
+Infra full125/one skip/28 typed/Compose/security/audit and Agent313/seven skips
+plus affected23/security/audit retained. Source full34685 active past28%,164 typed.
+Source917 timeout logs confirm actual checkout/asserted SHA and977 tests passed;
+no complete security/audit/image CI credit. No redundant unchanged rerun initiated.
+All remaining QA semantics, readiness/integration, acceptance/release, G3/G4/G5,
+independent-review and historical obligations remain open. No protected action.
+
 NAMED CASE SOURCE FOCUSED PASSED; FULL QUALIFICATION ACTIVE
 
 Source PostgreSQL29370 PASSED47 in191.81s, including atomic/idempotent aggregate+

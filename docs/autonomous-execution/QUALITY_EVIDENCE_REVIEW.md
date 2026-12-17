@@ -1,5 +1,48 @@
 # Quality evidence engineering checkpoint
 
+## Current named observation qualification — local successor, no acceptance credit
+
+Source917/Web95/Infraea/Agentb803/Gateway5f8/Runtime544 clean runtime hashes all
+matched actual criterion proof d84ea154a7c6 before the named successor edits.
+That proof is preserved; its semantic criterion coverage remains not_assessed.
+Source917 CI49995859499 passed977/two skips1901.83s,160 typed/static/format,
+then timed out35 minutes during security scanning. Audit/image incomplete; no
+full CI success. Web95/Contracts11a/Infraea own exact-head CI succeeded.
+
+New Source0.57 claims pin named capability so old aggregate leases cannot be
+retrofitted. Aggregate and named observations commit atomically; failed validation
+leaves neither result. Exact read recovery after a committed503 passed. Capability
+and record immutability and populated rollback refusal passed on isolated PostgreSQL.
+Expired/revoked history is retained without current case credit. Source reconstructs
+the original grant/context to validate stopped evidence; it does not demand fresh
+execution authority to retain historical observations.47 focused checks plus additive
+contract passed; full34685 active,164 typed/static. No Source full successor result.
+
+Independent Agent opt-in profile1.2 binds the sealed recipe and original task
+scope to journaled individual HTTP observations. Original disabled profiles/hashes
+and legacy public aggregate response are retained. Fresh requirement scope is
+checked before tools; partial/missing journals cannot trigger replay. Named Source
+transport writes once and recovers uncertainty by exact GET without aggregate-only
+fallback. Full313/seven skips, actual QA containers,48 typed/static passed; scanner
+enum comparison fixed using existing constant; affected23/zero secrets/audit passed.
+Independent role separation is enforced; this implementing session does not count
+as the independent product reviewer or owner acceptance.
+
+Contracts168/60 independently validated schemas/full/security/audit passed; Source
+and Agent named case schemas match. Infra125/one skip/28 typed/full/security/audit/
+Compose passed, including12 adversarial proof-custody checks. Web38 focused passed;
+full80457 collection pending. Actual application-originated named-case proof pending.
+No new candidate publication, exact-head CI or complete-product credit yet.
+
+Remaining dependency order: qualify current named-case custody and UI/restart proof;
+reviewed automated test-plan/case semantics and explicit criterion-to-test mapping;
+broader conformance/nonfunctional/security/migration evidence and defect routing;
+consolidated readiness assessment; artifact carry-forward/integration/reverification;
+acceptance/release/operations and G4 full lifecycle demonstration. Optional advanced
+ETA/cost enhancements remain dependent on verified telemetry. All14 completion
+credits remain false and every retained historical/G5/protected obligation remains.
+The historical sections below retain their exact evidence and prior status.
+
 Latest0.55 actual canonical44307 PASSED, owned cleanup complete:
 `artifacts/v106-delivery-runtime-0d04435e7bf4.json`, SHA256
 a5535b0dceee0820d0490776ae470da732df7441e99bb472c0cbe430a9a02011.
