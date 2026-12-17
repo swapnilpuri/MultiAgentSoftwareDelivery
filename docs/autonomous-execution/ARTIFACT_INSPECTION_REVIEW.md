@@ -1,7 +1,9 @@
 # Delivered artifact inspection — unpublished preparation review
 
 This engineering slice implements artifact collection/inspection and acceptance
-visibility within approved master sections14/15. It does not replace mandatory
+visibility within approved master sections6.7/6.11/6.12, subject to implementation
+quality/UI requirements14/15. The earlier shorthand14/15 was an imprecise scope
+citation; it did not grant new scope. It does not replace mandatory
 independent review or approve a new service, repository, deployment or architecture.
 
 Published qualified runtime candidates remain unchanged. Isolated existing-repository
@@ -28,6 +30,21 @@ destinations receive separate read credentials; caller paths never choose hosts,
 private roots, Git commands or sealed QA inputs. Redirects and inherited proxies are
 disabled; typed bounded responses and content/hash/manifest identity are checked.
 
+CURRENT qualification: Web full772 Angular/41 Python/static/security/audits/build
+passed, plus two focused consumer pin/API checks after adding Source0.61. Existing
+bundle/CSS/DecimalPipe warnings retained. Contracts full185/8 typed/security/audit
+passed; independent OpenAPI validation completion recorded separately. Infrastructure
+full165/one retained skip/32 typed/security/audit/Compose passed. Source original
+full gate remains active in its unchanged preparation. New isolated Source proof
+preparation at61cd461 copies14 changed/new files byte-for-byte (root provenance
+artifact retained), then extends only the opt-in smoke fixture and adds its test.
+Typed reader support and validation error input redaction passed7 focused PG checks
+in27.11s. The original full reader remains frozen; it does not qualify that later
+fixture-only extension. Fresh actual15 reads new proof preparation plus Agent/Web/
+Infra inspection preparations; all selected worktrees frozen during execution.
+Actual14 failed before coding at strict operator fixture profile refresh, owned
+cleanup completed and original evidence preserved. No whole-proof credit yet.
+
 Current evidence: full Agent local gate421 passed243.16s with all available coding,
 QA container and native TLS host flags enabled,58 typed/static/format/governance,
 zero secret findings and clean audit. Agent38 focused native Git/API/QA/dependency checks passed73.46s;
@@ -42,7 +59,8 @@ Captured boundary original SHA2562b4eb81527dcea39f8cb2face7d5944ae6be4a96c3c6798
 uses native Git/read API but synthetic developer receipt, not independent Source QA.
 Agent0.12 normalized pin SHA256a79b3458abb67386910d0792001e6c2aadf8d7c8c41c73cc1bf65e131753948f.
 Web isolated preparation at e312e59 now provides manual catalogue and escaped text
-preview; first16 focused tests passed, parent8 tests require the new API mock.
+preview; first16 focused tests passed, parent8 initially lacked new API mock,
+subsequent25 focused passed and later772 full passed as recorded above.
 No current integrated browser proof is claimed. Full successor Source/Web gates, independent
 contract validation, owner UI, actual service-to-service/browser proof, clean runtime
 equivalence and own exact-head CI remain pending. No current published CI or earlier

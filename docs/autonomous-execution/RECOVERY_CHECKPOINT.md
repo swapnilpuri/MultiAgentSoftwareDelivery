@@ -1,5 +1,26 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT artifact inspection continuation (supersedes earlier active/pending text):
+Contracts185/65 independent OpenAPI+SSE/8 typed/security/audit PASSED. Source original
+full PostgreSQL reader92002 remains ACTIVE and its worktree frozen unchanged.
+New Source proof worktree fpae-v106-project-service-artifact-proof at61cd461,
+feat/fpae-v106-artifact-inspection-proof: exact14 changed/new file copy documented in
+root artifacts/artifact-proof-source-provenance.json; only subsequent source changes
+are opt-in smoke fixture typed artifact_readers/error-input-redaction and its test.
+Seven focused PG checks passed27.11s/180 typed. Original full gate does not cover
+that later fixture-only extension; independent exact-head CI remains mandatory.
+Fresh actual15 fixture0m416gqj /session36030 ACTIVE using this Source proof tree,
+Agent/Web/Infra inspection preparations and unchanged Gatewayd00/Runtime544. Freeze
+ALL selected runtime trees until proof exit. Actual14 early fixture failure6bhcze9t
+and its cleanup preserved, no coding/proof success credit. Web new Source0.61 pin
+consumer contract/API2 passed; original full772 Angular/41 Python remains separate.
+Six published draft PR descriptions reconciled to current clean heads, all own exact
+CI success and actual13 qualification; returned draft/unmerged and SHAs verified.
+Central whole100/7 typed/security/audit passed before latest metadata follow-up.
+Master scope citations clarified:6.7/6.11/6.12 artifact/QA/acceptance;14/15 quality/UI.
+No new repository, financial changes, protected merge, production or paid operation.
+All14 completion credits false; G3 active, G4/G5 and historical obligations retained.
+
 CURRENT artifact-inspection preparation evidence and continuation:
 Published Source61cd461 own CI50071030459 SUCCESS; checkout/asserted exact SHA logs
 verified1091/two retained skips/176 typed/security/audit/image/owned PG cleanup.

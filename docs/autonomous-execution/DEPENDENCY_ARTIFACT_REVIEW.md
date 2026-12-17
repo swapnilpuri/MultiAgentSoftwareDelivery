@@ -2,6 +2,25 @@
 
 ## Current reconciliation
 
+CURRENT published qualification supersedes pending statements below. Actual13
+whole delivery/assembly/recovery/cancellation/cleanup PASSED, original report SHA256
+d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca,
+all-six clean runtime equivalence sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6.
+Source61cd461/Agent77c8e40/Gatewayd00b3ac/Webe312e59/Infraf9d2e3c/Runtime5441f9f;
+all owning exact-head CI SUCCESS, including Source50071030459 actual checkout/
+asserted SHA1091/two retained skips/176 typed/security/audit/image/PG cleanup.
+Contracts4c0ae38 own CI50068950755 SUCCESS174/63 independent docs/SSE/8 typed.
+Installed14B16K explicit thinking-disabled run had booking3/3, health1/1, fresh
+assembled4/4 and zero corrections. Named9B negatives and failed actual12 collector
+remain preserved without transferred credit. Cross-revision carry-forward and
+semantic coverage remain unqualified. Current unpublished owner artifact inspection
+is documented separately in ARTIFACT_INSPECTION_REVIEW.md; no credit transfer.
+
+All current draft PR bodies18/17/5/6/30/15 were reconciled to these published heads
+and evidence through the available GitHub metadata connector, with returned heads
+verified and draft/unmerged preserved. No ready/review requests, merge or deployment.
+Earlier reconciliation text below is historical.
+
 Latest unpublished qualification: Agent395/one retained host skip/54 typed/security/
 audit, plus the separate native TLS host check1 passed3.54s; Infra160/one retained
 skip/31 typed/security/audit/Compose; Contracts clean local11a87fcd174/63 independent
