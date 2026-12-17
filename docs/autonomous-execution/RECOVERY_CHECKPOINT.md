@@ -1,5 +1,36 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT three observer successors CLEAN/PUBLISHED once after successful separate
+NETWORK feature guards: Webc89617442b8e277fdec572505916a8c1a89e7776 PR30 own
+CI50106625618 ACTIVE; Contracts11b34a998cd65e018f0631de6691530d4f61186d PR17
+CI50106643102 ACTIVE; Infra3b61af6be3225a361a1624f0deb468486d28a7a9 PR15
+CI50106662029 ACTIVE. Draft/unmerged heads verified; PR bodies reconciled. No CI
+reruns/dispatches, protected merge, release, deployment or new repository.
+Native18 reportba75eeea remains preserved; exclusive Root clean observer qualifier
+task-activity-clean-observer-qualification.json binds Web259 files/8d8f7596 and
+Infra64/f90fbe9d to executed bytes. Source preparation remains DIRTY/frozen under
+whole30102 past37%, focused51/183 typed passed; no Source promotion or new CI yet.
+Published Source305 owning CI50097407122 remains ACTIVE and separate. All-six clean
+qualification is not claimed. Three promoted observer preps are now stale relative
+to canonical heads; preserve and do not execute without a valid preparation guard.
+Exact clean Web comparison initially refused unchanged0.61 contract CRLF working
+representation; original backed up exclusively under task-activity-original-web-
+representation/provenance.json, restored only unchanged existing Git LF blob, zero
+content/index diff. Original native/preparation evidence unchanged. Canonical final
+artifact scanners0 for all three. All local whole gates remain recorded separately.
+Web default-branch critical dependency alert persists on old protected main; current
+feature candidate local dependency audits0. Existing fix/peer qualification and
+protected merge requirements remain; do not dismiss the alert or auto-merge.
+DESIGN_READINESS_EVIDENCE_MATRIX.md maps exact approved WF025 twelve AE_CHECKS and
+manual note/attestation semantics to current Source lifecycle. Missing migration/
+integration category evidence and ADR disposition review remain concrete gaps;
+no duplicate approval domain, history rewrite or readiness acceptance inferred.
+Continue Source gate/own CI verification, guarded Source promotion/qualification,
+then existing-lifecycle evidence/carry-forward/acceptance/release scope. All14 credits
+false; G3 active/G4/G5 and every independent/historical/quarantine/protected obligation.
+Earlier current/active/publication statements below are retained historical evidence.
+
+
 CURRENT Native task-activity proof18/session90107 EXIT0, owned cleanup complete.
 Original Infra task-activity prep report v106-delivery-runtime-b34571dad4f9.json
 SHA256 ba75eeeab8c01759c6c7d47186676079e57fa01460be662e3122e4e99e2f0587.

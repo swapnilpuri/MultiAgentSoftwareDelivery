@@ -2167,13 +2167,22 @@
       "draft": true
     },
     "contracts": {
-      "commit": "429d489c5d32385b15d8d16d2d2edcd6ae268b02",
+      "commit": "11b34a998cd65e018f0631de6691530d4f61186d",
       "pr": 17,
-      "ci": "success",
-      "ci_run": 50086990816,
+      "ci": "in_progress",
+      "ci_run": 50106643102,
       "independent_review": "pending",
       "merged": false,
-      "draft": true
+      "draft": true,
+      "previous_qualified_head": {
+        "commit": "429d489c5d32385b15d8d16d2d2edcd6ae268b02",
+        "pr": 17,
+        "ci": "success",
+        "ci_run": 50086990816,
+        "independent_review": "pending",
+        "merged": false,
+        "draft": true
+      }
     },
     "project-service": {
       "commit": "305a643e889ddc5607502759a8a5be1852571420",
@@ -2185,13 +2194,22 @@
       "draft": true
     },
     "web": {
-      "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+      "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
       "pr": 30,
-      "ci": "success",
-      "ci_run": 50086943721,
+      "ci": "in_progress",
+      "ci_run": 50106625618,
       "independent_review": "pending",
       "merged": false,
-      "draft": true
+      "draft": true,
+      "previous_qualified_head": {
+        "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+        "pr": 30,
+        "ci": "success",
+        "ci_run": 50086943721,
+        "independent_review": "pending",
+        "merged": false,
+        "draft": true
+      }
     },
     "agent-service": {
       "commit": "af83348b7e77365c795d6d2b9db8a2eca1ec18b5",
@@ -2212,13 +2230,22 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "1542f052b4e88918f593fe8ff0d6d6b13d4bea20",
+      "commit": "3b61af6be3225a361a1624f0deb468486d28a7a9",
       "pr": 15,
-      "ci": "success",
-      "ci_run": 50086964421,
+      "ci": "in_progress",
+      "ci_run": 50106662029,
       "independent_review": "pending",
       "merged": false,
-      "draft": true
+      "draft": true,
+      "previous_qualified_head": {
+        "commit": "1542f052b4e88918f593fe8ff0d6d6b13d4bea20",
+        "pr": 15,
+        "ci": "success",
+        "ci_run": 50086964421,
+        "independent_review": "pending",
+        "merged": false,
+        "draft": true
+      }
     },
     "local-orchestrator": {
       "commit": "5441f9f2aaeae78f4d5d1346a877a4f2d4a30073",
@@ -2242,7 +2269,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "AEP_phase1_native18_passed_source_full_and_owning_CI_pending",
+    "status": "task_activity_observers_published_own_CI_active_Source_full_frozen",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2292,6 +2319,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "CURRENT three observer successors CLEAN/PUBLISHED once after successful separate\nNETWORK feature guards: Webc89617442b8e277fdec572505916a8c1a89e7776 PR30 own\nCI50106625618 ACTIVE; Contracts11b34a998cd65e018f0631de6691530d4f61186d PR17\nCI50106643102 ACTIVE; Infra3b61af6be3225a361a1624f0deb468486d28a7a9 PR15\nCI50106662029 ACTIVE. Draft/unmerged heads verified; PR bodies reconciled. No CI\nreruns/dispatches, protected merge, release, deployment or new repository.\nNative18 reportba75eeea remains preserved; exclusive Root clean observer qualifier\ntask-activity-clean-observer-qualification.json binds Web259 files/8d8f7596 and\nInfra64/f90fbe9d to executed bytes. Source preparation remains DIRTY/frozen under\nwhole30102 past37%, focused51/183 typed passed; no Source promotion or new CI yet.\nPublished Source305 owning CI50097407122 remains ACTIVE and separate. All-six clean\nqualification is not claimed. Three promoted observer preps are now stale relative\nto canonical heads; preserve and do not execute without a valid preparation guard.\nExact clean Web comparison initially refused unchanged0.61 contract CRLF working\nrepresentation; original backed up exclusively under task-activity-original-web-\nrepresentation/provenance.json, restored only unchanged existing Git LF blob, zero\ncontent/index diff. Original native/preparation evidence unchanged. Canonical final\nartifact scanners0 for all three. All local whole gates remain recorded separately.\nWeb default-branch critical dependency alert persists on old protected main; current\nfeature candidate local dependency audits0. Existing fix/peer qualification and\nprotected merge requirements remain; do not dismiss the alert or auto-merge.\nDESIGN_READINESS_EVIDENCE_MATRIX.md maps exact approved WF025 twelve AE_CHECKS and\nmanual note/attestation semantics to current Source lifecycle. Missing migration/\nintegration category evidence and ADR disposition review remain concrete gaps;\nno duplicate approval domain, history rewrite or readiness acceptance inferred.\nContinue Source gate/own CI verification, guarded Source promotion/qualification,\nthen existing-lifecycle evidence/carry-forward/acceptance/release scope. All14 credits\nfalse; G3 active/G4/G5 and every independent/historical/quarantine/protected obligation.\nEarlier current/active/publication statements below are retained historical evidence.\n",
       "CURRENT Native task-activity proof18/session90107 EXIT0, owned cleanup complete.\nOriginal Infra task-activity prep report v106-delivery-runtime-b34571dad4f9.json\nSHA256 ba75eeeab8c01759c6c7d47186676079e57fa01460be662e3122e4e99e2f0587.\nRoot artifacts/task-activity-native18-preparation-evidence.json SHA256\n73cbde8ceeaa6e7e070f746f40b413e4dd9b2e3e01c997ecfa0513521a10c794 binds all six\nexecuted runtime fingerprints to still-current prepared bytes, NOT clean commits.\nThree Source task/worker/claim/reservation/receipt observations survive owned service\nreplacement and revocation with identical retained fields. Tool liveness remains\nnot_observed, current-scope verification not_assessed, cost/ETA unknown, acceptance\npending. Existing assembly4/4 and artifact custody/recovery proof passed; source\nand journals unchanged, partial application history replay. Planning/identity remain\nexplicit engineering fixtures, no semantic/cross-revision/full-product credit.\nPreserved screenshot task-activity-native18-originated.png visually inspected:\nthree truthful recorded QA observations, coding reserved/recorded calls distinct,\nunknown cost/ETA and pending final acceptance. No manual a11y/spoken credit.\nNative reader exited, selected trees thawed EXCEPT Source prep: whole30102 remains\nACTIVE past25%; do not mutate it. Web whole787/41, Contracts190/66 documents+SSE,\nInfra171/one retained skip passed with their recorded security/audit/static gates.\nPublished Source305 owning CI50097407122 remains ACTIVE, no rerun. New task-activity\npreparations remain unpublished; exact-head CI/clean-runtime qualification separate.\nContinue full Source gate, guarded promotion/own CI and remaining approved scope.\nEarlier ACTIVE native18 and Web71017 entries below are historical observations.\nAll14 credits false; G3 active, G4/G5/independent/protected/postmerge/history retained.\n",
       "Task activity Web complete gate787 Angular/41 Python/static/format/build/zero secrets/Python+npm audits PASSED; existing bundle/CSS/DecimalPipe warnings retained. Later e2e-only task row lookup scoped by task ID to handle shared verifier IDs, lint passed. Independent Contracts190/66 documents+SSE/8 typed/security/audit and Infra171/one retained skip/33 typed/security/audit/Compose passed. Source51 PG/all45 exporters/183 typed prior focused; Source whole30102 ACTIVE past12%, freeze prep. Fresh native18/session90107 ACTIVE in Infra task-activity prep, Source/Web task-activity overrides, clean Agentaf833/Gatewayd00/Runtime544. Flags assembly+casehints+artifactinspection+taskactivity, existing14B16K/thinking-disabled, no new model/provider resources. All SIX selected runtime trees frozen. Proof extends original native delivery to Source hash-checked task observations, no liveness/current-scope/cost/ETA claims, current receipt retention through service replacement/revocation. Source published305 own CI50097407122/job154459624169 still active scripts.check, no rerun. No preparation commits/publication/new own CI; prior actual17 qualification remains separate. Preserve all mandatory historical/quarantine/independent/protected/postmerge/G5 obligations; all14 false credits. Continue after qualified gates.",
       "Next approved AEP Phase1 task-observation slice in isolated existing-repository worktrees Source-task-activity at305a643/Web-task-activity at2ae887e/Contracts-task-activity at429d489/Infra-task-activity at1542f05, same feat/fpae-v106-task-activity branch name per repo; valid prep edit guards, inspect/edit/test only. Source owner GET no runtime/provider/state write; latest immutable task claim/worker/receipt times, coding reservations vs recorded calls, pending/unknown expiry/recorded QA states, no liveness/current-scope/acceptance/cost/ETA inference.51 PG/new contract/all45 exporters passed177.17s/183 typed/static. Web21 focused passed including telemetry failure isolation, foreign/hash/omission/authority/liveness/cost denial, late identity drops and coalesced refresh; typecheck passed. Contracts full190/66 independently validated OpenAPI+SSE/8 typed/security/audit, Infra full171/one retained skip/33 typed/security/audit/Compose. Source0.62 normalized06c2cb80d5e2cad3a588edccc511030de457e17b7f22d3b753050568dafb9b6c additive pin, no migration. Source whole30102 and Web whole71017 ACTIVE, freeze both preps; full new native service/browser/recovery proof pending. Artifact publishedSource305 own CI50097407122 job154459624169 still active scripts.check, no rerun; all other current owning CIs passed. Original actual17 qualification1040122c valid only recorded clean heads, no transfer to preparations. Preserve prior Root/native/security failures, private logs, quarantine, all14 false credits and remaining G3/G4/G5/historical/independent/protected/postmerge scope. See TASK_ACTIVITY_REVIEW.",
