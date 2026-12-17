@@ -1428,8 +1428,8 @@
     "qa-and-independent-verification"
   ],
   "next_actions": [
-    "Continue unpublished dependency artifact assembly and fresh independent integrated checks; current published component exact-head CI succeeded. No routine stop.",
-    "Implement opt-in Source-resolved verified dependency artifact assembly and fresh independent verification of assembled bytes; preserve legacy profiles/direct-parent rule and original authorization/resource/no-replay limits.",
+    "Monitor current owning exact-head CI without redundant executions while continuing owner artifact inspection/readiness and remaining eligible G3/G4 work; no routine stop.",
+    "Extend qualified same-grant verified artifact assembly into owner inspection, semantic readiness and separately approved cross-revision disposition/reverification; retain original authority and resource boundaries.",
     "Continue integrated artifact carry-forward/reverification, broader interventions, acceptance/release and every remaining eligible canonical requirement in dependency order",
     "Preserve security, independent review, historical obligations, protected merge/post-merge and G5 consolidated owner acceptance"
   ],
@@ -2025,10 +2025,65 @@
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "tests_passed": 174,
-      "independent_ci": "in_progress",
+      "independent_ci": "success",
       "ci_run": 50068950755,
       "independent_review": "pending",
-      "evidence_scope": "Full174/63 independent OpenAPI documents+SSE/8 typed/security/audit and final handoff scan0. Exact normalized producer/consumer pin parity and source synthetic DTO checked. Feature publication guard network-enabled PASSED before separate push. Own exact-head CI pending, no product acceptance."
+      "evidence_scope": "Full174/63 independent OpenAPI documents+SSE/8 typed/security/audit and final handoff scan0. Exact normalized producer/consumer pin parity and source synthetic DTO checked. Feature publication guard network-enabled PASSED before separate push. Own exact-head CI pending, no product acceptance. OwnCI50068950755 SUCCESS, actual checkout/asserted SHA logs verified174/63 documents+SSE/8 typed/security/audit."
+    },
+    {
+      "repository_role": "project-service",
+      "commit": "61cd4613d90b66f618919aba13b8bd6742b24080",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 1091,
+      "independent_ci": "in_progress",
+      "ci_run": 50071030459,
+      "independent_review": "pending",
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "77c8e4036493309133b9847390e5a18130ceb4e3",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 395,
+      "independent_ci": "in_progress",
+      "ci_run": 50071053061,
+      "independent_review": "pending",
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+    },
+    {
+      "repository_role": "llm-gateway",
+      "commit": "d00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 148,
+      "independent_ci": "in_progress",
+      "ci_run": 50071086286,
+      "independent_review": "pending",
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+    },
+    {
+      "repository_role": "web",
+      "commit": "e312e5951a852a44945b177553f024d1016ee6ab",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 753,
+      "independent_ci": "in_progress",
+      "ci_run": 50071116895,
+      "independent_review": "pending",
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "f9d2e3cffca7bd6f472add0cf3c207a208004501",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "tests_passed": 160,
+      "independent_ci": "in_progress",
+      "ci_run": 50071149542,
+      "independent_review": "pending",
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
     }
   ],
   "verified_progress": {
@@ -2064,53 +2119,53 @@
     "contracts": {
       "commit": "4c0ae387fc08d320100e47e2a6c6abe7f6ac5953",
       "pr": 17,
-      "ci": "in_progress",
+      "ci": "success",
       "ci_run": 50068950755,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "project-service": {
-      "commit": "782f94423c6e0017dc69dc7764bf6412bee70262",
+      "commit": "61cd4613d90b66f618919aba13b8bd6742b24080",
       "pr": 18,
-      "ci": "success",
-      "ci_run": 50049743480,
+      "ci": "in_progress",
+      "ci_run": 50071030459,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "web": {
-      "commit": "46545f0726d2f673274cc335b9507874c4a2ee88",
+      "commit": "e312e5951a852a44945b177553f024d1016ee6ab",
       "pr": 30,
-      "ci": "completed_success",
-      "ci_run": 50027412432,
+      "ci": "in_progress",
+      "ci_run": 50071116895,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "agent-service": {
-      "commit": "edf00b6f35f5876c65160faaf1b6c5223066f5a4",
+      "commit": "77c8e4036493309133b9847390e5a18130ceb4e3",
       "pr": 5,
-      "ci": "completed_success",
-      "ci_run": 50004889854,
+      "ci": "in_progress",
+      "ci_run": 50071053061,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "llm-gateway": {
-      "commit": "5f8cbf571420ffe00c5e287ce41966fd6796d9e6",
+      "commit": "d00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50",
       "pr": 6,
-      "ci": "completed_success",
-      "ci_run": 49932839369,
+      "ci": "in_progress",
+      "ci_run": 50071086286,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "infrastructure": {
-      "commit": "5cbecdf7b5f32772ead9c05743597eae31415528",
+      "commit": "f9d2e3cffca7bd6f472add0cf3c207a208004501",
       "pr": 15,
-      "ci": "completed_success",
-      "ci_run": 50027172261,
+      "ci": "in_progress",
+      "ci_run": 50071149542,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2137,7 +2192,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "whole_native_assembly_passed_source060_security_pending_contracts060_own_exact_ci_active",
+    "status": "whole_native_assembly_clean_runtime_qualified_own_exact_ci_active_owner_artifact_readiness_next",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2187,6 +2242,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Canonical Source61cd461 clean after complete1091/two skips/176 typed/security/audit/cleanup, exact guarded eight-file promotion, preserved prep782f944 and32 original CRLF working representations verified equal to unchanged Git LF blobs. Index refresh had zero content/staged changes. All SIX clean runtime fingerprints match actual13 report83599e024866 SHA256d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca. Exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Whole native14B/16K/thinking-disable3/3,1/1,assembled4/4,zero corrections,13 receipts,restart/replay/no repeated effects/owner controls/cancellation/cleanup. Source/Agent/Gateway/Web/Infra published once after separate successful network guards; ownCI50071030459/50071053061/50071086286/50071116895/50071149542 active. Contracts4c ownCI50068950755 success exact logs174/63 documents+SSE/8 typed/security/audit. Continue owner artifact inspection/readiness/carry-forward and all eligibleG3/G4, no stop at CI. All14 credits false, quarantine and every historical/protected/independent/G5 obligation preserved.",
       "Whole fresh actual13 p6_0m1fq PASSED, report83599e024866 SHA256d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca:Source3/3,1/1,assembled4/4,zero corrections,13 receipts,restart/replay/source+journal invariance/owner controls/cancellation/cleanup; actual screenshot inspected. Source.60 regression1091/two skips2747.64s/176 typed passed, security/audit/cleanup command17068 still active, prep frozen. Other clean LOCAL heads Agent77c8e4036493309133b9847390e5a18130ceb4e3,Gatewayd00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50,Webe312e5951a852a44945b177553f024d1016ee6ab,Infraf9d2e3cffca7bd6f472add0cf3c207a208004501. Contracts4c0ae387fc08d320100e47e2a6c6abe7f6ac5953 published once after explicit successful network guard, ownCI50068950755 active. All-six clean runtime equivalence still pending canonical Source promotion; no own CI credit transfer or acceptance. All14 credits false and all historical/protected/quarantine obligations preserved.",
       "Current fresh actual39115 active, rootlog correction-actual-assembly-13.log; all six runtime trees frozen. Source preparation full17068 active past65%. Actual12 5k33jx9h Source verified booking3/3,health1/1,assembled4/4 without correction, then harness collector failed before restart/replay because it wrongly expected binding_hash on VerificationClaimView. Failure1b51145cac87dab08d57b6d932b748f725d5b5759965d85429f5fa9e7bd95845 preserved; owned cleanup complete. Partial execution only, no whole report/sidecar/CI/acceptance credit. Collector corrected against actual five-field Source claim, exact Source owner grant and native QA context; wrong grant/claim/context denies. Full Infra160/one skip/31 typed/security/audit/Compose passed2.24s; final Agent/Infra handoff scans0. Same installed14B/16K/tested thinking-disable and original caps in fresh13; no failed scope replay. All14 credits false; own successor CI, independent review and every historical/protected/acceptance obligation remain open.",
       "Actual84090 active, fresh installed qwen3:14b/verified16K/tested private thinking-disable; original8-call backend/32 policy/4096 output/deadlines/one-correction reservation. All six runtime trees frozen. Source.60 isolated preparation full17068 active past39%,176 typed/static passed. Agentedf base current dirty full395/one retained host skip211.06s/54 typed/security/audit; separate native TLS host check1 passed3.54s with owned cleanup, no production deployment. Infra157/one skip/31 typed/security/audit/Compose; Contracts clean local11a87fcd88d78acf47a611a4cd62f9c8f0210264 full174/63 documents+SSE/8 typed/security/audit, unpublished. Actual10 mpsi49se and11 696m77mt both original/corrected2/3,health1/1,integration blocked, owned cleanups complete. Failure hashes ac69424a78aba68019111dca604eaee0e655f89870f03dd8a844962b890f2037 and e070acb229f1ebd6e53e5086cd92a63278bfa74c029ac892d5aa0efbad20d2be. Exact Source named conflict hints matched single native feedback hashes; no semantic success. New byte-identical failed tree rejection verified with native6-call denial/8-call reserved retry; actual11 repair was invalid_json, not that new guard. All seven remote mains freshly re-read and match approved exact hashes;9ec retained ancestor. No new publication/CI, all14 credits false; quarantine, independent review and all historical/acceptance obligations preserved.",
@@ -2918,6 +2974,56 @@
       "merged": false,
       "draft": true,
       "repository_role": "contracts"
+    },
+    {
+      "commit": "782f94423c6e0017dc69dc7764bf6412bee70262",
+      "pr": 18,
+      "ci": "success",
+      "ci_run": 50049743480,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "project-service"
+    },
+    {
+      "commit": "edf00b6f35f5876c65160faaf1b6c5223066f5a4",
+      "pr": 5,
+      "ci": "completed_success",
+      "ci_run": 50004889854,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "agent-service"
+    },
+    {
+      "commit": "5f8cbf571420ffe00c5e287ce41966fd6796d9e6",
+      "pr": 6,
+      "ci": "completed_success",
+      "ci_run": 49932839369,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "llm-gateway"
+    },
+    {
+      "commit": "46545f0726d2f673274cc335b9507874c4a2ee88",
+      "pr": 30,
+      "ci": "completed_success",
+      "ci_run": 50027412432,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "web"
+    },
+    {
+      "commit": "5cbecdf7b5f32772ead9c05743597eae31415528",
+      "pr": 15,
+      "ci": "completed_success",
+      "ci_run": 50027172261,
+      "independent_review": "pending",
+      "merged": false,
+      "draft": true,
+      "repository_role": "infrastructure"
     }
   ],
   "material_blockers": [

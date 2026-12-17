@@ -1,5 +1,44 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT: all SIX clean runtime byte fingerprints/file counts MATCH successful
+actual13 report83599e024866, original SHA256
+d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca.
+Exclusive qualification sidecar v106-delivery-runtime-83599e024866.qualification.json
+SHA25690c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6.
+Dirty-parent execution is runtime-equivalent to recorded clean commits; it does not
+replace exact-head CI, independent review or acceptance. Zero corrections in this
+14B run;9B natural-correction negatives remain unqualified and preserved.
+
+Source .60 full owned gate COMPLETED1091/two skips2747.64s/176 typed/static/format/
+governance/zero secrets/clean audit/owned cleanup. Eight verified files copied from
+preserved preparation to canonical, final changed-handoff detector0 and exact byte
+checks passed.32 pre-existing canonical CRLF working representations differed from
+tested checkout; each matched its EXISTING unchanged Git LF blob. Original bytes
+preserved at workspace artifacts/source060-canonical-original-bytes/provenance.json,
+then reconciled to LF. No historical pin/Git content changed. Index-only refresh
+for identical blobs resolved cached status flags; staged/working diffs empty. Earlier
+strict equivalence attempts correctly failed and wrote no sidecar. Canonical Source
+61cd4613d90b66f618919aba13b8bd6742b24080 CLEAN. Prep remains782f944/dirty preserved
+and is now stale for execution: do not continue it as canonical after promotion.
+
+All controlled feature pushes inspected successful NETWORK-ENABLED guards BEFORE
+separate push, once each. New own exact-head CI ACTIVE:
+Source61cd461 /50071030459; Agent77c8e40 /50071053061;
+Gatewayd00b3ac /50071086286; Webe312e59 /50071116895;
+Infraf9d2e3c /50071149542. Full hashes are in sidecar/manifest/preceding blocks.
+Contracts4c0ae387fc08d320100e47e2a6c6abe7f6ac5953 ownCI50068950755 SUCCESS:
+actual checkout/asserted SHA logs verified174/63 documents+SSE/8 typed/security/audit.
+Runtime5441f9f own prior exact CI remains successful/unchanged. No local reader active.
+
+Next: monitor these owning checks without redundant runs; update draft PR evidence,
+continue owner artifact inspection/readiness, controlled cross-revision disposition
+and remaining eligible G3/G4 requirements in dependency order. Do NOT stop at CI.
+All14 completion credits false; planning/identity fixtures, semantic coverage,
+cross-revision reuse, independent review, protected merge/post-merge, every historical
+obligation and consolidated G5 acceptance remain open. Quarantine untouched.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT: Source .60 PostgreSQL regression PASSED1091/two retained skips/Starlette
 warning2747.64s;176 typed/static/format/governance passed. Whole command17068
 STILL ACTIVE at mandatory security/audit/owned-cleanup stage; Source prep remains
