@@ -1,5 +1,34 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT unpublished next slice: owner retained-artifact inspection, per approved
+master sections14/15 and ARTIFACT_INSPECTION_REVIEW.md. Isolated registered worktrees
+Source fpae-v106-project-service-artifact-inspection at61cd4613d90b66f618919aba13b8bd6742b24080
+and Agent fpae-v106-agent-service-artifact-inspection at77c8e4036493309133b9847390e5a18130ceb4e3,
+both feat/fpae-v106-artifact-inspection. Guards PASSED preparation edit; inspect/edit/
+test ONLY, no commit/publication there. Canonical published runtime candidates clean.
+
+Agent shared existing native integrity reads with bounded catalogue/UTF-8 preview,
+no source/journal/snapshot writes or inference; optional separate project reader
+credential cannot invoke coding, default execution profile hashes retained.38 focused
+native/API/QA/dependency checks PASSED73.46s; additive private0.12 contract1 passed
+2.31s;57 typed/static passed before exporter. Source owner receipt catalogue preserves
+revoked history and stale profile provenance;47 owned PostgreSQL metadata/all43
+exporter checks PASSED137.93s. New fixed-destination bounded Source transport and
+inspect/preview routes statically179 typed/Ruff passed, functional tests pending.
+No local reader remains. No successor acceptance/whole proof/CI credit yet.
+
+Current published owning CI SUCCESS with checkout/asserted SHA logs verified:
+Agent77c8e40 /50071053061:384/12 retained opt-in skips/54 typed/security/audit/image;
+Gatewayd00b3ac /50071086286:148/8 typed/security/audit/image;
+Webe312e59 /50071116895:753 Angular/41 Python/security/audits/browser suites/image;
+Infraf9d2e3c /50071149542:161 Linux/31 typed/security/audit/Compose/20 Keycloak Java;
+Contracts4c0ae38 /50068950755:174/63 documents+SSE/8 typed/security/audit.
+Source61cd461 /50071030459 remains ACTIVE, job154366290128. No reruns initiated.
+Prior all-six clean actual13 qualification90c9068c remains immutable and valid for
+its recorded commits only. All14 credits false, G3 active/G4/G5 open; continue.
+
+Earlier CURRENT/ACTIVE blocks below are historical.
+
 CURRENT: all SIX clean runtime byte fingerprints/file counts MATCH successful
 actual13 report83599e024866, original SHA256
 d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca.

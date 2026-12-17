@@ -2047,10 +2047,10 @@
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "tests_passed": 395,
-      "independent_ci": "in_progress",
+      "independent_ci": "success",
       "ci_run": 50071053061,
       "independent_review": "pending",
-      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit. Own CI SUCCESS, exact checkout/asserted SHA logs verified; Source owning CI still separate."
     },
     {
       "repository_role": "llm-gateway",
@@ -2058,10 +2058,10 @@
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "tests_passed": 148,
-      "independent_ci": "in_progress",
+      "independent_ci": "success",
       "ci_run": 50071086286,
       "independent_review": "pending",
-      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit. Own CI SUCCESS, exact checkout/asserted SHA logs verified; Source owning CI still separate."
     },
     {
       "repository_role": "web",
@@ -2069,10 +2069,10 @@
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "tests_passed": 753,
-      "independent_ci": "in_progress",
+      "independent_ci": "success",
       "ci_run": 50071116895,
       "independent_review": "pending",
-      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit. Own CI SUCCESS, exact checkout/asserted SHA logs verified; Source owning CI still separate."
     },
     {
       "repository_role": "infrastructure",
@@ -2080,10 +2080,10 @@
       "classification": "current_published_engineering_candidate",
       "completion_credit": false,
       "tests_passed": 160,
-      "independent_ci": "in_progress",
+      "independent_ci": "success",
       "ci_run": 50071149542,
       "independent_review": "pending",
-      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit."
+      "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit. Own CI SUCCESS, exact checkout/asserted SHA logs verified; Source owning CI still separate."
     }
   ],
   "verified_progress": {
@@ -2137,7 +2137,7 @@
     "web": {
       "commit": "e312e5951a852a44945b177553f024d1016ee6ab",
       "pr": 30,
-      "ci": "in_progress",
+      "ci": "success",
       "ci_run": 50071116895,
       "independent_review": "pending",
       "merged": false,
@@ -2146,7 +2146,7 @@
     "agent-service": {
       "commit": "77c8e4036493309133b9847390e5a18130ceb4e3",
       "pr": 5,
-      "ci": "in_progress",
+      "ci": "success",
       "ci_run": 50071053061,
       "independent_review": "pending",
       "merged": false,
@@ -2155,7 +2155,7 @@
     "llm-gateway": {
       "commit": "d00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50",
       "pr": 6,
-      "ci": "in_progress",
+      "ci": "success",
       "ci_run": 50071086286,
       "independent_review": "pending",
       "merged": false,
@@ -2164,7 +2164,7 @@
     "infrastructure": {
       "commit": "f9d2e3cffca7bd6f472add0cf3c207a208004501",
       "pr": 15,
-      "ci": "in_progress",
+      "ci": "success",
       "ci_run": 50071149542,
       "independent_review": "pending",
       "merged": false,
@@ -2192,7 +2192,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "whole_native_assembly_clean_runtime_qualified_own_exact_ci_active_owner_artifact_readiness_next",
+    "status": "qualified_published_runtime_ci_source_pending_next_owner_artifact_inspection_isolated_preparation",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2242,6 +2242,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "New isolated Source fpae-v106-project-service-artifact-inspection at61cd461 and Agent fpae-v106-agent-service-artifact-inspection at77c8e40, same feat/fpae-v106-artifact-inspection branch name in separate existing repositories; guards allow inspect/edit/test only. Canonical runtime candidates remain clean. Agent read-only rehashed catalogue/64k UTF8 preview with separate reader token, no code/journal/snapshot writes or inference:38 focused native/API/QA/dependency passed73.46s, additive private0.12 contract1 passed2.31s,57 typed before exporter. Source metadata47 owned PostgreSQL/all43 exporters passed137.93s, client/owner proxy179 typed/Ruff passed, new transport functional testing pending. Published Agent384/12,Gateway148,Web753 Angular/41 Python/browser suites,Infra161 Linux+20 Java own exact CI succeeded with actual SHA logs; Source50071030459 job154366290128 still active. Prior actual13 sidecar90c9068c immutable, no credit transfer to dirty preparations. All14 credits false; preserve historical/quarantine/protected/independent/G5 obligations.",
       "Canonical Source61cd461 clean after complete1091/two skips/176 typed/security/audit/cleanup, exact guarded eight-file promotion, preserved prep782f944 and32 original CRLF working representations verified equal to unchanged Git LF blobs. Index refresh had zero content/staged changes. All SIX clean runtime fingerprints match actual13 report83599e024866 SHA256d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca. Exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Whole native14B/16K/thinking-disable3/3,1/1,assembled4/4,zero corrections,13 receipts,restart/replay/no repeated effects/owner controls/cancellation/cleanup. Source/Agent/Gateway/Web/Infra published once after separate successful network guards; ownCI50071030459/50071053061/50071086286/50071116895/50071149542 active. Contracts4c ownCI50068950755 success exact logs174/63 documents+SSE/8 typed/security/audit. Continue owner artifact inspection/readiness/carry-forward and all eligibleG3/G4, no stop at CI. All14 credits false, quarantine and every historical/protected/independent/G5 obligation preserved.",
       "Whole fresh actual13 p6_0m1fq PASSED, report83599e024866 SHA256d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca:Source3/3,1/1,assembled4/4,zero corrections,13 receipts,restart/replay/source+journal invariance/owner controls/cancellation/cleanup; actual screenshot inspected. Source.60 regression1091/two skips2747.64s/176 typed passed, security/audit/cleanup command17068 still active, prep frozen. Other clean LOCAL heads Agent77c8e4036493309133b9847390e5a18130ceb4e3,Gatewayd00b3ac65a79a50ed48aa6fdb010d29c4ffa7a50,Webe312e5951a852a44945b177553f024d1016ee6ab,Infraf9d2e3cffca7bd6f472add0cf3c207a208004501. Contracts4c0ae387fc08d320100e47e2a6c6abe7f6ac5953 published once after explicit successful network guard, ownCI50068950755 active. All-six clean runtime equivalence still pending canonical Source promotion; no own CI credit transfer or acceptance. All14 credits false and all historical/protected/quarantine obligations preserved.",
       "Current fresh actual39115 active, rootlog correction-actual-assembly-13.log; all six runtime trees frozen. Source preparation full17068 active past65%. Actual12 5k33jx9h Source verified booking3/3,health1/1,assembled4/4 without correction, then harness collector failed before restart/replay because it wrongly expected binding_hash on VerificationClaimView. Failure1b51145cac87dab08d57b6d932b748f725d5b5759965d85429f5fa9e7bd95845 preserved; owned cleanup complete. Partial execution only, no whole report/sidecar/CI/acceptance credit. Collector corrected against actual five-field Source claim, exact Source owner grant and native QA context; wrong grant/claim/context denies. Full Infra160/one skip/31 typed/security/audit/Compose passed2.24s; final Agent/Infra handoff scans0. Same installed14B/16K/tested thinking-disable and original caps in fresh13; no failed scope replay. All14 credits false; own successor CI, independent review and every historical/protected/acceptance obligation remain open.",
