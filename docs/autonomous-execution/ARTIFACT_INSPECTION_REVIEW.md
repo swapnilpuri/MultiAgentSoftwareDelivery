@@ -1,5 +1,18 @@
 # Delivered artifact inspection — unpublished preparation review
 
+CURRENT actual15 PASSED; Source remains unpublished pending its original full gate.
+Report ecd4e06dab93 SHA2568eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c
+records three native artifacts/six scoped files, identical catalogue/content custody
+through Source/Agent/Runtime replacement and revoked historical reads, unchanged
+journals/source, full fresh assembly4/4 and browser/cleanup. Screenshot visually
+inspected. Four clean canonical successors published once after NETWORK guards:
+Agentaf83348, Web2ae887e, Infra1542f05, Contracts429d489; owning CIs active.71 original
+CRLF representations preserved exclusively and restored only to EXISTING unchanged
+Git LF blobs. All selected runtime bytes match report, all-six CLEAN sidecar awaits
+Source promotion. Original full Source prep frozen; later fixture-only extension
+separately tested in Source proof prep. See CURRENT recovery checkpoint for exact SHAs.
+Earlier pending/active qualifications below are historical unless explicitly retained.
+
 This engineering slice implements artifact collection/inspection and acceptance
 visibility within approved master sections6.7/6.11/6.12, subject to implementation
 quality/UI requirements14/15. The earlier shorthand14/15 was an imprecise scope

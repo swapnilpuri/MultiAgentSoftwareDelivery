@@ -1,5 +1,40 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT owner artifact inspection actual15 PASSED; four candidates published:
+Agentaf83348b7e77365c795d6d2b9db8a2eca1ec18b5 /CI50086925724 ACTIVE;
+Web2ae887e0c3b1c6cf5f085e449de0294a1e2a2040 /CI50086943721 ACTIVE;
+Infra1542f052b4e88918f593fe8ff0d6d6b13d4bea20 /CI50086964421 ACTIVE;
+Contracts429d489c5d32385b15d8d16d2d2edcd6ae268b02 /CI50086990816 ACTIVE.
+Each exact-file promotion, final detector0, CLEAN canonical commit and successful
+NETWORK publication guard inspected before its separate one-time feature push.
+No merge/release/deploy. Preserved preps become stale after canonical advance;
+do not continue them as current without new guard/isolation. Source unchanged61cd461
+published CI SUCCESS; original inspection full PostgreSQL reader92002 ACTIVE past38%,
+freeze that worktree. Source proof prep separately carries typed fixture-only fix.
+
+Actual15 report ecd4e06dab93 original SHA256
+8eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c:
+booking3/3, health1/1, fresh assembly4/4, zero corrections; actual Chromium owner
+catalogue/escaped preview, three artifacts/six scoped files, exact custody across
+Source/Agent/Runtime replacement and historical reads after revocation. All current
+QA states became historical; no renewed authority. One grant/13 receipts/journals
+and original source unchanged, partial replay/cancellation/owned cleanup PASSED.
+Original copied exclusively into canonical Infra artifacts; screenshot779082 bytes
+visually inspected. No semantic/independent-review/product acceptance credit.
+
+Strict byte match initially refused71 historical CRLF representations. Original
+working bytes retained exclusively under root artifacts/artifact-inspection-original-
+representations/provenance.json; Agent12/Web20/Contracts39 restored only to their
+EXISTING unchanged Git LF blobs, with no staged historical content diff. Handoff
+EOF whitespace only fixed after diff --check refused; rescanned0. Runtime files for
+all selected implementations now MATCH actual15 (Source still proof prep). Do not
+issue all-six CLEAN sidecar until Source full gate finishes and proof files promoted.
+Next: monitor original Source full reader and four owning CI runs; preserve exact-head
+log verification; promote Source verified production changes plus separately tested
+fixture extension; qualify all-six clean equivalence and run new Source CI once.
+Then continue remaining approved readiness/carry-forward/application scope, not stop
+at CI. G3 active/G4/G5 open; all14 false credits/historical/quarantine obligations.
+
 CURRENT artifact inspection continuation (supersedes earlier active/pending text):
 Contracts185/65 independent OpenAPI+SSE/8 typed/security/audit PASSED. Source original
 full PostgreSQL reader92002 remains ACTIVE and its worktree frozen unchanged.

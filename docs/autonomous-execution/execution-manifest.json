@@ -1895,7 +1895,7 @@
     {
       "repository_role": "agent-service",
       "commit": "edf00b6f35f5876c65160faaf1b6c5223066f5a4",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 50004889854,
@@ -1905,7 +1905,7 @@
     {
       "repository_role": "web",
       "commit": "76cba8d0fbc56afade39f6bf1ff718c3b956d639",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 50004904458,
@@ -1915,7 +1915,7 @@
     {
       "repository_role": "contracts",
       "commit": "bdc4a67af1743c33d13dc506cf1cf933ed6a0ee9",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 50004918481,
@@ -1925,7 +1925,7 @@
     {
       "repository_role": "infrastructure",
       "commit": "50e5b09dbf334cd0151231655b14597995887167",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "independent_ci": "completed_success",
       "ci_run": 50004933135,
@@ -2000,7 +2000,7 @@
     {
       "repository_role": "contracts",
       "commit": "7268793253fb4176aa8becf92c1d58402d87d8f0",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 172,
       "independent_ci": "completed_success",
@@ -2022,7 +2022,7 @@
     {
       "repository_role": "contracts",
       "commit": "4c0ae387fc08d320100e47e2a6c6abe7f6ac5953",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 174,
       "independent_ci": "success",
@@ -2044,7 +2044,7 @@
     {
       "repository_role": "agent-service",
       "commit": "77c8e4036493309133b9847390e5a18130ceb4e3",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 395,
       "independent_ci": "success",
@@ -2066,7 +2066,7 @@
     {
       "repository_role": "web",
       "commit": "e312e5951a852a44945b177553f024d1016ee6ab",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 753,
       "independent_ci": "success",
@@ -2077,13 +2077,53 @@
     {
       "repository_role": "infrastructure",
       "commit": "f9d2e3cffca7bd6f472add0cf3c207a208004501",
-      "classification": "current_published_engineering_candidate",
+      "classification": "historical_candidate_superseded_by_owner_artifact_inspection",
       "completion_credit": false,
       "tests_passed": 160,
       "independent_ci": "success",
       "ci_run": 50071149542,
       "independent_review": "pending",
       "evidence_scope": "Complete owning local gates and final handoff screening. Whole actual13 report d764aeb655967d41ac1c46a95c9c3ac5e4c158b70ec555d46644b92c0fc743ca; all-six clean runtime fingerprints match exclusive sidecar90c9068c87bada159c8f93e40899913efec60b3e0593e3c2b8996840acba12c6. Explicit successful network authority guard before separate controlled feature push. Own exact-head CI active; no acceptance or independent-review credit. Own CI SUCCESS, exact checkout/asserted SHA logs verified; Source owning CI still separate."
+    },
+    {
+      "repository_role": "agent-service",
+      "commit": "af83348b7e77365c795d6d2b9db8a2eca1ec18b5",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50086925724,
+      "independent_review": "pending",
+      "evidence_scope": "Full owning local gate passed before exact-file promotion; final changed artifact scanner0. Actual15 original8eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c passed native owner artifact reads/recovery/revocation and assembly. Runtime bytes match promoted canonical files; all-six CLEAN equivalence awaits Source promotion. Explicit successful network publication guard inspected before separate one-time controlled feature push. Own exact-head CI pending; no product acceptance or independent review credit."
+    },
+    {
+      "repository_role": "web",
+      "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50086943721,
+      "independent_review": "pending",
+      "evidence_scope": "Full owning local gate passed before exact-file promotion; final changed artifact scanner0. Actual15 original8eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c passed native owner artifact reads/recovery/revocation and assembly. Runtime bytes match promoted canonical files; all-six CLEAN equivalence awaits Source promotion. Explicit successful network publication guard inspected before separate one-time controlled feature push. Own exact-head CI pending; no product acceptance or independent review credit."
+    },
+    {
+      "repository_role": "infrastructure",
+      "commit": "1542f052b4e88918f593fe8ff0d6d6b13d4bea20",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50086964421,
+      "independent_review": "pending",
+      "evidence_scope": "Full owning local gate passed before exact-file promotion; final changed artifact scanner0. Actual15 original8eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c passed native owner artifact reads/recovery/revocation and assembly. Runtime bytes match promoted canonical files; all-six CLEAN equivalence awaits Source promotion. Explicit successful network publication guard inspected before separate one-time controlled feature push. Own exact-head CI pending; no product acceptance or independent review credit."
+    },
+    {
+      "repository_role": "contracts",
+      "commit": "429d489c5d32385b15d8d16d2d2edcd6ae268b02",
+      "classification": "current_published_engineering_candidate",
+      "completion_credit": false,
+      "independent_ci": "in_progress",
+      "ci_run": 50086990816,
+      "independent_review": "pending",
+      "evidence_scope": "Full owning local gate passed before exact-file promotion; final changed artifact scanner0. Actual15 original8eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c passed native owner artifact reads/recovery/revocation and assembly. Runtime bytes match promoted canonical files; all-six CLEAN equivalence awaits Source promotion. Explicit successful network publication guard inspected before separate one-time controlled feature push. Own exact-head CI pending; no product acceptance or independent review credit."
     }
   ],
   "verified_progress": {
@@ -2117,10 +2157,10 @@
       "draft": true
     },
     "contracts": {
-      "commit": "4c0ae387fc08d320100e47e2a6c6abe7f6ac5953",
+      "commit": "429d489c5d32385b15d8d16d2d2edcd6ae268b02",
       "pr": 17,
-      "ci": "success",
-      "ci_run": 50068950755,
+      "ci": "in_progress",
+      "ci_run": 50086990816,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2135,19 +2175,19 @@
       "draft": true
     },
     "web": {
-      "commit": "e312e5951a852a44945b177553f024d1016ee6ab",
+      "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
       "pr": 30,
-      "ci": "success",
-      "ci_run": 50071116895,
+      "ci": "in_progress",
+      "ci_run": 50086943721,
       "independent_review": "pending",
       "merged": false,
       "draft": true
     },
     "agent-service": {
-      "commit": "77c8e4036493309133b9847390e5a18130ceb4e3",
+      "commit": "af83348b7e77365c795d6d2b9db8a2eca1ec18b5",
       "pr": 5,
-      "ci": "success",
-      "ci_run": 50071053061,
+      "ci": "in_progress",
+      "ci_run": 50086925724,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2162,10 +2202,10 @@
       "draft": true
     },
     "infrastructure": {
-      "commit": "f9d2e3cffca7bd6f472add0cf3c207a208004501",
+      "commit": "1542f052b4e88918f593fe8ff0d6d6b13d4bea20",
       "pr": 15,
-      "ci": "success",
-      "ci_run": 50071149542,
+      "ci": "in_progress",
+      "ci_run": 50086964421,
       "independent_review": "pending",
       "merged": false,
       "draft": true
@@ -2192,7 +2232,7 @@
       "agent-service",
       "llm-gateway"
     ],
-    "status": "published_candidates_exact_ci_success_unpublished_artifact_inspection_qualification_in_progress",
+    "status": "owner_artifact_inspection_native_proof_passed_four_exact_head_ci_active_source_full_gate_pending",
     "source_files": [
       "web/src/app/automated-quality-panel.ts",
       "migrations/versions/0036_automated_quality.py",
@@ -2242,6 +2282,7 @@
       "web/e2e/v106-onboarding-upload-runtime.spec.ts"
     ],
     "local_evidence": [
+      "Actual15 report v106-delivery-runtime-ecd4e06dab93.json SHA2568eb6ce978ead63d696c4d2d9ecd576f73224a58e951c880235263eacde39897c PASSED all Chromium phases/native reads, three artifacts/six scoped files, identical source manifests across Source/Agent/Runtime replacement and after revocation (all QA states historical), journals/source unchanged, one grant/13 receipts/partial replay/cancellation/cleanup; booking3/3 health1/1 assembled4/4 zero corrections. Original report preserved/copied exclusively to canonical Infra artifacts; actual screenshot779082 bytes visually inspected. Four candidates exact-file promoted, committed CLEAN and published once after successful NETWORK guards: Agentaf83348/CI50086925724, Web2ae887e/50086943721, Infra1542f05/50086964421, Contracts429d489/50086990816 all active. Initial strict runtime equivalence correctly refused71 existing historical CRLF representations; original bytes exclusively backed up under artifacts/artifact-inspection-original-representations/provenance.json, each restored only to its unchanged EXISTING Git LF blob (Agent12/Web20/Contracts39); no historical Git content changed. Handoff EOF whitespace only fixed Web/Infra/Contracts after git diff --check refused first commit attempt; source/prepared copies exact, final detector0. All selected runtime bytes then MATCH actual15, Source still dirty proof preparation. Source original full PG92002 active past38%; do not mutate its worktree. Sourceproof fixture extension remains separately qualified7 PG/180 typed; full running predecessor does not cover that later fixture-only change. Final all-six CLEAN equivalence/Source promotion/new own CI pending. All14 credits false; historical/quarantine/protected/independent/postmerge/G5 preserved.",
       "Contracts inspection prep full185 passed63.98s/65 independently validated OpenAPI plus SSE/8 typed/security/audit. Source original inspection full reader92002 still active unchanged. New registered Source fpae-v106-project-service-artifact-proof at61cd461, feat/fpae-v106-artifact-inspection-proof: exact14 changed/new file copy provenance artifacts/artifact-proof-source-provenance.json, then ONLY typed smoke fixture artifact_readers/error-input-redaction extension and its new test. Separate7 PG focused passed27.11s/180 typed/static; this later fixture extension is not covered by original running whole gate. Original failed actual14 fixture6bhcze9t preserved, no coding started and mandatory finally cleanup completed. Fresh actual15 current fixture0m416gqj session36030 active across Source proof/Agent inspection/Web inspection/Infra inspection preps, Gatewayd00 and Runtime544; freeze all selected runtime worktrees. Web Source0.61 pin normalized25ae3e875a344e034cc642c688d31eb692c4d9a9d0bc57fcdd73a93ea8df54f0, two consumer contract/API tests passed after test-only CLI/type fixes; prior full772/41 remains separate. Six current draft PR metadata bodies reconciled via GitHub connector; returned exact heads/draft/unmerged verified, no review/merge/deploy. Central100/7 typed/security/audit passed before current docs follow-up. Master artifact scope is6.7/6.11/6.12;14/15 are implementation quality/UI requirements, earlier shorthand corrected without scope expansion.",
       "Artifact inspection isolated preparations: Agent421 full passed243.16s/58 typed/security/audit including all available coding/QA containers and native TLS host, no skips. Source45 contract/all44 exporter checks passed136.07s,33 client/operator checks passed0.11s,180 typed, proxy retry2 PG passed9.95s after sequential off-thread resolver fix. Web full772 Angular/41 Python/security/audits/build passed; existing bundle/CSS/DecimalPipe warnings retained. Infrastructure full165/one retained skip/32 typed/security/audit/Compose passed. Contracts new pins/additive/offline validation full gate active. Source full disposable PG92002 active; freeze that worktree. Actual14 fixture6bhcze9t failed before coding: strict RuntimeFixtureProfile does not yet declare artifact_readers, causing delivery-policy500 after operator profile update. Owned cleanup complete and original evidence retained; no completed grant/model/QA/proof credit. Add explicit typed fixture field after current Source reader exits, then focused fixture checks and fresh actual proof. All canonical runtime candidates unchanged/clean, prior actual13 qualification valid only for recorded heads. No quarantine changes, merges, deployment, paid calls or new repositories.",
       "New isolated Source fpae-v106-project-service-artifact-inspection at61cd461 and Agent fpae-v106-agent-service-artifact-inspection at77c8e40, same feat/fpae-v106-artifact-inspection branch name in separate existing repositories; guards allow inspect/edit/test only. Canonical runtime candidates remain clean. Agent read-only rehashed catalogue/64k UTF8 preview with separate reader token, no code/journal/snapshot writes or inference:38 focused native/API/QA/dependency passed73.46s, additive private0.12 contract1 passed2.31s,57 typed before exporter. Source metadata47 owned PostgreSQL/all43 exporters passed137.93s, client/owner proxy179 typed/Ruff passed, new transport functional testing pending. Published Agent384/12,Gateway148,Web753 Angular/41 Python/browser suites,Infra161 Linux+20 Java own exact CI succeeded with actual SHA logs; Source50071030459 job154366290128 still active. Prior actual13 sidecar90c9068c immutable, no credit transfer to dirty preparations. All14 credits false; preserve historical/quarantine/protected/independent/G5 obligations.",
