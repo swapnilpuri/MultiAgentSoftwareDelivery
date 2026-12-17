@@ -3698,3 +3698,8 @@ G3-R1 publication follow-up: `G3_R1_CHECKPOINT_v2.md` is current. Source36b53af 
 ## G3-R1 final bounded checkpoint
 
 `G3_R1_CHECKPOINT_v3.md` and its final exact-head qualification receipt are the current stage boundary record. Source pytest passed1160/two expected opt-in skips/one retained warning. Stage completion requires all full command exits, Source CI50127899453 and the exact final Central CI in the append-only receipt; pending results are not inferred. Stop at G3-R1 after qualification. `G3_R2_CONTINUATION_PROMPT.md` is prepared for a separately launched next session; G5 remains consolidated human acceptance. Earlier CURRENT paragraphs are historical.
+
+
+## G3-R2 final bounded checkpoint
+
+`G3_R2_CHECKPOINT_v3.md`, `STAGED_EXECUTION_PLAN_v2.json` and the append-only final G3-R2 qualification receipt control the current scheduling boundary. All mandatory local gates and owning exact-head CI must pass in the receipt before completion. The requirement reconciliation preserves every original source/criterion and all historical obligations. Stop after G3-R2; `G3_R3_CONTINUATION_PROMPT.md` is for a separately launched session after successful receipt. G1/G2/G3-R1 remain qualified; G3 remains open, G4/G5 pending and formal credits0/14. Earlier CURRENT/next-action paragraphs are historical.
