@@ -3722,3 +3722,15 @@ in G3_REQUIREMENTS_COVERAGE_v1.json/.md and staged plan v4. The next smallest
 corrective dependency is G3-R4-C1 in a separately launched session after a successful
 receipt. Stop at G3-R4; do not start C1/G4/G5 here. Formal independent review and
 human acceptance remain G5. Earlier CURRENT/next-action paragraphs are historical.
+
+
+## G3-R4 current CI startup blocker
+
+G3_R4_CHECKPOINT_v5.md supersedes v4 head/harness metadata. Current Web31927da
+changes only the assembly browser harness and handoff after successful QA03 at
+2e46033; executable runtime bytes must match explicitly. Fresh assembly02 and
+final exact CI remain required. Both Web push50192581811 and PR50192590083 failed
+before steps because GitHub Billing & plans rejected startup. Owner account action
+is required; no billing or spending settings were changed. Finish unaffected local
+verification and preserve an unqualified checkpoint if blocked. Do not claim a
+qualified G3-R4 receipt or start C1/G4/G5 without successful exact-head CI.

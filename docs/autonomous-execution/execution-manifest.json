@@ -1525,11 +1525,11 @@
       "ci_conclusion": "cancelled"
     }
   ],
-  "next_eligible": "G3-R4-C1_next_session_only_after_successful_G3_R4_bounded_receipt",
+  "next_eligible": "G3-R4_affected_CI_resume_after_owner_account_recovery_no_C1_or_G4",
   "next_actions": [
-    "Complete actual current runtime QA/acceptance and fresh assembly proofs and exact-head Web/Central CI; persist append-only receipt and stop.",
-    "Only a separately launched next session may start G3-R4-C1 independent criterion QA/finding custody after successful receipt reconciliation.",
-    "Keep durable acceptance/release/rollback/operations, full lifecycle and remaining original G3 adapter/intervention/external/unknown-effect conditions in G3; G4 entry is ineligible."
+    "Finish current local assembly02 and preserve exact public proof/runtime-byte binding.",
+    "Owner must resolve GitHub Billing & plans startup restriction; no financial setting change delegated. Retry only blocked mandatory exact-head runs after account recovery.",
+    "No stage qualification or C1/G4/G5 entry until every required exact-head CI event/job/step passes. Preserve all original incomplete G3 functionality and obligations."
   ],
   "historical_progress_imported": false,
   "runtime_dispatch_enabled": false,
@@ -2269,7 +2269,7 @@
     "central": {
       "branch": "docs/fpae-v106-baseline",
       "pr": 36,
-      "commit_reference": "Exact commit containing G3_R4_CHECKPOINT_v4.md; own exact head/run/job resolved by final G3-R4 receipt and PR36 metadata",
+      "commit_reference": "Exact commit containing G3_R4_CHECKPOINT_v5.md; own exact head/run/job resolved by final G3-R4 receipt and PR36 metadata",
       "ci": "self_head_and_successful_owning_CI_resolved_by_final_G3_R4_receipt",
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-final-qualification.json",
       "independent_review": "pending_G5",
@@ -2341,11 +2341,11 @@
       }
     },
     "web": {
-      "commit": "2e46033f00f1762e85f343b285aad192e27a9363",
+      "commit": "31927dae23ad1b3673f0d09c7e625a2287c317b4",
       "pr": 30,
-      "ci": "pending_exact_head_push_and_PR_in_final_G3_R4_receipt",
-      "ci_push_run": 50190097237,
-      "ci_run": 50190105262,
+      "ci": "blocked_account_billing_job_not_started_no_qualification",
+      "ci_push_run": 50192581811,
+      "ci_run": 50192590083,
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-final-qualification.json",
       "merged": false,
       "draft": true,
@@ -2421,6 +2421,10 @@
         "ci_push_run": 50187132398,
         "ci_run": 50187137670,
         "runtime_proof": "failed01_incompatible_fixture_and02_project_lock_contention_no_stage_qualification"
+      },
+      "runtime_binding": "QA03 actual parent executable bytes identical; only e2e assembly harness and handoff changed; fresh final-head assembly and exact owning CI mandatory",
+      "actual_QA_parent": {
+        "commit": "2e46033f00f1762e85f343b285aad192e27a9363"
       }
     },
     "agent-service": {
@@ -2514,9 +2518,9 @@
       "acceptance-and-release",
       "integrated-demonstration"
     ],
-    "status": "bounded_checkpoint_under_final_qualification_original_G3_incomplete",
+    "status": "local_verification_continues_mandatory_exact_head_CI_blocked_account",
     "completion_credit": false,
-    "verification_checkpoint": "G3_R4_CHECKPOINT_v4.md",
+    "verification_checkpoint": "G3_R4_CHECKPOINT_v5.md",
     "independent_review": "pending_G5_no_self_acceptance"
   },
   "publication_history": [
@@ -3544,6 +3548,90 @@
       "additional_required_ci_runs": [
         50165882131
       ]
+    },
+    {
+      "repository_role": "web",
+      "commit": "2e46033f00f1762e85f343b285aad192e27a9363",
+      "pr": 30,
+      "ci": "pending_exact_head_push_and_PR_in_final_G3_R4_receipt",
+      "ci_push_run": 50190097237,
+      "ci_run": 50190105262,
+      "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-final-qualification.json",
+      "merged": false,
+      "draft": true,
+      "independent_review": "pending_G5",
+      "previous_qualified_head": {
+        "commit": "d02865f4dba4bd9eee300e0e9c69abf4a5cfc60b",
+        "pr": 30,
+        "ci": "result_in_G3_R3_final_qualification_receipt",
+        "ci_run": 50165895855,
+        "qualification_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+        "merged": false,
+        "draft": true,
+        "independent_review": "pending_G5",
+        "previous_qualified_head": {
+          "commit": "7ce06e2af41b7711e80821bbd46912efeec4996f",
+          "pr": 30,
+          "ci": "result_in_G3_R2_final_qualification_receipt",
+          "ci_run": 50141491430,
+          "ci_job": 154614804282,
+          "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
+          "exact_checkout_and_asserted_SHA_logs_verified": false,
+          "independent_review": "pending_G5",
+          "merged": false,
+          "draft": true,
+          "previous_qualified_head": {
+            "commit": "31e1f95063907e8dec518c5884d547928d1b1f56",
+            "pr": 30,
+            "ci": "completed_success",
+            "ci_run": 50125260764,
+            "independent_review": "pending",
+            "merged": false,
+            "draft": true,
+            "previous_qualified_head": {
+              "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
+              "pr": 30,
+              "ci": "success",
+              "ci_run": 50106625618,
+              "independent_review": "pending",
+              "merged": false,
+              "draft": true,
+              "previous_qualified_head": {
+                "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+                "pr": 30,
+                "ci": "success",
+                "ci_run": 50086943721,
+                "independent_review": "pending",
+                "merged": false,
+                "draft": true
+              },
+              "ci_job": 154492219454,
+              "exact_checkout_and_asserted_SHA_logs_verified": true
+            },
+            "ci_job": 154492219454,
+            "exact_checkout_and_asserted_SHA_logs_verified": true,
+            "additional_required_ci_runs": [
+              50125246103
+            ],
+            "additional_required_ci_results": {
+              "50125246103": "completed_success",
+              "50125260764": "completed_success"
+            }
+          },
+          "additional_required_ci_runs": [
+            50141479027
+          ]
+        },
+        "additional_required_ci_runs": [
+          50165882131
+        ]
+      },
+      "superseded_unqualified_candidate": {
+        "commit": "3e580456b5b0e231da4bc8b086807af3736fcb20",
+        "ci_push_run": 50187132398,
+        "ci_run": 50187137670,
+        "runtime_proof": "failed01_incompatible_fixture_and02_project_lock_contention_no_stage_qualification"
+      }
     }
   ],
   "material_blockers": [
@@ -3573,11 +3661,23 @@
       "owner_action": "Identify and authorize a separate external repository for the clean candidate or explicitly authorize a new private repository and name; no automatic creation/publication",
       "unaffected_work": "Collect current full Service gate, existing-repository successor CI, reconcile durable evidence and checkpoint; do not bypass G2 or misstate complete product acceptance",
       "resolution": "Owner explicitly authorized private swapnilpuri/masd-orchestrator-runtime and exact initial candidate 805d04ea34971e6e1e44b763c5c6748392d8dc38; verified clean intended source, fresh-root history and secrets; do not reinterpret as product acceptance or protected-action authority."
+    },
+    {
+      "id": "CI-ACCOUNT-BILLING-2026-12-17",
+      "status": "open_owner_account_action_required",
+      "affected_roles": [
+        "web",
+        "central_final_candidate"
+      ],
+      "required_gate": "mandatory_independent_exact_head_CI",
+      "evidence": "Web31927da push50192581811/job154793441326 and PR50192590083/job154793469629 failed before any steps. GitHub annotation reports failed account payments or spending limit. C:/Projects/msad/artifacts/g3-r4-billing-blocker.json",
+      "owner_action": "Resolve GitHub Billing & plans restriction; no financial settings change delegated. User asked asynchronously; no answer inferred from elapsed time.",
+      "unaffected_work": "Finish actual local assembly/acceptance/recovery proof, preserve successful QA03 and full local gates, prepare durable unqualified checkpoint. No CI bypass or next-stage entry."
     }
   ],
   "session_boundary": {
     "stage": "G3-R4",
-    "status": "receipt_controls_partial_engineering_checkpoint_no_G3_closure",
+    "status": "mandatory_exact_head_CI_blocked_account_local_verification_continues",
     "prior_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
     "prior_receipt_sha256": "a077817893fd0379f94bb97d479543b66cfb7205f84dcdc6a2052e6ffde63f23",
     "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-final-qualification.json",
@@ -3643,10 +3743,10 @@
   "staged_execution": {
     "plan": "STAGED_EXECUTION_PLAN_v4.json",
     "current_stage": "G3-R4",
-    "status": "qualified_only_when_final_receipt_matches_exact_heads_and_passed_gates_G3_stays_open",
+    "status": "mandatory_exact_head_CI_blocked_account_no_stage_qualification",
     "stop_after_current_stage": true,
     "next_eligible_stage_after_success": "G3-R4-C1_next_separately_launched_session_only",
-    "checkpoint": "G3_R4_CHECKPOINT_v4.md",
+    "checkpoint": "G3_R4_CHECKPOINT_v5.md",
     "requirements_reconciliation": "G3_R4_REQUIREMENTS_RECONCILIATION.md",
     "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v1.json",
     "lifecycle_evidence": "G3_R4_LIFECYCLE_EVIDENCE.md",
@@ -3654,7 +3754,7 @@
     "recovery_inventory": "C:/Projects/msad/artifacts/g3-r4-entry-local.json",
     "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
     "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-final-qualification.json",
-    "qualification_receipt_rule": "Actual successful frozen-head QA and fresh assembly proofs, both Web exact-head events, final Central exact-head owning CI, actual command exits and independent engineering evidence required; no G3 closure or functional completion inferred.",
+    "qualification_receipt_rule": "Require actual successful QA03 command with explicit harness-only parent runtime-byte binding, fresh exact-clean-final-head assembly02, both final Web CI events and final Central owning CI, completed command exits and preservation. Account-blocked/pending/failed CI cannot qualify.",
     "independent_review": "formal_G5_pending_separate_sealed_QA_and_owning_CI_recorded",
     "owner_acceptance": "G5_pending",
     "stage_requirement_coverage": {
