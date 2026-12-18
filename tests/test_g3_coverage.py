@@ -23,9 +23,10 @@ def test_full_inventory_preserves_open_gate():
     validate(*documents())
 
 
-def test_c1_boundary_retains_predecessor_and_versioned_full_inventory():
+@pytest.mark.parametrize("stage", ["G3-R4", "G3-R4-C1", "G3-R4-C2", "G3-R4-C3"])
+def test_corrective_boundary_retains_predecessor_and_versioned_full_inventory(stage):
     coverage, inventory, manifest = documents()
-    manifest["session_boundary"]["stage"] = "G3-R4-C1"
+    manifest["session_boundary"]["stage"] = stage
     manifest["session_boundary"]["prior_receipt_sha256"] = ""
     with pytest.raises(ValueError, match="predecessor"):
         validate(coverage, inventory, manifest)

@@ -1,5 +1,13 @@
 # Recovery checkpoint — owner v1.0.6
 
+CURRENT G3-R4-C2: see G3_R4_C2_CHECKPOINT_v2.md, G3_REQUIREMENTS_COVERAGE_v3 and
+STAGED_EXECUTION_PLAN_v6. Exact completion is controlled by the append-only C2
+qualification receipt, including actual native outcome and all owning CI. G3 OPEN,
+0/14 formal credits, G4/G5 pending, no C3 execution. C2 extends independent local
+QA with process restart and synthetic customer authorization observations; the
+supplemental measured 4/6 failure, bounded correction and 6/6 pass retains unsupported
+semantic findings. Preserve earlier checkpoint narratives below as history.
+
 CURRENT readiness native01/session96665 EXIT0: three actual Source/PostgreSQL/Web
 browser flows passed18.6s in Chromium/Firefox/WebKit, including explicit notes before
 separate exact-bound consolidated approval, sandbox isolation, reload persistence,

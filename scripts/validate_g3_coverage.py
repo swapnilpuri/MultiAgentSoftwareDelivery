@@ -13,7 +13,7 @@ def validate(coverage: dict[str, Any], inventory: dict[str, Any], manifest: dict
     if coverage.get("baseline_id") != manifest["baseline_id"]:
         raise ValueError("Coverage belongs to another baseline")
     boundary = manifest.get("session_boundary", {})
-    if boundary.get("stage") in {"G3-R4", "G3-R4-C1"} and not re.fullmatch(
+    if re.fullmatch(r"G3-R4(?:-C[1-9][0-9]*)?", boundary.get("stage", "")) and not re.fullmatch(
         r"[a-f0-9]{64}", boundary.get("prior_receipt_sha256", "")
     ):
         raise ValueError("G3 corrective stages must preserve their predecessor receipt binding")
