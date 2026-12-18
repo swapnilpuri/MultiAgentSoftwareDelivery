@@ -5,8 +5,8 @@ startup restriction. This is continuation of G3-R4, not entry to C1/G4/G5.
 
 ```text
 Resume G3-R4 under approved v1.0.6 revision2 and scheduling overlay v1.0.7.
-Read G3_R4_CHECKPOINT_v5.md, the latest g3-r4-unqualified-checkpoint JSON/Markdown
-in C:/Projects/msad/artifacts, g3-r4-billing-blocker.json, the canonical manifest,
+Read G3_R4_CHECKPOINT_v6.md, the latest g3-r4-unqualified-checkpoint JSON/Markdown
+in C:/Projects/msad/artifacts, the latest g3-r4-billing-blocker JSON, the canonical manifest,
 complete G3 coverage matrix, actual successful proof-binding index and all original
 authority/requirements/ADRs/standards/obligations. Verify exact local and remote
 heads, seven existing draft PRs, all25 worktrees/preparations and owned runtime state.
@@ -19,13 +19,18 @@ is delegated. Obtain positive owner/account-recovery evidence before retrying on
 the affected mandatory events; do not repeatedly rerun account-blocked jobs or
 substitute local/predecessor checks. Central's final successor may have the same
 startup restriction; inspect its exact run/check annotations from the checkpoint.
+Final Web34602c9 push50194500797 and PR50194506237 have the same startup failure.
+Use the latest checkpoint heads/events; never rerun superseded candidates merely
+to obtain a green result. The cancellation observer uses the actual receipt grant
+ID; targeted TypeScript scope mutation regression passed. Optional full Node typings
+are unavailable; app TypeScript/full owning gate remains separately verified.
 
 Reconcile completed local results rather than rerunning unchanged successes:
 Web824 Angular/41 Python, focused45, Central115, actual QA03 at2e46033 with12
 three-engine acceptance journeys and explicit harness-only runtime-byte binding,
 and the exact final-head successful assembly/recovery/revocation proof if recorded.
 Preserve the actual QA parent identity. Only e2e assembly harness/handoff changed
-to31927da; executable runtime file hashes/count must match. Never infer a successful
+through34602c9; executable runtime file hashes/count must match. Never infer a successful
 assembly from failed assembly01's three verified tasks; require actual successful
 command exit and final report. Use existing artifact bind/receipt scripts only after
 inspecting their frozen expected heads/conditions and current evidence.

@@ -3734,3 +3734,15 @@ before steps because GitHub Billing & plans rejected startup. Owner account acti
 is required; no billing or spending settings were changed. Finish unaffected local
 verification and preserve an unqualified checkpoint if blocked. Do not claim a
 qualified G3-R4 receipt or start C1/G4/G5 without successful exact-head CI.
+
+
+## G3-R4 final local-verification continuation
+
+G3_R4_CHECKPOINT_v6.md is current. Final Web34602c9 retains exactly the QA03
+executable runtime bytes; only e2e/handoff changed after2e46033. Assembly02 passed
+initial/recovered observations but failed a new cancellation harness TDZ; corrected
+receipt grant binding and targeted scope mutation check passed. Fresh assembly03
+remains required. Final Web CI50194500797/50194506237 is account-blocked before
+steps, while Central970dc05 own CI50193434458 passed. Preserve all evidence; no
+qualified stage receipt or C1/G4/G5 entry until final exact CI succeeds. Use the
+G3_R4_CI_RECOVERY_CONTINUATION_PROMPT.md after owner account recovery.
