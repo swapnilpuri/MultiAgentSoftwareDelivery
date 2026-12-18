@@ -931,7 +931,7 @@
       ],
       "test_plan": "Focused/full owning gates, real isolated PostgreSQL/contracts/browser/role-separation/recovery evidence and mandatory exact-head CI; no paid provider, production, protected identity/data or quarantine mutation.",
       "entry_precondition": "Successful exact-head G3-R4 engineering checkpoint receipt; separately launched next session.",
-      "qualification_checkpoint": "G3_R4_C1_CHECKPOINT_v5.md",
+      "qualification_checkpoint": "G3_R4_C1_CHECKPOINT_v6.md",
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
       "continuation_prompt": "G3_R4_C2_CONTINUATION_PROMPT.md"
     },

@@ -26,8 +26,13 @@ progress and unsupported semantic findings without increasing any grant. All rea
 command exits, snapshots, reports, screenshots and owning cleanup are receipt-bound.
 Its second trial passed initial/service-replacement flows, then found a Firefox
 same-project refresh race in new independent inspection. That defect was corrected
-and regression tested at Weba681dbe. Only the fresh final successful command at that
-exact runtime head can qualify C1; both older failed trials remain preserved.
+and regression tested at Weba681dbe. The third trial exposed premature keyboard
+activation before owned inspection readiness. Final actual04 passed at Webcdc19b7
+and measured Source6f8fde7; all three failed trials remain preserved. The subsequent
+Sourcee30b6a5 CI-deadline/handoff-only amendment has identical measured runtime
+fingerprints and exactly two changed paths, as recorded in the receipt's strict
+equivalence artifact. Its new exact-head owning CI remains mandatory; no native
+execution at the later CI-only commit is claimed.
 
 Identity, planning, oracle assessment, injected proposal defects and lost-response
 transport remain explicit engineering fixtures. Native Source/Agent/Temporal/Git/

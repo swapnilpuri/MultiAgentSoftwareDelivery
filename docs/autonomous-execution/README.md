@@ -3,7 +3,7 @@
 Status: G1/G2 engineering qualification retained; G3 functional integration in
 progress; G4/G5 pending. Execute only the explicitly launched scheduling stage.
 Prior G3-R1/R2/R3/R4 bounded qualification is preserved at its exact receipts.
-Current C1 qualification is controlled by `G3_R4_C1_CHECKPOINT_v5.md` and the
+Current C1 qualification is controlled by `G3_R4_C1_CHECKPOINT_v6.md` and the
 append-only `g3-r4-c1-final-qualification.json` receipt under workspace artifacts.
 Read `STAGED_EXECUTION_PLAN_v5.json`, coverage v2 and the canonical manifest.
 Missing/failed/stale evidence blocks qualification. Stop at C1; C2/G4/G5 are not
@@ -80,7 +80,7 @@ repository creation, paid providers, protected merges, identity/data changes or
 production deployment. The original seven approved mains are unchanged; a new
 feature publication is not architecture or product acceptance.
 
-Continue eligible G2–G4 work without routine owner approval. Keep mandatory CI,
+Continue eligible G2â€“G4 work without routine owner approval. Keep mandatory CI,
 exact-head independent verification, manual merge, branch-protection and
 deployment gates. Stop affected work only at a genuine material, protected,
 environment or mandatory human gate, or final consolidated G5 acceptance.

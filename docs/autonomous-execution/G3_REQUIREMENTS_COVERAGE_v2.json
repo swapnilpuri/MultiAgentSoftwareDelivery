@@ -12911,8 +12911,8 @@
   "supersedes": "G3_REQUIREMENTS_COVERAGE_v1.json",
   "C1_required_ci": {
     "project-service": {
-      "run": 50205047955,
-      "job": 154835364614,
+      "run": 50213359674,
+      "job": 154863034976,
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
       "commit_reference": "execution-manifest.json publication.project-service"
     },
@@ -12950,5 +12950,6 @@
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json"
     }
   },
-  "current_qualification_checkpoint": "G3_R4_C1_CHECKPOINT_v5.md"
+  "current_qualification_checkpoint": "G3_R4_C1_CHECKPOINT_v6.md",
+  "C1_runtime_equivalence": "C:/Projects/msad/artifacts/g3-r4-c1-ci-only-runtime-equivalence.json"
 }
