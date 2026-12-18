@@ -3708,3 +3708,17 @@ G3-R1 publication follow-up: `G3_R1_CHECKPOINT_v2.md` is current. Source36b53af 
 ## G3-R2 guard attribution correction
 
 `G3_R2_CHECKPOINT_v4.md` supersedes v3 as the final qualification checkpoint. The initial Infrastructure publication guard lacked required `--expected-head`, and push mistakenly continued after denial. The subsequent exact-head remote guard passed. The sandbox attribution in v3 was incorrect and is retained as historical evidence; no protected target or authority changed. This corrected Central candidate requires its own local gate and exact-head CI before the final receipt.
+
+
+## G3-R4 bounded engineering checkpoint
+
+G3_R4_CHECKPOINT_v4.md and the append-only g3-r4-final-qualification.json receipt
+control current qualification. Actual command exits, final exact Web/Central heads
+and owning CI, proof hashes and runtime/worktree preservation must pass before
+the receipt qualifies this engineering checkpoint. G3 is open with incomplete
+criterion QA/findings, release/operations and original lifecycle/adapter/intervention
+conditions; no requirement is waived or moved to G4. Complete coverage is retained
+in G3_REQUIREMENTS_COVERAGE_v1.json/.md and staged plan v4. The next smallest
+corrective dependency is G3-R4-C1 in a separately launched session after a successful
+receipt. Stop at G3-R4; do not start C1/G4/G5 here. Formal independent review and
+human acceptance remain G5. Earlier CURRENT/next-action paragraphs are historical.

@@ -32,8 +32,9 @@ def reviewed_hash_metadata(name: str, line: str, finding_type: str) -> bool:
             r"sha256_utf8_lf|original_attachment_sha256|commit"
         ),
         "docs/autonomous-execution/execution-manifest.json": (
-            r"requirements_inventory_sha256_utf8_lf|commit"
+            r"requirements_inventory_sha256_utf8_lf|commit|prior_receipt_sha256"
         ),
+        "docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v1.json": r"source_sha256_utf8_lf",
     }
     if path in fields and re.fullmatch(
         r'\s*"(?:' + fields[path] + r')": "(?:[a-f0-9]{64}|[a-f0-9]{40})",?', line

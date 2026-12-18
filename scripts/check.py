@@ -17,6 +17,7 @@ def main() -> None:
         raise SystemExit("Run from repository root")
     run(sys.executable, "-m", "scripts.validate_governance")
     run(sys.executable, "-m", "scripts.execution_guard")
+    run(sys.executable, "-m", "scripts.validate_g3_coverage")
     run("ruff", "check", ".")
     run("ruff", "format", "--check", ".")
     run("mypy")
