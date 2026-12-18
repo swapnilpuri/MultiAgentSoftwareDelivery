@@ -3746,3 +3746,14 @@ remains required. Final Web CI50194500797/50194506237 is account-blocked before
 steps, while Central970dc05 own CI50193434458 passed. Preserve all evidence; no
 qualified stage receipt or C1/G4/G5 entry until final exact CI succeeds. Use the
 G3_R4_CI_RECOVERY_CONTINUATION_PROMPT.md after owner account recovery.
+
+
+## G3-R4 CI recovery after owner account resolution
+
+G3_R4_CHECKPOINT_v7.md is current. The owner confirmed billing recovery and
+requested resume. Both current Web events50194500797/50194506237 were retried;
+new jobs154812776234/154812803362 started and exact-checkout steps passed. No
+financial settings changed. All eight entry heads,25 worktrees and145 prior-stage
+artifact hashes matched; successful local/native evidence is preserved without
+rerun. Whole final Web and new Central CI/receipt qualification remain required.
+G3 stays open for original incomplete functionality; C1/G4/G5 are not started.
