@@ -900,7 +900,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -985,7 +985,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -1031,7 +1031,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -1077,7 +1077,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -1240,7 +1240,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -1364,7 +1364,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -12099,7 +12099,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -12142,7 +12142,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [
@@ -12186,7 +12186,7 @@
         "C1_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "scope": "Only the explicitly executed custody/HTTP/recovery scenarios in the receipt; no simulated whole lifecycle credit.",
         "C2_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
-        "C2_scope": "Actual local Docker and Git observations; supplemental PostgreSQL measured correction. Full native outcome and exact measured heads resolved by C2 receipt."
+        "C2_scope": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open."
       },
       "formal_acceptance_status": "pending_no_self_acceptance",
       "work_package_ids": [

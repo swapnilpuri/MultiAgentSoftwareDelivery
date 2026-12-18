@@ -951,14 +951,14 @@
         "FPA-REQ-034"
       ],
       "status": "bounded_C2_engineering_checkpoint_controlled_by_final_receipt_G3_open",
-      "exit_criteria": "Implement independent planning/assessment/finding custody, verify exact source/profile/recipe/oracles, independent actual runtime and bounded correction history, run whole owning gates and exact CI; preserve unsupported/incomplete semantics and stop.",
+      "exit_criteria": "Independently reconcile the missing booking oracles; exercise sealed process-restart and customer-authorization cases, measured failure/correction/reverification and original correction authority. Qualify actual runtime and changed exact heads, retain unsupported findings and stop at C2.",
       "downstream_G3_work": [
         "Durable acceptance/release/rollback/operations product workflows",
         "Remaining CLI adapter/context, actual multi-item, external dependency and unknown-effect qualification",
         "Complete application-originated discovery-to-local-release/operations lifecycle with actual criterion evidence"
       ],
       "test_plan": "Focused/full owning gates, real isolated PostgreSQL/contracts/browser/role-separation/recovery evidence and mandatory exact-head CI; no paid provider, production, protected identity/data or quarantine mutation.",
-      "entry_precondition": "Successful exact-head G3-R4 engineering checkpoint receipt; separately launched next session.",
+      "entry_precondition": "Matching successful exact-head C1 receipt and separate owner C2 authorization.",
       "qualification_checkpoint": "G3_R4_C2_CHECKPOINT_v2.md",
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
       "continuation_prompt": "G3_R4_C3_CONTINUATION_PROMPT.md"
@@ -979,14 +979,14 @@
         "FPA-REQ-034"
       ],
       "status": "not_started_separately_authorized_session_only",
-      "exit_criteria": "Implement independent planning/assessment/finding custody, verify exact source/profile/recipe/oracles, independent actual runtime and bounded correction history, run whole owning gates and exact CI; preserve unsupported/incomplete semantics and stop.",
+      "exit_criteria": "Verify authenticated customer and durable storage restart oracles wherever authorized. Establish a QA-only re-verification path under valid explicit original-resource scope, preserve independent plan/finding lineage and unaffected evidence, exercise actual bounded correction and re-verification, run applicable owning gates and exact CI. Keep unsupported prerequisites open and stop at C3.",
       "downstream_G3_work": [
         "Durable acceptance/release/rollback/operations product workflows",
         "Remaining CLI adapter/context, actual multi-item, external dependency and unknown-effect qualification",
         "Complete application-originated discovery-to-local-release/operations lifecycle with actual criterion evidence"
       ],
       "test_plan": "Focused/full owning gates, real isolated PostgreSQL/contracts/browser/role-separation/recovery evidence and mandatory exact-head CI; no paid provider, production, protected identity/data or quarantine mutation.",
-      "entry_precondition": "Successful exact-head G3-R4 engineering checkpoint receipt; separately launched next session.",
+      "entry_precondition": "Reconcile matching C2 final receipt and exact current heads in a separately owner-authorized C3 session.",
       "qualification_checkpoint": "not_started",
       "qualification_receipt": "not_created",
       "continuation_prompt": "G3_R4_C3_CONTINUATION_PROMPT.md"

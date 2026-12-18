@@ -1664,7 +1664,7 @@
     "g3_r4_CI_recovery": "Owner confirmed account recovery; both failed current Web events were retried and actual job startup/exact-checkout assertions passed. Full final CI and receipt qualification pending; prior unqualified checkpoint/evidence remain immutable.",
     "g3_r4_final_qualification": "Prior R4 receipt SHA25635b89b39e10b0235f0f32424f152e3312acd63a839a7628a26b8999628e7f86d verified at C1 entry; all eight heads, seven draft PRs, nine owning CI events/jobs/steps and160 artifact hashes reconciled.",
     "g3_r4_c1": "Implemented independent custody/integration slice; actual04 passed12 three-engine observations at frozen clean measured heads; Source0.64 responses validated. Source CI-only deadline/handoff correction preserves all runtime fingerprints. Earlier60m timeout retained without qualification; final new-head CI/command exits controlled exclusively by C1 receipt. Unsupported semantic findings remain open.",
-    "g3_r4_c2": "Local extended QA, actual corrective Source custody and exact runtime/CI scope are recorded only in the C2 receipt. No whole product semantic or release qualification."
+    "g3_r4_c2": "Actual native final exit 0 with 12 GET-only three-engine acceptance observations, two injected booking outcomes 0/6 and unrelated health 1/1; supplemental isolated PostgreSQL/Git/Docker correction 4/6 to 6/6 with explicit coding/identity/transport fixtures. Unsupported findings remain open. Final exact owning CI and proof binding are recorded by the append-only receipt; no release or whole product acceptance credit."
   },
   "publication": {
     "central": {
@@ -1701,6 +1701,11 @@
           "ci_job": 154860922000,
           "qualification": "own_CI_passed_no_C1_stage_receipt_at_that_head"
         }
+      },
+      "previous_C2_candidate": {
+        "commit": "a64e825d18fd21a1db4d0108cc1cc336fbd4493f",
+        "ci_run": 50234526982,
+        "qualification": "owning CI passed before final native outcome and precise stage plan clarification"
       }
     },
     "contracts": {

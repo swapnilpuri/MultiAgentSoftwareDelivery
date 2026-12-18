@@ -56,11 +56,24 @@ TASK-3 was claimed; actual prior QA outcomes/unrelated successful task are retai
 Trial 02 ran the original qualified C1 scenario plus semantic cases; recovery WebKit
 lost focus before activation. Final Web proof retries focusing a live control, then
 requires actual keyboard activation and successful scoped GET. No UI runtime change.
-Trial 03 exact runtime qualification and all acceptance observations are controlled
-by the final receipt. Earlier failed native runs receive no overall passed proof
+Trial 03 EXIT0 at all six final clean runtime heads, actual PostgreSQL-backed Temporal,
+local Ollama, separate QA and native Git/container tools, service replacement/replay,
+material-change invalidation and 12 GET-only Chromium/Firefox/WebKit acceptance
+observations. Both injected booking attempts passed 0/6 and exhausted the original
+correction allowance; unrelated health passed 1/1. Actual report SHA256
+05eaf7a84cfbeff539b0ba3cb5bfe61ca747f685b2cdce891b0f26bf66972044 and binding are retained.
+Both actual Source0.64 plans/named receipts and supplemental measured correction
+conform to the byte-identical four interface pins. All semantic findings remain
+unsupported/open. Earlier failed native runs receive no overall passed proof
 credit. The second run's intact original sanitized fixture is retained; only selected
 sanitized logs, public outcome, sealed recipe and Temporal history were copied after
 automatic review rejected copying the complete directory due potential credentials.
+
+Central full gate initially exposed a C2 predecessor receipt validation omission.
+Numbered corrective-stage receipt bindings are now checked, with final 123 passed,
+zero scanner findings and clean audit; previous Central candidate a64e825 passed
+owning run 50234526982. This document/plan clarification requires its own final
+owning CI, resolved by the receipt.
 
 G3_REQUIREMENTS_COVERAGE_v3 preserves all 35 FPA IDs, 167 legacy IDs, 37 whole normative
 sources, 14 original work packages, 16 obligations and nine partial G3 exit criteria.
