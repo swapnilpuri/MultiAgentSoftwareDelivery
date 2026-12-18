@@ -1561,13 +1561,13 @@
     },
     {
       "repository_role": "web",
-      "commit": "a681dbe1e7dae56f11d0c7b1576576b4e975c7bc",
+      "commit": "cdc19b741d86bd60ef0fa3594201d3ff4f83b617",
       "classification": "C1_candidate_qualification_controlled_by_append_only_receipt",
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
       "completion_credit": false,
       "independent_review": "formal_G5_pending",
       "previous_C1_candidate": {
-        "commit": "d0ad4e338dc30ec526ca7ffe097a13c2545406c2"
+        "commit": "a681dbe1e7dae56f11d0c7b1576576b4e975c7bc"
       }
     },
     {
@@ -1626,13 +1626,13 @@
     "g3_r4": "Implemented read-only source-bound Product Acceptance workspace;824 Angular/41 Python, focused45 and Central115 passed locally. Actual successful QA03 at explicit parent2e46033 and exact-final-head assembly03 at34602c9 passed21 Chromium/Firefox/WebKit acceptance journeys with reload/replay/replacement/change/revocation and no project mutation. Runtime bytes match except e2e/handoff; actual heads remain explicit in proof binding. Final Web CI startup is account-blocked, so no stage qualification or G3 closure. All original incomplete criteria and16 obligations remain.",
     "g3_r4_CI_recovery": "Owner confirmed account recovery; both failed current Web events were retried and actual job startup/exact-checkout assertions passed. Full final CI and receipt qualification pending; prior unqualified checkpoint/evidence remain immutable.",
     "g3_r4_final_qualification": "Prior R4 receipt SHA25635b89b39e10b0235f0f32424f152e3312acd63a839a7628a26b8999628e7f86d verified at C1 entry; all eight heads, seven draft PRs, nine owning CI events/jobs/steps and160 artifact hashes reconciled.",
-    "g3_r4_c1": "Independent criterion custody implemented; full original semantic/acceptance/release/operations criteria remain incomplete. Final qualification is controlled only by the exact append-only C1 receipt."
+    "g3_r4_c1": "Implemented independent custody/integration slice; final actual04 passed12 three-engine observations at exact clean heads and actual Source responses conform to0.64. Unsupported semantic findings remain open; final whole Source and exact CI qualification are controlled only by append-only C1 receipt."
   },
   "publication": {
     "central": {
       "branch": "docs/fpae-v106-baseline",
       "pr": 36,
-      "commit_reference": "Exact Central self-head containing G3_R4_C1_CHECKPOINT_v4.md; resolved by final C1 receipt and PR36 owning CI",
+      "commit_reference": "Exact self-head containing G3_R4_C1_CHECKPOINT_v5.md; final C1 receipt resolves head/owning CI",
       "ci": "self_head_and_completed_owning_CI_resolved_by_final_C1_receipt",
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
       "independent_review": "pending_G5",
@@ -1647,6 +1647,12 @@
         "independent_review": "pending_G5",
         "merged": false,
         "draft": true
+      },
+      "previous_C1_candidate": {
+        "commit": "42e149a0f7bdb30de5b62575df5ff196bee00527",
+        "ci_run": 50209188018,
+        "ci_job": 154849177117,
+        "qualification": "own_CI_passed_no_C1_stage_receipt_at_that_head"
       }
     },
     "contracts": {
@@ -1738,11 +1744,11 @@
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json"
     },
     "web": {
-      "commit": "a681dbe1e7dae56f11d0c7b1576576b4e975c7bc",
+      "commit": "cdc19b741d86bd60ef0fa3594201d3ff4f83b617",
       "pr": 30,
       "ci": "C1_receipt_controls_final_completed_exact_head_qualification",
       "ci_push_run": 50194500797,
-      "ci_run": 50207980332,
+      "ci_run": 50210241676,
       "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
       "merged": false,
       "draft": true,
@@ -1852,19 +1858,19 @@
         154812776234,
         154812803362
       ],
-      "ci_job": 154845121799,
+      "ci_job": 154852669071,
       "mandatory_push_ci": {
-        "run": 50207971929,
-        "job": 154845094278,
-        "commit": "a681dbe1e7dae56f11d0c7b1576576b4e975c7bc",
+        "run": 50210233699,
+        "job": 154852644391,
+        "commit": "cdc19b741d86bd60ef0fa3594201d3ff4f83b617",
         "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json"
       },
       "previous_C1_candidate": {
-        "commit": "d0ad4e338dc30ec526ca7ffe097a13c2545406c2",
+        "commit": "a681dbe1e7dae56f11d0c7b1576576b4e975c7bc",
         "pr": 30,
         "ci": "C1_receipt_controls_final_completed_exact_head_qualification",
         "ci_push_run": 50194500797,
-        "ci_run": 50205160375,
+        "ci_run": 50207980332,
         "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
         "merged": false,
         "draft": true,
@@ -1974,12 +1980,135 @@
           154812776234,
           154812803362
         ],
-        "ci_job": 154835731450,
+        "ci_job": 154845121799,
         "mandatory_push_ci": {
-          "run": 50205154792,
-          "job": 154835712278,
-          "commit": "d0ad4e338dc30ec526ca7ffe097a13c2545406c2",
+          "run": 50207971929,
+          "job": 154845094278,
+          "commit": "a681dbe1e7dae56f11d0c7b1576576b4e975c7bc",
           "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json"
+        },
+        "previous_C1_candidate": {
+          "commit": "d0ad4e338dc30ec526ca7ffe097a13c2545406c2",
+          "pr": 30,
+          "ci": "C1_receipt_controls_final_completed_exact_head_qualification",
+          "ci_push_run": 50194500797,
+          "ci_run": 50205160375,
+          "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json",
+          "merged": false,
+          "draft": true,
+          "independent_review": "pending_G5",
+          "previous_qualified_head": {
+            "commit": "34602c95d5ead46cba8132d5d5560ea011111a5e",
+            "pr": 30,
+            "ci": "recovery_attempt_results_controlled_by_final_G3_R4_receipt",
+            "ci_push_run": 50194500797,
+            "ci_run": 50194506237,
+            "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-final-qualification.json",
+            "merged": false,
+            "draft": true,
+            "independent_review": "pending_G5",
+            "previous_qualified_head": {
+              "commit": "d02865f4dba4bd9eee300e0e9c69abf4a5cfc60b",
+              "pr": 30,
+              "ci": "result_in_G3_R3_final_qualification_receipt",
+              "ci_run": 50165895855,
+              "qualification_receipt": "C:/Projects/msad/artifacts/g3-r3-final-qualification.json",
+              "merged": false,
+              "draft": true,
+              "independent_review": "pending_G5",
+              "previous_qualified_head": {
+                "commit": "7ce06e2af41b7711e80821bbd46912efeec4996f",
+                "pr": 30,
+                "ci": "result_in_G3_R2_final_qualification_receipt",
+                "ci_run": 50141491430,
+                "ci_job": 154614804282,
+                "qualification_receipt": "C:/Projects/msad/artifacts/g3-r2-final-qualification.json",
+                "exact_checkout_and_asserted_SHA_logs_verified": false,
+                "independent_review": "pending_G5",
+                "merged": false,
+                "draft": true,
+                "previous_qualified_head": {
+                  "commit": "31e1f95063907e8dec518c5884d547928d1b1f56",
+                  "pr": 30,
+                  "ci": "completed_success",
+                  "ci_run": 50125260764,
+                  "independent_review": "pending",
+                  "merged": false,
+                  "draft": true,
+                  "previous_qualified_head": {
+                    "commit": "c89617442b8e277fdec572505916a8c1a89e7776",
+                    "pr": 30,
+                    "ci": "success",
+                    "ci_run": 50106625618,
+                    "independent_review": "pending",
+                    "merged": false,
+                    "draft": true,
+                    "previous_qualified_head": {
+                      "commit": "2ae887e0c3b1c6cf5f085e449de0294a1e2a2040",
+                      "pr": 30,
+                      "ci": "success",
+                      "ci_run": 50086943721,
+                      "independent_review": "pending",
+                      "merged": false,
+                      "draft": true
+                    },
+                    "ci_job": 154492219454,
+                    "exact_checkout_and_asserted_SHA_logs_verified": true
+                  },
+                  "ci_job": 154492219454,
+                  "exact_checkout_and_asserted_SHA_logs_verified": true,
+                  "additional_required_ci_runs": [
+                    50125246103
+                  ],
+                  "additional_required_ci_results": {
+                    "50125246103": "completed_success",
+                    "50125260764": "completed_success"
+                  }
+                },
+                "additional_required_ci_runs": [
+                  50141479027
+                ]
+              },
+              "additional_required_ci_runs": [
+                50165882131
+              ]
+            },
+            "superseded_unqualified_candidate": {
+              "commit": "3e580456b5b0e231da4bc8b086807af3736fcb20",
+              "ci_push_run": 50187132398,
+              "ci_run": 50187137670,
+              "runtime_proof": "failed01_incompatible_fixture_and02_project_lock_contention_no_stage_qualification"
+            },
+            "runtime_binding": "QA03 actual parent executable bytes identical; only e2e assembly harness and handoff changed; fresh final-head assembly and exact owning CI mandatory",
+            "actual_QA_parent": {
+              "commit": "2e46033f00f1762e85f343b285aad192e27a9363"
+            },
+            "ci_recovery_jobs": [
+              154812776234,
+              154812803362
+            ]
+          },
+          "superseded_unqualified_candidate": {
+            "commit": "3e580456b5b0e231da4bc8b086807af3736fcb20",
+            "ci_push_run": 50187132398,
+            "ci_run": 50187137670,
+            "runtime_proof": "failed01_incompatible_fixture_and02_project_lock_contention_no_stage_qualification"
+          },
+          "runtime_binding": "QA03 actual parent executable bytes identical; only e2e assembly harness and handoff changed; fresh final-head assembly and exact owning CI mandatory",
+          "actual_QA_parent": {
+            "commit": "2e46033f00f1762e85f343b285aad192e27a9363"
+          },
+          "ci_recovery_jobs": [
+            154812776234,
+            154812803362
+          ],
+          "ci_job": 154835731450,
+          "mandatory_push_ci": {
+            "run": 50205154792,
+            "job": 154835712278,
+            "commit": "d0ad4e338dc30ec526ca7ffe097a13c2545406c2",
+            "qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c1-final-qualification.json"
+          }
         }
       }
     },
@@ -2099,7 +2228,7 @@
     ],
     "status": "bounded_slice_implemented_final_receipt_required_no_G3_closure",
     "completion_credit": false,
-    "verification_checkpoint": "G3_R4_C1_CHECKPOINT_v4.md",
+    "verification_checkpoint": "G3_R4_C1_CHECKPOINT_v5.md",
     "independent_review": "formal_G5_pending_no_self_acceptance"
   },
   "publication_history": [
@@ -3432,7 +3561,7 @@
     "status": "qualified_only_when_final_receipt_matches_exact_heads_and_passed_gates_G3_open",
     "stop_after_current_stage": true,
     "next_eligible_stage_after_success": "G3-R4-C2_next_separately_authorized_session_only",
-    "checkpoint": "G3_R4_C1_CHECKPOINT_v4.md",
+    "checkpoint": "G3_R4_C1_CHECKPOINT_v5.md",
     "requirements_reconciliation": "G3_R4_C1_RECONCILIATION.md",
     "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v2.json",
     "lifecycle_evidence": "G3_R4_C1_LIFECYCLE_EVIDENCE.md",

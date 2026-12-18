@@ -3783,3 +3783,17 @@ a separately authorized session; no C2/G4/G5 execution. Formal independent revie
 and human product acceptance remain G5. No protected merge/deployment, paid provider,
 real cloud, retained identity/data mutation or new repository. c68f207 quarantine,
 historical obligations, all dirty preparations and prior failed evidence remain.
+
+
+## G3-R4-C1 final corrected proof and checkpoint
+
+G3_R4_C1_CHECKPOINT_v5.md supersedes v4 candidate metadata. Final actual04 passed
+at exact clean runtime heads including Webcdc19b7, with12 three-engine acceptance
+observations, Source/Agent/runtime replacement/replay, material change, GET-only
+inspection, plan-before-tools binding and owned cleanup. Actual Source0.64 responses
+validated independently; four producer/consumer pins match. Unsupported semantic
+findings remain open. Three failed native trials and all earlier local failures are
+preserved. Whole Source03, final exact owning CI and final receipt remain mandatory
+completion conditions; missing/pending/failed evidence cannot qualify the checkpoint.
+Full coverage v2 and all original/historical obligations remain; G3 is OPEN.
+Stop at C1; C2/G4/G5 not started. Formal review/human product acceptance remain G5.
