@@ -80,7 +80,7 @@ repository creation, paid providers, protected merges, identity/data changes or
 production deployment. The original seven approved mains are unchanged; a new
 feature publication is not architecture or product acceptance.
 
-Continue eligible G2â€“G4 work without routine owner approval. Keep mandatory CI,
+Continue eligible G2–G4 work without routine owner approval. Keep mandatory CI,
 exact-head independent verification, manual merge, branch-protection and
 deployment gates. Stop affected work only at a genuine material, protected,
 environment or mandatory human gate, or final consolidated G5 acceptance.

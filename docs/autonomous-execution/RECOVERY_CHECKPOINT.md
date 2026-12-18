@@ -1,4 +1,4 @@
-# Recovery checkpoint â€” owner v1.0.6
+# Recovery checkpoint — owner v1.0.6
 
 CURRENT readiness native01/session96665 EXIT0: three actual Source/PostgreSQL/Web
 browser flows passed18.6s in Chromium/Firefox/WebKit, including explicit notes before
@@ -762,7 +762,7 @@ obligation, quarantine, independent verification and protected-action boundary.
 
 Earlier CURRENT/ACTIVE blocks below are historical.
 
-CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY â€” CONTINUE G3/G4
+CURRENT: UNPUBLISHED DEPENDENCY ARTIFACT ASSEMBLY — CONTINUE G3/G4
 
 CURRENT: Source782f94423c6e0017dc69dc7764bf6412bee70262 clean/published once;
 ownCI50049743480 ACTIVE, job154292816341. Full owned PostgreSQL1080/two skips/
@@ -826,7 +826,7 @@ qwen3.5:9b with explicit operator thinking-disable; Source PostgreSQL13288 ACTIV
 past66%. Freeze all six runtime trees/docs/Git until actual exits, Source until
 both exit. Gateway local full PASSED148/8 typed/security/audit;21 focused checks
 verify caller override denial, unchanged contracts and installed adapter mapping
-reasoning_effort noneâ†’thinkFalse without call/token/time changes. Infra full05
+reasoning_effort none→thinkFalse without call/token/time changes. Infra full05
 PASSED142/one skip/31 typed/security/audit/Compose. Gateway now DIRTY successor to
 5f8cbf5; no current published CI credit transfers to the changed operator control.
 
@@ -974,7 +974,7 @@ post-merge obligation and historical Orchestrator quarantine. No protected actio
 
 Earlier CURRENT/reader blocks below are historical.
 
-CURRENT: EXACT AUTOMATED BEHAVIOR SLICE QUALIFIED/PUBLISHED â€” CONTINUE G3/G4
+CURRENT: EXACT AUTOMATED BEHAVIOR SLICE QUALIFIED/PUBLISHED — CONTINUE G3/G4
 
 Actual58500 COMPLETED SUCCESS/owned cleanup, fixtureTEMP/masd-v106-delivery-mtwle3br.
 Report Infrastructure/artifacts/v106-delivery-runtime-614483684b45.json SHA256
@@ -1107,7 +1107,7 @@ standalone native Chromium selection. No application runtime or scanner changed.
 New option counts fail within10s; no grant/budget/global timeout increase.
 No current0.58 actual/CI/acceptance credit. Earlier status blocks below are historical.
 
-AUTOMATED BEHAVIOR PROOF RETRY â€” FREEZE ALL SIX RUNTIME TREES
+AUTOMATED BEHAVIOR PROOF RETRY — FREEZE ALL SIX RUNTIME TREES
 
 Original actual55616 FAILED at the browser authorization option locator before any
 automated plan save. Owned cleanup completed; TEMP/masd-v106-delivery-3i4o3k13
@@ -1173,7 +1173,7 @@ reviewed QA semantics and remaining artifact integration/readiness/release scope
 All14 completion credits false; G3 active/G4 pending/G5 acceptance pending. Preserve
 all historical/protected/independent obligations and quarantine. No routine owner stop.
 
-NEXT AUTOMATED BEHAVIOR REVIEW SLICE ACTIVE â€” UNPUBLISHED/UNQUALIFIED
+NEXT AUTOMATED BEHAVIOR REVIEW SLICE ACTIVE — UNPUBLISHED/UNQUALIFIED
 
 Source dirty successor on7338c1b adds automated_quality_schema/database/API and
 additive migration0036_automated_quality, registered in env/main/schema head.
@@ -1283,7 +1283,7 @@ this slice; all package completion/G5/independent/historical obligations remain 
 Checkpoint parent Centrald57ad03; newer updates pending local commit. Resume from
 the latest local docs/fpae-v106-baseline HEAD and validate the execution guard.
 
-NAMED CASE ACTUAL PROOF ACTIVE â€” FREEZE ALL SIX RUNTIME TREES
+NAMED CASE ACTUAL PROOF ACTIVE — FREEZE ALL SIX RUNTIME TREES
 
 Fresh actual50594 ACTIVE, fixtureTEMP/masd-v106-delivery-fsxxzc5b. Started actual
 Web delivery with installed local Ollama and owned PostgreSQL/Temporal; all ten
@@ -1336,7 +1336,7 @@ After local Source full exits, adjust successor job timeout from measured runtim
 and publish once after coherent qualification. No account financial limit change.
 All package/G4/G5/historical and protected-action obligations remain open.
 
-NAMED CASE ATOMIC RETENTION IN PROGRESS â€” NO NEW QUALIFICATION CREDIT
+NAMED CASE ATOMIC RETENTION IN PROGRESS — NO NEW QUALIFICATION CREDIT
 
 Recovered after the prior tool-session boundary: focused Source41444 is unavailable,
 so its outcome remains unverified. The only surviving Python process inspected was
@@ -2275,7 +2275,7 @@ Runtime (parent177392f) adds Temporal-patched known-functional-exhaustion blocki
 and independent dependency-ready task continuation. Unknown/security outcomes keep
 global reconciliation; exhausted roots/descendants cannot be bypassed or resumed
 into another attempt. Query returns bounded failure lineage, new scoped read-only
-intervention snapshot and additive0.5 pin; all0.1â€“0.4 views unchanged. Full60,
+intervention snapshot and additive0.5 pin; all0.1–0.4 views unchanged. Full60,
 14 typed/static/format/governance, zero secrets/clean audit passed. Actual local
 Temporal worker replacement/resume/replay passed with labelled activity doubles;
 both retained real application histories replay without effects (Infrastructure/
@@ -2708,7 +2708,7 @@ Actual complete12-case proof now PASSED, superseding earlier pending statements:
 Infrastructure `artifacts/masd-v106-portability-cd633ac29b84.json`, preserved fixture
 `C:\Users\Owner\AppData\Local\Temp\masd-v106-portability-9t5_vd9o`.
 Chromium/Firefox/WebKit each drove consented source upload, bounded reviewed excerpt,
-separate local-model consent, actual Sourceâ†’Agent LangGraphâ†’Gatewayâ†’Ollama
+separate local-model consent, actual Source→Agent LangGraph→Gateway→Ollama
 qwen2.5:7b, unverified proposal, explicit human draft apply, reconciliation and
 evidence-bound shell import. Exactly one generation and one decision write per
 engine; labelled simulated lost acknowledgements recovered by readonly inspection.
@@ -3270,7 +3270,7 @@ has explicit tests that credentials and unrelated fields remain detectable.
 
 Remaining gaps: original supplemental AEP prompt/monitor HTML unavailable in the
 inspected sources; no new Orchestrator remote authorization; no new independent
-CI/review or G2â€“G4 completion evidence. All original historical limitations,
+CI/review or G2–G4 completion evidence. All original historical limitations,
 including identity, retained-user, accessibility, browser, rollback and future
 branch-protection obligations remain open unless explicitly closed by preserved
 accepted evidence. Paid-provider behavior is unverified and no calls are authorized.
@@ -3283,7 +3283,7 @@ application-originated delivery/recovery workflow and evidence-based progress.
 Do not stop for a routine review of this checkpoint. See `README.md` for resume
 commands and protected boundaries.
 
-## Continuation â€” fresh policy draft slice
+## Continuation — fresh policy draft slice
 
 Fresh local candidates: Contracts `f5c6842` (129 tests, 24 validated OpenAPI
 documents), Project Service `cc3331a` (499 PostgreSQL tests passed, two opt-in
@@ -3308,7 +3308,7 @@ readiness/roadmap binding, trusted baseline verification and scoped execution
 grant/dispatch. Independent CI/review and Docker build evidence remain pending;
 continue eligible local work while preserving mandatory protected gates.
 
-## Continuation â€” independent local Orchestrator and CI portability
+## Continuation — independent local Orchestrator and CI portability
 
 The new local Orchestrator root is
 `d4585e9a93d0fe063fb9e36e12fffd37013aa093`, branch
@@ -3330,7 +3330,7 @@ The corrected local full gate passes **84 tests**, lint/format/types, governance
 zero secret findings and clean dependency audit. Successor CI is still pending.
 No required test was skipped to resolve the CI failure.
 
-## Current recovery boundary â€” 2026-12-15, owner billing action required
+## Current recovery boundary — 2026-12-15, owner billing action required
 
 The corrected Central guard/scanner reached `eea551c0897680b0a6311f0003298652a7b36e1d`:
 85 tests and independent CI 49482136044 passed. Earlier policy heads also passed
@@ -3397,7 +3397,7 @@ new Orchestrator external disposition only at the appropriate consolidated owner
 boundary; never use the quarantined repository. Continue eligible application
 work after the mandatory CI recovery, without another routine manifest approval.
 
-## Resumption â€” billing recovered and roadmap integration, 2026-12-15
+## Resumption — billing recovered and roadmap integration, 2026-12-15
 
 Owner reported the GitHub billing restriction resolved and explicitly instructed
 continuation beyond CI recovery. Checkpoint `9ec9527` was clean and revalidated;
@@ -3451,7 +3451,7 @@ no remote. Quarantine, historical obligations, independent review and protected
 merge/deployment gates remain unchanged. No canonical package or G2-G4 completion
 credit is assigned. Do not stop for routine checkpoint review.
 
-## Application authority and real local reasoning â€” continuation
+## Application authority and real local reasoning — continuation
 
 All six previously published heads reached successful exact-head CI: Central
 4c4fb48 (49608901861), Service 1d2b5fa (49607523096), Contracts 19a49d6
@@ -3510,7 +3510,7 @@ reasoning an operational coding adapter. Full application-originated delivery,
 recovery/intervention, durable progress and broader accepted requirements remain.
 Historical obligations and quarantine remain intact. No G2-G4 completion credit
 or G5 acceptance is claimed; continue without a routine checkpoint approval.
-# Private coding tools and attempt claims â€” continuation
+# Private coding tools and attempt claims — continuation
 
 Service `887e50168b807b119d281b41c681dd1d8794b31b` / run 49616408161 and
 Web `1caadc797d0065de1dbe14cf3c0ddcb3c40c378c` / run 49616460606 are now
@@ -3687,7 +3687,7 @@ the new local slices are intentionally not published separately to avoid CI chur
 
 
 
-## G3-R1 staged recovery â€” 2026-12-17
+## G3-R1 staged recovery — 2026-12-17
 
 The current bounded recovery record is `G3_R1_CHECKPOINT_v1.md`. It recovers newer inspection proof beyond the preceding historical CURRENT summaries. Execute only G3-R1, collect all qualification and persist its final checkpoint, then stop. No subsequent stage is authorized in this session. G5 remains the consolidated human acceptance boundary.
 

@@ -31,7 +31,7 @@ action. All earlier gaps/limitations below remain binding.
 
 # G3-R4-C1 final engineering completion checkpoint
 
-Supersedes v4 candidate/runtime metadata; preserve v1â€“v4 and every failed trial.
+Supersedes v4 candidate/runtime metadata; preserve v1–v4 and every failed trial.
 Completion requires the append-only workspace-artifacts C1 final qualification
 JSON/readable receipt. It resolves this self-head, exact owning CI jobs/steps,
 completed commands, evidence hashes and final runtime/worktree preservation.
