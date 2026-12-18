@@ -3757,3 +3757,29 @@ financial settings changed. All eight entry heads,25 worktrees and145 prior-stag
 artifact hashes matched; successful local/native evidence is preserved without
 rerun. Whole final Web and new Central CI/receipt qualification remain required.
 G3 stays open for original incomplete functionality; C1/G4/G5 are not started.
+
+
+## G3-R4-C1 receipt-controlled completion boundary
+
+G3_R4_C1_CHECKPOINT_v4.md and the append-only C1 final qualification receipt
+supersede the scheduling state above. R4's successful final receipt was verified
+at entry against eight local/remote heads, seven draft PRs,25 worktrees,160 artifact
+hashes and nine mandatory CI events/jobs/steps. All predecessor scopes remain intact.
+C1 adds independent pretool criterion planning, exact assessment/finding custody,
+bounded same-task reverification links and scoped read-only QA/Acceptance inspection.
+Source0.64/migration0039, worker profile and recipe/source/requirements binding,
+current authority, original correction budgets and history are preserved.
+
+Final C1 receipt must establish all actual command exits, frozen-head runtime proof,
+exact current heads/owning CI jobs/steps, retained failures and owned cleanup. Pending
+checks cannot qualify. Unsupported booking semantic adequacy remains unsupported;
+metadata custody and passing HTTP cases do not establish full acceptance. Complete
+coverage v2 retains35 FPA/167 legacy IDs/37 whole sources/14 packages/16 obligations.
+G3 is OPEN; release/operations/full lifecycle/CLI/multi-item/external/unknown-effect
+and full semantic/nonfunctional/conformance conditions remain mandatory.
+
+Stop at C1 after qualification. G3_R4_C2_CONTINUATION_PROMPT.md is prepared only for
+a separately authorized session; no C2/G4/G5 execution. Formal independent review
+and human product acceptance remain G5. No protected merge/deployment, paid provider,
+real cloud, retained identity/data mutation or new repository. c68f207 quarantine,
+historical obligations, all dirty preparations and prior failed evidence remain.

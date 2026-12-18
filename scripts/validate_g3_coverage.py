@@ -13,10 +13,10 @@ def validate(coverage: dict[str, Any], inventory: dict[str, Any], manifest: dict
     if coverage.get("baseline_id") != manifest["baseline_id"]:
         raise ValueError("Coverage belongs to another baseline")
     boundary = manifest.get("session_boundary", {})
-    if boundary.get("stage") == "G3-R4" and not re.fullmatch(
+    if boundary.get("stage") in {"G3-R4", "G3-R4-C1"} and not re.fullmatch(
         r"[a-f0-9]{64}", boundary.get("prior_receipt_sha256", "")
     ):
-        raise ValueError("G3-R4 must preserve its predecessor receipt binding")
+        raise ValueError("G3 corrective stages must preserve their predecessor receipt binding")
     for key, expected in (
         ("requirements", {row["Requirement ID"] for row in inventory["fpa_requirements"]}),
         ("legacy_requirements", {row["id"] for row in inventory["declared_legacy_ids"]}),
@@ -94,11 +94,16 @@ def main() -> None:
             raise ValueError("Expected a coverage document object")
         return value
 
-    validate(
-        read("G3_REQUIREMENTS_COVERAGE_v1.json"),
-        read("requirements-inventory.json"),
-        read("execution-manifest.json"),
+    manifest = read("execution-manifest.json")
+    inventory = read("requirements-inventory.json")
+    validate(read("G3_REQUIREMENTS_COVERAGE_v1.json"), inventory, manifest)
+    latest = manifest.get("staged_execution", {}).get(
+        "coverage_matrix", "G3_REQUIREMENTS_COVERAGE_v1.json"
     )
+    if not re.fullmatch(r"G3_REQUIREMENTS_COVERAGE_v[1-9][0-9]*\.json", latest):
+        raise ValueError("Coverage must reference a versioned canonical inventory")
+    if latest != "G3_REQUIREMENTS_COVERAGE_v1.json":
+        validate(read(latest), inventory, manifest)
     print("Complete G3 coverage inventory: PASS; engineering closure remains evidence-dependent")
 
 

@@ -9,7 +9,9 @@ from scripts.scan_secrets import reviewed_hash_metadata
     ("path", "field"),
     [
         ("docs/autonomous-execution/execution-manifest.json", "prior_receipt_sha256"),
+        ("docs/autonomous-execution/execution-manifest.json", "candidate_commit"),
         ("docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v1.json", "source_sha256_utf8_lf"),
+        ("docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v2.json", "source_sha256_utf8_lf"),
     ],
 )
 def test_explicit_g3_provenance_fields(path, field):

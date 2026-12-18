@@ -23,6 +23,25 @@ def test_full_inventory_preserves_open_gate():
     validate(*documents())
 
 
+def test_c1_boundary_retains_predecessor_and_versioned_full_inventory():
+    coverage, inventory, manifest = documents()
+    manifest["session_boundary"]["stage"] = "G3-R4-C1"
+    manifest["session_boundary"]["prior_receipt_sha256"] = ""
+    with pytest.raises(ValueError, match="predecessor"):
+        validate(coverage, inventory, manifest)
+
+
+def test_current_versioned_inventory_retains_original_gate_and_every_requirement():
+    _, inventory, manifest = documents()
+    path = manifest["staged_execution"]["coverage_matrix"]
+    coverage = json.loads((ROOT / DIRECTORY / path).read_text(encoding="utf-8"))
+    validate(coverage, inventory, manifest)
+    assert coverage["g3_closure_eligible"] is False
+    assert len(coverage["requirements"]) == 35
+    assert len(coverage["legacy_requirements"]) == 167
+    assert len(coverage["packages"]) == 14
+
+
 @pytest.mark.parametrize(
     "key",
     ["requirements", "legacy_requirements", "packages", "legacy_sources", "historical_obligations"],

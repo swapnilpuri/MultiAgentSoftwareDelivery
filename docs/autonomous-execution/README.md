@@ -2,9 +2,12 @@
 
 Status: G1/G2 engineering qualification retained; G3 functional integration in
 progress; G4/G5 pending. Execute only the explicitly launched scheduling stage.
-G3-R3 qualification is controlled by its append-only final receipt; G3-R4 is not
-started. Read the latest versioned `G3_R3_CHECKPOINT_*.md` and `STAGED_EXECUTION_PLAN_v3.json`
-alongside the canonical manifest. A stage handoff is a session boundary; final
+Prior G3-R1/R2/R3/R4 bounded qualification is preserved at its exact receipts.
+Current C1 qualification is controlled by `G3_R4_C1_CHECKPOINT_v4.md` and the
+append-only `g3-r4-c1-final-qualification.json` receipt under workspace artifacts.
+Read `STAGED_EXECUTION_PLAN_v5.json`, coverage v2 and the canonical manifest.
+Missing/failed/stale evidence blocks qualification. Stop at C1; C2/G4/G5 are not
+started. A stage handoff is a session boundary; final
 consolidated human acceptance remains G5. Formal package credits remain 0/14.
 R1.2b conditional closure and unresolved obligations remain preserved.
 
