@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>document.querySelector('#selection').textContent='Selected: '+b.dataset.mode+' · demonstration only'));document.querySelector('#search').addEventListener('input',e=>document.querySelectorAll('article').forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(e.target.value.toLowerCase())));

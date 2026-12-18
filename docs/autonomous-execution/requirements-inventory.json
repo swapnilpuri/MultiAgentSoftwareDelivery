@@ -1,0 +1,5364 @@
+{
+  "schema_version": "1.0.0",
+  "baseline_id": "MASD-v1.0.6-2026-12-14",
+  "source_inventory_complete_for_approved_baseline": true,
+  "completion_credit": "none_assigned_by_inventory",
+  "legacy_sources": [
+    {
+      "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+      "sha256_utf8_lf": "d07819cfec98be773a123982c2d4bac618b1e3f6f7009a8d59fedf107984c663",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "v0.4 reconciliation overlay — DRAFT"
+        },
+        {
+          "line": 9,
+          "heading": "UI-01 acceptance, requirements traceability and Playwright strategy"
+        },
+        {
+          "line": 13,
+          "heading": "Requirements and deliverable traceability"
+        },
+        {
+          "line": 43,
+          "heading": "Functional acceptance and control-to-test mapping"
+        },
+        {
+          "line": 62,
+          "heading": "Visual acceptance"
+        },
+        {
+          "line": 76,
+          "heading": "Playwright validation strategy (planned, not executed)"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/ARTIFACT_MANIFEST.md",
+      "sha256_utf8_lf": "cf6ccd0ec668569b262d6df1798f1bf67ec221e99f791226f7a195e41a8d367e",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "UI-01 v0.4 publication manifest"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/CODEX_PUBLISH_PROMPT.md",
+      "sha256_utf8_lf": "6e6756fb09227c9babde6875de1d2e353dd854e62642d0d4b93aa916fcdd40dc",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Codex publication prompt — execute only after human package approval"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/DESIGN_DECISION_LOG.md",
+      "sha256_utf8_lf": "2a530712e9cda3c8a900b9bba6641b7e569c17915776a981f245528c6f672bf4",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Design decision log — 2026-11-28"
+        },
+        {
+          "line": 15,
+          "heading": "Publication approval provenance"
+        },
+        {
+          "line": 19,
+          "heading": "DD10 — approved visible delivery strategy v1.1"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+      "sha256_utf8_lf": "4cf43cbe83b8aa160445fbd472f9d7735a8a7e673e969511d8b0c9e28734e25a",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Design issue register"
+        },
+        {
+          "line": 29,
+          "heading": "Issue scope clarification for publication"
+        },
+        {
+          "line": 40,
+          "heading": "M3.2A approved primary milestone allocations"
+        },
+        {
+          "line": 68,
+          "heading": "v1.1 delivery support — primary ownership unchanged"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/DESIGN_SYSTEM.md",
+      "sha256_utf8_lf": "21997161ad7f5b272a8212b6aca85a92e54f8543f36ff9dc16f7d55db347b2f4",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "v0.4 reconciliation overlay — DRAFT"
+        },
+        {
+          "line": 9,
+          "heading": "MASD application design system — foundation"
+        },
+        {
+          "line": 13,
+          "heading": "Visual direction and tokens"
+        },
+        {
+          "line": 38,
+          "heading": "Typography and spacing"
+        },
+        {
+          "line": 44,
+          "heading": "Layout and responsive shell"
+        },
+        {
+          "line": 50,
+          "heading": "Shared components and states"
+        },
+        {
+          "line": 66,
+          "heading": "Foundation visual acceptance"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+      "sha256_utf8_lf": "4ac7d0a1459e237e5bb5dde09b4ebd0988cc99ecfff0f712800e027ddbf82059",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Functional enhancement backlog"
+        },
+        {
+          "line": 20,
+          "heading": "Cross-cutting open design work"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/IMPLEMENTATION_HANDOFF.md",
+      "sha256_utf8_lf": "1b8c18c5377bcca8957fe260602296dcedf69648a80eb4bf862641245775fc50",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Implementation handoff — NOT AUTHORIZED"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/M3_2_PROPOSED_PLAN.md",
+      "sha256_utf8_lf": "aca1c83a70e2157a259bc2102c09fd3668c12479a018c2852921dfb17e525345",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Proposed M3.2 implementation plan"
+        },
+        {
+          "line": 5,
+          "heading": "Proposed bounded core scope"
+        },
+        {
+          "line": 20,
+          "heading": "Optional future work excluded from core commitment"
+        },
+        {
+          "line": 26,
+          "heading": "Baseline review choices remaining"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/NAVIGATION.md",
+      "sha256_utf8_lf": "e1540c5aa3a0cfae3c01feacd2868e70bafa5e0b4cccc79924a7509abcb9c5a3",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "v0.4 reconciliation overlay — DRAFT"
+        },
+        {
+          "line": 9,
+          "heading": "Proposed final application navigation"
+        },
+        {
+          "line": 13,
+          "heading": "Hierarchy"
+        },
+        {
+          "line": 46,
+          "heading": "Destination and compatibility map"
+        },
+        {
+          "line": 67,
+          "heading": "Context rules"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/PACKAGE_REVIEW.md",
+      "sha256_utf8_lf": "19ea97683a1210a3b19c35e84599cefa89ea78f623dceae37c8d0cbc66f62550",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Human package review — v0.4 DRAFT"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/PAGE_SPECIFICATIONS.md",
+      "sha256_utf8_lf": "b9e228d613bb8688c65ddf065b5dc67e9e4e71d5bc1396e1c23a9e03a2b21ef7",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "v0.4 reconciliation overlay — DRAFT"
+        },
+        {
+          "line": 9,
+          "heading": "UI-01 page inventory and functional specifications"
+        },
+        {
+          "line": 13,
+          "heading": "Inventory and common contract"
+        },
+        {
+          "line": 36,
+          "heading": "WF-001 — Login"
+        },
+        {
+          "line": 48,
+          "heading": "WF-002 and WF-011 — Home and first-time workspace"
+        },
+        {
+          "line": 61,
+          "heading": "WF-003 — Create project"
+        },
+        {
+          "line": 74,
+          "heading": "WF-004 / WF-006 — Expanded and collapsed shell"
+        },
+        {
+          "line": 78,
+          "heading": "WF-005 — Project Dashboard"
+        },
+        {
+          "line": 90,
+          "heading": "WF-007 — Global background operations"
+        },
+        {
+          "line": 102,
+          "heading": "WF-008 / WF-009 / WF-010"
+        },
+        {
+          "line": 116,
+          "heading": "WF-012 — Session recovery"
+        },
+        {
+          "line": 120,
+          "heading": "WF-013 — Responsive shell"
+        },
+        {
+          "line": 126,
+          "heading": "WF-014 — Unavailable/future modules"
+        },
+        {
+          "line": 130,
+          "heading": "Explicitly excluded historical controls"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/PUBLICATION_VALIDATION.md",
+      "sha256_utf8_lf": "95bea473c551f5439c8453cdf74c20b666525c9806410ded15f6dcdcc05a3790",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3.1B.4B publication validation"
+        },
+        {
+          "line": 5,
+          "heading": "Baseline and reconciliation"
+        },
+        {
+          "line": 13,
+          "heading": "Approval and boundaries"
+        },
+        {
+          "line": 17,
+          "heading": "Validation evidence"
+        },
+        {
+          "line": 28,
+          "heading": "Publication and external review checkpoint"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/README.md",
+      "sha256_utf8_lf": "bf95f7335502856cedc93103993cc050167456423eb04804188487cc9f6ad9f4",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "UI-01 v0.4 approved visual reconciliation package"
+        },
+        {
+          "line": 16,
+          "heading": "UI-01 detailed functional and technical design — v0.2"
+        },
+        {
+          "line": 37,
+          "heading": "Foundation decision record"
+        },
+        {
+          "line": 51,
+          "heading": "Revision and review status"
+        },
+        {
+          "line": 63,
+          "heading": "Evidence and preservation"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/RECONCILIATION.md",
+      "sha256_utf8_lf": "562b4e9d6ff71d1ff9ff63d542cd1df6777256eee43c6976aafe6f86f0d36601",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "v0.4 reconciliation overlay — DRAFT"
+        },
+        {
+          "line": 9,
+          "heading": "UI-01 reference and wireframe reconciliation"
+        },
+        {
+          "line": 13,
+          "heading": "Evidence reviewed"
+        },
+        {
+          "line": 31,
+          "heading": "Cross-screen reconciliation rules"
+        },
+        {
+          "line": 45,
+          "heading": "Review of all 14 published screens"
+        },
+        {
+          "line": 66,
+          "heading": "Regeneration follow-through"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/SHELL_FUNCTIONAL_DESIGN.md",
+      "sha256_utf8_lf": "14ea178e65db7cc5f8df63a3e1ac1bc6671dbc6896088417cb58be3d765f0189",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "v0.4 reconciliation overlay — DRAFT"
+        },
+        {
+          "line": 9,
+          "heading": "UI-01 shared shell functional design"
+        },
+        {
+          "line": 13,
+          "heading": "Scope and classification"
+        },
+        {
+          "line": 19,
+          "heading": "Control contract"
+        },
+        {
+          "line": 44,
+          "heading": "State, safety and persistence"
+        },
+        {
+          "line": 52,
+          "heading": "Operations and API boundaries"
+        },
+        {
+          "line": 58,
+          "heading": "Foundation journeys and acceptance evidence"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/SOURCE_PACKAGE_MANIFEST.md",
+      "sha256_utf8_lf": "96f454eb9ba32a4eef46efb8b2007d3ad05be13ecdc60f9d1351c3e2712a9fbb",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Extracted source package inventory"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/TECHNICAL_DESIGN.md",
+      "sha256_utf8_lf": "63898da05af34b71b13c3930f3ed0a71dc1db1d9cb4ddedbecc53fdda490623a",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "v0.4 reconciliation overlay — DRAFT"
+        },
+        {
+          "line": 9,
+          "heading": "UI-01 technical design and API boundary"
+        },
+        {
+          "line": 13,
+          "heading": "Angular shared component architecture"
+        },
+        {
+          "line": 32,
+          "heading": "Application state and persistence"
+        },
+        {
+          "line": 47,
+          "heading": "Coordinated project switching"
+        },
+        {
+          "line": 58,
+          "heading": "Authentication and session design"
+        },
+        {
+          "line": 68,
+          "heading": "Background operations state machine"
+        },
+        {
+          "line": 86,
+          "heading": "Existing API reuse and gap analysis"
+        },
+        {
+          "line": 114,
+          "heading": "Detailed journeys"
+        },
+        {
+          "line": 127,
+          "heading": "Editable diagrams"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/WIREFRAME_REVIEW_MATRIX.md",
+      "sha256_utf8_lf": "f25b2ab0cfc7b70353bff98310fb0de509f1a375a2de509e0ec502850313352c",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Review matrix"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/04-ui-ux/UI-01/WIREFRAME_REVISION_MANIFEST.md",
+      "sha256_utf8_lf": "82812628c9fec96851c55e45a2e5fa8d0d1d0867676cebad6a846e506bdb9b98",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Revision manifest — v0.4 reconciliation draft"
+        }
+      ],
+      "coverage": "entire_document_retained_subject_to_later_approved_decisions",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "sha256_utf8_lf": "a9655abc7aec2b132c0becd22923687a35d489e724ca8300a7eab701d7016910",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "Roadmap"
+        },
+        {
+          "line": 11,
+          "heading": "Planning update — 2026-11-28"
+        },
+        {
+          "line": 24,
+          "heading": "R1.2b implementation checkpoint - 2026-12-07"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+      "sha256_utf8_lf": "40b8e0c5dc14f84155cb015315c87b587010f4a2edd50b486b974271ab1a0c92",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M0 acceptance criteria"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M0_REQUIREMENTS.md",
+      "sha256_utf8_lf": "82b7db4ca3de189d3c412bbb1c3f0a05eb59a0f874d7f3d9c1544172060f0cc4",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "MultiAgentSoftwareDelivery â€” M0: Multi-Repository Microservices Foundation"
+        },
+        {
+          "line": 3,
+          "heading": "1. Objective"
+        },
+        {
+          "line": 19,
+          "heading": "2. AI Engineering Standards â€” Mandatory"
+        },
+        {
+          "line": 45,
+          "heading": "3. Repository architecture"
+        },
+        {
+          "line": 87,
+          "heading": "4. Local workspace"
+        },
+        {
+          "line": 104,
+          "heading": "5. Architecture repository"
+        },
+        {
+          "line": 136,
+          "heading": "6. Microservice design principles"
+        },
+        {
+          "line": 158,
+          "heading": "7. Frontend repository â€” masd-web"
+        },
+        {
+          "line": 186,
+          "heading": "8. Backend repository â€” masd-project-service"
+        },
+        {
+          "line": 211,
+          "heading": "9. Contract repository â€” masd-contracts"
+        },
+        {
+          "line": 228,
+          "heading": "10. Infrastructure repository â€” masd-infrastructure"
+        },
+        {
+          "line": 249,
+          "heading": "11. AI Engineering Governance"
+        },
+        {
+          "line": 278,
+          "heading": "12. Independent deployment verification"
+        },
+        {
+          "line": 297,
+          "heading": "13. Implementation approach"
+        },
+        {
+          "line": 315,
+          "heading": "14. GitHub delivery"
+        },
+        {
+          "line": 333,
+          "heading": "15. Acceptance criteria"
+        },
+        {
+          "line": 355,
+          "heading": "16. Final handoff"
+        },
+        {
+          "line": 374,
+          "heading": "17. Execution"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+      "sha256_utf8_lf": "e5163025c9823a30134df5fe7e9f61ed3f7a82aa453f372639c4db2cdd3f4a58",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M1 acceptance criteria"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M1_REQUIREMENTS.md",
+      "sha256_utf8_lf": "db233982b8d4732cafb31f4b04f0de21788682dea528d644074d4e1ed9d54857",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "MultiAgentSoftwareDelivery — Milestone M1"
+        },
+        {
+          "line": 2,
+          "heading": "Project Workspace, Multi-LLM Gateway & AI Chat Studio"
+        },
+        {
+          "line": 4,
+          "heading": "1. Role and execution context"
+        },
+        {
+          "line": 33,
+          "heading": "2. M1 objective"
+        },
+        {
+          "line": 60,
+          "heading": "3. Mandatory M0 reconciliation"
+        },
+        {
+          "line": 83,
+          "heading": "4. Repository boundaries"
+        },
+        {
+          "line": 133,
+          "heading": "5. AI Engineering Standards"
+        },
+        {
+          "line": 161,
+          "heading": "6. M1 functional component A — Project Management"
+        },
+        {
+          "line": 165,
+          "heading": "Project domain"
+        },
+        {
+          "line": 182,
+          "heading": "Backend APIs"
+        },
+        {
+          "line": 202,
+          "heading": "Project UI"
+        },
+        {
+          "line": 219,
+          "heading": "7. M1 functional component B — Multi-LLM Gateway"
+        },
+        {
+          "line": 239,
+          "heading": "Model configuration"
+        },
+        {
+          "line": 258,
+          "heading": "Provider error handling"
+        },
+        {
+          "line": 273,
+          "heading": "Model gateway isolation"
+        },
+        {
+          "line": 283,
+          "heading": "8. M1 functional component C — AI Chat Studio"
+        },
+        {
+          "line": 287,
+          "heading": "Conversation features"
+        },
+        {
+          "line": 305,
+          "heading": "Chat UI"
+        },
+        {
+          "line": 327,
+          "heading": "Streaming"
+        },
+        {
+          "line": 343,
+          "heading": "Conversation context"
+        },
+        {
+          "line": 357,
+          "heading": "9. M1 functional component D — Project-specific LLM configuration"
+        },
+        {
+          "line": 385,
+          "heading": "10. Persistence design"
+        },
+        {
+          "line": 422,
+          "heading": "11. API contracts"
+        },
+        {
+          "line": 461,
+          "heading": "12. Security requirements"
+        },
+        {
+          "line": 489,
+          "heading": "13. Frontend quality standards"
+        },
+        {
+          "line": 514,
+          "heading": "14. Independent deployment and integration"
+        },
+        {
+          "line": 548,
+          "heading": "15. Testing strategy"
+        },
+        {
+          "line": 552,
+          "heading": "Project Service"
+        },
+        {
+          "line": 568,
+          "heading": "LLM Gateway"
+        },
+        {
+          "line": 584,
+          "heading": "Frontend"
+        },
+        {
+          "line": 598,
+          "heading": "End-to-end acceptance"
+        },
+        {
+          "line": 624,
+          "heading": "16. Observability"
+        },
+        {
+          "line": 650,
+          "heading": "17. Milestone documentation"
+        },
+        {
+          "line": 679,
+          "heading": "18. M1 acceptance criteria"
+        },
+        {
+          "line": 738,
+          "heading": "19. GitHub workflow"
+        },
+        {
+          "line": 771,
+          "heading": "20. Codex efficiency and execution policy"
+        },
+        {
+          "line": 794,
+          "heading": "21. Final completion report"
+        },
+        {
+          "line": 820,
+          "heading": "22. Execution directive"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+      "sha256_utf8_lf": "2fb90d222ecc085d2daad47c495fa44d5e1c793b72bc2fb57a130b3477cea597",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M2 acceptance criteria — accepted"
+        },
+        {
+          "line": 32,
+          "heading": "Post-merge criterion reconciliation (merged `main`, 2026-11-24)"
+        },
+        {
+          "line": 106,
+          "heading": "Historical independent verification (retained verbatim)"
+        },
+        {
+          "line": 108,
+          "heading": "M2 acceptance criteria"
+        },
+        {
+          "line": 148,
+          "heading": "Historical prerequisite checkpoint (retained verbatim)"
+        },
+        {
+          "line": 150,
+          "heading": "M2 acceptance criteria"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M2_REQUIREMENTS.md",
+      "sha256_utf8_lf": "10109523f38832fd7b8ab87f34e45b85ffdf1c8c43b860bac79a673061851d2d",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "MultiAgentSoftwareDelivery — M2"
+        },
+        {
+          "line": 2,
+          "heading": "AI Product Manager Agent & Requirements Engineering Studio"
+        },
+        {
+          "line": 4,
+          "heading": "1. Role and project context"
+        },
+        {
+          "line": 35,
+          "heading": "2. Mandatory baseline reconciliation"
+        },
+        {
+          "line": 60,
+          "heading": "3. M2 objective"
+        },
+        {
+          "line": 91,
+          "heading": "4. Repository responsibilities"
+        },
+        {
+          "line": 144,
+          "heading": "5. PM Agent design"
+        },
+        {
+          "line": 185,
+          "heading": "6. PM Agent conversation workflow"
+        },
+        {
+          "line": 229,
+          "heading": "7. PRD generation"
+        },
+        {
+          "line": 269,
+          "heading": "8. Epics and user stories"
+        },
+        {
+          "line": 310,
+          "heading": "9. Requirements Studio — Angular UI"
+        },
+        {
+          "line": 376,
+          "heading": "10. Human-in-the-loop approval"
+        },
+        {
+          "line": 418,
+          "heading": "11. Model configuration"
+        },
+        {
+          "line": 449,
+          "heading": "12. Requirement quality and drift prevention"
+        },
+        {
+          "line": 490,
+          "heading": "13. Persistence and data ownership"
+        },
+        {
+          "line": 523,
+          "heading": "14. API and contract design"
+        },
+        {
+          "line": 555,
+          "heading": "15. Security and governance"
+        },
+        {
+          "line": 586,
+          "heading": "16. Independent deployment"
+        },
+        {
+          "line": 612,
+          "heading": "17. Testing requirements"
+        },
+        {
+          "line": 675,
+          "heading": "18. Mandatory PR review and comment-resolution gate"
+        },
+        {
+          "line": 707,
+          "heading": "19. Git workflow"
+        },
+        {
+          "line": 743,
+          "heading": "20. Documentation deliverables"
+        },
+        {
+          "line": 771,
+          "heading": "21. M2 acceptance criteria"
+        },
+        {
+          "line": 842,
+          "heading": "22. Codex efficiency policy"
+        },
+        {
+          "line": 866,
+          "heading": "23. Final completion report"
+        },
+        {
+          "line": 893,
+          "heading": "24. Execution directive"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_1_REQUIREMENTS.md",
+      "sha256_utf8_lf": "6ed1670f3acb01201878765ab956265f54853d8bd2d1a23ca0c41d146ad2bf2c",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3.1 requirements — UX modernization, rich AI responses, unified authentication, multi-provider models and workflow reliability"
+        },
+        {
+          "line": 7,
+          "heading": "Context"
+        },
+        {
+          "line": 18,
+          "heading": "Execution Guidelines"
+        },
+        {
+          "line": 31,
+          "heading": "Requirement 1 — Intuitive, Unified UI"
+        },
+        {
+          "line": 54,
+          "heading": "Requirement 2 — Rich Conversational AI Workspace"
+        },
+        {
+          "line": 96,
+          "heading": "Requirement 3 — Response-to-Artifact Workflow"
+        },
+        {
+          "line": 117,
+          "heading": "Requirement 4 — Upload and Import"
+        },
+        {
+          "line": 150,
+          "heading": "Requirement 5 — Character and Upload Limits"
+        },
+        {
+          "line": 172,
+          "heading": "Requirement 6 — Fix Generate PRD Reliability"
+        },
+        {
+          "line": 200,
+          "heading": "Requirement 7 — Operation Visibility"
+        },
+        {
+          "line": 227,
+          "heading": "Requirement 8 — Unified Authentication"
+        },
+        {
+          "line": 250,
+          "heading": "Requirement 9 — Commercial and Open Model Providers"
+        },
+        {
+          "line": 283,
+          "heading": "Requirement 10 — Engineering Quality and Documentation"
+        },
+        {
+          "line": 319,
+          "heading": "Required Acceptance Scenario"
+        },
+        {
+          "line": 341,
+          "heading": "Delivery"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+      "sha256_utf8_lf": "0e8d75ac12458206784057b75a10177836aa3f36422317cae0d82345d7f800a6",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3.2 — Acceptance and evidence matrix"
+        },
+        {
+          "line": 19,
+          "heading": "Bounded foundation acceptance and DS-01–12"
+        },
+        {
+          "line": 31,
+          "heading": "Added AI and operation scenarios"
+        },
+        {
+          "line": 59,
+          "heading": "Deferred issue verification"
+        },
+        {
+          "line": 63,
+          "heading": "Page and variant evidence contract"
+        },
+        {
+          "line": 78,
+          "heading": "Test and delivery evidence"
+        },
+        {
+          "line": 84,
+          "heading": "Expanded C.1 acceptance overlay"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_2_DEPENDENCIES.md",
+      "sha256_utf8_lf": "7928610a143346b8dff3edfbefd96d6d71e9f797577e0f94757ddfa511266380",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3.2 — Dependencies and authorization gates"
+        },
+        {
+          "line": 35,
+          "heading": "Repository ownership and release ordering"
+        },
+        {
+          "line": 49,
+          "heading": "Approval gates"
+        },
+        {
+          "line": 53,
+          "heading": "ENV-AUTH-01 — outside the 21 design issues"
+        },
+        {
+          "line": 62,
+          "heading": "M3.2F intake integration"
+        },
+        {
+          "line": 72,
+          "heading": "Authorized delivery-batch consolidation"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+      "sha256_utf8_lf": "bd61918804e2e6340c8b756f477c54818c3e09eeab6e68d66df5e25603619fc8",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3.2 — Approved visible product delivery roadmap"
+        },
+        {
+          "line": 7,
+          "heading": "Authority and boundaries"
+        },
+        {
+          "line": 11,
+          "heading": "Minimum remaining foundation gate"
+        },
+        {
+          "line": 29,
+          "heading": "ENV-AUTH-01 — environment prerequisite"
+        },
+        {
+          "line": 41,
+          "heading": "Delivery slices and complete wireframe ownership"
+        },
+        {
+          "line": 69,
+          "heading": "Existing vs new"
+        },
+        {
+          "line": 80,
+          "heading": "Deferred roadmap (not authorized)"
+        },
+        {
+          "line": 93,
+          "heading": "Architecture and governance"
+        },
+        {
+          "line": 97,
+          "heading": "Delivery policy"
+        },
+        {
+          "line": 103,
+          "heading": "Approved asset ownership reconciliation"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+      "sha256_utf8_lf": "b6daf0d39961fdc222d0dd339293eee64a328ca531cdfaad55ef66143a1993d7",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3 acceptance criteria"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_PROMPT/00_START_HERE.md",
+      "sha256_utf8_lf": "34a9eb436e9d0a155f3955997398410e7a1ac716f559296739f2c3dc39ac8af5",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3 — Claude Code Execution Instructions"
+        },
+        {
+          "line": 7,
+          "heading": "Operating model"
+        },
+        {
+          "line": 18,
+          "heading": "Execution strategy"
+        },
+        {
+          "line": 34,
+          "heading": "Efficiency requirements"
+        },
+        {
+          "line": 49,
+          "heading": "GitHub rules"
+        },
+        {
+          "line": 59,
+          "heading": "Security"
+        },
+        {
+          "line": 65,
+          "heading": "Final objective"
+        },
+        {
+          "line": 75,
+          "heading": "M3 — Execution Efficiency and Baseline Instructions"
+        },
+        {
+          "line": 105,
+          "heading": "MultiAgentSoftwareDelivery — Milestone M3"
+        },
+        {
+          "line": 106,
+          "heading": "Architect Agent & Solution Architecture Studio"
+        },
+        {
+          "line": 107,
+          "heading": "Complete Codex Implementation Prompt"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_PROMPT/01_ARCHITECTURE_AND_MODEL.md",
+      "sha256_utf8_lf": "007d691bf25dd2fe68c2f1cbde4af6a2369b997b6510eef17d13a38d23e3cecf",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3 implementation prompt — Sections 1–8"
+        },
+        {
+          "line": 3,
+          "heading": "1. Role and operating model"
+        },
+        {
+          "line": 20,
+          "heading": "Mandatory division of responsibilities"
+        },
+        {
+          "line": 50,
+          "heading": "Mandatory AIEngineeringStandards compliance"
+        },
+        {
+          "line": 71,
+          "heading": "2. Mandatory M2 baseline verification"
+        },
+        {
+          "line": 85,
+          "heading": "Step 2.1 — Discover all repositories"
+        },
+        {
+          "line": 105,
+          "heading": "Step 2.2 — Verify M2 implementation"
+        },
+        {
+          "line": 131,
+          "heading": "Step 2.3 — Verify PR and merge evidence"
+        },
+        {
+          "line": 149,
+          "heading": "Step 2.4 — Baseline decision"
+        },
+        {
+          "line": 180,
+          "heading": "3. M3 mission"
+        },
+        {
+          "line": 220,
+          "heading": "4. Architecture principles"
+        },
+        {
+          "line": 224,
+          "heading": "4.1 Independently deployable microservices"
+        },
+        {
+          "line": 234,
+          "heading": "4.2 Domain-driven service boundaries"
+        },
+        {
+          "line": 240,
+          "heading": "4.3 Contract-first integration"
+        },
+        {
+          "line": 246,
+          "heading": "4.4 Human-controlled architecture"
+        },
+        {
+          "line": 252,
+          "heading": "4.5 Durable state"
+        },
+        {
+          "line": 256,
+          "heading": "4.6 Traceability"
+        },
+        {
+          "line": 260,
+          "heading": "4.7 Provider independence"
+        },
+        {
+          "line": 266,
+          "heading": "4.8 Security by design"
+        },
+        {
+          "line": 270,
+          "heading": "4.9 Future extensibility"
+        },
+        {
+          "line": 276,
+          "heading": "5. Repository ownership"
+        },
+        {
+          "line": 280,
+          "heading": "MultiAgentSoftwareDelivery"
+        },
+        {
+          "line": 294,
+          "heading": "masd-web"
+        },
+        {
+          "line": 311,
+          "heading": "masd-agent-service"
+        },
+        {
+          "line": 327,
+          "heading": "masd-project-service"
+        },
+        {
+          "line": 342,
+          "heading": "masd-llm-gateway"
+        },
+        {
+          "line": 355,
+          "heading": "masd-contracts"
+        },
+        {
+          "line": 366,
+          "heading": "masd-infrastructure"
+        },
+        {
+          "line": 383,
+          "heading": "6. Architecture generation capabilities"
+        },
+        {
+          "line": 389,
+          "heading": "A. Architecture overview"
+        },
+        {
+          "line": 401,
+          "heading": "B. Architectural alternatives"
+        },
+        {
+          "line": 428,
+          "heading": "C. Technology stack"
+        },
+        {
+          "line": 447,
+          "heading": "D. Service boundaries"
+        },
+        {
+          "line": 462,
+          "heading": "E. API and event architecture"
+        },
+        {
+          "line": 480,
+          "heading": "F. Data architecture"
+        },
+        {
+          "line": 497,
+          "heading": "G. Deployment architecture"
+        },
+        {
+          "line": 514,
+          "heading": "H. Security architecture"
+        },
+        {
+          "line": 528,
+          "heading": "I. Architecture Decision Records"
+        },
+        {
+          "line": 546,
+          "heading": "J. Risk and quality assessment"
+        },
+        {
+          "line": 561,
+          "heading": "7. Canonical architecture data model"
+        },
+        {
+          "line": 621,
+          "heading": "8. C4 diagrams and visualization"
+        },
+        {
+          "line": 641,
+          "heading": "Diagram implementation"
+        },
+        {
+          "line": 655,
+          "heading": "UI requirements"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_PROMPT/02_AGENT_UI_AND_GOVERNANCE.md",
+      "sha256_utf8_lf": "11a466f2688aaf352496181b017dc2ba2da69937ed95b370d94708f7d2e7251a",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3 implementation prompt — Sections 9–16"
+        },
+        {
+          "line": 3,
+          "heading": "9. Architect Agent with LangGraph"
+        },
+        {
+          "line": 88,
+          "heading": "Required LangGraph state"
+        },
+        {
+          "line": 106,
+          "heading": "Execution requirements"
+        },
+        {
+          "line": 123,
+          "heading": "Durable approval separation"
+        },
+        {
+          "line": 133,
+          "heading": "10. Model invocation"
+        },
+        {
+          "line": 164,
+          "heading": "Structured generation"
+        },
+        {
+          "line": 179,
+          "heading": "Security"
+        },
+        {
+          "line": 190,
+          "heading": "11. Requirements traceability and drift prevention"
+        },
+        {
+          "line": 196,
+          "heading": "Traceability"
+        },
+        {
+          "line": 223,
+          "heading": "Quality validation"
+        },
+        {
+          "line": 242,
+          "heading": "Drift prevention"
+        },
+        {
+          "line": 260,
+          "heading": "12. Architecture Studio — Angular UI"
+        },
+        {
+          "line": 268,
+          "heading": "Main navigation"
+        },
+        {
+          "line": 278,
+          "heading": "A. Architecture dashboard"
+        },
+        {
+          "line": 291,
+          "heading": "B. Architecture discovery and chat"
+        },
+        {
+          "line": 306,
+          "heading": "C. Architecture document workspace"
+        },
+        {
+          "line": 330,
+          "heading": "D. Architecture diagram explorer"
+        },
+        {
+          "line": 343,
+          "heading": "E. Microservice boundary explorer"
+        },
+        {
+          "line": 357,
+          "heading": "F. Technology decision explorer"
+        },
+        {
+          "line": 368,
+          "heading": "G. ADR Studio"
+        },
+        {
+          "line": 382,
+          "heading": "H. Requirements coverage"
+        },
+        {
+          "line": 388,
+          "heading": "I. Version comparison"
+        },
+        {
+          "line": 403,
+          "heading": "J. Review and approval"
+        },
+        {
+          "line": 416,
+          "heading": "UI quality"
+        },
+        {
+          "line": 430,
+          "heading": "13. Architecture approval workflow"
+        },
+        {
+          "line": 457,
+          "heading": "Approval record"
+        },
+        {
+          "line": 474,
+          "heading": "Mandatory enforcement"
+        },
+        {
+          "line": 492,
+          "heading": "14. API and contract design"
+        },
+        {
+          "line": 537,
+          "heading": "API requirements"
+        },
+        {
+          "line": 557,
+          "heading": "15. Persistence and recovery"
+        },
+        {
+          "line": 578,
+          "heading": "Concurrency"
+        },
+        {
+          "line": 592,
+          "heading": "Recovery"
+        },
+        {
+          "line": 602,
+          "heading": "16. Security and governance"
+        },
+        {
+          "line": 606,
+          "heading": "Required safeguards"
+        },
+        {
+          "line": 622,
+          "heading": "Prohibited M3 behavior"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+      "sha256_utf8_lf": "d411e6edc17f11d81b8cf18301ae63d7931eb364c46d5e42227cca695b4dae1d",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3 implementation prompt — Sections 17–25"
+        },
+        {
+          "line": 3,
+          "heading": "17. Implementation sequencing"
+        },
+        {
+          "line": 11,
+          "heading": "Slice 0 — Baseline and architecture package"
+        },
+        {
+          "line": 21,
+          "heading": "Slice 1 — Canonical architecture persistence"
+        },
+        {
+          "line": 29,
+          "heading": "Slice 2 — Architect Agent execution"
+        },
+        {
+          "line": 38,
+          "heading": "Slice 3 — Architecture artifacts"
+        },
+        {
+          "line": 48,
+          "heading": "Slice 4 — Angular Architecture Studio"
+        },
+        {
+          "line": 57,
+          "heading": "Slice 5 — Human approval"
+        },
+        {
+          "line": 66,
+          "heading": "Slice 6 — Integration and hardening"
+        },
+        {
+          "line": 75,
+          "heading": "Slice 7 — PR review and milestone handoff"
+        },
+        {
+          "line": 90,
+          "heading": "18. Mandatory testing"
+        },
+        {
+          "line": 94,
+          "heading": "Unit tests"
+        },
+        {
+          "line": 109,
+          "heading": "Agent workflow tests"
+        },
+        {
+          "line": 128,
+          "heading": "Integration tests"
+        },
+        {
+          "line": 141,
+          "heading": "Frontend tests"
+        },
+        {
+          "line": 156,
+          "heading": "End-to-end tests"
+        },
+        {
+          "line": 181,
+          "heading": "Nonfunctional checks"
+        },
+        {
+          "line": 204,
+          "heading": "19. M3 acceptance criteria"
+        },
+        {
+          "line": 273,
+          "heading": "20. GitHub branches and pull requests"
+        },
+        {
+          "line": 289,
+          "heading": "PR requirements"
+        },
+        {
+          "line": 311,
+          "heading": "21. Mandatory AI PR review and comment resolution"
+        },
+        {
+          "line": 349,
+          "heading": "Review exit conditions"
+        },
+        {
+          "line": 367,
+          "heading": "22. Codex efficiency requirements"
+        },
+        {
+          "line": 373,
+          "heading": "Required behavior"
+        },
+        {
+          "line": 401,
+          "heading": "Execution autonomy"
+        },
+        {
+          "line": 411,
+          "heading": "23. Required documentation deliverables"
+        },
+        {
+          "line": 441,
+          "heading": "Completion report"
+        },
+        {
+          "line": 464,
+          "heading": "24. Final handoff"
+        },
+        {
+          "line": 468,
+          "heading": "A. Overall status"
+        },
+        {
+          "line": 479,
+          "heading": "B. Repository summary"
+        },
+        {
+          "line": 493,
+          "heading": "C. Acceptance summary"
+        },
+        {
+          "line": 503,
+          "heading": "D. Testing"
+        },
+        {
+          "line": 517,
+          "heading": "E. Outstanding decisions"
+        },
+        {
+          "line": 523,
+          "heading": "F. Next milestone readiness"
+        },
+        {
+          "line": 533,
+          "heading": "25. Final execution instruction"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    },
+    {
+      "path": "docs/milestones/M3_REQUIREMENTS.md",
+      "sha256_utf8_lf": "a227f75c4dc875656d7c9b5b281018e875fd420153ef1a7c095ff538262357b5",
+      "sections": [
+        {
+          "line": 1,
+          "heading": "M3 requirements — Architect Agent & Solution Architecture Studio"
+        },
+        {
+          "line": 5,
+          "heading": "Authoritative source"
+        },
+        {
+          "line": 18,
+          "heading": "Scope summary"
+        },
+        {
+          "line": 24,
+          "heading": "Interpretation decisions (within the approved scope)"
+        }
+      ],
+      "coverage": "entire_document_normative_content_retained",
+      "unidentified_requirements": "addressed_by_source_and_section_not_invented_ids"
+    }
+  ],
+  "declared_legacy_ids": [
+    {
+      "id": "UI01:PW10",
+      "declared_id": "PW10",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 19
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 52
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 59
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 91
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 66
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 9
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 16
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW12",
+      "declared_id": "PW12",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 19
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 37
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 55
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 56
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 93
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW01",
+      "declared_id": "PW01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 22
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 24
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 37
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 50
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 82
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 50
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 5
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 10
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 17
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW03",
+      "declared_id": "PW03",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 22
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 48
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 49
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 51
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 57
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 84
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 47
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 11
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 12
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW09",
+      "declared_id": "PW09",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 22
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 26
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 50
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 60
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 90
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 53
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 62
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW02",
+      "declared_id": "PW02",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 26
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 27
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 47
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 58
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 83
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW07",
+      "declared_id": "PW07",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 27
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 31
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 47
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 55
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 58
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 88
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW04",
+      "declared_id": "PW04",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 28
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 31
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 48
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 50
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 54
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 85
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 65
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW05",
+      "declared_id": "PW05",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 29
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 53
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 86
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 55
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 15
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW06",
+      "declared_id": "PW06",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 29
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 53
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 87
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC01",
+      "declared_id": "FC01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 34
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 47
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 5
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 10
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC14",
+      "declared_id": "FC14",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 34
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 60
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:VC01",
+      "declared_id": "VC01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 35
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 64
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 5
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:VC06",
+      "declared_id": "VC06",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 35
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 74
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC02",
+      "declared_id": "FC02",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 48
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 11
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC03",
+      "declared_id": "FC03",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 49
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 12
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW08",
+      "declared_id": "PW08",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 49
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 51
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 55
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 89
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC04",
+      "declared_id": "FC04",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 50
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC05",
+      "declared_id": "FC05",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 51
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC06",
+      "declared_id": "FC06",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 52
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:PW11",
+      "declared_id": "PW11",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 52
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 56
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 59
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 92
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 64
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC07",
+      "declared_id": "FC07",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 53
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 15
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC08",
+      "declared_id": "FC08",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 54
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC09",
+      "declared_id": "FC09",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 55
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC10",
+      "declared_id": "FC10",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 56
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC11",
+      "declared_id": "FC11",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 57
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC12",
+      "declared_id": "FC12",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 58
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:FC13",
+      "declared_id": "FC13",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 59
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:VC02",
+      "declared_id": "VC02",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 66
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:VC03",
+      "declared_id": "VC03",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 68
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:VC04",
+      "declared_id": "VC04",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 70
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:VC05",
+      "declared_id": "VC05",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/ACCEPTANCE_AND_TRACEABILITY.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-001-01",
+      "declared_id": "UI01-001-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 7
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 33
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 46
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 7
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 86
+        },
+        {
+          "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+          "line": 65
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-002-01",
+      "declared_id": "UI01-002-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 8
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 47
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-003-01",
+      "declared_id": "UI01-003-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 9
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 34
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 48
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 8
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-003-02",
+      "declared_id": "UI01-003-02",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 10
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 34
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 49
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-004-01",
+      "declared_id": "UI01-004-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 11
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 38
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 50
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-005-01",
+      "declared_id": "UI01-005-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 12
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 35
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 51
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 9
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-005-02",
+      "declared_id": "UI01-005-02",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 13
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 38
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 52
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-006-01",
+      "declared_id": "UI01-006-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 14
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 38
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 53
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-01",
+      "declared_id": "UI01-007-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 15
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 38
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 54
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-02",
+      "declared_id": "UI01-007-02",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 16
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 36
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 55
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-03",
+      "declared_id": "UI01-007-03",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 17
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 37
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 56
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 10
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-04",
+      "declared_id": "UI01-007-04",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 18
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 37
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 57
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 11
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-05",
+      "declared_id": "UI01-007-05",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 19
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 36
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 58
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 12
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-06",
+      "declared_id": "UI01-007-06",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 20
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 36
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 59
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 13
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-07",
+      "declared_id": "UI01-007-07",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 21
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 37
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 60
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 14
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-08",
+      "declared_id": "UI01-007-08",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 22
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 37
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 61
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 15
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-09",
+      "declared_id": "UI01-007-09",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 23
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 38
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 62
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-007-10",
+      "declared_id": "UI01-007-10",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 24
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 36
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 63
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/FUNCTIONAL_ENHANCEMENT_BACKLOG.md",
+          "line": 16
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-010-01",
+      "declared_id": "UI01-010-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 25
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 64
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-011-01",
+      "declared_id": "UI01-011-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 26
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 65
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:UI01-013-01",
+      "declared_id": "UI01-013-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 27
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 66
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        },
+        {
+          "path": "docs/04-ui-ux/UI-01/DESIGN_ISSUE_REGISTER.md",
+          "line": 72
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-01",
+      "declared_id": "AC-01",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 7
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-02",
+      "declared_id": "AC-02",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 8
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-03",
+      "declared_id": "AC-03",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 9
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-04",
+      "declared_id": "AC-04",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 10
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-05",
+      "declared_id": "AC-05",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 11
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-06",
+      "declared_id": "AC-06",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 12
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-07",
+      "declared_id": "AC-07",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 13
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-08",
+      "declared_id": "AC-08",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 14
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-09",
+      "declared_id": "AC-09",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 15
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-10",
+      "declared_id": "AC-10",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 16
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-11",
+      "declared_id": "AC-11",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 17
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-12",
+      "declared_id": "AC-12",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 18
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-13",
+      "declared_id": "AC-13",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 19
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M0:AC-14",
+      "declared_id": "AC-14",
+      "source_family": "M0",
+      "references": [
+        {
+          "path": "docs/milestones/M0_ACCEPTANCE_CRITERIA.md",
+          "line": 20
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-01",
+      "declared_id": "AC-01",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 7
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 683
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-02",
+      "declared_id": "AC-02",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 8
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 685
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-03",
+      "declared_id": "AC-03",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 9
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 687
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-04",
+      "declared_id": "AC-04",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 10
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 689
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-05",
+      "declared_id": "AC-05",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 11
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 691
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-06",
+      "declared_id": "AC-06",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 12
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 693
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-07",
+      "declared_id": "AC-07",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 13
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 695
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-08",
+      "declared_id": "AC-08",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 14
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 697
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-09",
+      "declared_id": "AC-09",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 15
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 699
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-10",
+      "declared_id": "AC-10",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 16
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 701
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-11",
+      "declared_id": "AC-11",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 17
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 703
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-12",
+      "declared_id": "AC-12",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 18
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 705
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-13",
+      "declared_id": "AC-13",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 19
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 707
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-14",
+      "declared_id": "AC-14",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 20
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 709
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-15",
+      "declared_id": "AC-15",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 21
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 711
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-16",
+      "declared_id": "AC-16",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 22
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 713
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-17",
+      "declared_id": "AC-17",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 23
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 715
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-18",
+      "declared_id": "AC-18",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 24
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 717
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-19",
+      "declared_id": "AC-19",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 25
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 719
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-20",
+      "declared_id": "AC-20",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 26
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 721
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-21",
+      "declared_id": "AC-21",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 27
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 723
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M1:AC-22",
+      "declared_id": "AC-22",
+      "source_family": "M1",
+      "references": [
+        {
+          "path": "docs/milestones/M1_ACCEPTANCE_CRITERIA.md",
+          "line": 28
+        },
+        {
+          "path": "docs/milestones/M1_REQUIREMENTS.md",
+          "line": 725
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-01",
+      "declared_id": "AC-01",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 36
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 76
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 118
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 156
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 773
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-02",
+      "declared_id": "AC-02",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 37
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 77
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 119
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 157
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 775
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-03",
+      "declared_id": "AC-03",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 38
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 78
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 120
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 158
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 777
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-04",
+      "declared_id": "AC-04",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 39
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 79
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 121
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 159
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 779
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-05",
+      "declared_id": "AC-05",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 40
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 80
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 122
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 160
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 781
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-06",
+      "declared_id": "AC-06",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 41
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 81
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 123
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 161
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 783
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-07",
+      "declared_id": "AC-07",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 42
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 82
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 124
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 162
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 785
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-08",
+      "declared_id": "AC-08",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 43
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 83
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 125
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 163
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 787
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-09",
+      "declared_id": "AC-09",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 44
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 84
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 126
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 164
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 789
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-10",
+      "declared_id": "AC-10",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 45
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 85
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 127
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 165
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 791
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-11",
+      "declared_id": "AC-11",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 46
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 86
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 128
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 166
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 793
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-12",
+      "declared_id": "AC-12",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 47
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 87
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 129
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 167
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 795
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-13",
+      "declared_id": "AC-13",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 48
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 88
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 130
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 168
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 797
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-14",
+      "declared_id": "AC-14",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 49
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 89
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 131
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 169
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 799
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-15",
+      "declared_id": "AC-15",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 50
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 90
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 132
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 170
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 801
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-16",
+      "declared_id": "AC-16",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 51
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 91
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 133
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 171
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 803
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-17",
+      "declared_id": "AC-17",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 52
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 92
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 134
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 172
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 805
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-18",
+      "declared_id": "AC-18",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 53
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 93
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 135
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 173
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 807
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-19",
+      "declared_id": "AC-19",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 54
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 94
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 136
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 174
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 809
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-20",
+      "declared_id": "AC-20",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 55
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 95
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 137
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 175
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 811
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-21",
+      "declared_id": "AC-21",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 56
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 96
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 138
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 176
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 813
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-22",
+      "declared_id": "AC-22",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 57
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 97
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 139
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 177
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 815
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-23",
+      "declared_id": "AC-23",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 58
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 98
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 140
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 178
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 817
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-24",
+      "declared_id": "AC-24",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 59
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 99
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 141
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 179
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 819
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-25",
+      "declared_id": "AC-25",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 60
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 100
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 142
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 180
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 821
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-26",
+      "declared_id": "AC-26",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 61
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 101
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 142
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 143
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 181
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 823
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-27",
+      "declared_id": "AC-27",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 62
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 100
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 102
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 144
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 182
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 825
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-28",
+      "declared_id": "AC-28",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 63
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 103
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 145
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 183
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 827
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M2:AC-29",
+      "declared_id": "AC-29",
+      "source_family": "M2",
+      "references": [
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 64
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 104
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 146
+        },
+        {
+          "path": "docs/milestones/M2_ACCEPTANCE_CRITERIA.md",
+          "line": 184
+        },
+        {
+          "path": "docs/milestones/M2_REQUIREMENTS.md",
+          "line": 829
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:DS-01",
+      "declared_id": "DS-01",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 19
+        },
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 23
+        },
+        {
+          "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+          "line": 21
+        },
+        {
+          "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+          "line": 23
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:DS-04",
+      "declared_id": "DS-04",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 24
+        },
+        {
+          "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+          "line": 23
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:DS-07",
+      "declared_id": "DS-07",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 25
+        },
+        {
+          "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+          "line": 23
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:DS-10",
+      "declared_id": "DS-10",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 26
+        },
+        {
+          "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+          "line": 23
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "UI01:DS-12",
+      "declared_id": "DS-12",
+      "source_family": "UI01",
+      "references": [
+        {
+          "path": "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+          "line": 27
+        },
+        {
+          "path": "docs/milestones/M3_2_IMPLEMENTATION_ROADMAP.md",
+          "line": 23
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-43",
+      "declared_id": "AC-43",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 5
+        },
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 68
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 256
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-01",
+      "declared_id": "AC-01",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 26
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 214
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-02",
+      "declared_id": "AC-02",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 27
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 215
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-03",
+      "declared_id": "AC-03",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 28
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 216
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-04",
+      "declared_id": "AC-04",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 29
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 217
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-05",
+      "declared_id": "AC-05",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 30
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 218
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-06",
+      "declared_id": "AC-06",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 31
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 219
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-07",
+      "declared_id": "AC-07",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 32
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 220
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-08",
+      "declared_id": "AC-08",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 33
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 221
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-09",
+      "declared_id": "AC-09",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 34
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 222
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-10",
+      "declared_id": "AC-10",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 35
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 223
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-11",
+      "declared_id": "AC-11",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 36
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 224
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-12",
+      "declared_id": "AC-12",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 37
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 225
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-13",
+      "declared_id": "AC-13",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 38
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 226
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-14",
+      "declared_id": "AC-14",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 39
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 227
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-15",
+      "declared_id": "AC-15",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 40
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 228
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-16",
+      "declared_id": "AC-16",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 41
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 229
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-17",
+      "declared_id": "AC-17",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 42
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 230
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-18",
+      "declared_id": "AC-18",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 43
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 231
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-19",
+      "declared_id": "AC-19",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 44
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 232
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-20",
+      "declared_id": "AC-20",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 45
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 233
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-21",
+      "declared_id": "AC-21",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 46
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 234
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-22",
+      "declared_id": "AC-22",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 47
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 235
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-23",
+      "declared_id": "AC-23",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 48
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 236
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-24",
+      "declared_id": "AC-24",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 49
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 237
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-25",
+      "declared_id": "AC-25",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 50
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 238
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-26",
+      "declared_id": "AC-26",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 51
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 239
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-27",
+      "declared_id": "AC-27",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 52
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 240
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-28",
+      "declared_id": "AC-28",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 53
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 241
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-29",
+      "declared_id": "AC-29",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 54
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 242
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-30",
+      "declared_id": "AC-30",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 55
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 243
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-31",
+      "declared_id": "AC-31",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 56
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 244
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-32",
+      "declared_id": "AC-32",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 57
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 245
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-33",
+      "declared_id": "AC-33",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 58
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 246
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-34",
+      "declared_id": "AC-34",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 59
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 247
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-35",
+      "declared_id": "AC-35",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 60
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 248
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-36",
+      "declared_id": "AC-36",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 61
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 249
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-37",
+      "declared_id": "AC-37",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 62
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 250
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-38",
+      "declared_id": "AC-38",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 63
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 251
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-39",
+      "declared_id": "AC-39",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 64
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 252
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-40",
+      "declared_id": "AC-40",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 65
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 253
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-41",
+      "declared_id": "AC-41",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 66
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 254
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-42",
+      "declared_id": "AC-42",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 67
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 255
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    },
+    {
+      "id": "M3:AC-44",
+      "declared_id": "AC-44",
+      "source_family": "M3",
+      "references": [
+        {
+          "path": "docs/milestones/M3_ACCEPTANCE_CRITERIA.md",
+          "line": 69
+        },
+        {
+          "path": "docs/milestones/M3_PROMPT/03_DELIVERY_AND_ACCEPTANCE.md",
+          "line": 257
+        }
+      ],
+      "status": "baseline_or_open_obligation_requalification_required"
+    }
+  ],
+  "fpa_requirements": [
+    {
+      "Requirement ID": "FPA-REQ-001",
+      "Master prompt section": "4–6",
+      "Product requirement increment": "Retain Guided, Batched and Project modes; five-stage lifecycle",
+      "Wireframes / views": "WF-002,WF-004,WF-026",
+      "Acceptance criteria": "Mode selected and explicitly authorized; Guided one package, Batch selected limit, Project all eligible; mandatory gates persist",
+      "User-guide scenario": "S03",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-002",
+      "Master prompt section": "7",
+      "Product requirement increment": "Design readiness from actual current approved scope, PRD, architecture, UX and traceability",
+      "Wireframes / views": "WF-017,WF-018,WF-019,WF-025",
+      "Acceptance criteria": "Incomplete/unapproved prerequisites disable consolidated approval/start; links to source workspaces",
+      "User-guide scenario": "S01",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-003",
+      "Master prompt section": "7",
+      "Product requirement increment": "Security/data/integration/ADR/product/acceptance evidence review",
+      "Wireframes / views": "WF-025",
+      "Acceptance criteria": "Manual review requires artifact note and explicit acknowledgment; open ADRs remain blocking",
+      "User-guide scenario": "S01,S02",
+      "Evidence / limitation": "Implemented; full positive non-example approval path and evidence provenance require manual review"
+    },
+    {
+      "Requirement ID": "FPA-REQ-004",
+      "Master prompt section": "7,16",
+      "Product requirement increment": "Consolidated immutable design baseline, controlled revision",
+      "Wireframes / views": "WF-025,SHARED-EV",
+      "Acceptance criteria": "Approval records snapshot; changed source or material revision stales execution authority",
+      "User-guide scenario": "S02,S19",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-005",
+      "Master prompt section": "7,17–18",
+      "Product requirement increment": "Consolidated UX source bundle review while preserving Guided flow",
+      "Wireframes / views": "WF-019,WF-025",
+      "Acceptance criteria": "Missing approved architecture or incomplete/unknown requirement mappings block bundle; owner may review all current interactive sources at once",
+      "User-guide scenario": "S01,S02",
+      "Evidence / limitation": "Missing prerequisite gate tested; complete mapped non-example bundle approval requires manual review"
+    },
+    {
+      "Requirement ID": "FPA-REQ-006",
+      "Master prompt section": "8",
+      "Product requirement increment": "Versioned execution authority envelope",
+      "Wireframes / views": "WF-026",
+      "Acceptance criteria": "Explicit owner scope acknowledgment; immutable design/manifest/policy binding; changes require authorization",
+      "User-guide scenario": "S04,S19",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-007",
+      "Master prompt section": "8,13",
+      "Product requirement increment": "Allowed repositories, roles, branch, models and adapter policy",
+      "Wireframes / views": "WF-026,WF-020.1",
+      "Acceptance criteria": "No protected branch; each package allowed repo and implementation role; reviewer excluded from implementation",
+      "User-guide scenario": "S04",
+      "Evidence / limitation": "Implemented; main happy path tested, full invalid-policy matrix manual"
+    },
+    {
+      "Requirement ID": "FPA-REQ-008",
+      "Master prompt section": "8",
+      "Product requirement increment": "Budget, resource, concurrency and mandatory quality limits",
+      "Wireframes / views": "WF-026,WF-021",
+      "Acceptance criteria": "Pause before resource ceiling; enforced mandatory CI/test/security/review; protected data/deploy forbidden",
+      "User-guide scenario": "S20,S05",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-009",
+      "Master prompt section": "8,14",
+      "Product requirement increment": "Local/cloud provider distinction; no implicit spending",
+      "Wireframes / views": "WF-026,WF-021",
+      "Acceptance criteria": "Local default $0; simulated cloud requires allowed cloud model and positive cap; no real provider request",
+      "User-guide scenario": "S20",
+      "Evidence / limitation": "Duration limit tested; cloud budget scenario manual"
+    },
+    {
+      "Requirement ID": "FPA-REQ-010",
+      "Master prompt section": "9",
+      "Product requirement increment": "Preserve original hierarchical tree, decomposition, selection, deletion and history",
+      "Wireframes / views": "WF-020,WF-020.1",
+      "Acceptance criteria": "Original source intact and navigable; new manifest does not replace tree or execute tracking parents",
+      "User-guide scenario": "Original planning regression",
+      "Evidence / limitation": "Original route renders; complete historic behavior manual"
+    },
+    {
+      "Requirement ID": "FPA-REQ-011",
+      "Master prompt section": "9,13",
+      "Product requirement increment": "Dependency-aware manifest and parallel scheduling",
+      "Wireframes / views": "WF-020.1,WF-021",
+      "Acceptance criteria": "Approved task per package, graph acyclic, predecessor verified, bounded concurrency/repository lease",
+      "User-guide scenario": "S04,S05",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-012",
+      "Master prompt section": "9,16",
+      "Product requirement increment": "Replan without expanding scope; impact-based redesign",
+      "Wireframes / views": "WF-020.1,SHARED-EV",
+      "Acceptance criteria": "Routine schedule recompute no authority expansion; material approval invalidates affected evidence only",
+      "User-guide scenario": "S19",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-013",
+      "Master prompt section": "10",
+      "Product requirement increment": "Project-wide execution state, agents, CI/security, checkpoints, repository status and resource usage",
+      "Wireframes / views": "WF-021",
+      "Acceptance criteria": "Monitor package, agent, test/CI/security, checkpoint, branch, cost, gate states and timeline",
+      "User-guide scenario": "S05,S17,S20",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-014",
+      "Master prompt section": "10",
+      "Product requirement increment": "Start/pause/resume/cancel at safe boundaries",
+      "Wireframes / views": "WF-021,SHARED-BO",
+      "Acceptance criteria": "Start requires current scope; pause checkpoints; resume retains verified work; cancel stops future scheduling",
+      "User-guide scenario": "S10,S11",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-015",
+      "Master prompt section": "10,12",
+      "Product requirement increment": "Retry bounded failures, no blind replay of uncertain outcomes",
+      "Wireframes / views": "WF-021,WF-027,SHARED-BO",
+      "Acceptance criteria": "Failed verification retry allowed in scope; uncertain result blocks until reconciliation",
+      "User-guide scenario": "S15,S17",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-016",
+      "Master prompt section": "11",
+      "Product requirement increment": "Blocking vs nonblocking intervention queue, options and evidence",
+      "Wireframes / views": "WF-027,WF-021",
+      "Acceptance criteria": "Blocked descendants wait; unrelated authorized branches continue; nonblocking issue visible",
+      "User-guide scenario": "S06,S07",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-017",
+      "Master prompt section": "11",
+      "Product requirement increment": "Compatible group decision, durable individual decision history",
+      "Wireframes / views": "WF-027",
+      "Acceptance criteria": "Select multiple compatible exceptions; one explicit rationale recorded individually; incompatible group blocked",
+      "User-guide scenario": "S08",
+      "Evidence / limitation": "Implemented; grouped multi-item scenario manual"
+    },
+    {
+      "Requirement ID": "FPA-REQ-018",
+      "Master prompt section": "11",
+      "Product requirement increment": "Rejected decision remains a mandatory blocking gate",
+      "Wireframes / views": "WF-027,WF-021",
+      "Acceptance criteria": "Retry cannot bypass rejected blocking decision; new bounded decision or approved change required",
+      "User-guide scenario": "S09",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-019",
+      "Master prompt section": "11",
+      "Product requirement increment": "External dependency gate with explicit evidence decision",
+      "Wireframes / views": "WF-027,WF-020.1",
+      "Acceptance criteria": "No mandatory dependency bypass; evidence-backed decision or unresolved block",
+      "User-guide scenario": "S16",
+      "Evidence / limitation": "Implemented; manual scenario"
+    },
+    {
+      "Requirement ID": "FPA-REQ-020",
+      "Master prompt section": "12",
+      "Product requirement increment": "Durable record, checkpoint recovery and context handoff",
+      "Wireframes / views": "SHARED-BO,WF-021",
+      "Acceptance criteria": "Interrupted work reconstructed from manifest/authority/checkpoint; verified work not repeated",
+      "User-guide scenario": "S13,S14,S23",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-021",
+      "Master prompt section": "12",
+      "Product requirement increment": "Safe uncertain external operation reconciliation",
+      "Wireframes / views": "SHARED-BO,WF-027",
+      "Acceptance criteria": "Unknown outcome blocks; not-applied permits retry, completed permits verification-only without duplicate simulated external action",
+      "User-guide scenario": "S15",
+      "Evidence / limitation": "Not-applied reconciliation tested; completed verification-only manual"
+    },
+    {
+      "Requirement ID": "FPA-REQ-022",
+      "Master prompt section": "12",
+      "Product requirement increment": "Background Operations reused, no duplicate global navigation",
+      "Wireframes / views": "SHARED-BO,SHARED-AG",
+      "Acceptance criteria": "Cross-project ledger opens project-scoped state; fixture projects independently scoped",
+      "User-guide scenario": "S23",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-023",
+      "Master prompt section": "13",
+      "Product requirement increment": "Separate roles and independent verification responsibilities",
+      "Wireframes / views": "WF-026,WF-021,WF-028",
+      "Acceptance criteria": "Implementer cannot use independent verifier role; review/acceptance distinct",
+      "User-guide scenario": "S18,S21",
+      "Evidence / limitation": "Prototype workflow tested; actual identity enforcement deferred"
+    },
+    {
+      "Requirement ID": "FPA-REQ-024",
+      "Master prompt section": "14",
+      "Product requirement increment": "Capability-specific coding-agent adapter abstraction and bounded workspace permissions",
+      "Wireframes / views": "WF-026,WF-021",
+      "Acceptance criteria": "Adapter choices labeled simulated and validation required; inspect repository/branch/workspace/lease and role",
+      "User-guide scenario": "S04,S05",
+      "Evidence / limitation": "Design preview; real adapter capability, secrets/network isolation not implemented"
+    },
+    {
+      "Requirement ID": "FPA-REQ-025",
+      "Master prompt section": "15",
+      "Product requirement increment": "Integrated requirements and verification matrix",
+      "Wireframes / views": "WF-028",
+      "Acceptance criteria": "All required packages and mapped criteria verified; independent review, owner acceptance and release separate",
+      "User-guide scenario": "S21",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-026",
+      "Master prompt section": "15",
+      "Product requirement increment": "Routine independent finding correction under existing authority",
+      "Wireframes / views": "WF-028,WF-021",
+      "Acceptance criteria": "Affected evidence invalidated; eligible in-scope correction automatically scheduled; new independent review required",
+      "User-guide scenario": "S18",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-027",
+      "Master prompt section": "15,20",
+      "Product requirement increment": "Human acceptance and exact-reference manual merge gate",
+      "Wireframes / views": "WF-028",
+      "Acceptance criteria": "CI alone insufficient; reviewed reference evidence and explicit owner authorization; no actual merge/deploy",
+      "User-guide scenario": "S21,S22",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-028",
+      "Master prompt section": "8,15",
+      "Product requirement increment": "Checkpoint commits optional but merge evidence mandatory",
+      "Wireframes / views": "WF-026,WF-028",
+      "Acceptance criteria": "No simulated commit when checkpoint authority disabled; manual reviewed reference required",
+      "User-guide scenario": "S22",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-029",
+      "Master prompt section": "16",
+      "Product requirement increment": "Material design change impact and selective invalidation",
+      "Wireframes / views": "SHARED-EV,WF-025,WF-026",
+      "Acceptance criteria": "Requirements, repos, work, dependents and checkpoints impact; approval stales authority; unaffected evidence retained",
+      "User-guide scenario": "S19",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-030",
+      "Master prompt section": "17–18",
+      "Product requirement increment": "Preserve original visual design, scoped navigation and source assets",
+      "Wireframes / views": "WF-002,WF-004,WF-017–024",
+      "Acceptance criteria": "Baseline checksum verified and original source retained except additive loader/readme; original routes render",
+      "User-guide scenario": "S24; baseline integrity",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-031",
+      "Master prompt section": "18",
+      "Product requirement increment": "Responsive views, keyboard affordances, appearance previews",
+      "Wireframes / views": "All new views",
+      "Acceptance criteria": "New views render at desktop/mobile, scoped System/Light/Dark preview, labels/focus and accessible controls",
+      "User-guide scenario": "S24",
+      "Evidence / limitation": "Mobile render and appearance tested; full keyboard/screen-reader and cross-browser review pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-032",
+      "Master prompt section": "18,22",
+      "Product requirement increment": "Actual executable cumulative HTML/CSS/JS, guide and traceability",
+      "Wireframes / views": "All",
+      "Acceptance criteria": "ZIP contains primary source, original assets, documentation, register, evidence and test harness",
+      "User-guide scenario": "Package integrity",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-033",
+      "Master prompt section": "19–20",
+      "Product requirement increment": "Preserve architecture, prior governance, mandatory review and no implementation authorization",
+      "Wireframes / views": "All",
+      "Acceptance criteria": "No production repository changes, no actual merge/deployment, paid provider or protected data; pending gates explicitly preserved",
+      "User-guide scenario": "Design reconciliation",
+      "Evidence / limitation": "Design-only constraint, no production verification or actual Git actions"
+    },
+    {
+      "Requirement ID": "FPA-REQ-034",
+      "Master prompt section": "16,20",
+      "Product requirement increment": "Retain historical evidence, audit and carry-forward obligations",
+      "Wireframes / views": "WF-025–028,SHARED-BO,SHARED-EV",
+      "Acceptance criteria": "Superseded policies/design and acceptance evidence remain in history; exceptions and revisions inspectable/exported",
+      "User-guide scenario": "S19,S21,S22",
+      "Evidence / limitation": "Harness tested; real browser/production verification pending"
+    },
+    {
+      "Requirement ID": "FPA-REQ-035",
+      "Master prompt section": "21–22",
+      "Product requirement increment": "One consolidated design-review gate; no individual wireframe approval requirement for this delivery",
+      "Wireframes / views": "Package",
+      "Acceptance criteria": "All enhanced screens delivered together; final Codex prompt deferred until accepted",
+      "User-guide scenario": "Consolidated user review",
+      "Evidence / limitation": "Pending human consolidated design acceptance"
+    }
+  ],
+  "additional_authority_sources": [
+    {
+      "id": "master-v1.0-and-overlay-v1.0.1",
+      "path": "docs/autonomous-execution/authority/master-and-g1-overlay-v1.0.md",
+      "sha256_utf8_lf": "2d6f2a705d66df680f3dd87e6c3c3e9d0ee4193035a0d8f94fb269e354d8cea6",
+      "original_attachment_sha256": "0cd49db7744d8a2754f869d50b3c2806a871e96f5f9e96d0533e43983e39a26c",
+      "precedence": "retained_subject_to_v1.0.6"
+    },
+    {
+      "id": "g1-v1.0.4",
+      "path": "docs/autonomous-execution/authority/g1-authorization-v1.0.4.md",
+      "sha256_utf8_lf": "1af443bd1b5f8b8d7922350b8190a3323c98534007a24623305f5c1cbfded0e2",
+      "original_attachment_sha256": "1af443bd1b5f8b8d7922350b8190a3323c98534007a24623305f5c1cbfded0e2",
+      "precedence": "retained_subject_to_v1.0.6"
+    },
+    {
+      "id": "continuation-v1.0.5",
+      "path": "docs/autonomous-execution/authority/continuation-v1.0.5.md",
+      "sha256_utf8_lf": "3b41c6259e8606f810d7a5ce9f74003aba648b1e5857d079af8c99f51610247d",
+      "original_attachment_sha256": "3b41c6259e8606f810d7a5ce9f74003aba648b1e5857d079af8c99f51610247d",
+      "precedence": "retained_subject_to_v1.0.6"
+    },
+    {
+      "id": "recovery-v1.0.6",
+      "path": "docs/autonomous-execution/authority/recovery-v1.0.6.md",
+      "sha256_utf8_lf": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
+      "original_attachment_sha256": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
+      "precedence": "current"
+    }
+  ],
+  "rule": "All normative source text remains binding; declared IDs and section locators do not reduce requirements to this index.",
+  "obligation_sources": [
+    {
+      "path": "docs/autonomous-execution/historical/accepted-R1_1B_HANDOFF.md",
+      "sha256_utf8_lf": "88ccdf032bef68133601a9c7cffc9306c733a31ecd966be93e7b00d2ffeaadb5",
+      "repository": "swapnilpuri/masd-web",
+      "commit": "9b450dba85291a2156e7da3d24b38fc92635703e",
+      "source_path": "docs/milestones/R1_1B_HANDOFF.md",
+      "coverage": "all_findings_limitations_obligations_and_qualification_context_retained",
+      "precedence": "v1.0.6_approved_main_and_latest_explicit_closure_override_historical_next_actions"
+    },
+    {
+      "path": "docs/autonomous-execution/historical/accepted-R1_2A_HANDOFF.md",
+      "sha256_utf8_lf": "9e2e4a829a500d28eef35ba4540d1ed406a1a4ec6816af0d1a12873e88d84a81",
+      "repository": "swapnilpuri/masd-web",
+      "commit": "9b450dba85291a2156e7da3d24b38fc92635703e",
+      "source_path": "docs/milestones/R1_2A_HANDOFF.md",
+      "coverage": "all_findings_limitations_obligations_and_qualification_context_retained",
+      "precedence": "v1.0.6_approved_main_and_latest_explicit_closure_override_historical_next_actions"
+    },
+    {
+      "path": "docs/autonomous-execution/historical/accepted-R1_2B_HANDOFF.md",
+      "sha256_utf8_lf": "6f2c2e02c1c2b6c817696a65ba2e2caa61f95e3aa9c06afdce22e4094cb0a215",
+      "repository": "swapnilpuri/MultiAgentSoftwareDelivery",
+      "commit": "04a36099d394434c3cf86dfd5f5c8f86186cec65",
+      "source_path": "docs/milestones/R1_2B_HANDOFF.md",
+      "coverage": "all_findings_limitations_obligations_and_qualification_context_retained",
+      "precedence": "v1.0.6_approved_main_and_latest_explicit_closure_override_historical_next_actions"
+    }
+  ],
+  "source_precedence": "Owner v1.0.6 > retained v1.0.4/master > accepted cumulative v5 design > earlier specifications where compatible. Historical planning holds and next-action directions are not new execution authority. Full source criteria and unresolved obligations remain binding."
+}
