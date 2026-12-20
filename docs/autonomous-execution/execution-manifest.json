@@ -4372,16 +4372,16 @@
     }
   ],
   "staged_execution": {
-    "plan": "STAGED_EXECUTION_PLAN_v11.json",
+    "plan": "STAGED_EXECUTION_PLAN_v12.json",
     "current_stage": "G3-R4-C3",
-    "status": "C3_in_progress_actual_acceptance_release_operations_passed_current_exact_successor_CI_and_remaining_functionality",
+    "status": "C3_in_progress_clean_exact_acceptance_operations_and_controlled_change_passed",
     "stop_after_current_stage": true,
     "next_eligible_stage_after_success": "G4_only_after_all_original_G3_criteria_pass",
-    "checkpoint": "G3_R4_C3_CHECKPOINT_v5.md",
-    "requirements_reconciliation": "G3_REQUIREMENTS_COVERAGE_v8.json",
-    "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v8.json",
-    "lifecycle_evidence": "G3_R4_C3_CHECKPOINT_v5.md",
-    "verification_plan": "STAGED_EXECUTION_PLAN_v11.json",
+    "checkpoint": "G3_R4_C3_CHECKPOINT_v6.md",
+    "requirements_reconciliation": "G3_REQUIREMENTS_COVERAGE_v9.json",
+    "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v9.json",
+    "lifecycle_evidence": "G3_R4_C3_CHECKPOINT_v6.md",
+    "verification_plan": "STAGED_EXECUTION_PLAN_v12.json",
     "recovery_inventory": "C:/Projects/msad/artifacts/g3-r4-c3-preservation-v1.json",
     "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
     "qualification_receipt": "pending_consolidated_G3_closure",
@@ -4449,8 +4449,8 @@
       },
       "formal_product_credits": 0
     },
-    "continuation_prompt": "G3_R4_C3_RESUME_v5.md",
-    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v5.json"
+    "continuation_prompt": "G3_R4_C3_RESUME_v6.md",
+    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v6.json"
   },
   "staged_execution_history": [
     {
@@ -4983,6 +4983,87 @@
       },
       "continuation_prompt": "G3_R4_C3_RESUME_v4.md",
       "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v4.json"
+    },
+    {
+      "plan": "STAGED_EXECUTION_PLAN_v11.json",
+      "current_stage": "G3-R4-C3",
+      "status": "C3_in_progress_actual_acceptance_release_operations_passed_current_exact_successor_CI_and_remaining_functionality",
+      "stop_after_current_stage": true,
+      "next_eligible_stage_after_success": "G4_only_after_all_original_G3_criteria_pass",
+      "checkpoint": "G3_R4_C3_CHECKPOINT_v5.md",
+      "requirements_reconciliation": "G3_REQUIREMENTS_COVERAGE_v8.json",
+      "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v8.json",
+      "lifecycle_evidence": "G3_R4_C3_CHECKPOINT_v5.md",
+      "verification_plan": "STAGED_EXECUTION_PLAN_v11.json",
+      "recovery_inventory": "C:/Projects/msad/artifacts/g3-r4-c3-preservation-v1.json",
+      "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
+      "qualification_receipt": "pending_consolidated_G3_closure",
+      "qualification_receipt_rule": "Actual native measured heads and successful owning CI are recorded explicitly; fixture and unsupported conditions remain open.",
+      "independent_review": "formal_G5_pending_separate_sealed_QA_and_owning_CI_recorded",
+      "owner_acceptance": "G5_pending",
+      "stage_requirement_coverage": {
+        "frozen_inventory": {
+          "requirements": {
+            "total": 35,
+            "verified": 1
+          },
+          "legacy_requirements": {
+            "total": 167,
+            "verified": 0
+          },
+          "legacy_sources": {
+            "total": 37,
+            "verified": 0
+          },
+          "packages": {
+            "total": 14,
+            "verified": 0
+          },
+          "historical_obligations": {
+            "total": 16,
+            "verified": 0
+          },
+          "g3_exit_criteria": {
+            "total": 9,
+            "verified": 0
+          }
+        },
+        "current_progress": {
+          "requirements": {
+            "total": 35,
+            "verified": 1,
+            "remaining": 34
+          },
+          "legacy_requirements": {
+            "total": 167,
+            "verified": 14,
+            "remaining": 153
+          },
+          "legacy_sources": {
+            "total": 37,
+            "verified": 0,
+            "remaining": 37
+          },
+          "packages": {
+            "total": 14,
+            "verified": 0,
+            "remaining": 14
+          },
+          "historical_obligations": {
+            "total": 16,
+            "verified": 0,
+            "remaining": 16
+          },
+          "g3_exit_criteria": {
+            "total": 9,
+            "verified": 0,
+            "remaining": 9
+          }
+        },
+        "formal_product_credits": 0
+      },
+      "continuation_prompt": "G3_R4_C3_RESUME_v5.md",
+      "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v5.json"
     }
   ],
   "qualified_candidate_evidence_history": [
