@@ -13,6 +13,12 @@ from scripts.scan_secrets import reviewed_hash_metadata
         ("docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v1.json", "source_sha256_utf8_lf"),
         ("docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v2.json", "source_sha256_utf8_lf"),
         ("docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v3.json", "source_sha256_utf8_lf"),
+        ("docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v4.json", "source_sha256_utf8_lf"),
+        (
+            "docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v4.json",
+            "c3_predecessor_receipt_sha256",
+        ),
+        ("docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v4.json", "c3_agent_commit"),
     ],
 )
 def test_explicit_g3_provenance_fields(path, field):
