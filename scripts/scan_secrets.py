@@ -40,6 +40,9 @@ def reviewed_hash_metadata(name: str, line: str, finding_type: str) -> bool:
         "docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v4.json": (
             r"source_sha256_utf8_lf|c3_predecessor_receipt_sha256|c3_agent_commit"
         ),
+        "docs/autonomous-execution/G3_REQUIREMENTS_COVERAGE_v5.json": (
+            r"source_sha256_utf8_lf|c3_predecessor_receipt_sha256|c3_agent_commit|commit"
+        ),
     }
     if path in fields and re.fullmatch(
         r'\s*"(?:' + fields[path] + r')": "(?:[a-f0-9]{64}|[a-f0-9]{40})",?', line
