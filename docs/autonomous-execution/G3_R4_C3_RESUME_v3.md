@@ -1,0 +1,3 @@
+# Resume the same consolidated G3-R4-C3 stage
+
+Read checkpoint v3, coverage v6, staged plan v9, execution manifest, progress receipt v3 and both actual authenticated-storage and QA-only reports and independent contract verification artifacts. C3-01 and C3-02 actual scoped proofs passed; exact successor CI and generalized nonfunctional scope remain open. Reconcile Source successor c29bf56, Agent CLI preparation and ongoing owning checks. Immediately continue C3-03/04/05/06/07/08, including acceptance, release and rollback, operations and approved remediation. Keep the frozen denominator, all prior evidence, no protected action, and all nine original G3 criteria. No C4 or G4/G5 entry. Formal owner acceptance remains G5.
