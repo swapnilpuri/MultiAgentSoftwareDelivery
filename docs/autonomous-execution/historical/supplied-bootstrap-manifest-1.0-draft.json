@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0-draft",
+  "document_status": "reconciliation_required",
+  "purpose": "Non-executable bootstrap and reconciliation template for the Central MASD execution manifest. Not a live checkpoint, approval, or replacement for existing execution state.",
+  "prepared_date": "2026-12-14",
+  "project": {
+    "name": "MultiAgentSoftwareDelivery",
+    "short_name": "MASD",
+    "central_repository_candidate": "swapnilpuri/MultiAgentSoftwareDelivery",
+    "intended_path": "docs/autonomous-execution/execution-manifest.json",
+    "enhancement_register": "docs/product/ENHANCEMENT_REGISTER.md"
+  },
+  "activation": {
+    "state": "blocked_pending_authoritative_baseline_reconciliation",
+    "dispatch_enabled": false,
+    "external_side_effects_enabled": false,
+    "authority_issued": false,
+    "active_checkpoint_id": null,
+    "reason": "Historical G2 implementation was identified by owner as stale; current authoritative baseline, obligations and execution policy have not been reconciled.",
+    "permitted_use": "Documentation and read-only reconciliation only. These flags are descriptive safeguards in this draft, not a runtime access-control mechanism.",
+    "required_before_activation": [
+      "Resolve latest approved baseline and supersession decisions from actual repositories, durable state and owner decisions.",
+      "Locate and preserve any existing local manifest and checkpoint including their exact schema and work-package IDs. Merge missing data only; never overwrite existing authoritative state with this draft.",
+      "Reconcile exact repository identities, allowed branches, immutable commit SHAs, approved design, requirements, ADR and execution policy revisions.",
+      "Import complete canonical work-package mappings, dependency DAG, acceptance criteria, all historical obligations and verification evidence; confirm inventory completeness.",
+      "Confirm current gate state and valid execution authority; resolve material conflicts with owner. Do not infer approval from prior repository creation or test-only authority.",
+      "Revalidate baseline and authorization before resuming or allowing any external side effect."
+    ],
+    "stop_conditions": [
+      "genuine_material_blocker",
+      "mandatory_dependency_or_security_gate",
+      "required_protected_action",
+      "execution_environment_recovery_boundary",
+      "mandatory_final_consolidated_product_acceptance"
+    ],
+    "routine_reviews": "Do not request redundant reviews for already-authorized routine work; preserve all mandatory engineering and acceptance gates."
+  },
+  "sources": {
+    "authority_references": [
+      {
+        "name": "Master Full-Project Autonomous Engineering Execution Prompt v1.0",
+        "status": "reported_submitted_by_owner",
+        "verified_exact_revision": null
+      },
+      {
+        "name": "G1 Activation Overlay v1.0.1",
+        "status": "reported_submitted_by_owner",
+        "verified_exact_revision": null
+      },
+      {
+        "name": "MASD-Full-Project-Autonomous-Engineering-Master-Prompt.md",
+        "status": "design-phase reference read; not itself proof of production authority",
+        "library_file_id": "libfile_7b07d059ea8c81918a653c4a8daf6441"
+      },
+      {
+        "name": "Subsequent owner decisions and supersession history",
+        "status": "requires_reconciliation"
+      },
+      {
+        "name": "CODEX_PROMPT_AEP-001.md",
+        "status": "additive proposal read; implementation and registration unverified",
+        "library_file_id": "libfile_e87f8573d6608191924dd25f3ffd4392"
+      }
+    ],
+    "existing_manifest": {
+      "prior_local_path_reported": "C:/Projects/msad/fpae-g1-central/docs/autonomous-execution/execution-manifest.json",
+      "historical_report": "14 work packages covering 35 v5.0 requirements",
+      "central_main_lookup": "not_found_or_inaccessible",
+      "content_verified": false,
+      "handling": "Preserve original if found, reconcile schema and merge by canonical IDs. Counts above are historical reports, not current scope."
+    },
+    "precedence_rule": "Resolve latest applicable approved decisions and supersession relationships; neither recency nor checkpoint existence alone establishes authority."
+  },
+  "baseline": {
+    "reconciliation_status": "unverified",
+    "baseline_id": null,
+    "revision": null,
+    "authority_policy_revision": null,
+    "approved_at": null,
+    "owner_decision_ref": null,
+    "central_commit_sha": null,
+    "repository_inventory_complete": false,
+    "authorized_repositories": [],
+    "observed_repo_candidates_not_authorized": [
+      {
+        "repository": "swapnilpuri/MultiAgentSoftwareDelivery",
+        "role": "Central"
+      },
+      {
+        "repository": "swapnilpuri/masd-project-service",
+        "role": "Project Service"
+      },
+      {
+        "repository": "swapnilpuri/masd-web",
+        "role": "Web"
+      },
+      {
+        "repository": "swapnilpuri/masd-orchestrator",
+        "role": "Quarantined candidate; necessity unresolved"
+      }
+    ],
+    "requirements": {
+      "approved_revision": null,
+      "canonical_inventory_complete": false,
+      "verified_requirement_ids": []
+    },
+    "architecture": {
+      "approved_revision": null,
+      "historical_decisions": [
+        {
+          "id": "ADR-0008",
+          "reported_decision": "Temporal owns durable delivery orchestration; LangGraph owns task-level reasoning.",
+          "current_applicability": "requires_reconciliation"
+        }
+      ]
+    },
+    "design": {
+      "approved_revision": null,
+      "historical_references": [
+        "MASD-wireframes-v4.2-WF024.zip",
+        "MASD-wireframes-v5.0-Full-Project-Autonomous-Engineering.zip"
+      ],
+      "supplemental_proposal": "WF-025-autonomous-execution-monitor.html",
+      "current_acceptance_status": "unverified"
+    },
+    "baseline_guard": {
+      "validate_on": [
+        "activation",
+        "resume",
+        "worker_replacement",
+        "recovery",
+        "before_external_side_effect"
+      ],
+      "require_exact_scope_and_repository_authority": true,
+      "reject_stale_or_unverified_affected_work": true,
+      "require_revision_fencing_or_equivalent": true,
+      "reconcile_uncertain_external_results_before_retry": true,
+      "preserve_unaffected_accepted_evidence": true,
+      "material_conflict_requires_authorized_decision": true
+    }
+  },
+  "historical_checkpoints": [
+    {
+      "id": "reported-g1-central",
+      "abbreviated_commit_sha": "a654670",
+      "classification": "historical_unverified_current_applicability",
+      "execution_eligible": false,
+      "reported_evidence": "14 packages mapped to 35 requirements; 46 Central tests and prototype Chromium smoke test passed."
+    },
+    {
+      "id": "reported-g2-central",
+      "abbreviated_commit_sha": "d815d54",
+      "classification": "quarantined_pending_reconciliation",
+      "execution_eligible": false,
+      "reported_evidence": "G2 candidate handoff; product implementation and remote exact-head CI pending."
+    },
+    {
+      "id": "reported-g2-disposable-coding-sample",
+      "abbreviated_commit_sha": "97ef0568",
+      "classification": "historical_test_only_unverified",
+      "execution_eligible": false,
+      "reported_evidence": "Disposable Temporal/LangGraph/Claude Code workflow with test-only authority; not production acceptance."
+    }
+  ],
+  "quarantine": [
+    {
+      "id": "Q-001",
+      "repository": "swapnilpuri/masd-orchestrator",
+      "branch": "feat/temporal-workflow-foundation",
+      "reported_abbreviated_commit_sha": "c68f207",
+      "full_commit_sha": null,
+      "classification": "owner_reported_stale_discarded_implementation",
+      "execution_eligible": false,
+      "repository_creation_and_push": "reported_completed_by_codex",
+      "ci_cancellation": "requested_by_codex_completion_unverified",
+      "disposition": "unresolved_do_not_delete_merge_publish_reuse_or_repurpose",
+      "incident_requirement": "FPA-BL-001"
+    }
+  ],
+  "gate_state": {
+    "verification_status": "current_state_unverified",
+    "gates": [
+      {
+        "id": "R1.2b",
+        "historical_report": "conditionally_closed",
+        "current_verified_status": null,
+        "preserve_obligations": true,
+        "historical_ci_refs": [
+          {
+            "repository": "swapnilpuri/masd-project-service",
+            "run_id": "49179628529",
+            "reported_result": "passed"
+          },
+          {
+            "repository": "swapnilpuri/masd-web",
+            "run_id": "49179673884",
+            "reported_result": "passed"
+          }
+        ],
+        "historical_contract_version": "0.17.0",
+        "historical_corrective_ids": [
+          "DEF-003",
+          "DEF-004",
+          "UX-004"
+        ]
+      },
+      {
+        "id": "G1",
+        "historical_report": "closed_under_ADR_0008",
+        "current_verified_status": null
+      },
+      {
+        "id": "G2",
+        "historical_report": "open; disposable workflow and policy editor verified locally; production authority issuance, worker dispatch and remote exact-head CI pending",
+        "current_verified_status": null
+      },
+      {
+        "id": "G3",
+        "historical_report": "not established in supplied evidence",
+        "current_verified_status": null
+      },
+      {
+        "id": "G4",
+        "historical_report": "not established in supplied evidence",
+        "current_verified_status": null
+      },
+      {
+        "id": "G5",
+        "historical_report": "final consolidated product acceptance not reached",
+        "current_verified_status": null
+      }
+    ],
+    "rule": "Historical reported state cannot authorize a transition. Import current gate criteria and exact verification evidence from canonical records."
+  },
+  "obligations": {
+    "inventory_complete": false,
+    "unknown_or_unimported_obligations_remain_open": true,
+    "canonical_obligation_records": [],
+    "carry_forward_categories": [
+      {
+        "source": "R1.1b",
+        "requirement": "Preserve all eight recorded historical obligations, including Microsoft denial, fresh registration verification and ENV-AUTH-01 where still applicable. Import exact IDs and closure evidence."
+      },
+      {
+        "source": "R1.2a",
+        "requirement": "Preserve ten corrective findings and all documented conditional acceptance limitations; import exact disposition and remaining obligations."
+      },
+      {
+        "source": "R1.2b",
+        "requirement": "Preserve all inherited obligations and accepted corrective findings, including DEF-003, DEF-004, UX-004; verify actual merged implementation and exact-head CI."
+      },
+      {
+        "source": "G1/G2 and later approved decisions",
+        "requirement": "Preserve all canonical architecture, product and runtime dependencies, acceptance limitations and unresolved verification. Historical test-only authority does not satisfy production dispatch requirements."
+      },
+      {
+        "source": "cross-cutting",
+        "requirement": "Preserve versioned OpenAPI consistency, independent service boundaries, auth and tenant isolation, consent and provider budgets, durable state/idempotency, migrations and rollback, security, CI, independent review, branch protection and human acceptance."
+      },
+      {
+        "source": "branch protection",
+        "requirement": "Automated branch protection was reported unresolved for future merges; verify current state and scope of any bounded prior exception. Do not extend exceptions automatically."
+      },
+      {
+        "source": "browser and external dependencies",
+        "requirement": "Preserve all approved browser, live provider, environment and integration limitations; verify current acceptance records before closure."
+      }
+    ],
+    "closure_rule": "No item may be removed, waived, inferred complete or silently deferred. Link exact approved disposition and evidence; retain all unresolved obligations."
+  },
+  "execution_policy": {
+    "status": "unverified_not_issued",
+    "delivery_mode": null,
+    "routine_review_cadence": null,
+    "scope_revision": null,
+    "approved_authority_ref": null,
+    "allowed_agents": [],
+    "allowed_providers": [],
+    "allowed_models": [],
+    "budget_limits": null,
+    "concurrency_limit": null,
+    "retry_limits": null,
+    "protected_data_policy_ref": null,
+    "deployment_policy_ref": null,
+    "allow_protected_branch_auto_merge": false,
+    "allow_production_deployment": false,
+    "allow_paid_provider_calls": false,
+    "allow_repository_creation": false,
+    "allow_remote_publication": false,
+    "allow_remote_ci_trigger": false,
+    "empty_or_null_means": "Unknown or unapproved in this draft; never unrestricted."
+  },
+  "work_package_inventory": {
+    "status": "not_imported",
+    "complete": false,
+    "canonical_work_packages": [],
+    "dependency_edges": [],
+    "verified_execution_packages": [],
+    "next_eligible_work_package_id": null,
+    "required_fields_per_imported_package": [
+      "canonical_id",
+      "title",
+      "approved_requirement_ids",
+      "baseline_revision",
+      "policy_revision",
+      "repository_and_pinned_refs",
+      "dependency_ids",
+      "acceptance_criteria",
+      "status",
+      "checkpoint_refs",
+      "verification_evidence_refs",
+      "outstanding_obligation_ids",
+      "blocking_decision_refs"
+    ],
+    "invariants": [
+      "unique_stable_ids",
+      "dependency_graph_acyclic",
+      "dependencies_resolved",
+      "verified_scope_and_authority",
+      "evidence_backed_status",
+      "no_duplicate_dispatch_on_replay",
+      "unimported_scope_not_complete"
+    ]
+  },
+  "enhancement_intake": [
+    {
+      "id": "FPA-BL-001",
+      "title": "Authoritative baseline validation and stale checkpoint prevention",
+      "registration_status": "proposed_pending_canonical_reconciliation",
+      "implementation_status": "not_verified",
+      "implementation_authorized": false,
+      "canonical_work_package_ids": [],
+      "priority_recommendation": "critical_governance_safeguard",
+      "dependencies": [
+        "approved_baseline_reconstruction",
+        "execution_policy_authority",
+        "durable_recovery",
+        "repository_authorization",
+        "audit_and_verification"
+      ],
+      "acceptance_criteria_ids": [
+        "BL-AT-01",
+        "BL-AT-02",
+        "BL-AT-03",
+        "BL-AT-04",
+        "BL-AT-05",
+        "BL-AT-06",
+        "BL-AT-07",
+        "BL-AT-08",
+        "BL-AT-09"
+      ],
+      "source": "Owner-reported stale G2 repository incident; enhancement register section 3"
+    },
+    {
+      "id": "FPA-CONT",
+      "title": "Policy-controlled autonomous continuation",
+      "registration_status": "proposed_pending_canonical_reconciliation",
+      "implementation_status": "not_verified",
+      "implementation_authorized": false,
+      "canonical_work_package_ids": [],
+      "priority_recommendation": "high",
+      "proposed_requirement_aliases": [
+        "FPA-CONT-001",
+        "FPA-CONT-002",
+        "FPA-CONT-003",
+        "FPA-CONT-004",
+        "FPA-CONT-005",
+        "FPA-CONT-006",
+        "FPA-CONT-007",
+        "FPA-CONT-008",
+        "FPA-CONT-009",
+        "FPA-CONT-010",
+        "FPA-CONT-011",
+        "FPA-CONT-012"
+      ],
+      "dependencies": [
+        "FPA-BL-001",
+        "verified_execution_policy",
+        "durable_orchestration",
+        "dependency_scheduling",
+        "coding_adapters",
+        "exception_and_verification_services"
+      ],
+      "source": "Owner discussion; enhancement register section 4"
+    },
+    {
+      "id": "AEP-001",
+      "title": "Autonomous execution progress and ETA monitoring",
+      "registration_status": "prior_proposal_registration_unverified",
+      "implementation_status": "not_verified",
+      "implementation_authorized": false,
+      "canonical_work_package_ids": [],
+      "priority_recommendation": "phased",
+      "dependencies": [
+        "durable_execution_events",
+        "authorized_read_model",
+        "project_isolation",
+        "verified_evidence"
+      ],
+      "phases": [
+        {
+          "id": "AEP-001-P1",
+          "scope": "durable real execution progress and state",
+          "sequencing": "earliest eligible first end-to-end boundary"
+        },
+        {
+          "id": "AEP-001-P2",
+          "scope": "evidence-weighted progress and authorized usage/cost",
+          "sequencing": "after reliable Phase 1 evidence"
+        },
+        {
+          "id": "AEP-001-P3",
+          "scope": "evidence-based ETA ranges and confidence",
+          "sequencing": "after adequate telemetry/history"
+        }
+      ],
+      "source": "CODEX_PROMPT_AEP-001.md; supplemental WF-025; enhancement register section 5"
+    }
+  ],
+  "reconciliation": {
+    "status": "pending",
+    "required_outputs": [
+      "Authoritative baseline with exact immutable repository refs and approval provenance",
+      "Superseded and quarantined checkpoint inventory with reasons and safe disposition proposals",
+      "Current gate status and complete canonical obligation register",
+      "Canonical requirement-to-work-package mappings and dependency order",
+      "Merged enhancement IDs or aliases, no duplicate scope or competing execution",
+      "Verified authority and next safe continuation point"
+    ],
+    "open_decisions": [
+      {
+        "id": "REC-001",
+        "question": "Which approved baseline supersedes the discarded G2 implementation?",
+        "resolution": "derive_from_existing_approved_evidence_first",
+        "status": "open"
+      },
+      {
+        "id": "REC-002",
+        "question": "Is masd-orchestrator required by the currently approved architecture, and what is the authorized disposition of the quarantined branch?",
+        "resolution": "separate_disposition_decision_after_read_only_reconciliation",
+        "status": "open"
+      },
+      {
+        "id": "REC-003",
+        "question": "Where is the actual current durable manifest and what obligations and package state must be imported?",
+        "resolution": "inspect_authorized_local_and_remote_records",
+        "status": "open"
+      }
+    ],
+    "audit_log": [
+      {
+        "date": "2026-12-14",
+        "event": "draft_created",
+        "actor": "ChatGPT",
+        "detail": "Prepared at owner request; no GitHub mutation, no runtime activation, no independent validation of historical claims."
+      }
+    ]
+  }
+}

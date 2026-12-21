@@ -3,3 +3,6 @@
 /docs/AI_DEVELOPMENT_OPERATING_MODEL.md -text
 
 /AGENTS.md -text
+
+# Approved design sources retain their original byte identity.
+docs/04-ui-ux/approved-v5.0/** -text

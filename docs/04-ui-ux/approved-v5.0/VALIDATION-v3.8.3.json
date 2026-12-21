@@ -1,0 +1,26 @@
+{
+  "tests": [
+    [
+      "Home cards",
+      "PASS"
+    ],
+    [
+      "Search",
+      "PASS"
+    ],
+    [
+      "List toggle",
+      "PASS"
+    ],
+    [
+      "Planning contrast",
+      "PASS"
+    ],
+    [
+      "Manual icon selection and draft",
+      "PASS"
+    ]
+  ],
+  "errors": [],
+  "environment": "Chromium in-memory HTML and injected local assets; mocked storage"
+}

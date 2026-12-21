@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "phase": "G2",
+  "status": "g2_measured_coverage_verified_source_security_pending",
+  "baseline_evidence": "README.md#baseline-and-verification",
+  "pinned_design_evidence": "README.md#design-and-architecture-disposition",
+  "r12b_conditional_closure": "verified",
+  "scope_status": "Owner authorized the complete approved product in Final G1 Design and Architecture Authorization v1.0.4. Existing requirements and historical obligations continue to apply.",
+  "next_eligible": "Implement credential screening before source inference/execution and separate security evidence, then exact-head CI/independent review, truthful runtime/key capabilities and actual Temporal application dispatch/recovery/progress/interventions. Orchestrator5027069a77540ffeb9ddc66f0c40c8d450f0acce adds measured statement coverage against the granted minimum and versioned evidence1.1, preserving historical1.0 and migrations. Full226 tests/5 unchanged opt-in skips, static/security gates and independent image passed. Actual grant/local Ollama/independent tests/two-checkpoint flow measured5/5 executable lines(100%) against80%, retained1929 signed coverage receipt bytes, settled752 tokens/11 tools/14017 logical bytes with no holds, preserved human files/index/default branch and verified replay/revocation denial. Coverage alone cannot pass the original bug. Runtime discovery/origin still synthetic, signing key persistence/rotation and Orchestrator remote CI unconfigured, production worker deny-all. All remaining G2-G4/historical obligations continue without routine approval; G5 pending.",
+  "packages": [
+    {
+      "id": "engineering-foundation",
+      "tracking_milestone": "G2",
+      "scope": "Pin interfaces, runtime topology and ownership decisions for the existing independently deployable stack.",
+      "source_references": [
+        "FPA-ADR-01\u201308",
+        "docs/architecture/AGENT_EXECUTION_MODEL.md",
+        "docs/governance/QUALITY_GATES.md",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-033",
+        "FPA-REQ-035"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-infrastructure",
+        "masd-orchestrator"
+      ],
+      "dependencies": [],
+      "verification": "Confirm independent builds, contract compatibility, migration rehearsal, OIDC/BFF and local stack provenance.",
+      "security": "Require tenant ownership and deny unauthorized provider, tool and network effects.",
+      "migration": "Design additive migrations and verify existing records and application rollback on disposable PostgreSQL.",
+      "deliverable": "Approved ADR, isolated Compose Temporal/PostgreSQL, independently buildable Orchestrator and real worker replay evidence.",
+      "state": "partial_verified_local",
+      "progress": "PostgreSQL-backed Temporal, independently built Orchestrator, isolated databases, durable worker recovery and local cross-service discovery verified."
+    },
+    {
+      "id": "project-workspace",
+      "tracking_milestone": "M3.2 D/E/F and R1.2b",
+      "scope": "Preserve Home, Dashboard, settings, model policy and durable intake. Reconcile the delta for import, export and existing-project onboarding.",
+      "source_references": [
+        "WF-002\u2013005",
+        "WF-015",
+        "WF-016",
+        "docs/milestones/R1_2B_HANDOFF.md"
+      ],
+      "requirements": [
+        "FPA-REQ-030"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "engineering-foundation"
+      ],
+      "verification": "Test authorized round-trip, exclusion review, invalid import, resume/replay and accepted intake browser regressions.",
+      "security": "Enforce export allowlists and owner access. Treat imported material as untrusted and exclude secrets.",
+      "migration": "Assess additive storage for validated import provenance only if needed.",
+      "deliverable": "Compatible owner-scoped project management and portability.",
+      "state": "partial_verified_local",
+      "progress": "Manual source-grounded findings and explicit dispositions are implemented in 0.23.0. Approved requirements, architecture and artifact payloads export as an explicitly selected deterministic ZIP with approval verification and manifest checksums in 0.24.0. Agent 0.6.0 and Project Service 0.25.0 add explicitly consented local Ollama assessment, task-scoped LangGraph citation validation, durable owner-scoped attempts and replay/restart reconciliation. Chromium, Firefox and WebKit verified actual local inference with synthetic source excerpts, saved pending-review candidates, reload and foreign-owner denial. A dropped start response recovered through durable history. Repository synchronization, all export formats and consolidated lifecycle readiness remain open."
+    },
+    {
+      "id": "collaborative-discovery",
+      "tracking_milestone": "M2 / M3.2 G / M3.3A",
+      "scope": "Reconcile existing Requirements Studio and G.2, then close approved conversational discovery, FR/NFR revision, approval and traceability gaps.",
+      "source_references": [
+        "WF-017",
+        "docs/milestones/M2_REQUIREMENTS.md#21-m2-acceptance-criteria",
+        "docs/milestones/M3_2_DEPENDENCIES.md"
+      ],
+      "requirements": [
+        "FPA-REQ-002"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "engineering-foundation",
+        "project-workspace"
+      ],
+      "verification": "Verify actual local discovery, stable requirement IDs, revisions, traceability, stale approval and outage recovery.",
+      "security": "Require explicit provider authorization and immutable approved revisions.",
+      "migration": "Reuse owned revisions, use additive fields or records for confirmed gaps.",
+      "deliverable": "Durable discovery and approved requirements baseline.",
+      "state": "partial_verified_local",
+      "progress": "Consolidated design readiness reads actual current requirements/architecture approvals, FR/NFR kinds and confirmed-story criterion coverage. Session ambiguity, stale source bindings and another owner are refused. Requirements Studio exposes existing kind and story-review fields. Actual discovery and full lifecycle integration remain incomplete."
+    },
+    {
+      "id": "architecture-ux",
+      "tracking_milestone": "M3 / collaborative design",
+      "scope": "Close approved architecture and UX gaps including ADRs, tech/security/data/integration design, diagrams, interactive wireframes and review.",
+      "source_references": [
+        "WF-018",
+        "WF-019",
+        "docs/milestones/M3_REQUIREMENTS.md",
+        "docs/milestones/M3_ACCEPTANCE_CRITERIA.md"
+      ],
+      "requirements": [
+        "FPA-REQ-003",
+        "FPA-REQ-005"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "collaborative-discovery"
+      ],
+      "verification": "Check diagram source fidelity, revisions and owner approval, including unknown and inapplicable requirement mappings.",
+      "security": "Keep arbitrary assets and diagrams nonprivileged. Enforce authorized draft and approval scope.",
+      "migration": "Version architecture and UX artifact metadata additively.",
+      "deliverable": "Traceable approved architecture and UX artifacts.",
+      "state": "partial_verified_local",
+      "progress": "Source-bound human-authored UX, isolated preview, immutable bundle approval and source exports are implemented and verified in three browsers. Explicit source-bound scope/security/data/integration/product-decision/acceptance-plan review records and consolidated design snapshots are now committed. AI concept generation and broader design/product integration remain open."
+    },
+    {
+      "id": "design-readiness",
+      "tracking_milestone": "Execution readiness",
+      "scope": "Assess current artifacts, decisions, tests, dependencies and traceability. Record an immutable consolidated readiness snapshot.",
+      "source_references": [
+        "WF-025",
+        "FPA-ADR-01"
+      ],
+      "requirements": [
+        "FPA-REQ-004"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "architecture-ux"
+      ],
+      "verification": "Check incomplete and stale inputs, provenance and genuine current readiness.",
+      "security": "Only authorized human review can approve a snapshot using server-derived prerequisites.",
+      "migration": "Add snapshot and evidence records without replacing historical revisions.",
+      "deliverable": "Design Readiness Center and approved snapshot APIs.",
+      "state": "partial_verified_local",
+      "progress": "All twelve server-derived prerequisites bind exact approved requirements, architecture, UX and six current human review records. Migration 0020 retains consolidated approvals, stable review hashes and immutable history. Stale sources invalidate currentness without losing historical source exports. Three actual-service browser runs and independent downloaded ZIP checks passed; service full gate 517 tests with two skips. Independent review, broader regression and integrated product acceptance remain open."
+    },
+    {
+      "id": "roadmap",
+      "tracking_milestone": "Delivery planning",
+      "scope": "Plan hierarchical milestones, executable leaves, decomposition, complexity, dependencies, resource estimates, revisions and progress.",
+      "source_references": [
+        "WF-020",
+        "WF-020.1",
+        "FPA-ADR-03"
+      ],
+      "requirements": [
+        "FPA-REQ-010",
+        "FPA-REQ-011",
+        "FPA-REQ-012"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web"
+      ],
+      "dependencies": [
+        "design-readiness"
+      ],
+      "verification": "Check nested and oversized work, cycle rejection, deterministic eligibility and history.",
+      "security": "Prevent proposal changes from expanding approved scope or executing tracking parents.",
+      "migration": "Preserve revisions while adding package and dependency persistence.",
+      "deliverable": "Approved plan and versioned executable manifest.",
+      "state": "partial_verified_local",
+      "progress": "Planning Studio, immutable draft/approval/manifest storage (migration 0021), hierarchy and task DAG validation, current design binding, requirement/component/service/screen scope, complexity estimates and content-bound exceptions, split/merge preview/apply and lossless recursive decomposition are committed. Tracking parents never become execution packages. Canonical manifest exports preserve exact server bytes. Three actual-service browser flows passed; full service gate 533 tests with two skips, Web 450 Angular plus 41 governance tests, Contracts 142 tests and 37 schema validations. AI planner proposals, manual group editing UI, historical restoration and live progress integration remain open."
+    },
+    {
+      "id": "execution-authority",
+      "tracking_milestone": "Execution readiness",
+      "scope": "Implement Guided, Batched and Project mode policy, allowlists, budgets, time and concurrency, checkpoints and signed-in owner authority.",
+      "source_references": [
+        "WF-026",
+        "FPA-ADR-02",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-001",
+        "FPA-REQ-006",
+        "FPA-REQ-007",
+        "FPA-REQ-008",
+        "FPA-REQ-009",
+        "FPA-REQ-028"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "roadmap"
+      ],
+      "verification": "Test expired/stale authority, deny-by-default side effects, cost accounting, version binding and all three modes.",
+      "security": "Exclude protected data/branches, paid inference, implicit fallback and deployment without separate authority.",
+      "migration": "Add versioned policy, authority, reservations and related audit records.",
+      "deliverable": "Versioned execution authority and Project Execution Policy UI.",
+      "state": "partial_verified_local",
+      "progress": "Application-issued immutable current-bound 0.2.0 authority and exact repository/runtime proofs, explicit signed-in consent, revocation/session expiry, PostgreSQL-locked fencing and token/tool/workspace/concurrency accounting are verified. Full Service 591+2 skips, Contracts150/39 OpenAPI, Web450+41 and three browser engines passed; independent images built. Real authenticated HTTP client verifies proofs and exercises resource callbacks/replay/revocation against actual disposable Service with synthetic capabilities/catalog. Production scoped adapter/capabilities, reconciliation and Platform Agent policy role remain open."
+    },
+    {
+      "id": "durable-orchestration",
+      "tracking_milestone": "M3.3 B\u2013E / autonomous engineering",
+      "scope": "Temporal project/package workflows own dispatch, queues, pause/resume, approvals, exceptions and recovery. MASD owns dependency checks, fencing, effects and evidence. Agent Service runs task-scoped LangGraph.",
+      "source_references": [
+        "WF-021",
+        "SHARED-BO",
+        "FPA-ADR-03/05",
+        "docs/milestones/M3_2_DEPENDENCIES.md",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-013",
+        "FPA-REQ-014",
+        "FPA-REQ-015",
+        "FPA-REQ-020",
+        "FPA-REQ-021",
+        "FPA-REQ-023"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "engineering-foundation",
+        "execution-authority"
+      ],
+      "verification": "Run actual Temporal, LangGraph and PostgreSQL. Interrupt and restart workers, reconcile externally consequential effects, fence stale results and revalidate current authority.",
+      "security": "Revalidate current authorization at each boundary. Distinguish requested cancellation from confirmed cancellation.",
+      "migration": "Use isolated Temporal workflow and visibility databases. Add service-owned execution evidence and LangGraph task checkpoints through independent migrations.",
+      "deliverable": "Dependency scheduler, role handoffs and recovery ledger.",
+      "state": "partial_verified_local",
+      "progress": "Real Temporal dependency coordination, restart, pause/resume, uncertainty fencing and ledger verified in disposable tests. Product dispatch and human intervention integrations remain open."
+    },
+    {
+      "id": "local-coding-adapter",
+      "tracking_milestone": "Autonomous engineering",
+      "scope": "Validate local coding-agent capability and implement bounded repository checkout, isolated workspace, build/test, checkpoints and artifact collection. Integrate through Temporal activities or approved scoped worker interfaces with durable reservation and reconciliation.",
+      "source_references": [
+        "WF-021",
+        "WF-026",
+        "FPA-ADR-04",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-024"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-agent-service",
+        "masd-infrastructure",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "durable-orchestration"
+      ],
+      "verification": "Prove an actual disposable source change, build, tests, cancellation, and restart/reconciliation with scoped credentials.",
+      "security": "Use bounded local authority, shell/filesystem/network restrictions and an explicit operation allowlist. Break out actual vs simulated capabilities.",
+      "migration": "Use existing attempt and evidence records for adapter sessions.",
+      "deliverable": "Validated local adapter integration and capability evidence.",
+      "state": "partial_verified_local",
+      "progress": "Actual application-issued local coding/compile/immutable artifact/two sequential feature checkpoint path verified. Artifact1.1 and bounded native lineage preserve original base while binding exact source/predecessor; artifact1.0 preserved. Unknown/rewound/competing heads refused. Full187 tests/5 opt-in skips and independent image passed. Usage752 native tokens/7 tools/9868 logical bytes, no holds; human files/index/default branch preserved. Trusted independent behavioral/security/CI/review, cross-package/grant reuse, truthful capabilities, remote origin validation, real Temporal product dispatch and Orchestrator remote CI remain open."
+    },
+    {
+      "id": "execution-and-intervention-ui",
+      "tracking_milestone": "M3.2 H / autonomous engineering",
+      "scope": "Integrate real Control Center, Background Operations and Human Intervention Center, including bounded decisions and related evidence.",
+      "source_references": [
+        "WF-007A/B",
+        "WF-021",
+        "WF-027",
+        "SHARED-BO",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-016",
+        "FPA-REQ-017",
+        "FPA-REQ-018",
+        "FPA-REQ-019",
+        "FPA-REQ-022"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "durable-orchestration"
+      ],
+      "verification": "Test pending/confirmed actions, compatible group decisions, blocked descendants, unrelated eligible work and truthful display.",
+      "security": "Enforce owner-only decisions, auditable rationale and dependent-work gates.",
+      "migration": "Persist immutable decision and exception history.",
+      "deliverable": "Live execution workspace and intervention audit trail.",
+      "state": "partial_verified_local",
+      "progress": "Execution Control Center supports scope/model/path/limit review, explicit consent, issuance, history/export, resources and revocation. Three browser engines verified replay, stale scope, supersession and owner isolation. No start control is exposed before the scoped production adapter; actual progress/interventions remain open."
+    },
+    {
+      "id": "controlled-change",
+      "tracking_milestone": "Controlled design evolution",
+      "scope": "Assess and apply authorized material changes with impact over requirements, architecture, wireframes, APIs, policy, packages, budgets and evidence.",
+      "source_references": [
+        "SHARED-EV",
+        "FPA-ADR-07",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-029",
+        "FPA-REQ-034"
+      ],
+      "repositories": [
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "durable-orchestration",
+        "design-readiness"
+      ],
+      "verification": "Verify selective invalidation, new required authority, stale approval rejection and unaffected work preservation.",
+      "security": "Prohibit implicit scope or security policy expansion.",
+      "migration": "Version change requests and impact records while retaining historical evidence.",
+      "deliverable": "Affected-only revision and verification workflow.",
+      "state": "pending_dependencies"
+    },
+    {
+      "id": "qa-and-independent-verification",
+      "tracking_milestone": "M4+ / quality and verification",
+      "scope": "Record requirements, architecture, UI, functional, nonfunctional and security evidence. Route routine defects for bounded correction.",
+      "source_references": [
+        "WF-022",
+        "WF-028",
+        "FPA-ADR-06",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-025",
+        "FPA-REQ-026"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-web",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "local-coding-adapter",
+        "controlled-change"
+      ],
+      "verification": "Trace tests, CI and conformance evidence to exact heads. Verify reviewer separation and rejection or correction flows.",
+      "security": "Implementation identities cannot independently approve their work or waive criteria.",
+      "migration": "Add reviewer findings and verification evidence links where needed.",
+      "deliverable": "QA Studio, independent evidence and defect correction.",
+      "state": "pending_dependencies"
+    },
+    {
+      "id": "acceptance-and-release",
+      "tracking_milestone": "Product acceptance / release and operations",
+      "scope": "Bind product acceptance and manual merge authority to reviewed refs; integrate QA, release readiness, environments, incidents, maintenance and improvement handoffs.",
+      "source_references": [
+        "WF-023",
+        "WF-024",
+        "WF-028"
+      ],
+      "requirements": [
+        "FPA-REQ-027"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-web",
+        "masd-infrastructure"
+      ],
+      "dependencies": [
+        "qa-and-independent-verification",
+        "execution-and-intervention-ui"
+      ],
+      "verification": "Check end-to-end evidence, stale authorization, release and rollback artifacts, and operations handoff. No production deployment.",
+      "security": "Separate product acceptance, human merge and deployment decisions. Exclude unapproved monitoring and infrastructure effects.",
+      "migration": "Add release/operations records consistent with confirmed service boundaries.",
+      "deliverable": "Product Acceptance Studio and locally verified release/operations workflow.",
+      "state": "pending_dependencies"
+    },
+    {
+      "id": "integrated-demonstration",
+      "tracking_milestone": "M3.2 I/J / G4 / G5",
+      "scope": "Run an actual bounded disposable project from discovery to release readiness, including a blocking exception and recovery.",
+      "source_references": [
+        "Master execution prompt sections 19\u201320",
+        "docs/milestones/M3_2_ACCEPTANCE_MATRIX.md",
+        "USER-GUIDE.html",
+        "docs/adr/0008-durable-delivery-orchestration.md"
+      ],
+      "requirements": [
+        "FPA-REQ-031",
+        "FPA-REQ-032"
+      ],
+      "repositories": [
+        "MultiAgentSoftwareDelivery",
+        "masd-contracts",
+        "masd-project-service",
+        "masd-agent-service",
+        "masd-llm-gateway",
+        "masd-web",
+        "masd-infrastructure",
+        "masd-orchestrator"
+      ],
+      "dependencies": [
+        "acceptance-and-release"
+      ],
+      "verification": "Record real commits, build and test output, recovery, architecture/security/contract checks, browsers, native accessibility, exact CI and independent evidence.",
+      "security": "Use disposable data and local authorized resources. Preserve retained environments and human release controls.",
+      "migration": "Exercise forward compatibility and application rollback on disposable PostgreSQL.",
+      "deliverable": "Locally executable application, demonstration and consolidated independent review and owner acceptance package.",
+      "state": "pending_dependencies"
+    }
+  ],
+  "traceability_source": "v5.0-requirements-traceability.csv",
+  "acceptance_criteria": {
+    "FPA-REQ-001": {
+      "design": "WF-002,WF-004,WF-026",
+      "criterion": "Mode selected and explicitly authorized; Guided one package, Batch selected limit, Project all eligible; mandatory gates persist",
+      "scenario": "S03"
+    },
+    "FPA-REQ-002": {
+      "design": "WF-017,WF-018,WF-019,WF-025",
+      "criterion": "Incomplete/unapproved prerequisites disable consolidated approval/start; links to source workspaces",
+      "scenario": "S01"
+    },
+    "FPA-REQ-003": {
+      "design": "WF-025",
+      "criterion": "Manual review requires artifact note and explicit acknowledgment; open ADRs remain blocking",
+      "scenario": "S01,S02"
+    },
+    "FPA-REQ-004": {
+      "design": "WF-025,SHARED-EV",
+      "criterion": "Approval records snapshot; changed source or material revision stales execution authority",
+      "scenario": "S02,S19"
+    },
+    "FPA-REQ-005": {
+      "design": "WF-019,WF-025",
+      "criterion": "Missing approved architecture or incomplete/unknown requirement mappings block bundle; owner may review all current interactive sources at once",
+      "scenario": "S01,S02"
+    },
+    "FPA-REQ-006": {
+      "design": "WF-026",
+      "criterion": "Explicit owner scope acknowledgment; immutable design/manifest/policy binding; changes require authorization",
+      "scenario": "S04,S19"
+    },
+    "FPA-REQ-007": {
+      "design": "WF-026,WF-020.1",
+      "criterion": "No protected branch; each package allowed repo and implementation role; reviewer excluded from implementation",
+      "scenario": "S04"
+    },
+    "FPA-REQ-008": {
+      "design": "WF-026,WF-021",
+      "criterion": "Pause before resource ceiling; enforced mandatory CI/test/security/review; protected data/deploy forbidden",
+      "scenario": "S20,S05"
+    },
+    "FPA-REQ-009": {
+      "design": "WF-026,WF-021",
+      "criterion": "Local default $0; simulated cloud requires allowed cloud model and positive cap; no real provider request",
+      "scenario": "S20"
+    },
+    "FPA-REQ-010": {
+      "design": "WF-020,WF-020.1",
+      "criterion": "Original source intact and navigable; new manifest does not replace tree or execute tracking parents",
+      "scenario": "Original planning regression"
+    },
+    "FPA-REQ-011": {
+      "design": "WF-020.1,WF-021",
+      "criterion": "Approved task per package, graph acyclic, predecessor verified, bounded concurrency/repository lease",
+      "scenario": "S04,S05"
+    },
+    "FPA-REQ-012": {
+      "design": "WF-020.1,SHARED-EV",
+      "criterion": "Routine schedule recompute no authority expansion; material approval invalidates affected evidence only",
+      "scenario": "S19"
+    },
+    "FPA-REQ-013": {
+      "design": "WF-021",
+      "criterion": "Monitor package, agent, test/CI/security, checkpoint, branch, cost, gate states and timeline",
+      "scenario": "S05,S17,S20"
+    },
+    "FPA-REQ-014": {
+      "design": "WF-021,SHARED-BO",
+      "criterion": "Start requires current scope; pause checkpoints; resume retains verified work; cancel stops future scheduling",
+      "scenario": "S10,S11"
+    },
+    "FPA-REQ-015": {
+      "design": "WF-021,WF-027,SHARED-BO",
+      "criterion": "Failed verification retry allowed in scope; uncertain result blocks until reconciliation",
+      "scenario": "S15,S17"
+    },
+    "FPA-REQ-016": {
+      "design": "WF-027,WF-021",
+      "criterion": "Blocked descendants wait; unrelated authorized branches continue; nonblocking issue visible",
+      "scenario": "S06,S07"
+    },
+    "FPA-REQ-017": {
+      "design": "WF-027",
+      "criterion": "Select multiple compatible exceptions; one explicit rationale recorded individually; incompatible group blocked",
+      "scenario": "S08"
+    },
+    "FPA-REQ-018": {
+      "design": "WF-027,WF-021",
+      "criterion": "Retry cannot bypass rejected blocking decision; new bounded decision or approved change required",
+      "scenario": "S09"
+    },
+    "FPA-REQ-019": {
+      "design": "WF-027,WF-020.1",
+      "criterion": "No mandatory dependency bypass; evidence-backed decision or unresolved block",
+      "scenario": "S16"
+    },
+    "FPA-REQ-020": {
+      "design": "SHARED-BO,WF-021",
+      "criterion": "Interrupted work reconstructed from manifest/authority/checkpoint; verified work not repeated",
+      "scenario": "S13,S14,S23"
+    },
+    "FPA-REQ-021": {
+      "design": "SHARED-BO,WF-027",
+      "criterion": "Unknown outcome blocks; not-applied permits retry, completed permits verification-only without duplicate simulated external action",
+      "scenario": "S15"
+    },
+    "FPA-REQ-022": {
+      "design": "SHARED-BO,SHARED-AG",
+      "criterion": "Cross-project ledger opens project-scoped state; fixture projects independently scoped",
+      "scenario": "S23"
+    },
+    "FPA-REQ-023": {
+      "design": "WF-026,WF-021,WF-028",
+      "criterion": "Implementer cannot use independent verifier role; review/acceptance distinct",
+      "scenario": "S18,S21"
+    },
+    "FPA-REQ-024": {
+      "design": "WF-026,WF-021",
+      "criterion": "Adapter choices labeled simulated and validation required; inspect repository/branch/workspace/lease and role",
+      "scenario": "S04,S05"
+    },
+    "FPA-REQ-025": {
+      "design": "WF-028",
+      "criterion": "All required packages and mapped criteria verified; independent review, owner acceptance and release separate",
+      "scenario": "S21"
+    },
+    "FPA-REQ-026": {
+      "design": "WF-028,WF-021",
+      "criterion": "Affected evidence invalidated; eligible in-scope correction automatically scheduled; new independent review required",
+      "scenario": "S18"
+    },
+    "FPA-REQ-027": {
+      "design": "WF-028",
+      "criterion": "CI alone insufficient; reviewed reference evidence and explicit owner authorization; no actual merge/deploy",
+      "scenario": "S21,S22"
+    },
+    "FPA-REQ-028": {
+      "design": "WF-026,WF-028",
+      "criterion": "No simulated commit when checkpoint authority disabled; manual reviewed reference required",
+      "scenario": "S22"
+    },
+    "FPA-REQ-029": {
+      "design": "SHARED-EV,WF-025,WF-026",
+      "criterion": "Requirements, repos, work, dependents and checkpoints impact; approval stales authority; unaffected evidence retained",
+      "scenario": "S19"
+    },
+    "FPA-REQ-030": {
+      "design": "WF-002,WF-004,WF-017\u2013024",
+      "criterion": "Baseline checksum verified and original source retained except additive loader/readme; original routes render",
+      "scenario": "S24; baseline integrity"
+    },
+    "FPA-REQ-031": {
+      "design": "All new views",
+      "criterion": "New views render at desktop/mobile, scoped System/Light/Dark preview, labels/focus and accessible controls",
+      "scenario": "S24"
+    },
+    "FPA-REQ-032": {
+      "design": "All",
+      "criterion": "ZIP contains primary source, original assets, documentation, register, evidence and test harness",
+      "scenario": "Package integrity"
+    },
+    "FPA-REQ-033": {
+      "design": "All",
+      "criterion": "No production repository changes, no actual merge/deployment, paid provider or protected data; pending gates explicitly preserved",
+      "scenario": "Design reconciliation"
+    },
+    "FPA-REQ-034": {
+      "design": "WF-025\u2013028,SHARED-BO,SHARED-EV",
+      "criterion": "Superseded policies/design and acceptance evidence remain in history; exceptions and revisions inspectable/exported",
+      "scenario": "S19,S21,S22"
+    },
+    "FPA-REQ-035": {
+      "design": "Package",
+      "criterion": "All enhanced screens delivered together; final Codex prompt deferred until accepted",
+      "scenario": "Consolidated user review"
+    }
+  },
+  "decisions": {
+    "design": "Accepted cumulative v5.0 with v4.2 and merged R1.2b production behavior preserved.",
+    "runtime": "ADR 0008. Temporal and Orchestrator own project and work-package workflow coordination. LangGraph remains task scoped. PostgreSQL ownership stays service scoped.",
+    "merge": "Keep future protected-branch merge enforcement open and preserve independent review and exact-head CI."
+  },
+  "governance_gates": {
+    "G1": "closed",
+    "G2": "in_progress",
+    "G3": "pending",
+    "G4": "pending",
+    "G5": "pending"
+  },
+  "latest_checkpoint": "G2_CHECKPOINT.md"
+}

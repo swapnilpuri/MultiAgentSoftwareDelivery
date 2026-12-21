@@ -1,0 +1,193 @@
+{
+  "schema_version": "2.0.0",
+  "baseline_id": "MASD-v1.0.6-2026-12-14",
+  "revision": 2,
+  "owner_authority": {
+    "id": "recovery-v1.0.6",
+    "path": "docs/autonomous-execution/authority/recovery-v1.0.6.md",
+    "sha256_utf8_lf": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
+    "original_attachment_sha256": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
+    "precedence": "current"
+  },
+  "authority_sources": [
+    {
+      "id": "master-v1.0-and-overlay-v1.0.1",
+      "path": "docs/autonomous-execution/authority/master-and-g1-overlay-v1.0.md",
+      "sha256_utf8_lf": "2d6f2a705d66df680f3dd87e6c3c3e9d0ee4193035a0d8f94fb269e354d8cea6",
+      "original_attachment_sha256": "0cd49db7744d8a2754f869d50b3c2806a871e96f5f9e96d0533e43983e39a26c",
+      "precedence": "retained_subject_to_v1.0.6"
+    },
+    {
+      "id": "g1-v1.0.4",
+      "path": "docs/autonomous-execution/authority/g1-authorization-v1.0.4.md",
+      "sha256_utf8_lf": "1af443bd1b5f8b8d7922350b8190a3323c98534007a24623305f5c1cbfded0e2",
+      "original_attachment_sha256": "1af443bd1b5f8b8d7922350b8190a3323c98534007a24623305f5c1cbfded0e2",
+      "precedence": "retained_subject_to_v1.0.6"
+    },
+    {
+      "id": "continuation-v1.0.5",
+      "path": "docs/autonomous-execution/authority/continuation-v1.0.5.md",
+      "sha256_utf8_lf": "3b41c6259e8606f810d7a5ce9f74003aba648b1e5857d079af8c99f51610247d",
+      "original_attachment_sha256": "3b41c6259e8606f810d7a5ce9f74003aba648b1e5857d079af8c99f51610247d",
+      "precedence": "retained_subject_to_v1.0.6"
+    },
+    {
+      "id": "recovery-v1.0.6",
+      "path": "docs/autonomous-execution/authority/recovery-v1.0.6.md",
+      "sha256_utf8_lf": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
+      "original_attachment_sha256": "9664e68312f405e849c1ff4d87af988daf897ca382c9bbef8f8b2dc93d2a8786",
+      "precedence": "current"
+    },
+    {
+      "id": "orchestrator-repository-authorization-2026-12-15",
+      "path": "docs/autonomous-execution/authority/orchestrator-repository-authorization-2026-12-15.md",
+      "sha256_utf8_lf": "f7308733d480d5db8ce069ac7ac9712e937152dfce286afda4c8d8d0fb4d62ca",
+      "precedence": "scoped_private_orchestrator_publication_exception_only"
+    }
+  ],
+  "repositories": [
+    {
+      "id": "central",
+      "repository": "swapnilpuri/MultiAgentSoftwareDelivery",
+      "approved_branch": "main",
+      "approved_commit": "04a36099d394434c3cf86dfd5f5c8f86186cec65",
+      "local_directory": "fpae-v106-central",
+      "implementation_branch": "docs/fpae-v106-baseline",
+      "remote_publication": "existing_repository_feature_branch_only"
+    },
+    {
+      "id": "contracts",
+      "repository": "swapnilpuri/masd-contracts",
+      "approved_branch": "main",
+      "approved_commit": "216b837307bedd61803a6037e925525052b8702f",
+      "local_directory": "fpae-v106-contracts",
+      "implementation_branch": "feat/fpae-v106-contracts",
+      "remote_publication": "existing_repository_feature_branch_only"
+    },
+    {
+      "id": "project-service",
+      "repository": "swapnilpuri/masd-project-service",
+      "approved_branch": "main",
+      "approved_commit": "b250329a9bf09ed702a26d6d9f415a92214d6b29",
+      "local_directory": "fpae-v106-project-service",
+      "implementation_branch": "feat/fpae-v106-delivery",
+      "remote_publication": "existing_repository_feature_branch_only"
+    },
+    {
+      "id": "web",
+      "repository": "swapnilpuri/masd-web",
+      "approved_branch": "main",
+      "approved_commit": "9b450dba85291a2156e7da3d24b38fc92635703e",
+      "local_directory": "fpae-v106-web",
+      "implementation_branch": "feat/fpae-v106-delivery",
+      "remote_publication": "existing_repository_feature_branch_only"
+    },
+    {
+      "id": "agent-service",
+      "repository": "swapnilpuri/masd-agent-service",
+      "approved_branch": "main",
+      "approved_commit": "82754808dbc9106c78fef5475316bce8d48086cd",
+      "local_directory": "fpae-v106-agent-service",
+      "implementation_branch": "feat/fpae-v106-agents",
+      "remote_publication": "existing_repository_feature_branch_only"
+    },
+    {
+      "id": "llm-gateway",
+      "repository": "swapnilpuri/masd-llm-gateway",
+      "approved_branch": "main",
+      "approved_commit": "4704e394eaf16a5b784df9d8a2f497c9f8960ba0",
+      "local_directory": "fpae-v106-gateway",
+      "implementation_branch": "feat/fpae-v106-runtime",
+      "remote_publication": "existing_repository_feature_branch_only"
+    },
+    {
+      "id": "infrastructure",
+      "repository": "swapnilpuri/masd-infrastructure",
+      "approved_branch": "main",
+      "approved_commit": "e2436ef55edcda0c03dd2354ddff6250934b1671",
+      "local_directory": "fpae-v106-infrastructure",
+      "implementation_branch": "feat/fpae-v106-runtime",
+      "remote_publication": "existing_repository_feature_branch_only"
+    }
+  ],
+  "architecture": {
+    "authority": "g1-v1.0.4 reaffirmed by recovery-v1.0.6",
+    "temporal": "durable project/work-package orchestration",
+    "langgraph": "task-scoped reasoning in Agent Service",
+    "postgresql": "service-owned isolated persistence",
+    "orchestrator": "clean local implementation authorized; historical candidate excluded"
+  },
+  "design": {
+    "source_directory": "docs/04-ui-ux/approved-v5.0",
+    "tree_sha256": "c4768fbc3ed04ca61c357b4e502df1879bd6b52cbbad0015ed0f861125c9319b",
+    "file_count": 109,
+    "classification": "accepted_design_only",
+    "prototype_architecture_proposals_overridden_by": "g1-v1.0.4"
+  },
+  "quarantine": [
+    {
+      "repository": "swapnilpuri/masd-orchestrator",
+      "local_directory": "masd-orchestrator",
+      "branch": "feat/temporal-workflow-foundation",
+      "commit": "c68f207198830b4faf32a0f4089cd68df35bf251",
+      "actions_allowed": [
+        "read_for_requalification"
+      ],
+      "actions_forbidden": [
+        "push",
+        "merge",
+        "delete",
+        "repurpose",
+        "implementation_parent"
+      ],
+      "ci_run": 49470073806,
+      "ci_status": "completed",
+      "ci_conclusion": "cancelled"
+    }
+  ],
+  "clean_orchestrator": {
+    "local_directory": "fpae-v106-orchestrator",
+    "implementation_branch": "feat/fpae-v106-foundation",
+    "parent": "empty_independent_local_repository",
+    "remote_publication": false,
+    "historical_parent_permitted": false,
+    "qualification": "new_candidate_not_product_acceptance",
+    "approved_local_root": "d4585e9a93d0fe063fb9e36e12fffd37013aa093",
+    "root_qualification": "New local governance/dependency bootstrap only; 14 governance tests passed; no implementation acceptance"
+  },
+  "restrictions": {
+    "paid_provider_calls": false,
+    "remote_repository_creation": false,
+    "quarantined_repository_publication": false,
+    "automatic_merge": false,
+    "production_deployment": false,
+    "protected_identity_or_data_mutation": false
+  },
+  "reconciliation_inputs": [
+    {
+      "source_path": "C:\\Projects\\msad\\MultiAgentSoftwareDelivery\\docs\\autonomous-execution\\execution-manifest.json",
+      "snapshot": "docs/autonomous-execution/historical/supplied-bootstrap-manifest-1.0-draft.json",
+      "sha256_utf8_lf": "deaaa7226e4637bc61fc9ff31e2a22e5c989a16b1bdfb60de6f16833f8943f18",
+      "classification": "non_executable_reconciliation_input"
+    },
+    {
+      "source_path": "C:\\Projects\\msad\\MultiAgentSoftwareDelivery\\docs\\product\\ENHANCEMENT_REGISTER.md",
+      "snapshot": "docs/autonomous-execution/historical/supplied-enhancement-register-1.0-draft.md",
+      "sha256_utf8_lf": "4817383ee137473b5e909f7e463bc549271af65a33dff71d2fdf81db51133af1",
+      "classification": "non_executable_reconciliation_input"
+    },
+    {
+      "source_path": "C:\\Projects\\msad\\fpae-g1-central\\docs\\autonomous-execution\\execution-manifest.json",
+      "snapshot": "docs/autonomous-execution/historical/superseded-g2-manifest-working.json",
+      "sha256_utf8_lf": "67e3a09b37dc7f9ef17257d4b56050577c0e9af68fb1694dd1f203541ab49b9f",
+      "classification": "non_executable_reconciliation_input"
+    }
+  ],
+  "orchestrator_repository_authorization": {
+    "repository": "swapnilpuri/masd-orchestrator-runtime",
+    "private": true,
+    "initial_commit": "805d04ea34971e6e1e44b763c5c6748392d8dc38",
+    "branch": "feat/fpae-v106-foundation",
+    "authority_id": "orchestrator-repository-authorization-2026-12-15"
+  }
+}
