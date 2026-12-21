@@ -2495,7 +2495,7 @@
   },
   "active_work": {
     "stage": "G3-R4-C3",
-    "status": "C3_in_progress_scoped_actual_unknown_local_release_passed_private_hosted_CI_billing_blocked",
+    "status": "C3_in_progress_actual_scoped_operations_and_independent_deployment_private_CI_startup_recovery",
     "internal_work_package": "C3-05/C3-06 actual local release reconciliation; C3-07 external prerequisite preparation; current successor and broader qualification open",
     "packages": [
       "engineering-foundation",
@@ -2514,9 +2514,9 @@
       "integrated-demonstration"
     ],
     "completion_credit": false,
-    "verification_checkpoint": "G3_R4_C3_CHECKPOINT_v10.md",
+    "verification_checkpoint": "G3_R4_C3_CHECKPOINT_v11.md",
     "independent_review": "engineering_checks_required_formal_G5_pending",
-    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v10.json",
+    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v11.json",
     "local_candidates": [
       "fpae-v106-project-service-c3-external-prerequisite",
       "fpae-v106-web-c3-external-prerequisite-successor"
@@ -4277,7 +4277,7 @@
     },
     {
       "id": "CI-ACCOUNT-BILLING-2026-12-21",
-      "status": "open",
+      "status": "recovery_verification_pending",
       "affected_roles": [
         "agent-service",
         "web",
@@ -4289,17 +4289,19 @@
       "owner_action": "Resolve GitHub account Billing & plans payment or spending-limit issue. No financial changes delegated.",
       "unaffected_work": "Complete authorized local actual successor workflows, independent checks and remaining functional coverage; no gate bypass.",
       "retry_evidence": "C:/Projects/msad/artifacts/g3-r4-c3-exact-ci-billing-retry-blocker.json",
-      "evidence_of_unaffected_central": "Central v8 run 50704506240 succeeded; four private owning exact retries still blocked before any step."
+      "evidence_of_unaffected_central": "Central v8 run 50704506240 succeeded; four private owning exact retries still blocked before any step.",
+      "recovery_evidence": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v11.json",
+      "current_observation": "Infrastructure successor exact hosted success; Agent and both Web retries have begun actual validation. Remaining exact runs in progress; no additional owner financial action indicated at present."
     }
   ],
   "session_boundary": {
     "stage": "G3-R4-C3",
-    "status": "C3_in_progress_hosted_CI_billing_blocked",
+    "status": "C3_in_progress_private_CI_startup_recovery_verification",
     "prior_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
     "prior_receipt_sha256": "9d4c5a2e606deac0022d210ce02587c77b4dbd1a6841b0e787f923179cfbcf38",
     "next_stage_started": false,
-    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v10.json",
-    "continuation_prompt": "G3_R4_C3_RESUME_v10.md"
+    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v11.json",
+    "continuation_prompt": "G3_R4_C3_RESUME_v11.md"
   },
   "scoped_orchestrator_publication": {
     "authority_id": "orchestrator-repository-authorization-2026-12-15",
@@ -4415,19 +4417,28 @@
       "next_stage_started": false,
       "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v9.json",
       "continuation_prompt": "G3_R4_C3_RESUME_v9.md"
+    },
+    {
+      "stage": "G3-R4-C3",
+      "status": "C3_in_progress_hosted_CI_billing_blocked",
+      "prior_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
+      "prior_receipt_sha256": "9d4c5a2e606deac0022d210ce02587c77b4dbd1a6841b0e787f923179cfbcf38",
+      "next_stage_started": false,
+      "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v10.json",
+      "continuation_prompt": "G3_R4_C3_RESUME_v10.md"
     }
   ],
   "staged_execution": {
-    "plan": "STAGED_EXECUTION_PLAN_v16.json",
+    "plan": "STAGED_EXECUTION_PLAN_v17.json",
     "current_stage": "G3-R4-C3",
-    "status": "C3_in_progress_hosted_CI_billing_material_blocker_local_work_continues",
+    "status": "C3_in_progress_private_CI_startup_recovery_verification",
     "stop_after_current_stage": true,
     "next_eligible_stage_after_success": "G4_only_after_all_original_G3_criteria_pass",
-    "checkpoint": "G3_R4_C3_CHECKPOINT_v10.md",
-    "requirements_reconciliation": "G3_REQUIREMENTS_COVERAGE_v13.json",
-    "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v13.json",
-    "lifecycle_evidence": "G3_R4_C3_CHECKPOINT_v10.md",
-    "verification_plan": "STAGED_EXECUTION_PLAN_v16.json",
+    "checkpoint": "G3_R4_C3_CHECKPOINT_v11.md",
+    "requirements_reconciliation": "G3_REQUIREMENTS_COVERAGE_v14.json",
+    "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v14.json",
+    "lifecycle_evidence": "G3_R4_C3_CHECKPOINT_v11.md",
+    "verification_plan": "STAGED_EXECUTION_PLAN_v17.json",
     "recovery_inventory": "C:/Projects/msad/artifacts/g3-r4-c3-preservation-v1.json",
     "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
     "qualification_receipt": "pending_consolidated_G3_closure",
@@ -4464,13 +4475,13 @@
       "current_progress": {
         "requirements": {
           "total": 35,
-          "verified": 19,
-          "remaining": 16
+          "verified": 20,
+          "remaining": 15
         },
         "legacy_requirements": {
           "total": 167,
-          "verified": 111,
-          "remaining": 56
+          "verified": 114,
+          "remaining": 53
         },
         "legacy_sources": {
           "total": 37,
@@ -4495,8 +4506,8 @@
       },
       "formal_product_credits": 0
     },
-    "continuation_prompt": "G3_R4_C3_RESUME_v10.md",
-    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v10.json"
+    "continuation_prompt": "G3_R4_C3_RESUME_v11.md",
+    "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v11.json"
   },
   "staged_execution_history": [
     {
@@ -5434,6 +5445,87 @@
       },
       "continuation_prompt": "G3_R4_C3_RESUME_v9.md",
       "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v9.json"
+    },
+    {
+      "plan": "STAGED_EXECUTION_PLAN_v16.json",
+      "current_stage": "G3-R4-C3",
+      "status": "C3_in_progress_hosted_CI_billing_material_blocker_local_work_continues",
+      "stop_after_current_stage": true,
+      "next_eligible_stage_after_success": "G4_only_after_all_original_G3_criteria_pass",
+      "checkpoint": "G3_R4_C3_CHECKPOINT_v10.md",
+      "requirements_reconciliation": "G3_REQUIREMENTS_COVERAGE_v13.json",
+      "coverage_matrix": "G3_REQUIREMENTS_COVERAGE_v13.json",
+      "lifecycle_evidence": "G3_R4_C3_CHECKPOINT_v10.md",
+      "verification_plan": "STAGED_EXECUTION_PLAN_v16.json",
+      "recovery_inventory": "C:/Projects/msad/artifacts/g3-r4-c3-preservation-v1.json",
+      "previous_stage_qualification_receipt": "C:/Projects/msad/artifacts/g3-r4-c2-final-qualification.json",
+      "qualification_receipt": "pending_consolidated_G3_closure",
+      "qualification_receipt_rule": "Actual native measured heads and successful owning CI are recorded explicitly; fixture and unsupported conditions remain open.",
+      "independent_review": "formal_G5_pending_separate_sealed_QA_and_owning_CI_recorded",
+      "owner_acceptance": "G5_pending",
+      "stage_requirement_coverage": {
+        "frozen_inventory": {
+          "requirements": {
+            "total": 35,
+            "verified": 1
+          },
+          "legacy_requirements": {
+            "total": 167,
+            "verified": 0
+          },
+          "legacy_sources": {
+            "total": 37,
+            "verified": 0
+          },
+          "packages": {
+            "total": 14,
+            "verified": 0
+          },
+          "historical_obligations": {
+            "total": 16,
+            "verified": 0
+          },
+          "g3_exit_criteria": {
+            "total": 9,
+            "verified": 0
+          }
+        },
+        "current_progress": {
+          "requirements": {
+            "total": 35,
+            "verified": 19,
+            "remaining": 16
+          },
+          "legacy_requirements": {
+            "total": 167,
+            "verified": 111,
+            "remaining": 56
+          },
+          "legacy_sources": {
+            "total": 37,
+            "verified": 0,
+            "remaining": 37
+          },
+          "packages": {
+            "total": 14,
+            "verified": 0,
+            "remaining": 14
+          },
+          "historical_obligations": {
+            "total": 16,
+            "verified": 0,
+            "remaining": 16
+          },
+          "g3_exit_criteria": {
+            "total": 9,
+            "verified": 0,
+            "remaining": 9
+          }
+        },
+        "formal_product_credits": 0
+      },
+      "continuation_prompt": "G3_R4_C3_RESUME_v10.md",
+      "progress_receipt": "C:/Projects/msad/artifacts/g3-r4-c3-progress-receipt-v10.json"
     }
   ],
   "qualified_candidate_evidence_history": [
