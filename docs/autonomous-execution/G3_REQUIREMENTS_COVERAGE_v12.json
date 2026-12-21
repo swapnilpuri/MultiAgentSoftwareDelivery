@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "baseline_id": "MASD-v1.0.6-2026-12-14",
   "stage": "G3-R4-C3",
-  "observed_utc": "2026-12-21T01:28:45.278228+00:00",
+  "observed_utc": "2026-12-21T01:34:44.951115+00:00",
   "qualification_rule": "C2 exact scoped qualification is preserved. All remaining C3 requirements are frozen; no inferred completion or formal acceptance.",
   "requirements": [
     {
@@ -914,10 +914,11 @@
         "Unknown task references and missing current source/registration block grants.",
         "G3_R2_CHECKPOINT_v4.md",
         "G3_R3_CHECKPOINT_v3.md",
-        "G3_R4_CHECKPOINT_v2.md"
+        "G3_R4_CHECKPOINT_v2.md",
+        "C:/Projects/msad/artifacts/g3-r4-c3-external-prerequisite-prepared-qualification.json"
       ],
       "limitations": [
-        "Generalized evidence-backed external-dependency decisions remain incomplete; unresolved prerequisite stays blocked."
+        "Measured preparation passes native unresolved/mismatched denial, explicit exact-policy evidence review and real registered Git authority/staleness checks. Full owning/consumer gates, canonical publication, wider dependency evidence classes and exact CI remain open."
       ],
       "formal_acceptance": false,
       "implementation_status": "partial",
@@ -20402,19 +20403,20 @@
   "c3_actual_ci_billing_retry_evidence": "C:/Projects/msad/artifacts/g3-r4-c3-exact-ci-billing-retry-blocker.json",
   "c3_actual_unknown_release_evidence": "C:/Projects/msad/artifacts/g3-r4-c3-actual-unknown-release-03-contract-verification.json",
   "c3_actual_unknown_release_fixture_publication": {
-    "head": "debdfcf7bebd5a0c66994275132a663c7679c013",
     "actual_evidence": "C:/Projects/msad/artifacts/g3-r4-c3-actual-unknown-release-03-contract-verification.json",
     "owning_local": "C:/Projects/msad/artifacts/g3-r4-c3-infrastructure-unknown-release-owning-full.log",
     "ci": 50707385198,
-    "ci_status": "blocked_before_steps_account_billing"
+    "ci_status": "blocked_before_steps_account_billing",
+    "commit": "debdfcf7bebd5a0c66994275132a663c7679c013"
   },
   "c3_ui01_fixture_publication": {
-    "head": "5f92f89687f846f0c76698416f520e86fa8c5888",
     "owning_local": "C:/Projects/msad/artifacts/g3-r4-c3-web-ui01-retry-owning-full.log",
     "ci": [
       50707585637,
       50707581318
     ],
-    "ci_status": "blocked_before_steps_account_billing"
-  }
+    "ci_status": "blocked_before_steps_account_billing",
+    "commit": "5f92f89687f846f0c76698416f520e86fa8c5888"
+  },
+  "c3_external_prerequisite_prepared_evidence": "C:/Projects/msad/artifacts/g3-r4-c3-external-prerequisite-prepared-qualification.json"
 }
